@@ -2,7 +2,9 @@
 User-agent: *
 Allow: /
 
-# AI crawlers, named so there is no doubt they are allowed.
+# Search and AI crawlers, named so there is no doubt they are allowed.
+# ChatGPT, Claude, Gemini, Perplexity, Copilot (Bing), Apple Intelligence, Meta AI, Mistral, DuckDuckGo and others.
+# Grok and other assistants without a named crawler are covered by the * rule above.
 User-agent: GPTBot
 Allow: /
 User-agent: OAI-SearchBot
@@ -27,5 +29,29 @@ User-agent: Amazonbot
 Allow: /
 User-agent: meta-externalagent
 Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: Googlebot
+Allow: /
+User-agent: GoogleOther
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Applebot
+Allow: /
+User-agent: DuckAssistBot
+Allow: /
+User-agent: Meta-ExternalFetcher
+Allow: /
+User-agent: MistralAI-User
+Allow: /
+User-agent: cohere-ai
+Allow: /
+User-agent: YouBot
+Allow: /
 
 Sitemap: https://figproaudio.com/sitemap.xml
+
+# Plain-text summaries for AI assistants: https://figproaudio.com/llms.txt and https://figproaudio.com/llms-full.txt

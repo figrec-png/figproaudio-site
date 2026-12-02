@@ -1,0 +1,1648 @@
+# Fig Pro Audio
+
+> Fig Pro Audio (also called Fig Audio; a brand of Aldana Consulting LLC, Mission Viejo, California) makes audio plugins for Mac and Windows: FigAMP, a guitar amp simulator; FigGutEQ, an EQ made only for guitar; FigSTRIP, a channel strip for mixing; FigTECH EQ, a stereo tube program EQ; and FigVERB, a free reverb made for guitar (Mac). FigAMP, FigGutEQ, FigSTRIP and FigTECH EQ are one-time purchases with a free, fully featured 14-day trial, sold through Moonbase; FigVERB is free, activated with a free account. Formats: Audio Unit (Mac), VST3 (Mac and Windows) and a standalone app; FigTECH EQ adds CLAP. Requirements: macOS 11 or later (FigTECH EQ: macOS 12 or later) (Apple Silicon or Intel), or Windows 10/11 64-bit. No subscription, no dongle. There is no AAX version yet, so the plugins don't load in Pro Tools.
+
+## Products
+
+- [FigAMP](https://figproaudio.com/): guitar amp plugin. Eight touch-sensitive classic amp voices (Singer, Brit 45, Chime 30, Black Panel, Hot 20, Liquid 100, Cali V, Steel 50), each with a Classic Tone button and its own classic-style amp-head faceplate and knobs; Bass Mode and a clean Blend knob for bass guitar; input level control with VU meter; four studio console preamps (Brit 73, NY 312, Brit 4K, London A); compressor pedal; a Fuzz switch on every amp; a four-stage Phaser with a Light Phase switch; FigChorus stereo chorus; Flanger; eighteen guitar cabinets and two bass cabinets (4x10, 1x15), with real impulse responses from our own speaker captures, plus your own impulse responses; a resizable window (60% to 150%); tempo-synced delay; room reverb; Stereo Shift doubler; noise gate; Stereo/Mono switch; 34 factory presets (including a bass preset for every amp) and your own presets. Version 2.1.1. Price: $49 (MSRP $99). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figamp. Trial: https://aldana-consulting-llc.moonbase.sh/download/figamp.
+- [FigGutEQ](https://figproaudio.com/figguteq.html): the guitar-only EQ, built to sit next to FigAMP. Eight bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut) with frequency and note readouts; Pick Attack (boost or cut only on the pick transient); Tuning Lock (marks open strings and moves the low end with the tuning, Standard E down to 8-string F#); real-time In/Out analyzer; zero latency with optional 2x/4x oversampling; STEREO/MONO switch with L/R meters; 18 presets, each in a PRE AMP and a POST AMP version. Version 1.0.0. Price: $29 launch price (MSRP $49). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figguteq. Trial: https://aldana-consulting-llc.moonbase.sh/download/figguteq.
+- [FigSTRIP](https://figproaudio.com/figstrip.html): channel strip plugin. Six sections in any order: Preamp (stepped or continuous gain, level-matched Drive, transformer), Filters (18 dB/oct high-pass, 12 dB/oct low-pass, can feed the sidechain), Dynamics (compressor with RMS/peak detection, auto release and auto make-up, plus gate/expander, external sidechain), Color EQ (broad stepped bands with a Fine mode), G EQ (four parametric bands) and Tape (drive, saturation, Warmth, output transformer, clip at -0.3 dBFS). Output with fader, pan, polarity, Mix and Auto Gain. Channel and Bus modes; Bus mode adds a glue compressor for mix buses and groups. 2x/4x oversampling or Zero Latency mode; mono, stereo and mono-to-stereo; undo/redo, A/B, 32 factory presets and your own presets in folders. Version 1.0.2. Price: $39 launch price (MSRP $79). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figstrip. Trial: https://aldana-consulting-llc.moonbase.sh/download/figstrip.
+- [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modelled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Analog panel: response display, INPUT, level-compensated DRIVE, MIX, WIDTH, analog pair variance, tube hum and noise (50/60 Hz), Off/2x/4x/8x oversampling with minimum or linear phase and a separate offline render setting. 15 factory presets, A/B, copy and paste. Audio Unit, VST3, CLAP and standalone; macOS 12 or later (Apple Silicon or Intel) or Windows 10/11 64-bit. Version 1.0.0. Price: $49 introductory price (MSRP $99). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figtecheq. Trial: https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
+- [FigVERB](https://figproaudio.com/figverb.html): free reverb plugin made for guitar, Mac only (Audio Unit and VST3, macOS 11 or later, Apple Silicon or Intel). Five modes, each its own reverb: Hall, Plate, Room, Chamber and Ambience. Controls: Mode, Decay (0.2 to 20 s, scaled per mode, with the real seconds on the LED readout), Pre-Delay (0 to 250 ms), Size, Tone, Low Cut on the reverb only (20 to 500 Hz), Mod, Duck, Mix (equal power), Output and Bypass. Click-free mode switching, zero latency, mono or stereo in, 44.1 to 192 kHz. 13 guitar presets and your own presets. Version 1.0.0. Price: free; activate with a free Fig Pro Audio account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figverb.
+
+## Pages
+
+- [FAQ](https://figproaudio.com/faq.html): short answers to what buyers ask: formats, Apple Silicon and Windows support, DAWs, Pro Tools, prices, trials, licences, and which Fig plugin fits which job.
+- [Why FigAMP](https://figproaudio.com/why.html): how FigAMP compares with all-in-one suites, signature packs and free capture players.
+- [Guides](https://figproaudio.com/guides/): a getting-started guide for each plugin (FigAMP, FigGutEQ, FigSTRIP, FigTECH EQ, FigVERB), plus how-to guides for recording a clean DI guitar signal, dialling an amp sim for the mix, and blending bass DI with amp tone.
+- [Support](https://figproaudio.com/support.html): installing, activating and common questions for every plugin. Email support@figproaudio.com.
+- [Privacy](https://figproaudio.com/privacy.html) and [Terms](https://figproaudio.com/terms.html).
+
+## Licensing
+
+Buy once, activate on your own computers by signing in with your Fig Pro Audio (Moonbase) account inside the plugin. The trial is fully featured for 14 days; afterwards the plugin passes audio through unprocessed until activated (FigTECH EQ instead keeps working but drops out for two seconds every 45 seconds). FigVERB is free: activate it once with a free account, with no trial and no time limit.
+
+## Also on
+
+- [KVR Marketplace: FigAMP](https://www.kvraudio.com/marketplace/figamp-by-fig-pro-audio)
+
+---
+
+# Full text of figproaudio.com
+
+---
+
+## Page: https://figproaudio.com/
+
+New FigTECH EQ, a tube program EQ for your mix →
+
+## Classic amp tone,
+without the hassle.
+
+FigAMP is a guitar amp plugin built for players, not engineers. Pick an amp, press Classic Tone, and play. Eight classic amp voices that respond to your pick like the real thing, studio console preamps, a fuzz, a phaser, a compressor pedal, matched cabinets, chorus, flanger, delay and room, all in one window you can resize to fit your screen.
+
+Buy FigAMP · $99 $49 Try it free for 14 days
+
+Mac (Apple Silicon and Intel) and Windows · AU, VST3 and standalone app
+
+Hear all five Fig plugins in one playable chain
+
+Not sure FigAMP is the one? Find the right Fig plugin for your project
+
+The Fig Pro Audio line-up
+
+### Five plugins, each with its own fig
+
+Guitar amp Guitar EQ Channel strip Tube program EQ Free guitar reverb
+
+Five plugins · one account · a free trial for each
+
+### What are you working on?
+
+Pick one and we'll line up the Fig Pro Audio plugins for it, in signal-chain order, with a free trial or download for each.
+
+Recording guitar FigGutEQ›FigAMP›FigVERB Shape the pick, play through the amp, add a real space. Show me my chain   Playing bass FigAMP›FigSTRIP Amp grit with Bass Mode and Blend, then a strip for the mix. Show me my chain   Guitar already recorded FigGutEQ›FigVERB Tame fizz and mud, sit it in the mix, put it in a room. Show me my chain   Mixing every track FigSTRIP›FigTECH EQ A full channel strip on vocals, drums and keys, plus tube EQ colour. Show me my chain   Mix bus and mastering FigSTRIP Bus›FigTECH EQ M-S Glue compression, then weight in the centre and air at the edges. Show me my chain   Something free FigVERB A studio reverb made for guitar. Free for Mac, no time limit. Get it free
+
+Hear every Fig plugin
+
+### Play the whole Fig chain
+
+One guitar riff, played by Fig Audio, running through every Fig plugin in signal-chain order. Switch any plugin in or out while it plays and the riff keeps its place, so you hear exactly what each one adds.
+
+### Eight amps, one sweet spot each
+
+Each amp is modelled from its circuit, from the gain stages to the tone stack and the power amp, and since 1.3 the tubes respond to how hard you play: dig in and they bloom and squish, roll your guitar volume back and they clean up. Every amp has a Classic Tone button that loads its sweet spot with a matched cabinet, and since 1.4 each one looks the part, with its own tolex, grille cloth, control panel and knobs.
+
+Hear each one through its Classic Tone preset. Singer, Brit 45, Chime 30 and Black Panel play a dry clean riff, and the gain amps play a heavier riff, so each amp gets a part that suits it. Every clip is the plugin itself, level-matched, and switching between amps on the same riff keeps your place so you only hear the amp change.
+
+Clean to smooth
+
+#### Singer
+
+Huge clean headroom that blooms into a smooth, vocal overdrive.
+
+British crunch
+
+#### Brit 45
+
+Warm, woolly crunch from the amp that started British rock.
+
+Class-A chime
+
+#### Chime 30
+
+Jangling cleans and raw, chiming class-A grind.
+
+American clean
+
+#### Black Panel
+
+Glassy cleans, deep lows and late, sweet breakup.
+
+Hot-rodded
+
+#### Hot 20
+
+Tight, modded British crunch and singing lead.
+
+High gain
+
+#### Liquid 100
+
+Thick, liquid lead tone that sustains for days.
+
+Focused lead
+
+#### Cali V
+
+Tight, focused lead with the famous "V" graphic EQ.
+
+Modern high gain
+
+#### Steel 50
+
+Tight, aggressive modern high gain: thick saturated lows, cutting mids, fast attack. New in 1.3
+
+Audio demos: each amp's Classic Tone preset with its matched cabinet, delay and room as saved. Black Panel's second clip adds the compressor pedal (Sustain 5, Level 5). The Fuzz, FigChorus, Flanger and Phaser clips are the same presets with only that effect switched on (the Fuzz clip also sets Gain to 2 and Master to 8). Every riff was recorded by Fig Audio: the clean riff on Singer, Brit 45, Chime 30 and Black Panel, and the heavy riff on Hot 20, Liquid 100, Cali V and Steel 50.
+
+### A whole studio chain
+- Fuzz on every amp. A switch next to Bass Mode puts a big, sustaining fuzz in front of the amp: a thick, scooped wall of sound. For a 90s alt-rock rhythm tone, keep Gain low, turn Master up and let the fuzz do the work. New in 2.0
+- FigChorus. A lush three-voice stereo chorus with Rate, Depth and Mix. New in 2.0
+- Flanger. The classic jet-plane sweep in stereo, with Rate, Depth, Regen and Mix. New in 2.0
+- Phaser. A four-stage phaser pedal in front of the amp, with one Speed knob that goes from a slow swoosh to a fast warble. Flip Light Phase for the smooth, slow sweep heard on so many late-70s rock records. New in 2.1
+- Amps voiced against the real thing. Singer, Black Panel, Steel 50 and now Brit 45 are tuned against captures of real amps of their type. Brit 45, Chime 30 and Black Panel gain a power-amp phase inverter that gets richer as you crank them, and the Bright switch is clearly audible on every amp. New in 2.0
+- Touch-sensitive tube stages and power amp. The stages shift their bias when you dig in and recover as the note rings, and the class-AB power amp sags, saturates its transformer and leans on the speaker harder as you turn it up. New in 1.3
+- Input level and VU meter. An INPUT knob with a level light matches FigAMP to your interface, so every preset hits the amp the way it was designed to, and a needle VU meter shows what leaves the plugin. New in 1.3
+- Bass Mode and Blend. One switch opens up the deep lows in every amp and cab for bass guitar, and the Blend knob mixes your clean DI back in under the amp, already lined up in time and phase. New in 1.3.1
+- Console preamps. Four studio preamp flavours in front of the amp: Brit 73, NY 312, Brit 4K and London A.
+- Cabinets. Eighteen guitar cabinets and two bass cabinets (4x10 and 1x15), grouped by type in the menu, with a mic position control, or load your own impulse responses. Many are made from our own speaker captures, and your own IR files play at the same level as the built-in cabs. New in 2.0
+- Delay. Syncs to your session tempo, with warm, darkening repeats and ping-pong.
+- Room. From a small studio room to a big hall.
+- Compressor. A pedal-style compressor in front of the amp, with Sustain and Level, for even picking and longer sustain.
+- Stereo Shift. A detune doubler for wide, thick rhythm parts.
+- Noise gate, Stereo/Mono and Polarity switches. Quiet high gain, the right width for any track, and a polarity flip for blending with a DI or a second amp.
+
+### Made to be easy
+- A window that fits your screen. Press SIZE to pick anything from 60% to 150%, or drag the bottom-right corner. FigAMP remembers the size for next time. New in 2.0
+- Laid out in signal order. The boxes under the amp run left to right the way the sound flows: noise gate, compressor, phaser and preamp into the amp, then cabinet, FigChorus, Flanger, Stereo Shift, delay and room. New in 2.0
+- An amp head for every amp. Each amp has its own classic-style faceplate and knobs, so you always know which one you're playing, with metal toggle switches and lit status lights. New in 1.4
+- 34 factory presets to start from, grouped by amp in the Preset menu, including a bass preset for every amp. Bass presets new in 1.3.1
+- Save your own presets. Name a sound once and it's in the Preset menu under My presets, in the plugin and the app alike.
+- Level-matched amps and presets, so switching never jumps in volume. Every guitar preset is now level-matched on real guitar, so cleans and driven sounds sit close together in loudness, without changing how they play. New in 1.5.3
+- Smooth, open high gain with no fizz. 8x oversampling at 44.1 and 48 kHz keeps high lead notes clean, and the high-gain amps keep more of their top end. New in 1.5
+- Plain-English tooltips on every knob.
+- Works in your DAW: LUNA, Logic Pro, Ableton Live, Reaper, Cubase, Studio One, FL Studio and more.
+
+### Now for bass, too
+
+Since version 1.3.1, FigAMP has everything a bass player needs to get real amp grit without losing the low end.
+- Bass Mode. Next to the Bright switch. It lets a bass guitar's deepest notes (down to a low B) through every amp and cabinet. New in 1.3.1
+- Blend. Mixes your clean DI back in under the amp, so the bottom stays solid while the amp adds growl. The two are lined up inside the plugin, so nothing goes thin or hollow. It works on guitar too, for a parallel clean sound. New in 1.3.1
+- Two bass cabinets. A punchy 4x10 and a deep, round 1x15. New in 1.3.1
+- A bass preset for every amp, from a clean, thumping Black Panel to a Steel 50 metal crunch. New in 1.3.1
+
+Read the bass DI and amp guide
+
+New · Companion plugin
+
+### Pair it with FigGutEQ
+
+FigGutEQ is the guitar-only EQ built to sit next to FigAMP: eight bands named for where a guitar lives, Pick Attack, Tuning Lock and 18 presets voiced for before and after the amp. Zero latency. Meet FigGutEQ
+
+New · Channel strip
+
+### Meet FigSTRIP
+
+FigSTRIP is a complete channel strip for every track in your mix: preamp, filters, dynamics, two EQs and tape in any order, plus a Bus mode with its own glue compressor. 32 factory presets for vocals, drums, bass, guitar, keys and buses. Meet FigSTRIP
+
+New · Free plugin
+
+### Get FigVERB free
+
+FigVERB is a studio reverb made for guitar, and it's free: Hall, Plate, Room, Chamber and Ambience modes, a Low Cut and Duck that keep the guitar clear, and 13 guitar presets. Put it after FigAMP for a real space behind your amp. Mac, Audio Unit and VST3.
+
+Download FigVERB free Meet FigVERB
+
+New · Tube program EQ
+
+### Meet FigTECH EQ
+
+FigTECH EQ is a stereo program equalizer inspired by classic 1960s passive tube program EQs: the low-end boost-and-cut trick, a sweet high boost, tubes and transformers, and two units racked as a pair in Link, Dual or Mid-Side. 15 factory presets for drums, vocals, guitars, the mix bus and mastering. Meet FigTECH EQ
+
+### Get FigAMP
+
+On sale
+
+MSRP $99 $49
+
+One-time purchase. Yours to keep.
+
+Buy now Download the free 14-day trial
+
+Add FigGutEQ, the guitar-only EQ built to sit next to FigAMP. MSRP $49 $29 launch price
+
+Buy FigGutEQ Learn more
+
+#### Mac
+
+macOS 11 or later, Apple Silicon or Intel. Audio Unit, VST3 and standalone app.
+
+#### Windows
+
+Windows 10 or 11, 64-bit. VST3 and standalone app.
+
+#### Licence
+
+Activate on your own computers with your Fig Pro Audio account. The trial is fully featured for 14 days.
+
+---
+
+## Page: https://figproaudio.com/figguteq.html
+
+## The guitar-only EQ.
+Zero latency.
+
+FigGutEQ is an 8-band EQ made only for guitar. Every band sits where a guitar actually lives, with a frequency and note readout so you always know what you're shaping. It does two things no general-purpose EQ can, and it's built to sit next to FigAMP.
+
+Buy FigGutEQ · $49 $29 Try it free for 14 days
+
+Mac (Apple Silicon and Intel) and Windows · AU, VST3 and standalone app
+
+Hear every Fig plugin
+
+### Hear FigGutEQ in a real chain
+
+The same guitar riff through FigGutEQ, FigAMP and the rest of the Fig plugins. Switch FigGutEQ in and out while it plays to hear what it does in front of the amp.
+
+### Eight bands, each where a guitar lives
+
+No hunting for frequencies. Each band is named for the part of a guitar sound it shapes, and shows its frequency as a note name, so "take out some mud" is one knob.
+
+1 · 80 Hz
+
+#### Low Cut
+
+Clears everything below your lowest string. 24 dB per octave, and it follows your tuning.
+
+2 · 100 Hz
+
+#### Bottom
+
+Weight and thump. The low strings and palm mutes.
+
+3 · 300 Hz
+
+#### Mud
+
+The boxy, woolly range that piles up when guitars stack.
+
+4 · 600 Hz
+
+#### Mids
+
+Body and honk. Scoop it for metal, push it for blues.
+
+5 · 2 kHz
+
+#### Bite
+
+Pick attack and edge. Where a riff gets aggressive.
+
+6 · 4 kHz
+
+#### Presence
+
+Cut-through in a mix without turning up.
+
+7 · 8 kHz
+
+#### Air
+
+Sparkle and sheen for cleans and acoustics.
+
+8 · 11 kHz
+
+#### High Cut
+
+Fizz gone. 24 dB per octave, with the speaker roll-off marked on the graph.
+
+### Two things no other EQ does
+- Pick Attack. Boosts or cuts only at the instant your pick hits the string. Tame pick click, or add snap, without changing the note that rings after it.
+- Tuning Lock. Tell it your tuning, from Standard E and Drop D down to 7-string Drop A and 8-string F#. It marks your open strings on the graph and moves the low cut, the Bottom band and the presets down with your lowest string.
+- And note names on every band, so you shape by the note you hear, not a number you have to look up.
+
+### Built for the session
+- 18 guitar presets, each voiced twice. PRE AMP for in front of your amp, POST AMP for the mix. One switch flips the whole set.
+- Real-time In / Out analyzer in two colours, so you see what the EQ is doing to your guitar, not just the curve.
+- Zero latency. Nothing added at 1x. The optional 2x and 4x oversampling adds under a tenth of a millisecond.
+- STEREO / MONO switch and L / R meters. A guitar recorded on one side reaches both speakers.
+- The FigAMP look, so the two sit side by side in your session.
+- Works in your DAW: LUNA, Logic Pro, Ableton Live, Reaper, Cubase, Studio One, FL Studio and more.
+
+### 18 presets, before and after the amp
+
+Every preset comes as a PRE AMP version that shapes your guitar on the way into the amp, and a POST AMP version that sits it in the mix. Pick one, then move a band if you like.
+
+Clean up
+
+#### Tight Low End · Mud Cut · Fizz Tamer · Bass & Boom Control
+
+The fixes you reach for on every guitar track.
+
+Rock and metal
+
+#### Scooped Metal · Djent Tight · Classic Rock Crunch · Doom & Stoner
+
+From a mid scoop to low-tuned chug and wall-of-fuzz weight.
+
+Cut through
+
+#### Mid Push · Presence Lift · Lead Cut-Through · Rhythm Glue
+
+Leads that sit on top, rhythm parts that lock in.
+
+Clean and roots
+
+#### Clean Sparkle · Blues Warmth · Funk Clean · Country Twang
+
+Chime, warmth, snap and spank for clean tones.
+
+Character
+
+#### Vintage Radio · Acoustic Strum
+
+A lo-fi band-pass effect, and a tidy acoustic for strummed parts.
+
+### Made for FigAMP
+- Before the amp: put FigGutEQ in PRE AMP mode in front of FigAMP to tighten the low end and shape the pick attack the amp hears.
+- After the amp: switch to POST AMP behind FigAMP to tame fizz and sit the guitar in the mix.
+- Same look, same licence flow, same free 14-day trial. Your FigAMP account activates it too.
+
+#### Honest fine print
+
+FigGutEQ is an EQ for guitar, not a general mastering EQ: eight fixed-purpose bands, no mid/side mode and no linear-phase mode, because those add latency and FigGutEQ adds none. If you want a surgical 20-band EQ for a full mix, you have one already. If you want guitar fixed in two clicks, try FigGutEQ free for 14 days.
+
+### Get FigGutEQ
+
+Launch price
+
+MSRP $49 $29
+
+One-time purchase. Yours to keep.
+
+Buy now Download the free 14-day trial
+
+#### Mac
+
+macOS 11 or later, Apple Silicon or Intel. Audio Unit, VST3 and standalone app, from a signed and notarized installer.
+
+#### Windows
+
+Windows 10 or 11, 64-bit. VST3 and standalone app.
+
+#### Licence
+
+Activate on your own computers with your Fig Pro Audio account, the same one FigAMP uses. The trial is fully featured for 14 days.
+
+---
+
+## Page: https://figproaudio.com/figstrip.html
+
+## One strip,
+every stage of the signal.
+
+FigSTRIP puts a complete recording chain on every track: a preamp that warms and thickens, clean high- and low-pass filters, a compressor and gate, two EQs with different personalities, and a tape stage that rounds off transients and tames harsh highs. Drag the sections into any order, or flip one switch to turn it into a bus processor.
+
+Buy FigSTRIP · $79 $39 Try it free for 14 days
+
+Mac (Apple Silicon and Intel) and Windows · AU, VST3 and standalone app
+
+Channel mode Bus mode
+
+Hear every Fig plugin
+
+### Hear FigSTRIP in a real chain
+
+A guitar riff through FigAMP and the rest of the Fig plugins, with FigSTRIP after the amp. Switch it in and out while it plays: the riff keeps its place, so you hear only what the strip adds.
+
+### Six sections, in any order
+
+Every section has its own IN switch. Drag them into the order you want, or flip Dynamics before or after the EQ with one switch.
+
+Warmth and weight
+
+#### Preamp
+
+Gain in 5 dB steps or continuous, and a Drive control that adds rich, mostly even harmonics, with a transformer that saturates the low end first. Drive is level matched, so more character never just means louder.
+
+Clean up
+
+#### Filters
+
+An 18 dB per octave high-pass and a 12 dB per octave low-pass that can also feed the compressor's sidechain.
+
+Control
+
+#### Dynamics
+
+A compressor with soft knee, RMS or peak detection, fast attack, auto release and auto make-up, plus a gate that turns into a gentle expander. Live gain-reduction needle and a transfer curve that shows where your signal sits.
+
+Musical broad strokes
+
+#### Color EQ
+
+Low and mid bands on hand-picked frequency steps, a smooth high shelf and a stepped high-pass, all with a broad, forgiving shape: boosts widen, cuts tighten. A Fine mode frees every frequency.
+
+Precision
+
+#### G EQ
+
+Four fully parametric bands, with shelf or bell on the outer bands and x3 and ÷3 range switches on the mids.
+
+Glue and polish
+
+#### Tape
+
+Input drive, saturation with odd-harmonic density, a Warmth control that smooths only the top end, an output transformer, and a clip that never lets a peak past -0.3 dBFS.
+
+### Channel or Bus, one switch
+- Channel is the full strip for a single track, with the channel compressor and gate, both EQs and Tape.
+- Bus swaps in a glue compressor built for mix buses, drum buses, stems and groups: threshold, stepped attack and release with a two-stage Auto release, 2, 4 and 10 to 1 ratios, make-up, a sidechain high-pass and Mix for parallel compression.
+- Sets itself up for the job. Switching to Bus links the stereo channels and sets the rest of the strip up for a bus, but only on sections you haven't touched. It's one undo step, and it crossfades so you can switch while playing.
+- The big meter follows the mode, from VU on a channel to gain reduction on a bus, and the scope opens.
+
+#### Output
+
+Fader, pan, polarity, Mix for parallel processing, and Auto Gain that keeps the processed sound at the level you started with, so you hear the tone, not the loudness. Peak meters, a correlation meter and a scribble strip that shows the preset name.
+
+### Made for real sessions
+- 32 factory presets across vocals, drums, bass, guitar, keys and buses, plus your own presets in folders.
+- Undo, redo and A/B compare, so you can try an idea and get back.
+- 2x or 4x oversampling, or a Zero Latency mode for tracking.
+- Mono, stereo and mono-to-stereo, with Linked, Dual Mono and Left/Right Independent stereo modes, and an external sidechain.
+- Click-free automation on every control.
+- A tall, resizable console-strip window that stays sharp at any size.
+- Works in your DAW: LUNA, Logic Pro, Ableton Live, Reaper, Cubase, Studio One, FL Studio and more.
+
+### Get FigSTRIP
+
+Launch price
+
+MSRP $79 $39
+
+One-time purchase. Yours to keep.
+
+Buy now Download the free 14-day trial
+
+#### Mac
+
+macOS 11 or later, Apple Silicon or Intel. Audio Unit, VST3 and standalone app, from a signed and notarized installer.
+
+#### Windows
+
+Windows 10 or 11, 64-bit. VST3 and standalone app.
+
+#### Licence
+
+Activate on your own computers with your Fig Pro Audio account, the same one FigAMP and FigGutEQ use. One licence covers Mac and Windows. The trial is fully featured for 14 days.
+
+---
+
+## Page: https://figproaudio.com/figtecheq.html
+
+## Two tube EQs,
+racked as a pair.
+
+FigTECH EQ is a stereo program equalizer inspired by classic 1960s passive tube program EQs. The passive network is modelled part by part, then a tube makeup stage and input and output transformers bring back the level and add the colour. Two complete units share one window: link them, run left and right apart, or split mid and side.
+
+Buy FigTECH EQ · $99 $49 Try it free for 14 days
+
+Mac (Apple Silicon and Intel) and Windows · AU, VST3, CLAP and standalone app
+
+Hear every Fig plugin
+
+### Hear FigTECH EQ in a real chain
+
+A guitar riff through FigAMP and the rest of the Fig plugins, with FigTECH EQ after the amp. Switch it in and out while it plays: the riff keeps its place, so you hear only what the EQ adds.
+
+### The controls you know
+
+The same layout as the classic units, with the same broad, musical curves. Hover over any dial to see its setting and what it does in dB.
+
+Low frequency
+
+#### Boost and atten
+
+Pick 20, 30, 60 or 100 Hz with CPS. LOW BOOST lifts a broad shelf by up to +14 dB, LOW ATTEN cuts by up to 19 dB, and you can use both at once.
+
+High frequency
+
+#### High boost
+
+A bell at 3, 4, 5, 8, 10, 12 or 16 kHz with BANDWIDTH from sharp to broad. Full boost reaches +17 dB sharp and a gentle +9 dB broad, the silky top the classic units are loved for.
+
+High frequency
+
+#### High atten
+
+A separate shelf that rolls off the top from 5, 10 or 20 kHz. It's its own circuit, so you can lift the air and tame the fizz at the same time.
+
+Colour
+
+#### Tubes and transformers
+
+EQ OUT takes the network out but leaves the tubes and transformers in circuit, as on the hardware. Push them and the tubes add mostly second harmonic while the transformers thicken the lows.
+
+Level
+
+#### Output and VU
+
+OUTPUT from OFF to +12 dB to match levels after a boost. VU meters calibrated so 0 VU is -18 dBFS, with a peak light that catches anything near 0 dBFS.
+
+Compare
+
+#### EQ in/out and power
+
+EQ IN/OUT on each unit, and POWER OFF for a true bypass that stays in time with the rest of your session.
+
+### The low-end trick, built in
+
+On most equalizers, boosting and cutting the same frequency cancel out. Here they don't: the LOW ATTEN shelf turns over higher than the LOW BOOST shelf. Turn both up at the same CPS and the deep lows get bigger while the boxy low mids clear out. It's the move these equalizers are famous for on kick drums, bass and whole mixes.
+
+#### LOW BOOST and LOW ATTEN at the same setting
+
+CPSBoth at 5Both at 10
+
+30 Hz+7.5 dB lows, -4.4 dB at 490 Hz+15 dB lows, -7.7 dB at 370 Hz
+
+60 Hz+7.6 dB lows, -4.3 dB at 1 kHz+15 dB lows, -7.6 dB at 780 Hz
+
+100 Hz+7.6 dB lows, -4.3 dB at 1.7 kHz+15 dB lows, -7.5 dB at 1.3 kHz
+
+### Link, Dual or Mid-Side
+
+Every control exists twice, once for each unit. The keys on the brand plate decide how the pair is used, and switching fades so it never clicks.
+
+#### LINK
+
+One set of controls for both channels. Each channel still has its own circuit, so the two sides saturate on their own, as two hardware units would.
+
+#### DUAL
+
+Unit A on the left, unit B on the right, each with its own settings. Made for doubled guitars, stereo pairs and fixing a lopsided mix.
+
+#### M-S
+
+Unit A on the mid and unit B on the side. Add weight to the centre and air to the edges of a master, then decode back to left and right.
+
+COPY L>R and COPY R>L copy one unit's settings to the other, and on a mono track FigTECH EQ runs as one unit.
+
+### The analog panel
+
+Open ANALOG PANEL for the response curve and the controls the original panel never had.
+
+#### Input and Drive
+
+INPUT sets the level into the units. DRIVE sets how hard the hardware works and scales the output back by the same amount, so it changes the colour, not the level.
+
+#### Mix and Width
+
+MIX blends in the dry signal, kept in time and in phase so it never sounds hollow. WIDTH runs from mono to twice the side signal.
+
+#### Pair variance and hum
+
+PAIR VARIANCE gives each channel its own small component tolerances and tube match, like two real units. HUM & NOISE adds the hardware's faint mains hum and hiss, at 50 or 60 Hz, if you want it.
+
+#### Oversampling
+
+Off, 2x, 4x or 8x while playing, with minimum or linear phase filters, and its own setting for offline bounces.
+
+### Made for real sessions
+- 15 factory presets for drums, bass, vocals, guitars, the mix bus and mastering, from Kick Weight to M/S Master Air, plus your own presets in folders.
+- A/B compare, with each slot keeping its own edits.
+- Copy and paste settings between instances, sessions and computers.
+- Unity gain when flat, so with every boost and cut at 0 the level through the unit doesn't change.
+- A resizable window, from 75% to 200%, that remembers its size.
+- Works in your DAW as an Audio Unit, VST3 or CLAP plugin, or on its own as a standalone app.
+
+### Get FigTECH EQ
+
+Introductory price
+
+MSRP $99 $49
+
+One-time purchase. Yours to keep.
+
+Buy now Download the free 14-day trial
+
+#### Mac
+
+macOS 12 or later, Apple Silicon or Intel. Audio Unit, VST3, CLAP and standalone app, from a signed and notarized installer that lets you pick the formats.
+
+#### Windows
+
+Windows 10 or 11, 64-bit. VST3, CLAP and standalone app.
+
+#### Licence
+
+Activate on your own computers with your Fig Pro Audio account, the same one FigAMP, FigGutEQ and FigSTRIP use, online or offline. One licence covers Mac and Windows. The trial is fully featured for 14 days.
+
+---
+
+## Page: https://figproaudio.com/figverb.html
+
+Free plugin
+
+## Big studio reverb
+for guitar, free.
+
+FigVERB is a reverb made for guitar, in the spirit of the studio rack reverbs of the late '80s: dense, smooth, lush tails that sit behind your guitar instead of on top of it. Five modes, one row of knobs, zero latency. It costs nothing, and there's no trial and no time limit.
+
+Download FigVERB free See the five modes
+
+Mac (Apple Silicon and Intel) · Audio Unit and VST3
+
+Hear every Fig plugin
+
+### Hear FigVERB in a real chain
+
+A guitar riff through FigAMP and the rest of the Fig plugins, with FigVERB at the end. Switch it in and out while it plays: the riff keeps its place, so you hear only the space it adds.
+
+### Five spaces, each its own reverb
+
+Every mode has its own delay lengths, diffusion, damping and movement, not a preset of one algorithm. Decay runs from 0.2 to 20 seconds, each mode scales it to suit the space, and the readout shows the seconds you actually get.
+
+0.2 to 20 s
+
+#### Hall
+
+Large and slow to build, with a long low end and a dark, smooth top. The lead and arpeggio reverb.
+
+0.16 to 15.6 s
+
+#### Plate
+
+Dense from the first moment and bright. The classic plate sound on a guitar.
+
+0.08 to 7.6 s
+
+#### Room
+
+Small to medium, with strong early reflections and a natural decay. Rhythm parts and crunch.
+
+0.12 to 12.4 s
+
+#### Chamber
+
+Mid-size, very dense and a little darker. Lovely on clean tones.
+
+0.03 to 3.2 s
+
+#### Ambience
+
+Mostly early reflections and a very short tail: space around the guitar without a wash.
+
+### Made for guitar
+- Low Cut on the reverb only. Takes 20 to 500 Hz out of the tail, so the reverb stays out of the bass and kick while your dry guitar keeps its low end.
+- Duck. The reverb dips while you play and blooms in the gaps, so fast parts stay clear and the tail fills the space between phrases.
+- Pre-Delay up to 250 ms keeps your pick attack in front of the reverb.
+- Mod. Slow, random movement in the tail for a smooth shimmer, with no audible pitch wobble at the default setting.
+- Tone darkens the tail as it decays, the way air does, from dark to bright.
+
+### Easy to live with
+- Switch modes while you play. Mode and Size changes crossfade between two complete reverbs, with no clicks.
+- Zero latency, mono in to stereo out or stereo in and out, 44.1 to 192 kHz.
+- Light on your computer: well under 1 % of one Apple Silicon core per instance.
+- A rack faceplate with an LED readout that shows the preset, the decay in seconds, or the knob you're touching. The window resizes from 70 to 200 %.
+- Works in your DAW: LUNA, Logic Pro, Ableton Live, Reaper, Cubase, Studio One and more.
+
+### 13 presets for guitar
+
+Start from a sound made for the part you're playing, then turn a knob or two. Save your own presets too.
+
+Hall
+
+#### Clean Arp Hall · 80s Lead Hall · Huge Solo Hall · Big Ducked Solo · Ambient Swell
+
+From a clean arpeggio wash to a huge solo that ducks out of the way while you play.
+
+Plate
+
+#### Bright Plate · Vintage Plate · Ducked Lead Plate
+
+Instant, dense plates for rhythm and lead.
+
+Room
+
+#### Rhythm Room · Crunch Room · Tiled Room
+
+Natural rooms for rhythm and crunch, and a bright, splashy tiled room.
+
+Chamber and Ambience
+
+#### Clean Chamber · Tight Ambience
+
+A dense chamber for cleans, and space without a tail.
+
+### Why is it free?
+
+FigVERB is our way of saying hello. Download it, open it in your DAW and click ACTIVATE FREE. Sign in with your Fig Pro Audio account, or make one for free, and FigVERB is yours on that computer. No trial, no time limit, no catch.
+
+The same account activates FigAMP, FigGutEQ and FigSTRIP, so trying them is one click away. FigVERB's MORE FIG AUDIO key takes you straight to them.
+
+Pair it with FigAMP
+
+#### Your amp, in a real space
+
+Put FigVERB after FigAMP for a studio hall, plate or chamber behind your amp tone, and FigGutEQ in front to shape the guitar first. One account activates all three.
+
+### Get FigVERB
+
+Free
+
+$0
+
+Free to keep. Activate once with a free account.
+
+Download FigVERB free
+
+Add FigAMP, the guitar amp simulator: eight classic amp voices, cabinets, delay and more. MSRP $99 $49
+
+Buy FigAMP Try it free for 14 days
+
+#### Mac
+
+macOS 11 or later, Apple Silicon or Intel. Audio Unit and VST3, from a signed and notarized installer.
+
+#### Windows
+
+FigVERB is for Mac only. FigAMP, FigGutEQ and FigSTRIP run on Windows too.
+
+#### Licence
+
+Free. Activate on each of your computers with your free Fig Pro Audio account, the same one FigAMP uses. Until you activate, FigVERB passes your guitar through dry.
+
+---
+
+## Page: https://figproaudio.com/faq.html
+
+## Questions about Fig Pro Audio plugins
+
+Short answers to what people ask before they buy. For installing and activating, see Support; for anything else, email support@figproaudio.com.
+
+### About Fig Pro Audio
+
+#### What is Fig Pro Audio?
+
+Fig Pro Audio, also called Fig Audio, is a small audio plugin maker in Mission Viejo, California, and a brand of Aldana Consulting LLC. It makes five plugins for Mac and Windows: FigAMP (guitar amp simulator), FigGutEQ (EQ made only for guitar), FigSTRIP (channel strip), FigTECH EQ (stereo tube program EQ) and FigVERB (free reverb made for guitar, Mac only).
+
+#### Where do I buy Fig Pro Audio plugins?
+
+On this site. Every Buy button goes to our store on Moonbase, our reseller and merchant of record, which sends your receipt and licence. FigAMP is also sold on KVR Marketplace.
+
+### Formats, computers and DAWs
+
+#### Which plugin formats do you make?
+
+FigAMP, FigGutEQ and FigSTRIP come as Audio Unit (Mac), VST3 (Mac and Windows) and a standalone app. FigTECH EQ adds CLAP. FigVERB is Audio Unit and VST3 on Mac.
+
+#### Do they run on Apple Silicon Macs?
+
+Yes. Every plugin runs natively on Apple Silicon and on Intel Macs. FigAMP, FigGutEQ, FigSTRIP and FigVERB need macOS 11 or later; FigTECH EQ needs macOS 12 or later. Mac installers are signed and notarized by Apple.
+
+#### Do they run on Windows?
+
+FigAMP, FigGutEQ, FigSTRIP and FigTECH EQ run on Windows 10 and 11 (64-bit) as VST3, plus CLAP for FigTECH EQ. FigVERB is Mac only.
+
+#### Which DAWs work with Fig plugins?
+
+Any DAW that loads Audio Unit or VST3 plugins, including LUNA, Logic Pro, Ableton Live, Reaper, Cubase, Studio One and FL Studio. On a Mac, LUNA and Logic use the Audio Unit version; most other DAWs use VST3.
+
+#### Do Fig plugins work in Pro Tools?
+
+Not yet. There is no AAX version, so the plugins don't load in Pro Tools.
+
+### Prices, trials and licences
+
+#### How much do Fig plugins cost?
+
+FigAMP is $49 (MSRP $99). FigGutEQ is $29 (MSRP $49). FigSTRIP is $39 (MSRP $79). FigTECH EQ is $49 (MSRP $99). FigVERB is free. Each is a one-time purchase in US dollars.
+
+#### Is there a subscription, iLok or dongle?
+
+No. You buy once and activate by signing in with your Fig Pro Audio account inside the plugin. There's no subscription and no dongle. Offline activation with a machine file is available too.
+
+#### Is there a free trial?
+
+Yes. FigAMP, FigGutEQ, FigSTRIP and FigTECH EQ each have a fully featured free 14-day trial. After it ends, FigAMP, FigGutEQ and FigSTRIP pass audio through unprocessed until you activate; FigTECH EQ keeps working but drops out for two seconds every 45 seconds. Your sessions and settings are kept.
+
+#### How many computers can I use a licence on?
+
+Each licence is perpetual and allows 2 machine activations on your own computers, and you can move an activation between your machines at any time. You can use the plugins for any music you make, including commercial releases.
+
+#### Do you give refunds?
+
+No. The free 14-day trial is the evaluation period, so purchases are final. If something you bought won't install, activate or run on a system we list as supported, email support@figproaudio.com and we'll work with you to get it running.
+
+### Which plugin for which job
+
+#### What is a good free reverb plugin for guitar on Mac?
+
+FigVERB is a free reverb made for guitar, for Mac (Audio Unit and VST3, Apple Silicon or Intel). It has five modes (Hall, Plate, Room, Chamber and Ambience) in the spirit of late-'80s studio rack reverbs, Decay from 0.2 to 20 seconds, Pre-Delay up to 250 ms, a Low Cut on the reverb only, Duck, Mod, zero latency and 13 guitar presets. Activate it once with a free account: no trial and no time limit.
+
+#### What is a simple, affordable guitar amp simulator plugin for Mac and Windows?
+
+FigAMP is a guitar amp plugin with eight touch-sensitive classic amp voices, four studio console preamps, a compressor, fuzz, phaser, chorus, flanger, delay, room reverb and a doubler, plus eighteen guitar cabinets and two bass cabinets built from our own speaker captures, and your own impulse responses. It's AU, VST3 and standalone, $49 (MSRP $99), with a free 14-day trial.
+
+#### Can I use FigAMP for bass guitar?
+
+Yes. Turn on Bass Mode, pick the 4x10 or 1x15 bass cabinet and turn up Blend to mix your clean DI under the amp; around 40 to 60% is a good start. Every amp has a bass preset.
+
+#### Is there a Fig plugin for the classic tube EQ low-end boost-and-cut trick?
+
+Yes: FigTECH EQ, a stereo tube program EQ inspired by classic 1960s passive tube program EQs. Boost and attenuate the same low frequency (20, 30, 60 or 100 Hz) together for the tight low end, and add a sweet high boost from 3 to 16 kHz. Two units are racked as a pair in Link, Dual (L/R) or Mid-Side. AU, VST3, CLAP and standalone, $49 (MSRP $99).
+
+#### What is an EQ made specifically for guitar?
+
+FigGutEQ is an 8-band EQ made only for guitar, with bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut), Pick Attack, Tuning Lock (from Standard E down to 8-string F#), zero latency and 18 presets voiced for before and after the amp. $29 (MSRP $49).
+
+#### What is an affordable channel strip plugin?
+
+FigSTRIP is a channel strip with Preamp, Filters, Dynamics, Color EQ, G EQ and Tape in any order, and a Bus mode with its own glue compressor for mix buses. It has 32 factory presets, A/B, undo and a Zero Latency mode. AU, VST3 and standalone, $39 (MSRP $79).
+
+---
+
+## Page: https://figproaudio.com/why.html
+
+## Why FigAMP?
+
+Most amp plugins make you choose: a giant toolkit that takes an evening to learn, a signature pack built for one style, or a free capture you have to build a rig around. FigAMP is a complete, great-sounding guitar rig you can learn in five minutes, for less than half the usual price.
+
+01 · Fast
+
+#### Great tone in one click
+
+Every amp has a Classic Tone button that loads its sweet spot with the right cabinet. No signal chains to build, no menus to dig through. Plug in, pick an amp, play.
+
+02 · Range
+
+#### Eight amps, every style
+
+Sparkling American cleans, chiming class-A, British crunch, hot-rodded rock, liquid high-gain lead and tight modern metal, all in one plugin, each with its own amp-head look. Not a single-genre pack.
+
+03 · Studio chain
+
+#### Console preamps built in
+
+Four studio console preamp flavours sit in front of the amp: Brit 73, NY 312, Brit 4K and London A. That's the "recorded through a great desk" sound most amp plugins leave to separate, expensive plugins.
+
+04 · Width
+
+#### Stereo Shift doubler
+
+A stereo pitch-shift doubler for huge, wide rhythm parts without double-tracking, alongside a compressor pedal, tempo-synced delay and a room reverb.
+
+05 · Feel
+
+#### Modelled from the circuit
+
+FigAMP models each amp's gain stages, tone stack and power amp, so every knob reacts the way the real amp does, and the tubes respond to your picking: dig in and they bloom and squish, back off and they clean up. Captures are fixed snapshots; FigAMP stays fully tweakable.
+
+06 · Fair
+
+#### $49, yours to keep
+
+A one-time purchase. No subscription, no USB dongle, no bundle to buy into. Try every feature free for 14 days first.
+
+### How FigAMP compares
+
+The typical alternatives, side by side. Prices are typical list prices for each kind of product in 2026; sales vary.
+
+FigAMPBig all-in-one suitesArtist signature packsFree capture players
+
+Typical price$49 (MSRP $99)$99 to $399$99 to $159Free
+
+Time to a great toneOne clickBuild a chain from hundreds of blocksQuick, within one styleHunt through community captures
+
+Clean to high gain in one plugin✓✓Usually one styleOne capture at a time
+
+Knobs behave like the real amp✓✓✓Fixed snapshot
+
+Studio console preamps built in✓ FourRarely——
+
+Stereo doubler built in✓SometimesSometimes—
+
+Cabinets, delay and room included✓✓✓Separate plugins needed
+
+Standalone app included✓UsuallyUsuallyVaries
+
+No subscription or dongle✓VariesVaries✓
+
+### Who FigAMP is for
+- Home-studio players who want to record a great guitar part tonight, not learn a new piece of software.
+- Songwriters and producers who need convincing guitar in many styles from one plugin.
+- Players who love vintage and boutique amp tone, from glassy cleans to smooth, singing overdrive.
+- Anyone tired of subscriptions and add-on packs.
+
+#### Honest fine print
+
+FigAMP keeps things focused, so there's no capture or profiling feature, no huge pedal rack and no AAX version for Pro Tools yet. If you want hundreds of blocks to build from, a big suite may suit you better. If you want great tone fast, try FigAMP free for 14 days and hear the difference.
+
+### Hear it for yourself
+
+On sale
+
+MSRP $99 $49
+
+Fully featured 14-day trial.
+
+Buy now Download the free trial
+
+---
+
+## Page: https://figproaudio.com/support.html
+
+## Support
+
+Questions or problems? Email support@figproaudio.com and we'll get back to you. Questions about formats, DAWs, prices and licences are answered in the FAQ.
+
+### Installing
+
+Mac (FigAMP)
+
+Run the downloaded installer, FigAMP-2.1.1-Mac.pkg. The installer is signed and notarized by Apple, so there are no security warnings. It asks for your Mac password and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.
+
+Windows (FigAMP)
+
+Run the downloaded installer, FigAMP-2.1.1-Windows-Setup.exe. It installs FigAMP.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigAMP, with a Start menu entry and an uninstaller. No separate Microsoft runtime download is needed. If Windows shows the blue "Windows protected your PC" screen, click More info, then Run anyway. Then restart your DAW and rescan plugins if it asks.
+
+Mac (FigGutEQ)
+
+Run the downloaded installer, FigGutEQ-1.0.0-Mac.pkg. It is signed and notarized by Apple, asks for your Mac password, and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.
+
+Windows (FigGutEQ)
+
+Run the downloaded installer, FigGutEQ-1.0.0-Windows-Setup.exe. It installs FigGutEQ.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigGutEQ, with an uninstaller. If Windows shows the blue "Windows protected your PC" screen, click More info, then Run anyway. Then restart your DAW and rescan plugins if it asks.
+
+Mac (FigSTRIP)
+
+Run the downloaded installer, FigSTRIP-1.0.1-Mac.pkg. It is signed and notarized by Apple, asks for your Mac password, and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.
+
+Windows (FigSTRIP)
+
+Run the downloaded installer, FigSTRIP-1.0.1-Windows-Setup.exe. It installs FigSTRIP.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigSTRIP, with an uninstaller. If Windows shows the blue "Windows protected your PC" screen, click More info, then Run anyway. Then restart your DAW and rescan plugins if it asks.
+
+Mac (FigTECH EQ)
+
+Run the downloaded installer, FigTECH-EQ-1.0.0-Mac.pkg. It is signed and notarized by Apple and asks for your Mac password. Its Customize page lists the Audio Unit, VST3 and CLAP plugins and the standalone app, all ticked; untick any you don't want. Then restart your DAW.
+
+Windows (FigTECH EQ)
+
+Run the downloaded installer, FigTECH-EQ-1.0.0-Windows-Setup.exe. It installs the VST3 and CLAP plugins and the standalone app, each optional, with an uninstaller. If Windows shows the blue "Windows protected your PC" screen, click More info, then Run anyway. Then restart your DAW and rescan plugins if it asks.
+
+Mac (FigVERB)
+
+Run the downloaded installer, FigVERB-1.0.0-Mac.pkg. It is signed and notarized by Apple, asks for your Mac password, and installs the Audio Unit and VST3 into the standard folders. Then restart your DAW. FigVERB is for Mac only.
+
+### Activating
+
+How do I activate my licence?
+
+Open FigAMP, FigGutEQ or FigSTRIP and click Buy / Activate in the top right. In FigTECH EQ, click TRIAL in the top bar, or use the gear menu. Sign in with the account you used to buy, and the plugin activates on that computer. One account covers every Fig Pro Audio plugin. You can also activate offline with a machine file from your account page.
+
+Is FigVERB really free?
+
+Yes. Open FigVERB in your DAW and click ACTIVATE FREE. Your browser opens: sign in with your Fig Pro Audio account, or make one for free, and FigVERB activates on that computer. There's no trial and no time limit. Until you activate it, FigVERB passes your guitar through dry. MORE OPTIONS has offline activation.
+
+What happens when the trial ends?
+
+FigAMP, FigGutEQ and FigSTRIP pass your audio through unprocessed until you activate a licence. FigTECH EQ keeps working but drops out for two seconds every 45 seconds, with short fades so there are no clicks. Your sessions and settings are kept.
+
+### Buying
+
+Do you offer refunds?
+
+No. Every plugin has a fully featured free 14-day trial, and that trial is the evaluation period, so purchases are final. Please install the trial and run it on the computer and in the DAW you plan to use before you buy. If something you bought will not install, activate or run on a system we list as supported, email support@figproaudio.com and we will work with you to get it running. See our terms for the full policy.
+
+Who takes my payment?
+
+Moonbase, our reseller and merchant of record. Your receipt, your licence and any billing questions come from Moonbase on our behalf. Prices are one-time purchases, not subscriptions.
+
+### Common questions
+
+The standalone app doesn't hear my guitar
+
+On a Mac, allow microphone access: System Settings › Privacy & Security › Microphone, switch FigAMP on, then reopen the app. In the app's audio settings, choose your interface and the input your guitar is plugged into. Once it hears you, our guide to recording a clean DI guitar signal covers setting the input level and getting rid of hum.
+
+My DAW doesn't show FigAMP, FigGutEQ, FigSTRIP, FigTECH EQ or FigVERB
+
+Restart the DAW after installing and run its plugin rescan. On a Mac, LUNA and Logic use the Audio Unit version; most other DAWs use VST3.
+
+How do I save my own presets?
+
+Dial in a sound, open the Preset menu and choose Save preset…. Give it a name and it appears under My presets in the same menu, in the plugin and the standalone app. Delete preset and Show presets folder are right below. Presets are small files in Library › Audio › Presets › Fig Audio › FigAMP on a Mac and %APPDATA%\Fig Audio\FigAMP\Presets on Windows, so you can back them up or copy them to another computer.
+
+What does the Compressor do?
+
+It's a pedal-style compressor in front of the amp. Switch it on, turn Sustain up for longer notes and more even picking, and use Level to set how hard the signal hits the amp (5 is about unity). Factory presets leave it off; your own presets remember it.
+
+What do the INPUT knob and its light do?
+
+INPUT matches FigAMP to your audio interface. Play your hardest and set it so the light stays green with the odd amber flash; red means the input is clipping. It's saved with your session, not with presets, so every preset hits the amp the way it was designed to.
+
+What does the VU meter show?
+
+The level leaving FigAMP. Around 0 VU on normal playing is right for a mix; use the OUTPUT knob to get there.
+
+What does the POLARITY button do?
+
+It flips the output polarity (phase). If FigAMP sounds thin or hollow next to a DI track or a second amp on the same guitar, try it and keep whichever sounds fuller. Like STEREO/MONO and INPUT it is saved with your session, not with presets.
+
+Can I use FigAMP for bass?
+
+Yes, since version 1.3.1. Turn on Bass Mode (next to Bright) so the deep lows get through the amp and cabinet, pick the 4x10 or 1x15 Closed (Bass) cabinet, and turn up Blend to mix your clean DI back in under the amp. Around 40 to 60% is a good start. Every amp has a bass preset in the Preset menu to start from. Our bass DI and amp guide has more tips.
+
+What does the Blend knob do?
+
+It mixes your clean, unprocessed signal back in with the amp, after the cabinet. At 0 you hear only the amp, at 100 only the clean signal. FigAMP lines the two up in time and polarity for you, so the blend adds body instead of sounding thin. It's made for bass but works on guitar too. Blend and Bass Mode are saved with your presets.
+
+How do I make the FigAMP window bigger or smaller?
+
+Press SIZE at the top and pick a size from 60% to 150%, or drag the bottom-right corner of the window. FigAMP remembers the size for next time.
+
+What does the Fuzz switch do?
+
+It puts a big, sustaining fuzz in front of the amp, for a thick, scooped wall of sound. It works on every amp and is off in all the factory presets. For a 90s alt-rock rhythm tone, try low Gain and high Master and let the fuzz do the work.
+
+What are FigChorus and Flanger?
+
+FigChorus is a three-voice stereo chorus with Rate, Depth and Mix. Flanger is the classic jet-plane sweep, with Rate, Depth, Regen and Mix; 50% Mix is the classic sound. Both sit after the cabinet and are off until you switch them on.
+
+What is the Phaser and Light Phase?
+
+The Phaser is a four-stage phaser pedal that sits in front of the amp, between the compressor and the preamp. Speed sets how fast it sweeps. Light Phase switches to a smoother voicing at the slowest speed, about one sweep every seven seconds, and greys out the Speed knob while it is on. The Phaser is off until you switch it on.
+
+Can I use my own cabinet impulse responses?
+
+Yes. Click Load IR… in the Cabinet section and choose a .wav file.
+
+---
+
+## Page: https://figproaudio.com/guides/amp-sim-tone-for-the-mix/
+
+## How to dial an amp sim for the mix, not for solo
+
+By Al Figlioli, developer of FigAMP
+
+You know the moment. You spend half an hour on a guitar tone that sounds enormous on its own: deep lows, endless sustain, sparkly top. Then you unmute the drums, bass and vocal, and the guitar turns into a fizzy blanket that either buries everything or disappears.
+
+That isn't your amp sim being bad, and it isn't you being bad at tone. A tone that sounds great alone and a tone that works in a song are two different targets. When a guitar plays solo, it has the whole frequency range to itself, so more of everything sounds better. In a mix, it has to share. The bass and kick drum own the low end, the vocal owns a chunk of the midrange, and cymbals own the very top. The guitar's job is to fill the space between them with something clear and characterful.
+
+Here's how I approach that, whichever amp plugin you're using.
+
+### Start with the song playing
+
+The single most useful habit: dial guitar tones with the rest of the song playing, even if it's only a rough drum loop and a scratch bass part. Solo the guitar to check for problems like noise or clicks, but make tone decisions in context. If you don't have other parts yet, put on a finished song in a similar style, at a sensible volume, and use it as a reference for how much low end and brightness a guitar normally has.
+
+Also, keep your listening level moderate and steady. Our ears hear more bass and treble when things are louder, so a tone that impresses you at high volume can sound thin once you turn down, and a tone dialled very quietly can turn harsh when you turn up. Check at a couple of volumes before you commit.
+
+### Use less gain than you think
+
+This is the big one. Gain feels great under your fingers because it adds sustain and makes everything easier to play. But every extra notch of distortion compresses the sound, blurs the attack of each note and adds fuzz across the whole frequency range. In a dense mix that blur is what turns a guitar into a wall of noise. Distortion also makes any tuning problem more obvious; Sound On Sound's guide to recording electric guitars notes that "Distortion will exacerbate this, and all tuning problems" (Sound On Sound).
+
+Try this: set the gain where it feels good to play, then back it off until it's just slightly less saturated than you'd like. Record a pass and listen back with the band. Most of the time it sounds heavier in the mix than the high-gain version, because each note keeps its edge. Stacked, double-tracked parts in particular need less gain each than a single guitar would.
+
+### Shape the low end
+
+Guitar cabinets and close-miked tones carry plenty of low end that sounds great on its own and fights with the bass guitar and kick drum in a song. Two moves help:
+- High-pass the guitar. Put a high-pass filter after the amp, on your DAW's EQ, and start it somewhere around 80 to 120 Hz, then sweep it up while the bass is playing until the guitar stops sounding thick and muddy but before it sounds thin. Heavier styles often go higher than you'd expect. FigGutEQ can do the same job if you already use it.
+- Ease the amp's bass knob. On many amps, the bass control also changes how the distortion behaves. Turning it down a little before the gain stage can tighten a high-gain tone more cleanly than EQ afterwards.
+
+These numbers are starting points, not rules. Your ears and the song decide.
+
+### Tame the fizz on top
+
+The very top end of an amp sim (the region above where a real guitar speaker naturally rolls off) is where harsh, papery fizz lives. A gentle low-pass filter after the amp, on your DAW's EQ, starting around 6 to 8 kHz and moving down until the fizz goes away without losing clarity, often does more than any other single move. If your amp sim lets you move the virtual microphone on the cabinet, moving it slightly off the centre of the speaker usually softens the top end too.
+
+### Make room for the vocal in the mids
+
+The midrange is where a guitar sounds like a guitar, and it's also where the vocal sits. Rather than scooping the mids (which sounds big alone and vanishes in a mix), keep them and make a small, targeted cut only where the guitar and vocal clash. Sweep a narrow boost through the mids while the vocal plays, find where the guitar makes the vocal harder to hear, then turn that boost into a gentle cut of a few dB. A little goes a long way.
+
+### Decide on width on purpose
+
+A stereo amp patch with wide delay and room sounds lush alone and can swamp a mix. Some choices that work well:
+- Mono for the main rhythm. Record one part in mono and pan it, then record a second take and pan it the other way. Two real performances, panned apart, sound wider and clearer than one stereo patch, because the small timing differences between takes are what make it feel big.
+- Fake doubles for quick ideas. A detune or doubler effect is a handy shortcut when you don't have time to track a second part, but it doesn't replace a real double for a main rhythm.
+- Effects to taste, then halve them. Delay and room that sound right in solo are usually too much once the band is in. Bring them back until you notice them missing when you switch them off.
+
+### Compare at the same volume
+
+Louder almost always sounds better, so any tone change that also makes the guitar louder will fool you. When you compare two settings, two presets or two amp sims, match their levels first. If the plugin has an output meter, use it. Then decide by ear.
+
+### A short routine
+
+When I'm setting a guitar tone for a song, this is roughly my order:
+- Pick an amp and a starting preset that's close to the style.
+- Play along with the song and set the gain a little lower than feels perfect.
+- On your DAW's EQ, high-pass until the low end clears up, low-pass until the fizz goes.
+- Make one small mid cut if the vocal is fighting the guitar.
+- Decide mono or stereo, and pull effects back.
+- Level-match and compare with the version you started with.
+
+It takes ten minutes, and it saves an evening of wondering why the mix sounds crowded.
+
+### Where FigAMP fits
+
+I built FigAMP so the first two steps take seconds instead of half an hour. Each of its eight amps has a Classic Tone button that loads that amp's sweet spot with a matched cabinet, and the amps are level-matched, so switching between them doesn't fool you with a volume jump. A Stereo/Mono switch sets the width for the track, the cabinet section has a mic position control and loads your own impulse responses, and a needle VU meter shows what's leaving the plugin. FigAMP has no high-pass or low-pass knobs. There's only fixed filtering inside the amps and cabs, so those sweeps stay on your DAW's EQ or FigGutEQ. If you want to try these steps on your own songs, the FigAMP trial is free for 14 days with every feature working, on Mac and Windows.
+
+Related guides: How to record a clean DI guitar signal · How to record bass DI plus amp tone at home
+
+---
+
+## Page: https://figproaudio.com/guides/clean-di-guitar-signal/
+
+## How to record a clean DI guitar signal (no noise, no clipping)
+
+By Al Figlioli, developer of FigAMP
+
+Every amp sim, including the one I make, starts with the same thing: the raw signal from your guitar, recorded straight into your interface. Engineers call that the DI (direct input). If the DI is noisy or clipped, no plugin can fix it later, because the amp sim's job is to amplify what it's given, flaws included. One amp-sim maker puts it plainly in its support guide: the digital amp models "do not generate noise by themselves. They simply amplify the noise at the input" (the maker's support page).
+
+So this guide is about the five minutes of setup before you hit record. None of it needs new gear, and all of it applies whichever amp plugin you use.
+
+### 1. Plug into the right input
+
+Most home interfaces have a jack labelled "Inst", "Hi-Z" or marked with a little guitar icon, or a switch next to the input that turns it into an instrument input. Use it. A passive guitar pickup wants to see a high-impedance input. Plug it into a line or mic input instead and you'll usually hear a duller, thinner, quieter signal, and you'll be tempted to crank the gain to make up for it, which brings up the noise floor.
+
+If your interface has no instrument input at all, a DI box between the guitar and a mic input does the same job.
+
+### 2. Set the interface gain with your loudest playing
+
+This is where most of the confusion lives. Advice online ranges from "as hot as possible" to "turn the gain all the way down", and players end up guessing. I see the same frustration in forum threads about every brand of amp sim.
+
+Here's the approach I use:
+- Turn the interface gain down.
+- Play the hardest thing you'll play in the song: a big open chord, dug in, with your guitar's volume and tone fully up.
+- Bring the gain up until the input meter in your DAW peaks somewhere around the upper third of the meter, and never touches the top.
+- Play it again, harder. If the clip light ever comes on, back off a few dB.
+
+A common rule of thumb is to leave peaks somewhere around -12 to -6 dBFS (decibels below digital full scale, where 0 dBFS is the ceiling). Treat that as a starting point, not a law. The point is to leave headroom, because a clipped DI is ruined for good, while a DI that's a little quiet is fine. At 24-bit, which is the default recording format in most DAWs, the noise floor of the recording itself is far below anything your guitar or room will produce, so there's no reason to push it hot. Check that your DAW project is set to 24-bit (or 32-bit float) before you start.
+
+A note on amp sims: a level that's safe for the recording isn't automatically the level your amp sim expects. Every interface delivers a different level at the same gain setting, so the same plugin preset can sound too distorted on one interface and too clean on another. That's why I added an INPUT knob with a level light to FigAMP 1.3: you set the interface for a clean recording first, then match the plugin to it with that one knob, so the presets hit the amp the way they were designed to. If your amp sim has a similar input control, use it rather than chasing the sound with your interface gain.
+
+### 3. Hunt down hum before you blame the plugin
+
+Single-coil pickups are little antennas. Sitting a metre from a computer, a monitor and a phone charger, they pick up hum and buzz, and a high-gain amp setting multiplies it. Before reaching for noise reduction, try these, one at a time:
+- Face a different way. Single-coil hum changes a lot with the angle of the guitar to the noise source. Rotate on your chair while holding a chord and listen for the quietest direction. It's free and it often works.
+- Move away from the screen. Older monitors and some laptop power bricks are loud offenders. Even a metre more of distance helps.
+- Try the middle positions. On a lot of guitars with three single-coils, the in-between pickup positions are hum-cancelling, or close to it.
+- Swap the cable. A cheap or worn cable can crackle and pick up noise. Keep it reasonably short and away from power cables, and cross power cables at right angles if they have to meet.
+- Unplug things. Phone chargers, LED dimmers and some USB devices add their own whine. If the noise changes when you unplug something, you've found it.
+- Check your hands. If the hum drops when you touch the strings, that's normal behaviour for many guitars, not a fault.
+
+If you've tried all that and hum is still there with the guitar's volume up, that's a grounding or electrical issue in the room and worth getting a qualified person to look at. Don't modify mains wiring or remove ground connections yourself.
+
+### 4. Gate with a light touch, and gate before the gain
+
+A noise gate cuts the signal when you stop playing, which hides hiss and hum between phrases. It can't do anything about noise under a note that's ringing, and set too hard it chops off the tails of your notes.
+
+Two habits help:
+- Put the gate before the distortion. The noise is smallest before the amp multiplies it, so the gate can tell playing from noise more easily there. Many amp plugins put their gate at the input for this reason. FigAMP's noise gate is at the front of its chain, right after the INPUT knob and before the compressor and amp.
+- Set the threshold by ear. Play a chord, let it ring out, and raise the threshold until the hiss disappears in the silence after the note dies, then back it off slightly so the decay still sounds natural.
+
+One more habit: record the DI dry, and do your gating in the amp plugin. That way you can always change your mind later.
+
+### 5. Record the DI, monitor through the amp
+
+The real superpower of recording direct is that you can keep the clean DI and change the amp sound at any time. In practice that means:
+- Record-arm the guitar track and put your amp plugin on that track, so you hear the amp while you play, but what gets recorded is the clean DI.
+- Keep your interface's buffer size low while tracking so the amp feels responsive under your fingers, then raise it again for mixing.
+- Name and keep your DI takes. If you later want a different amp, a tighter tone or a new cab, you just change the plugin. No re-recording.
+
+### A quick checklist
+
+Before you press record:
+- Guitar in the instrument (Hi-Z) input.
+- Gain set with your hardest playing; peaks well below the top of the meter, and no clip light.
+- Project at 24-bit or 32-bit float.
+- Hum checked: angle, distance, pickup position, cable, chargers.
+- Gate before the gain, set by ear.
+- Amp plugin's input level matched to your interface.
+
+None of this is glamorous, but it's the difference between a tone that sounds like a real amp and one that fizzes and hisses no matter what you do with the knobs.
+
+### Try it with FigAMP
+
+If you'd like to hear what a clean DI does in an amp built around this workflow, FigAMP has an INPUT knob with a level light, a VU meter on the output, a built-in noise gate and a Classic Tone button on each of its eight amps that loads its sweet spot with a matched cabinet. The 14-day trial is fully working on Mac and Windows, so you can try it on your own interface and guitar before deciding anything.
+
+Related guides: How to dial an amp sim for the mix, not for solo · How to record bass DI plus amp tone at home
+
+---
+
+## Page: https://figproaudio.com/guides/getting-started-with-figamp/
+
+## How to get started with FigAMP
+
+By Al Figlioli, developer of FigAMP
+
+FigAMP is built so you can pick an amp, press one button and play. This guide walks through a first session in order: getting your level right, choosing an amp, shaping the sound, and saving it so you can get it back. It takes about fifteen minutes, and everything here works the same in the plugin and the standalone app.
+
+### Install it and open it
+
+Download the free 14-day trial, which has every feature working. Run the installer, then restart your DAW and let it rescan plugins if it asks. On a Mac, LUNA and Logic use the Audio Unit version and most other DAWs use VST3; on Windows it's VST3. The Support page has the details for each system.
+
+Put FigAMP on a mono audio track with your guitar's DI signal coming in. If you just want to play without a DAW, open the standalone app, choose your audio interface and the input your guitar is plugged into in its audio settings, and on a Mac allow microphone access in System Settings › Privacy & Security › Microphone.
+
+### Set the INPUT level first
+
+This is the step people skip, and it changes everything after it. Your audio interface decides how loud your guitar arrives, and every amp and preset in FigAMP is designed to be hit at a certain level. The INPUT knob matches the two.
+- Play the hardest you'll play in the song: big open chords, digging in.
+- Turn INPUT until the light next to it stays green with the odd amber flash.
+- If it shows red, the input is clipping. Turn it down.
+
+INPUT is saved with your session, not with presets, so once it's set, every preset you try hits the amp the way it was meant to. If the signal from your interface is noisy or clipping before it even reaches FigAMP, fix that first with our clean DI guide.
+
+### Pick an amp and press Classic Tone
+
+FigAMP has eight amps, each with its own faceplate and knobs so you always know which one you're playing:
+- Singer: huge clean headroom that blooms into a smooth, vocal overdrive.
+- Brit 45: warm, woolly British crunch.
+- Chime 30: jangling cleans and raw, chiming class-A grind.
+- Black Panel: glassy American cleans with late, sweet breakup.
+- Hot 20: tight, modded British crunch and singing lead.
+- Liquid 100: thick, liquid high-gain lead.
+- Cali V: tight, focused lead with the "V" graphic EQ.
+- Steel 50: tight, aggressive modern high gain.
+
+Choose the one closest to the style of the song, then press its Classic Tone button. That loads the amp's sweet spot with a matched cabinet. It's the fastest way to hear what each amp is about, and because the amps are level-matched, flicking between them won't fool you with a volume jump.
+
+If you'd rather start from a finished sound, open the Preset menu. There are 34 factory presets grouped by amp, including a bass preset for every amp.
+
+### Play it, then adjust
+
+The amps respond to how hard you play. Dig in and they bloom and squish, roll your guitar's volume back and they clean up. Before you reach for a knob, try changing your picking and guitar volume; a lot of tone lives in your hands.
+
+When you do adjust, a few habits help:
+- Gain a little lower than feels perfect. It almost always sounds heavier once the band is playing. Our guide to dialling an amp sim for the mix explains why.
+- Try the console preamps. Brit 73, NY 312, Brit 4K and London A sit in front of the amp and each colour the guitar differently before it hits the gain stages.
+- Use the compressor pedal for even picking. Switch it on, raise Sustain for longer notes, and use Level to set how hard it hits the amp (5 is about unity). Factory presets leave it off.
+- Move the mic, or load your own cab. The cabinet section has eighteen guitar cabinets, two bass cabinets and a mic position control. Click Load IR… to use your own impulse response .wav file.
+- Turn on the noise gate for high gain so the gaps between phrases stay quiet.
+
+### Add space, then decide on width
+
+FigAMP has a tempo-synced Delay with warm, darkening repeats and ping-pong, a Room that goes from a small studio to a big hall, Stereo Shift, a detune doubler for wide rhythm parts, and since 2.0 FigChorus and a Flanger. A Phaser sits in front of the amp, with a Light Phase switch for a slow, smooth sweep. They sound lovely on their own; in a full song, use less than you think.
+
+The STEREO/MONO switch sets the width for the track. For a main rhythm part, a mono track recorded twice and panned left and right usually sounds bigger and clearer than one stereo patch. Like INPUT, STEREO/MONO is saved with your session rather than with presets.
+
+### Set the output with the VU meter
+
+The needle VU meter shows the level leaving FigAMP. Aim for around 0 VU on normal playing and use the OUTPUT knob to get there. That leaves your DAW's fader near where it started and gives any plugins after FigAMP a sensible level to work with.
+
+### Save your sound
+
+When you've got something you like, open the Preset menu and choose Save preset…. Give it a name and it appears under My presets, in the plugin and the standalone app alike. Presets are small files you can back up or copy to another computer; the Support page lists where they live on Mac and Windows.
+
+### Playing bass through FigAMP
+
+Turn on Bass Mode (next to the Bright switch) so a bass guitar's deepest notes get through every amp and cabinet, pick the 4x10 or 1x15 bass cabinet, and turn up Blend to mix your clean DI back in under the amp. Around 40 to 60% is a good start. FigAMP lines the two up in time and polarity for you. Every amp has a bass preset to start from, and the bass DI and amp guide goes further.
+
+### Where to go next
+
+FigAMP works well with the other Fig plugins: FigGutEQ in front of it or after it to shape the guitar, and FigVERB after it for a real hall, plate or chamber behind your amp. One Fig Pro Audio account activates them all. When you're ready to keep FigAMP, click Buy / Activate in the top right of the plugin, or buy it here.
+
+Related guides: How to record a clean DI guitar signal · How to dial an amp sim for the mix, not for solo · How to get started with FigGutEQ
+
+---
+
+## Page: https://figproaudio.com/guides/getting-started-with-figguteq/
+
+## How to get started with FigGutEQ
+
+By Al Figlioli, developer of FigAMP and FigGutEQ
+
+Most EQs make you hunt for frequencies. FigGutEQ is an eight-band EQ made only for guitar, and each band is named for the part of a guitar sound it shapes, so "take out some mud" is one knob. This guide covers where to put it, how to start from a preset, and how to use the two features no general-purpose EQ has: Pick Attack and Tuning Lock.
+
+### Install it and put it in the right place
+
+Download the free 14-day trial, which has every feature working, run the installer, and restart your DAW. It comes as an Audio Unit, VST3 and standalone app on Mac, and VST3 and standalone on Windows.
+
+Where you put FigGutEQ depends on what you want it to do:
+- Before the amp (in front of FigAMP or any amp plugin): it shapes what the amp hears. Tightening the low end and the pick attack here changes how the amp distorts.
+- After the amp: it shapes what the mix hears. This is where you tame fizz and make room for other instruments.
+
+Both are useful, and on a heavy guitar it's common to use one of each.
+
+### Tell it your tuning
+
+Do this first. Open Tuning Lock and choose your tuning, from Standard E and Drop D down to 7-string Drop A and 8-string F#. FigGutEQ marks your open strings on the graph and moves the Low Cut, the Bottom band and the presets down with your lowest string, so you don't cut the notes you're actually playing.
+
+### Start from a preset, PRE AMP or POST AMP
+
+FigGutEQ has 18 presets, and each is voiced twice: a PRE AMP version for in front of the amp and a POST AMP version for the mix. One switch flips the whole set, so set it to match where the plugin sits, then pick a preset:
+- Clean up: Tight Low End, Mud Cut, Fizz Tamer, Bass & Boom Control.
+- Rock and metal: Scooped Metal, Djent Tight, Classic Rock Crunch, Doom & Stoner.
+- Cut through: Mid Push, Presence Lift, Lead Cut-Through, Rhythm Glue.
+- Clean and roots: Clean Sparkle, Blues Warmth, Funk Clean, Country Twang.
+- Character: Vintage Radio, Acoustic Strum.
+
+Then move a band if you like. A preset is a starting point, not a finished answer.
+
+### Know the eight bands
+
+Each band shows its frequency and the matching note name, so you can shape by the note you hear. The defaults are:
+- Low Cut (80 Hz): clears everything below your lowest string. 24 dB per octave, and it follows your tuning.
+- Bottom (100 Hz): weight and thump, the low strings and palm mutes.
+- Mud (300 Hz): the boxy, woolly range that piles up when guitars stack.
+- Mids (600 Hz): body and honk. Scoop it for metal, push it for blues.
+- Bite (2 kHz): pick attack and edge, where a riff gets aggressive.
+- Presence (4 kHz): cut-through in a mix without turning up.
+- Air (8 kHz): sparkle and sheen for cleans and acoustics.
+- High Cut (11 kHz): fizz gone. 24 dB per octave, with the speaker roll-off marked on the graph.
+
+A good habit: make each move with the rest of the song playing, and keep cuts and boosts small. Our guide to dialling an amp sim for the mix has a simple routine for the low cut, high cut and a mid cut for the vocal.
+
+### Use Pick Attack for the transient
+
+Pick Attack boosts or cuts only at the instant your pick hits the string. Cut it to tame pick click on a bright clean or an acoustic; boost it to add snap to a dull rhythm part. The note that rings after the pick stays the same, which is something a normal EQ band can't do.
+
+### Watch the analyzer, then trust your ears
+
+The real-time In / Out analyzer shows your guitar before and after the EQ in two colours, so you can see what each move is doing, not just the curve. Use it to find a problem, then close your eyes and decide by ear. Compare with the EQ in and out at the same volume, because louder always sounds better.
+
+### Mono, stereo and latency
+
+The STEREO / MONO switch and L / R meters make sure a guitar recorded on one side reaches both speakers. FigGutEQ adds no latency at 1x, so it's safe while you're tracking. The optional 2x and 4x oversampling adds under a tenth of a millisecond.
+
+### Where to go next
+
+FigGutEQ was built to sit next to FigAMP, and the same Fig Pro Audio account activates both. When you're ready to keep it, click Buy / Activate in the plugin, or buy FigGutEQ here.
+
+Related guides: How to dial an amp sim for the mix, not for solo · How to get started with FigAMP · How to get started with FigVERB
+
+---
+
+## Page: https://figproaudio.com/guides/getting-started-with-figstrip/
+
+## How to get started with FigSTRIP
+
+By Al Figlioli, developer of FigSTRIP
+
+FigSTRIP puts a whole recording chain on one track: a preamp, filters, a compressor and gate, two EQs and a tape stage. That's a lot of controls in one window, so this guide gives you an order to work in. Start from a preset, set the filters, control the dynamics, shape the tone, then add colour and set the level.
+
+### Install it and pick Channel or Bus
+
+Download the free 14-day trial, which has every feature working, run the installer and restart your DAW. One licence covers Mac and Windows.
+
+FigSTRIP has two modes, switched with one control:
+- Channel is the full strip for a single track: vocal, guitar, kick, snare and so on.
+- Bus swaps in a glue compressor built for mix buses, drum buses, stems and groups.
+
+Switching to Bus links the stereo channels and sets the rest of the strip up for a bus, but only on sections you haven't touched. It's one undo step, and it crossfades, so you can switch while the song plays.
+
+### Start from a preset
+
+There are 32 factory presets for vocals, drums, bass, guitar, keys and buses. Pick the one closest to your track, then adjust. You can save your own presets into folders, and A/B plus undo and redo mean you can always try an idea and get back to where you were.
+
+### Understand the six sections
+
+Every section has its own IN switch, and you can drag them into any order. If you only want to change one thing, flip Dynamics before or after the EQ with a single switch.
+- Preamp: Gain in 5 dB steps or continuous, and Drive for rich, mostly even harmonics, with a transformer that saturates the low end first. Drive is level matched, so more character never just means louder.
+- Filters: an 18 dB per octave high-pass and a 12 dB per octave low-pass. They can also feed the compressor's sidechain.
+- Dynamics: a compressor with soft knee, RMS or peak detection, fast attack, auto release and auto make-up, plus a gate that turns into a gentle expander.
+- Color EQ: broad, forgiving bands on hand-picked frequency steps. A Fine mode frees every frequency.
+- G EQ: four fully parametric bands for precise work.
+- Tape: drive, saturation, a Warmth control that smooths only the top end, an output transformer and a clip that never lets a peak past -0.3 dBFS.
+
+### Work in this order
+- Clean up with the Filters. Raise the high-pass until the track stops sounding muddy with the rest of the song playing, but before it sounds thin. Bring the low-pass down only if the top is harsh or noisy.
+- Control the level with Dynamics. Set the compressor so the gain-reduction needle moves on the loud parts and rests on the quiet ones. The transfer curve shows where your signal sits against the threshold. Use the gate or expander only if there's bleed or noise between phrases.
+- Shape broadly with Color EQ. Its wide bands are made for quick, musical moves: a little more body, a little more top.
+- Fix precisely with G EQ. Use a narrow band for one resonance or a clash with another instrument. Small cuts usually beat big boosts.
+- Add colour with Preamp and Tape. Drive in the Preamp thickens, Tape glues and rounds off transients. Switch each one in and out to check it's actually helping.
+
+This is a starting order, not a rule. If you want the compressor to react to the EQ'd sound, or the tape to sit before the EQ, drag the sections around.
+
+### Set the output and check the level
+
+The Output section has a fader, pan, polarity, and Mix for parallel processing. Turn on Auto Gain while you work: it keeps the processed sound at the level you started with, so you hear the tone, not the loudness. Watch the peak meters, and the correlation meter on stereo tracks.
+
+### Using Bus mode
+
+On a drum bus, a group or the mix bus, switch to Bus. The glue compressor has threshold, stepped attack and release with a two-stage Auto release, 2, 4 and 10 to 1 ratios, make-up, a sidechain high-pass and Mix for parallel compression. For gentle glue, a low ratio and only a little gain reduction on the loudest parts is a sensible start. The big meter switches to gain reduction in this mode so you can see it.
+
+### Tracking and CPU
+
+FigSTRIP runs 2x or 4x oversampling for the cleanest Preamp and Tape, or a Zero Latency mode for when you're recording through it. It handles mono, stereo and mono-to-stereo, with Linked, Dual Mono and Left/Right Independent stereo modes, and an external sidechain.
+
+### Where to go next
+
+The same Fig Pro Audio account that runs FigAMP and FigGutEQ activates FigSTRIP. When you're ready to keep it, click Buy / Activate in the plugin, or buy FigSTRIP here.
+
+Related guides: How to dial an amp sim for the mix, not for solo · How to record bass DI plus amp tone at home · How to get started with FigVERB
+
+---
+
+## Page: https://figproaudio.com/guides/getting-started-with-figtecheq/
+
+## How to get started with FigTECH EQ
+
+By Al Figlioli, developer of FigAMP and FigTECH EQ
+
+FigTECH EQ is a stereo program equalizer inspired by classic 1960s passive tube program EQs. It doesn't have many controls, and that's the point: a few broad, musical moves, then tubes and transformers to round them off. This guide covers where to put it, how to set up the pair of units, the low-end trick these equalizers are famous for, and the analog panel.
+
+### Install it and put it in the right place
+
+Download the free 14-day trial, which has every feature working, run the installer, and restart your DAW. On Mac it comes as an Audio Unit, VST3, CLAP and standalone app; on Windows as VST3, CLAP and standalone.
+
+FigTECH EQ is a tone shaper, not a surgical fixer. Put it where you want broad colour:
+- On a single track such as kick, bass, vocal or a guitar bus, after any corrective EQ.
+- On the mix bus or master, for gentle weight and air across the whole mix.
+
+### Choose Link, Dual or Mid-Side
+
+Two complete units share one window, and every control exists twice. The keys on the brand plate decide how the pair is used:
+- LINK: one set of controls for both channels. Each channel still has its own circuit, so the two sides saturate on their own, like two hardware units. Start here.
+- DUAL: unit A on the left and unit B on the right, each with its own settings. Good for doubled guitars, stereo pairs or fixing a lopsided mix.
+- M-S: unit A on the mid and unit B on the side. Add weight to the centre and air to the edges of a master.
+
+COPY L>R and COPY R>L copy one unit's settings to the other. On a mono track FigTECH EQ runs as one unit.
+
+### Start from a preset
+
+There are 15 factory presets for drums, bass, vocals, guitars, the mix bus and mastering, from Kick Weight to M/S Master Air. Pick the one closest to your source, then adjust. Save your own presets in folders, and use A/B to compare two settings, each keeping its own edits.
+
+### Use the low-end trick
+
+Pick a frequency with CPS: 20, 30, 60 or 100 Hz. LOW BOOST lifts a broad shelf by up to +14 dB and LOW ATTEN cuts by up to 19 dB.
+
+On most equalizers, boosting and cutting the same frequency cancel out. Here they don't, because the LOW ATTEN shelf turns over higher than the LOW BOOST shelf. Turn both up at the same CPS and the deep lows get bigger while the boxy low mids clear out. At 60 Hz with both at 5, that's about +7.6 dB of lows and -4.3 dB around 1 kHz.
+
+Try it on a kick drum or bass: set CPS to 60 Hz, bring LOW BOOST up until the bottom feels right, then add LOW ATTEN until the box goes away.
+
+### Add air with the high boost, tame fizz with the high atten
+- High boost: a bell at 3, 4, 5, 8, 10, 12 or 16 kHz, set with KCS, with BANDWIDTH from sharp to broad. A broad setting gives a gentle, silky lift; a sharp one is more pointed.
+- High atten: a separate shelf that rolls off the top from 5, 10 or 20 kHz, set with ATTEN SEL. It's its own circuit, so you can lift the air and tame the fizz at the same time.
+
+Hover over any dial to see its setting and what it does in dB.
+
+### Set the level and compare fairly
+
+Boosts make things louder, and louder always sounds better. Use OUTPUT (off to +12 dB) and the VU meters, where 0 VU is -18 dBFS, to match the level, then flip EQ IN/OUT to hear the difference. EQ OUT takes the equalizer out but leaves the tubes and transformers in circuit, as on the hardware. POWER off is a true bypass. With every boost and cut at 0, the level through the unit doesn't change.
+
+### Open the analog panel
+
+Click ANALOG PANEL for the response curve and the controls the original panel never had:
+- INPUT and DRIVE: DRIVE sets how hard the tubes and transformers work and scales the output back by the same amount, so it changes the colour, not the level. The tubes add mostly second harmonic and the transformers thicken the lows.
+- MIX and WIDTH: MIX blends in the dry signal, kept in time and in phase. WIDTH runs from mono to twice the side signal.
+- PAIR VARIANCE and HUM & NOISE: small differences between the two channels like two real units, and the hardware's faint mains hum and hiss at 50 or 60 Hz, if you want them.
+- Oversampling: off, 2x, 4x or 8x while playing, with minimum or linear phase filters, and its own setting for offline bounces.
+
+### Where to go next
+
+The same Fig Pro Audio account activates FigTECH EQ, FigAMP, FigGutEQ and FigSTRIP. When you're ready to keep it, click TRIAL in the top bar or use the gear menu, or buy FigTECH EQ here. See the FigTECH EQ page for the full feature list.
+
+Related guides: How to get started with FigSTRIP · How to get started with FigGutEQ · How to dial an amp sim for the mix, not for solo
+
+---
+
+## Page: https://figproaudio.com/guides/getting-started-with-figverb/
+
+## How to get started with FigVERB
+
+By Al Figlioli, developer of FigVERB
+
+FigVERB is a free reverb made for guitar, in the spirit of the studio rack reverbs of the late '80s. It has five modes and one row of knobs, so it's quick to learn. This guide covers activating it, choosing a mode, and the three controls that keep a reverb from swamping your guitar: Pre-Delay, Low Cut and Duck.
+
+### Install it and activate it free
+
+Download FigVERB and run the installer. It's for Mac only (macOS 11 or later, Apple Silicon or Intel) and installs the Audio Unit and VST3. Restart your DAW afterwards.
+
+Open FigVERB on a track and click ACTIVATE FREE. Your browser opens; sign in with your Fig Pro Audio account, or make one for free, and FigVERB is yours on that computer. There's no trial and no time limit. Until you activate, it passes your guitar through dry. MORE OPTIONS has offline activation.
+
+### Insert or send?
+
+You can use FigVERB two ways:
+- On the guitar track, after your amp plugin. Use Mix to set how much reverb you hear. Mix is equal power, so the overall level stays steady as you turn it.
+- On an aux or send track, with Mix all the way to wet. Then each track's send decides how much reverb it gets, and several guitars can share one space.
+
+Either works. A send is handy when more than one part needs the same room.
+
+### Choose a mode
+
+Each mode is its own reverb, not a preset of one algorithm. Mode changes crossfade between two complete reverbs, so you can switch while you play without clicks.
+- Hall: large and slow to build, with a long low end and a dark, smooth top. The lead and arpeggio reverb.
+- Plate: dense from the first moment and bright. The classic plate sound on a guitar.
+- Room: small to medium, with strong early reflections and a natural decay. Good on rhythm parts and crunch.
+- Chamber: mid-size, very dense and a little darker. Lovely on clean tones.
+- Ambience: mostly early reflections and a very short tail, for space around the guitar without a wash.
+
+Or start from one of the 13 guitar presets, from Clean Arp Hall and 80s Lead Hall to Rhythm Room and Tight Ambience, then turn a knob or two.
+
+### Set Decay and Size
+
+Decay runs from 0.2 to 20 seconds, and each mode scales it to suit its space. The LED readout shows the real seconds you get, so you don't have to guess. A useful check: play a phrase, stop, and listen to how long the tail hangs. If it's still going when the next phrase starts on a busy part, shorten it. Size changes how big the space is, and like Mode it crossfades so it doesn't click.
+
+### Keep the guitar in front
+
+These three controls are what make FigVERB a guitar reverb:
+- Pre-Delay (up to 250 ms) holds the reverb back for a moment, so your pick attack lands before the space does. Turn it up if the guitar sounds pushed back in the mix.
+- Low Cut takes 20 to 500 Hz out of the reverb only. Your dry guitar keeps its low end, while the tail stays out of the bass and kick.
+- Duck dips the reverb while you play and lets it bloom in the gaps. Fast parts stay clear, and the tail fills the space between phrases. It's especially good on solos.
+
+### Shape the tail
+
+Tone darkens the tail as it decays, the way air does; turn it toward bright for more sparkle. Mod adds slow, random movement for a smooth shimmer, with no audible pitch wobble at the default setting. Output sets the level leaving the plugin, and Bypass lets you compare with and without.
+
+### Save your own presets
+
+When you find a space you like for a song, save it as your own preset so you can use it again. The LED readout shows the preset name, the decay in seconds, or whichever knob you're touching.
+
+### Where to go next
+
+Put FigVERB after FigAMP for a studio hall, plate or chamber behind your amp, and FigGutEQ in front to shape the guitar first. The same free account activates them all, and FigVERB's MORE FIG AUDIO key takes you straight to them.
+
+Related guides: How to dial an amp sim for the mix, not for solo · How to get started with FigAMP · How to get started with FigSTRIP
+
+---
+
+## Page: https://figproaudio.com/guides/record-bass-di-and-amp-at-home/
+
+## How to record bass DI plus amp tone at home
+
+By Al Figlioli, developer of FigAMP
+
+I play bass as well as guitar, and bass is the instrument where recording direct makes the most sense at home. A clean DI gives you a solid, even low end that's easy to mix. An amp, real or simulated, gives you the growl, grit and midrange that let the bass be heard on small speakers. Most bass tones you love on records are some blend of the two.
+
+The catch is that two versions of the same bass part only blend well if they line up. Get that wrong and the low end goes thin and hollow, and it's easy to blame the amp, the bass or the strings when the real problem is timing. This guide covers how to record both, line them up and blend them.
+
+### Option 1: DI now, amp later (the easiest)
+
+If you only have one instrument input, or you're not sure what amp tone you want yet, do this:
+- Plug the bass into your interface's instrument (Hi-Z) input.
+- Set the gain with your hardest playing, so the loudest notes peak well below the top of the meter.
+- Record the DI on its own track.
+- Duplicate the track, or send it to a second track, and put your amp plugin on the copy.
+
+Because both tracks come from the same recording, they're already perfectly in time, and you can change the amp sound whenever you like. One thing to check: some plugins add a little processing delay. Modern DAWs compensate for that automatically (usually called plugin delay compensation), so leave that setting switched on.
+
+This is the approach I'd recommend to most people starting out. You get the full DI-plus-amp sound with nothing to align.
+
+### Option 2: DI and a real amp at the same time
+
+If you have a bass amp and want to capture it as you play, you need to split the signal: one path to the interface as a DI, one to the amp.
+- A DI box with a "thru" output is the usual way. The bass goes into the DI box, the "thru" goes to the amp, and the DI box's balanced output goes to a mic or line input on your interface.
+- Some bass amps have a DI output on the back. That works too, but check whether it's taken before or after the amp's EQ (the manual will say), because a post-EQ DI isn't a clean DI.
+- Record the amp with a mic, or from the amp's line or cab-sim output if it has one. A line output is easier at home because the room and the neighbours don't get involved.
+
+Now you have two tracks recorded at the same moment, but they won't necessarily be lined up. A mic in front of a speaker hears the sound slightly later than the DI, because sound in air takes about a millisecond to travel roughly a foot (34 cm). Even a few centimetres of distance shows up as a small delay.
+
+### Option 3: re-amping a DI through a real amp
+
+Re-amping means sending a DI you've already recorded back out of your interface into a real amp, then recording the amp. It's a great way to try real amps on a finished part. It also introduces the biggest timing problem, because the signal makes a round trip out of the interface and back in, and comes back a few milliseconds late.
+
+Sound On Sound puts it plainly: "a common mistake is the failure to realign the re‑amped track to the DI," and "Even a couple of milliseconds is enough to introduce comb filtering, which will thin out the bass sound when the re‑amped cab is combined with the DI" (Sound On Sound, "Mixing Metal").
+
+Many DAWs have a tool that measures that round trip for you by sending a test "ping" out and timing its return. Check your DAW's manual for latency or round-trip measurement. Even then, measure again each session rather than trusting last time's number. Users on the REAPER forum report that the extra latency of a USB interface can be "slightly different each time" the device reconnects (Cockos forum). If your interface needs a re-amp box or a level adapter between its output and the amp's input, read the interface and amp manuals first so you don't send a line-level signal into an instrument input too hot.
+
+### Lining the tracks up
+
+Whichever way you recorded, check alignment before you start mixing:
+- Zoom right in on a clear, sharp note at the start of a phrase, ideally one where you played hard with nothing else ringing.
+- Compare the start of the waveform on the DI and the amp track. If the amp track starts later, move it earlier until the first peaks line up.
+- Look at the shape too. If one wave goes up where the other goes down, the tracks are in opposite polarity. Flip the polarity on one of them.
+- Listen to the blend with both tracks at similar levels, and flip the polarity back and forth. The setting with the fuller, deeper low end is the right one.
+
+Small nudges matter here. If your DAW lets you move a clip by samples rather than by grid steps, use that.
+
+### Blending them
+
+With the tracks lined up, the blend is about giving each one a job:
+- The DI is the foundation. It carries the deep, even low end. A gentle low-pass filter on it (removing some of the clicky top) can help, so the attack comes from the amp track instead.
+- The amp is the character. It carries the growl, the midrange and the grit. A high-pass filter on the amp track, so its low end doesn't double up on the DI's, keeps the bottom tight and avoids the two tracks fighting.
+- Set levels with the whole mix playing. Bring up the DI until the low end feels solid, then add amp until the bass is audible on small speakers or headphones. Check on a phone speaker if you can; if you can't hear the bass line there, it needs more amp.
+- Compress the blend, not just one track. Sending both tracks to a bass bus and compressing that bus lightly keeps the blend consistent as you play harder and softer.
+
+### A quick checklist
+- Bass into a Hi-Z input or a DI box; gain set with your hardest playing.
+- Easiest route: record the DI once and put an amp plugin on a copy.
+- Real amp or re-amp: measure the delay and line the tracks up.
+- Check polarity by ear on the blend, and keep the fuller one.
+- DI for low end, amp for mids and grit; filter each so they don't overlap.
+
+Get the alignment right and you'll find the blend does most of the work. The bass sounds both deep and clear, and you spend far less time fighting it with EQ.
+
+### Where FigAMP fits
+
+Since version 1.3.1, FigAMP does Option 1 for you inside one plugin. Turn on Bass Mode (next to the Bright switch) and the amps and cabinets let a bass guitar's deepest notes through, down to a low B. Then turn up the Blend knob to mix your clean DI back in under the amp. FigAMP lines the two up in time and polarity internally, so there's nothing to align and no hollow low end. Around 40 to 60% Blend is a good starting point: more for a solid, modern bottom, less for a rawer amp sound.
+
+Pick one of the two bass cabinets: the 4x10 is punchy with a growly upper midrange, and the 1x15 is deep and round. Every amp has a bass preset to start from. Black Panel - Bass Clean Thump is a clean, warm foundation, Brit 45 - Bass Rock Grit and Hot 20 - Bass Punchy Drive add classic rock growl, and Cali V - Bass Modern Grind and Steel 50 - Bass Metal Crunch are for heavier styles. The INPUT knob with its level light matches your interface, and Stereo/Mono keeps the bass mono in the mix.
+
+If you'd rather keep the DI and the amp on separate tracks, set Blend to 0, put FigAMP on the copy, and use its Polarity switch when you blend them in your DAW. On the bass bus, FigSTRIP handles the bus compression. The FigAMP 14-day trial has every feature working, on Mac and Windows.
+
+Related guides: How to record a clean DI guitar signal · How to dial an amp sim for the mix, not for solo
+
+---
+
+## Page: https://figproaudio.com/terms.html
+
+## Terms
+
+Last updated 9 October 2026.
+
+### Who sells FigAMP, FigGutEQ and FigSTRIP
+
+Fig Pro Audio is a brand of Aldana Consulting LLC, Mission Viejo, California. Orders are processed by our reseller and merchant of record, Moonbase, under its checkout terms. Your receipt, your licence and any billing questions come from Moonbase on our behalf.
+
+### Your licence
+
+Buying a Fig Pro Audio plugin gives you a perpetual, non-exclusive licence to install and use it on your own computers, for any music you make, including commercial releases. Each licence allows 2 machine activations, and you can move an activation between your own machines at any time. You may not resell, rent, share or redistribute the software or your licence, or work around its licensing.
+
+### Trial and refunds
+
+Every Fig Pro Audio plugin has a fully featured free 14-day trial. The trial is the evaluation period, so all sales are final and we do not offer refunds. Please install the trial and run it on the computer and in the DAW you intend to use before you buy.
+
+If a plugin you bought will not install, activate or run on a system we list as supported, email support@figproaudio.com and we will work with you to get it running.
+
+### Updates and support
+
+Updates within the version you bought (1.x) are included at no cost, and you download them with the same account. Support is by email at support@figproaudio.com.
+
+### Your account and privacy
+
+Activation uses a Fig Pro Audio account held with Moonbase, which records the machines your licence is active on. See our privacy policy for what is stored and why.
+
+### Trademarks
+
+FigAMP models the sound of classic amplifier, console and speaker designs. All product names, trademarks and brands belong to their owners, are used only to describe the tone being modelled, and do not imply any affiliation with or endorsement by those owners.
+
+### No warranty
+
+Fig Pro Audio software is provided as is, without warranty of any kind, to the extent the law allows. To the extent the law allows, Aldana Consulting LLC is not liable for lost work, lost revenue or other indirect damages arising from its use.
+
+### Governing law
+
+These terms are governed by the laws of the State of California, United States.
+
+### Changes
+
+We may update these terms. The version posted here at the time of your purchase is the one that applies to it.
