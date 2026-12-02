@@ -1,6 +1,6 @@
 # Fig Pro Audio
 
-> Fig Pro Audio (Aldana Consulting LLC) makes audio plugins for Mac and Windows: FigAMP, a guitar amp simulator; FigGutEQ, an EQ made only for guitar; FigSTRIP, a channel strip for mixing; FigTECH EQ, a stereo tube program EQ; and FigVERB, a free reverb made for guitar (Mac). FigAMP, FigGutEQ, FigSTRIP and FigTECH EQ are one-time purchases with a free, fully featured 14-day trial, sold through Moonbase; FigVERB is free, activated with a free account. Formats: Audio Unit (Mac), VST3 (Mac and Windows) and a standalone app; FigTECH EQ adds CLAP. Requirements: macOS 11 or later (FigTECH EQ: macOS 12 or later) (Apple Silicon or Intel), or Windows 10/11 64-bit. No subscription, no dongle.
+> Fig Pro Audio (also called Fig Audio; a brand of Aldana Consulting LLC, Mission Viejo, California) makes audio plugins for Mac and Windows: FigAMP, a guitar amp simulator; FigGutEQ, an EQ made only for guitar; FigSTRIP, a channel strip for mixing; FigTECH EQ, a stereo tube program EQ; and FigVERB, a free reverb made for guitar (Mac). FigAMP, FigGutEQ, FigSTRIP and FigTECH EQ are one-time purchases with a free, fully featured 14-day trial, sold through Moonbase; FigVERB is free, activated with a free account. Formats: Audio Unit (Mac), VST3 (Mac and Windows) and a standalone app; FigTECH EQ adds CLAP. Requirements: macOS 11 or later (FigTECH EQ: macOS 12 or later) (Apple Silicon or Intel), or Windows 10/11 64-bit. No subscription, no dongle. There is no AAX version yet, so the plugins don't load in Pro Tools.
 
 ## Products
 
@@ -12,6 +12,7 @@
 
 ## Pages
 
+- [FAQ](https://figproaudio.com/faq.html): short answers to what buyers ask: formats, Apple Silicon and Windows support, DAWs, Pro Tools, prices, trials, licences, and which Fig plugin fits which job.
 - [Why FigAMP](https://figproaudio.com/why.html): how FigAMP compares with all-in-one suites, signature packs and free capture players.
 - [Guides](https://figproaudio.com/guides/): a getting-started guide for each plugin (FigAMP, FigGutEQ, FigSTRIP, FigTECH EQ, FigVERB), plus how-to guides for recording a clean DI guitar signal, dialling an amp sim for the mix, and blending bass DI with amp tone.
 - [Support](https://figproaudio.com/support.html): installing, activating and common questions for every plugin. Email support@figproaudio.com.
@@ -20,3 +21,11 @@
 ## Licensing
 
 Buy once, activate on your own computers by signing in with your Fig Pro Audio (Moonbase) account inside the plugin. The trial is fully featured for 14 days; afterwards the plugin passes audio through unprocessed until activated (FigTECH EQ instead keeps working but drops out for two seconds every 45 seconds). FigVERB is free: activate it once with a free account, with no trial and no time limit.
+
+## Also on
+
+- [KVR Marketplace: FigAMP](https://www.kvraudio.com/marketplace/figamp-by-fig-pro-audio)
+
+## Optional
+
+- [llms-full.txt](https://figproaudio.com/llms-full.txt): the full text of every product page, the FAQ, Support and the guides in one file.
