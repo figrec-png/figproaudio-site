@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://figproaudio.com/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://figproaudio.com/figguteq.html</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://figproaudio.com/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://figproaudio.com/figguteq.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://figproaudio.com/figverb.html</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://figproaudio.com/figstrip.html</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://figproaudio.com/figtecheq.html</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://figproaudio.com/faq.html</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://figproaudio.com/faq.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://figproaudio.com/why.html</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://figproaudio.com/support.html</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://figproaudio.com/support.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://figproaudio.com/privacy.html</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://figproaudio.com/terms.html</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://figproaudio.com/guides/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -15,7 +15,7 @@
   <url><loc>https://figproaudio.com/guides/amp-sim-tone-for-the-mix/</loc><lastmod>2026-10-25</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://figproaudio.com/guides/record-bass-di-and-amp-at-home/</loc><lastmod>2026-10-25</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://figproaudio.com/guides/getting-started-with-figamp/</loc><lastmod>2026-10-27</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://figproaudio.com/guides/getting-started-with-figguteq/</loc><lastmod>2026-10-27</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://figproaudio.com/guides/getting-started-with-figguteq/</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://figproaudio.com/guides/getting-started-with-figstrip/</loc><lastmod>2026-10-27</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://figproaudio.com/guides/getting-started-with-figtecheq/</loc><lastmod>2026-10-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://figproaudio.com/guides/getting-started-with-figverb/</loc><lastmod>2026-10-27</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
