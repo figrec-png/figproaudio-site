@@ -123,7 +123,7 @@ Modern high gain
 
 Tight, aggressive modern high gain: thick saturated lows, cutting mids, fast attack. New in 1.3
 
-Audio demos: each amp's Classic Tone preset with its matched cabinet, delay and room as saved. Black Panel's second clip adds the compressor pedal (Sustain 5, Level 5). The fuzz, FigChorus, Flanger and Phaser clips are the same presets with only that effect switched on (the fuzz clip also sets Gain to 2 and Master to 8). These clips were recorded with FigAMP 2.1, so the Brit 45 clip is the older circuit. Every riff was recorded by Fig Audio: the clean riff on Singer, Brit 45, Chime 30 and Black Panel, and the heavy riff on Hot 20, Liquid 100, Cali V and Steel 50.
+Audio demos: each amp's Classic Tone preset with its matched cabinet, delay and room as saved. Black Panel's second clip adds the compressor pedal (Sustain 5, Level 5). The fuzz, FigChorus, Flanger and Phaser clips are the same presets with only that effect switched on (the Wall Fuzz clip also sets Gain to 2 and Master to 8). Every clip was rendered with FigAMP 3.0. Every riff was recorded by Fig Audio: the clean riff on Singer, Brit 45, Chime 30 and Black Panel, and the heavy riff on Hot 20, Liquid 100, Cali V and Steel 50.
 
 ### A whole studio chain
 - Wall Fuzz. A big, sustaining op-amp fuzz pedal on the PRE page, with one Sustain knob: a thick, scooped wall of sound that works on every amp. For a 90s alt-rock rhythm tone, keep Gain low, turn Master up and let the fuzz do the work. New in 3.0
