@@ -13,11 +13,11 @@
   // ---------- Products ----------
   var P = {
     figamp: {
-      name: "FigAMP", role: "Guitar amp", page: "./", img: "img/figamp-2.1.jpg",
+      name: "FigAMP", role: "Guitar amp", page: "./", img: "img/figamp-3.0.jpg",
       price: 49, msrp: 99, priceNote: "On sale", mac: true, win: true,
       line: "Eight touch-sensitive classic amps, fuzz, phaser, chorus, flanger, guitar and bass cabinets, compressor, delay and room in one resizable window.",
-      install: { mac: "run the installer, FigAMP-2.1.1-Mac.pkg. It's signed and notarized by Apple, asks for your Mac password and puts the Audio Unit, VST3 and standalone app in the right places.",
-        win: "run FigAMP-2.1.1-Windows-Setup.exe. It installs the VST3 into C:\\Program Files\\Common Files\\VST3 and the standalone app into Program Files, with a Start menu entry and an uninstaller. No extra Microsoft runtime is needed." },
+      install: { mac: "run the installer, FigAMP-3.0.0-Mac.pkg. It's signed and notarized by Apple, asks for your Mac password and puts the Audio Unit, VST3 and standalone app in the right places.",
+        win: "run FigAMP-3.0.0-Windows-Setup.exe. It installs the VST3 into C:\\Program Files\\Common Files\\VST3 and the standalone app into Program Files, with a Start menu entry and an uninstaller. No extra Microsoft runtime is needed." },
       activate: "click Buy / Activate in the top right of FigAMP",
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
     },
@@ -142,7 +142,7 @@
       keys: ["preset", "presets", "save", "my presets", "delete preset", "presets folder", "favorite", "favourite", "my sound"],
       answer: function (p) {
         if (p.id === "figamp") return "Dial in a sound, open the Preset menu and choose Save preset…. It appears under My presets, in the plugin and the app. Presets live in Library › Audio › Presets › Fig Audio › FigAMP on a Mac and %APPDATA%\\Fig Audio\\FigAMP\\Presets on Windows.";
-        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 34 factory presets, FigGutEQ 18, FigSTRIP 32, FigTECH EQ 15 and FigVERB 13."; } },
+        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 38 factory presets, FigGutEQ 18, FigSTRIP 32, FigTECH EQ 15 and FigVERB 13."; } },
     { id: "latency", label: "Latency for tracking",
       keys: ["latency", "delay when", "lag", "tracking", "real time", "realtime", "zero latency"],
       answer: function () { return "FigVERB adds no latency, and neither does FigGutEQ at 1x (its optional 2x and 4x oversampling adds under a tenth of a millisecond). FigSTRIP has a Zero Latency mode for tracking, next to its 2x and 4x oversampling. FigTECH EQ lets you turn oversampling off while you play and keep it on for offline bounces."; } },
@@ -160,7 +160,7 @@
       cards: function () { return ["figamp"]; } },
     { id: "fx", label: "Fuzz, Phaser, FigChorus and Flanger",
       keys: ["fuzz", "chorus", "figchorus", "flanger", "flange", "phaser", "light phase", "modulation", "wall of sound"],
-      answer: function () { return "FigAMP 2 adds four effects, all off until you switch them on: a Fuzz switch on every amp (next to Bass Mode) for a thick, scooped wall of fuzz, FigChorus (a three-voice stereo chorus with Rate, Depth and Mix) a Flanger (Rate, Depth, Regen and Mix) and, new in 2.1, a Phaser in front of the amp with a Speed knob and a Light Phase switch for a slow, smooth sweep. You can hear each one on the FigAMP page, under the amps."; },
+      answer: function () { return "FigAMP 3 has a pedal board on its PRE page: Studio Comp (Sustain and Level), the Wall Fuzz (an op-amp fuzz with a Sustain knob), Phase 4-Stage (a Speed knob and a Light Phase switch) and Console Pre (Brit 73, NY 312, Brit 4K and London A). After the amp there's a 7-band graphic EQ with a live spectrum, and the POST FX page has FigChorus (Rate, Depth and Mix), a Flanger (Rate, Depth, Regen and Mix), the Doubler, delay and room. You can hear each one on the FigAMP page, under the amps."; },
       cards: function () { return ["figamp"]; } },
     { id: "resize", label: "Resize the FigAMP window",
       keys: ["resize", "window size", "bigger", "smaller", "too big", "too small", "scale", "zoom", "size button"],
