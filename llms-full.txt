@@ -1,11 +1,11 @@
 # Fig Pro Audio
 
-> Fig Pro Audio (also called Fig Audio; a brand of Aldana Consulting LLC, Mission Viejo, California) makes audio plugins for Mac and Windows: FigAMP, a guitar amp simulator; FigGutEQ, an EQ made only for guitar; FigSTRIP, a channel strip for mixing; FigTECH EQ, a stereo tube program EQ; and FigVERB, a free reverb made for guitar (Mac). FigAMP, FigGutEQ, FigSTRIP and FigTECH EQ are one-time purchases with a free, fully featured 14-day trial, sold through Moonbase; FigVERB is free, activated with a free account. Formats: Audio Unit (Mac), VST3 (Mac and Windows) and a standalone app; FigTECH EQ adds CLAP. Requirements: macOS 11 or later (FigTECH EQ: macOS 12 or later) (Apple Silicon or Intel), or Windows 10/11 64-bit. No subscription, no dongle. There is no AAX version yet, so the plugins don't load in Pro Tools.
+> Fig Pro Audio (also called Fig Audio; a brand of Aldana Consulting LLC, Mission Viejo, California) makes audio plugins for Mac and Windows: FigAMP, a guitar amp simulator; FigGutEQ, a free EQ made only for guitar; FigSTRIP, a channel strip for mixing; FigTECH EQ, a stereo tube program EQ; and FigVERB, a free reverb made for guitar (Mac). FigAMP, FigGutEQ, FigSTRIP and FigTECH EQ are one-time purchases with a free, fully featured 14-day trial, sold through Moonbase; FigVERB is free, activated with a free account. Formats: Audio Unit (Mac), VST3 (Mac and Windows) and a standalone app; FigTECH EQ adds CLAP. Requirements: macOS 11 or later (FigTECH EQ: macOS 12 or later) (Apple Silicon or Intel), or Windows 10/11 64-bit. No subscription, no dongle. There is no AAX version yet, so the plugins don't load in Pro Tools.
 
 ## Products
 
 - [FigAMP](https://figproaudio.com/): guitar amp plugin. Eight touch-sensitive classic amp voices (Singer, Brit 45, Chime 30, Black Panel, Hot 20, Liquid 100, Cali V, Steel 50), each with a Classic Tone button and, new in 3.0, its own boutique tolex, faceplate, knobs and backdrop scene with its tubes lit; five pages in signal order (PRE, AMP, EQ, CAB, POST FX); Bass Mode and a clean DI Blend knob for bass guitar; a FET input switch on Singer, Hot 20, Liquid 100, Cali V and Steel 50; a 7-band graphic EQ with a live spectrum; input level control with VU meter; four studio console preamps (Brit 73, NY 312, Brit 4K, London A); Studio Comp compressor pedal; Wall Fuzz pedal; Phase 4-Stage phaser pedal with a Light Phase switch; FigChorus stereo chorus; Flanger; eighteen guitar cabinets and two bass cabinets (4x10, 1x15), with real impulse responses from our own speaker captures, plus your own impulse responses; a resizable window (60% to 150%); tempo-synced delay; room reverb; Stereo Shift doubler; noise gate; Stereo/Mono switch; 38 factory presets (including a bass preset for every amp and four pedal presets) and your own presets. Version 3.0.0. Price: $49 (MSRP $99). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figamp. Trial: https://aldana-consulting-llc.moonbase.sh/download/figamp.
-- [FigGutEQ](https://figproaudio.com/figguteq.html): the guitar-only EQ, built to sit next to FigAMP. Eight bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut) with frequency and note readouts; Pick Attack (boost or cut only on the pick transient); Tuning Lock (marks open strings and moves the low end with the tuning, Standard E down to 8-string F#); real-time In/Out analyzer; zero latency with optional 2x/4x oversampling; STEREO/MONO switch with L/R meters; 18 presets, each in a PRE AMP and a POST AMP version. Version 1.0.0. Price: $29 launch price (MSRP $49). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figguteq. Trial: https://aldana-consulting-llc.moonbase.sh/download/figguteq.
+- [FigGutEQ](https://figproaudio.com/figguteq.html): the guitar-only EQ, built to sit next to FigAMP. Eight bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut) with frequency and note readouts; Pick Attack (boost or cut only on the pick transient); Tuning Lock (marks open strings and moves the low end with the tuning, Standard E down to 8-string F#); real-time In/Out analyzer; zero latency with optional 2x/4x oversampling; STEREO/MONO switch with L/R meters; 18 presets, each in a PRE AMP and a POST AMP version. Version 1.1.0. Price: free, activated once with a free account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figguteq.
 - [FigSTRIP](https://figproaudio.com/figstrip.html): channel strip plugin. Six sections in any order: Preamp (stepped or continuous gain, level-matched Drive, transformer), Filters (18 dB/oct high-pass, 12 dB/oct low-pass, can feed the sidechain), Dynamics (compressor with RMS/peak detection, auto release and auto make-up, plus gate/expander, external sidechain), Color EQ (broad stepped bands with a Fine mode), G EQ (four parametric bands) and Tape (drive, saturation, Warmth, output transformer, clip at -0.3 dBFS). Output with fader, pan, polarity, Mix and Auto Gain. Channel and Bus modes; Bus mode adds a glue compressor for mix buses and groups. 2x/4x oversampling or Zero Latency mode; mono, stereo and mono-to-stereo; undo/redo, A/B, 32 factory presets and your own presets in folders. Version 1.0.2. Price: $39 launch price (MSRP $79). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figstrip. Trial: https://aldana-consulting-llc.moonbase.sh/download/figstrip.
 - [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modelled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Analog panel: response display, INPUT, level-compensated DRIVE, MIX, WIDTH, analog pair variance, tube hum and noise (50/60 Hz), Off/2x/4x/8x oversampling with minimum or linear phase and a separate offline render setting. 15 factory presets, A/B, copy and paste. Audio Unit, VST3, CLAP and standalone; macOS 12 or later (Apple Silicon or Intel) or Windows 10/11 64-bit. Version 1.0.0. Price: $49 introductory price (MSRP $99). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figtecheq. Trial: https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
 - [FigVERB](https://figproaudio.com/figverb.html): free reverb plugin made for guitar, Mac only (Audio Unit and VST3, macOS 11 or later, Apple Silicon or Intel). Five modes, each its own reverb: Hall, Plate, Room, Chamber and Ambience. Controls: Mode, Decay (0.2 to 20 s, scaled per mode, with the real seconds on the LED readout), Pre-Delay (0 to 250 ms), Size, Tone, Low Cut on the reverb only (20 to 500 Hz), Mod, Duck, Mix (equal power), Output and Bypass. Click-free mode switching, zero latency, mono or stereo in, 44.1 to 192 kHz. 13 guitar presets and your own presets. Version 1.0.0. Price: free; activate with a free Fig Pro Audio account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figverb.
@@ -201,9 +201,9 @@ One-time purchase. Yours to keep.
 
 Buy now Download the free 14-day trial
 
-Add FigGutEQ, the guitar-only EQ built to sit next to FigAMP. MSRP $49 $29 launch price
+Add FigGutEQ, the guitar-only EQ built to sit next to FigAMP. Free
 
-Buy FigGutEQ Learn more
+Download FigGutEQ free Learn more
 
 #### Mac
 
@@ -221,12 +221,14 @@ Activate on your own computers with your Fig Pro Audio account. The trial is ful
 
 ## Page: https://figproaudio.com/figguteq.html
 
+Free plugin
+
 ## The guitar-only EQ.
-Zero latency.
+Zero latency, free.
 
-FigGutEQ is an 8-band EQ made only for guitar. Every band sits where a guitar actually lives, with a frequency and note readout so you always know what you're shaping. It does two things no general-purpose EQ can, and it's built to sit next to FigAMP.
+FigGutEQ is an 8-band EQ made only for guitar. Every band sits where a guitar actually lives, with a frequency and note readout so you always know what you're shaping. It does two things no general-purpose EQ can, and it's built to sit next to FigAMP. It costs nothing, and there's no trial and no time limit.
 
-Buy FigGutEQ · $49 $29 Try it free for 14 days
+Download FigGutEQ free See the eight bands
 
 Mac (Apple Silicon and Intel) and Windows · AU, VST3 and standalone app
 
@@ -338,21 +340,25 @@ A lo-fi band-pass effect, and a tidy acoustic for strummed parts.
 ### Made for FigAMP
 - Before the amp: put FigGutEQ in PRE AMP mode in front of FigAMP to tighten the low end and shape the pick attack the amp hears.
 - After the amp: switch to POST AMP behind FigAMP to tame fizz and sit the guitar in the mix.
-- Same look, same licence flow, same free 14-day trial. Your FigAMP account activates it too.
+- Same look, same account. Activate it for free with the Fig Pro Audio account FigAMP uses, or make one for free.
 
 #### Honest fine print
 
-FigGutEQ is an EQ for guitar, not a general mastering EQ: eight fixed-purpose bands, no mid/side mode and no linear-phase mode, because those add latency and FigGutEQ adds none. If you want a surgical 20-band EQ for a full mix, you have one already. If you want guitar fixed in two clicks, try FigGutEQ free for 14 days.
+FigGutEQ is an EQ for guitar, not a general mastering EQ: eight fixed-purpose bands, no mid/side mode and no linear-phase mode, because those add latency and FigGutEQ adds none. If you want a surgical 20-band EQ for a full mix, you have one already. If you want guitar fixed in two clicks, FigGutEQ is free.
 
 ### Get FigGutEQ
 
-Launch price
+Free
 
-MSRP $49 $29
+$0
 
-One-time purchase. Yours to keep.
+Free to keep. Download it, open it in your DAW and click ACTIVATE FREE. Sign in with your Fig Pro Audio account, or make one for free, and FigGutEQ is yours on that computer. No trial, no time limit.
 
-Buy now Download the free 14-day trial
+Download FigGutEQ free
+
+Add FigAMP, the guitar amp simulator FigGutEQ was built to sit next to: eight classic amp voices, cabinets, pedals and more. MSRP $99 $49
+
+Buy FigAMP Try it free for 14 days
 
 #### Mac
 
@@ -364,7 +370,7 @@ Windows 10 or 11, 64-bit. VST3 and standalone app.
 
 #### Licence
 
-Activate on your own computers with your Fig Pro Audio account, the same one FigAMP uses. The trial is fully featured for 14 days.
+Free. Activate on each of your computers with your free Fig Pro Audio account, the same one FigAMP uses. Until you activate, FigGutEQ passes your guitar through unprocessed.
 
 ---
 
@@ -788,7 +794,7 @@ Not yet. There is no AAX version, so the plugins don't load in Pro Tools.
 
 #### How much do Fig plugins cost?
 
-FigAMP is $49 (MSRP $99). FigGutEQ is $29 (MSRP $49). FigSTRIP is $39 (MSRP $79). FigTECH EQ is $49 (MSRP $99). FigVERB is free. Each is a one-time purchase in US dollars.
+FigAMP is $49 (MSRP $99). FigSTRIP is $39 (MSRP $79). FigTECH EQ is $49 (MSRP $99). FigGutEQ and FigVERB are free. Each paid plugin is a one-time purchase in US dollars.
 
 #### Is there a subscription, iLok or dongle?
 
@@ -796,7 +802,7 @@ No. You buy once and activate by signing in with your Fig Pro Audio account insi
 
 #### Is there a free trial?
 
-Yes. FigAMP, FigGutEQ, FigSTRIP and FigTECH EQ each have a fully featured free 14-day trial. After it ends, FigAMP, FigGutEQ and FigSTRIP pass audio through unprocessed until you activate; FigTECH EQ keeps working but drops out for two seconds every 45 seconds. Your sessions and settings are kept.
+Yes. FigAMP, FigSTRIP and FigTECH EQ each have a fully featured free 14-day trial (FigGutEQ and FigVERB are free, with no trial needed). After it ends, FigAMP and FigSTRIP pass audio through unprocessed until you activate; FigTECH EQ keeps working but drops out for two seconds every 45 seconds. Your sessions and settings are kept.
 
 #### How many computers can I use a licence on?
 
@@ -807,6 +813,10 @@ Each licence is perpetual and allows 2 machine activations on your own computers
 No. The free 14-day trial is the evaluation period, so purchases are final. If something you bought won't install, activate or run on a system we list as supported, email support@figproaudio.com and we'll work with you to get it running.
 
 ### Which plugin for which job
+
+#### What is a good free EQ plugin for guitar?
+
+FigGutEQ is a free EQ made only for guitar, for Mac and Windows (Audio Unit, VST3 and standalone). Its eight bands are named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut), and it adds Pick Attack (boost or cut only the pick transient), Tuning Lock and 18 presets voiced for before and after the amp, with zero latency. Activate it once with a free account: no trial and no time limit.
 
 #### What is a good free reverb plugin for guitar on Mac?
 
@@ -826,7 +836,7 @@ Yes: FigTECH EQ, a stereo tube program EQ inspired by classic 1960s passive tube
 
 #### What is an EQ made specifically for guitar?
 
-FigGutEQ is an 8-band EQ made only for guitar, with bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut), Pick Attack, Tuning Lock (from Standard E down to 8-string F#), zero latency and 18 presets voiced for before and after the amp. $29 (MSRP $49).
+FigGutEQ is an 8-band EQ made only for guitar, with bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut), Pick Attack, Tuning Lock (from Standard E down to 8-string F#), zero latency and 18 presets voiced for before and after the amp. Free, activated once with a free account.
 
 #### What is an affordable channel strip plugin?
 
@@ -940,11 +950,11 @@ Run the downloaded installer, FigAMP-3.0.0-Windows-Setup.exe. It installs FigAMP
 
 Mac (FigGutEQ)
 
-Run the downloaded installer, FigGutEQ-1.0.0-Mac.pkg. It is signed and notarized by Apple, asks for your Mac password, and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.
+Run the downloaded installer, FigGutEQ-1.1.0-Mac.pkg. It is signed and notarized by Apple, asks for your Mac password, and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.
 
 Windows (FigGutEQ)
 
-Run the downloaded installer, FigGutEQ-1.0.0-Windows-Setup.exe. It installs FigGutEQ.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigGutEQ, with an uninstaller. If Windows shows the blue "Windows protected your PC" screen, click More info, then Run anyway. Then restart your DAW and rescan plugins if it asks.
+Run the downloaded installer, FigGutEQ-1.1.0-Windows-Setup.exe. It installs FigGutEQ.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigGutEQ, with an uninstaller. If Windows shows the blue "Windows protected your PC" screen, click More info, then Run anyway. Then restart your DAW and rescan plugins if it asks.
 
 Mac (FigSTRIP)
 
@@ -970,7 +980,7 @@ Run the downloaded installer, FigVERB-1.0.0-Mac.pkg. It is signed and notarized 
 
 How do I activate my licence?
 
-Open FigAMP, FigGutEQ or FigSTRIP and click Buy / Activate in the top right. In FigTECH EQ, click TRIAL in the top bar, or use the gear menu. Sign in with the account you used to buy, and the plugin activates on that computer. One account covers every Fig Pro Audio plugin. You can also activate offline with a machine file from your account page.
+Open FigAMP or FigSTRIP and click Buy / Activate in the top right. In FigGutEQ or FigVERB, click ACTIVATE FREE. In FigTECH EQ, click TRIAL in the top bar, or use the gear menu. Sign in with the account you used to buy, and the plugin activates on that computer. One account covers every Fig Pro Audio plugin. You can also activate offline with a machine file from your account page.
 
 Is FigVERB really free?
 
@@ -978,7 +988,7 @@ Yes. Open FigVERB in your DAW and click ACTIVATE FREE. Your browser opens: sign 
 
 What happens when the trial ends?
 
-FigAMP, FigGutEQ and FigSTRIP pass your audio through unprocessed until you activate a licence. FigTECH EQ keeps working but drops out for two seconds every 45 seconds, with short fades so there are no clicks. Your sessions and settings are kept.
+FigAMP and FigSTRIP pass your audio through unprocessed until you activate a licence. FigTECH EQ keeps working but drops out for two seconds every 45 seconds, with short fades so there are no clicks. Your sessions and settings are kept.
 
 ### Buying
 
@@ -1286,7 +1296,7 @@ Most EQs make you hunt for frequencies. FigGutEQ is an eight-band EQ made only f
 
 ### Install it and put it in the right place
 
-Download the free 14-day trial, which has every feature working, run the installer, and restart your DAW. It comes as an Audio Unit, VST3 and standalone app on Mac, and VST3 and standalone on Windows.
+Download FigGutEQ, which is free, run the installer, and restart your DAW. Open it on a track, click ACTIVATE FREE and sign in with your Fig Pro Audio account, or make one for free. It comes as an Audio Unit, VST3 and standalone app on Mac, and VST3 and standalone on Windows.
 
 Where you put FigGutEQ depends on what you want it to do:
 - Before the amp (in front of FigAMP or any amp plugin): it shapes what the amp hears. Tightening the low end and the pick attack here changes how the amp distorts.
@@ -1337,7 +1347,7 @@ The STEREO / MONO switch and L / R meters make sure a guitar recorded on one sid
 
 ### Where to go next
 
-FigGutEQ was built to sit next to FigAMP, and the same Fig Pro Audio account activates both. When you're ready to keep it, click Buy / Activate in the plugin, or buy FigGutEQ here.
+FigGutEQ was built to sit next to FigAMP, and the same Fig Pro Audio account activates both. FigGutEQ is free, so there's nothing to buy: activate it once on each computer and it's yours.
 
 Related guides: How to dial an amp sim for the mix, not for solo · How to get started with FigAMP · How to get started with FigVERB
 
