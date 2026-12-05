@@ -4,7 +4,7 @@
 
 ## Products
 
-- [FigAMP](https://figproaudio.com/): guitar amp plugin. Eight touch-sensitive classic amp voices (Singer, Brit 45, Chime 30, Black Panel, Hot 20, Liquid 100, Cali V, Steel 50), each with a Classic Tone button and its own classic-style amp-head faceplate and knobs; Bass Mode and a clean Blend knob for bass guitar; input level control with VU meter; four studio console preamps (Brit 73, NY 312, Brit 4K, London A); compressor pedal; a Fuzz switch on every amp; a four-stage Phaser with a Light Phase switch; FigChorus stereo chorus; Flanger; eighteen guitar cabinets and two bass cabinets (4x10, 1x15), with real impulse responses from our own speaker captures, plus your own impulse responses; a resizable window (60% to 150%); tempo-synced delay; room reverb; Stereo Shift doubler; noise gate; Stereo/Mono switch; 34 factory presets (including a bass preset for every amp) and your own presets. Version 2.1.1. Price: $49 (MSRP $99). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figamp. Trial: https://aldana-consulting-llc.moonbase.sh/download/figamp.
+- [FigAMP](https://figproaudio.com/): guitar amp plugin. Eight touch-sensitive classic amp voices (Singer, Brit 45, Chime 30, Black Panel, Hot 20, Liquid 100, Cali V, Steel 50), each with a Classic Tone button and, new in 3.0, its own boutique tolex, faceplate, knobs and backdrop scene with its tubes lit; five pages in signal order (PRE, AMP, EQ, CAB, POST FX); Bass Mode and a clean DI Blend knob for bass guitar; a FET input switch on Singer, Hot 20, Liquid 100, Cali V and Steel 50; a 7-band graphic EQ with a live spectrum; input level control with VU meter; four studio console preamps (Brit 73, NY 312, Brit 4K, London A); Studio Comp compressor pedal; Wall Fuzz pedal; Phase 4-Stage phaser pedal with a Light Phase switch; FigChorus stereo chorus; Flanger; eighteen guitar cabinets and two bass cabinets (4x10, 1x15), with real impulse responses from our own speaker captures, plus your own impulse responses; a resizable window (60% to 150%); tempo-synced delay; room reverb; Stereo Shift doubler; noise gate; Stereo/Mono switch; 38 factory presets (including a bass preset for every amp and four pedal presets) and your own presets. Version 3.0.0. Price: $49 (MSRP $99). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figamp. Trial: https://aldana-consulting-llc.moonbase.sh/download/figamp.
 - [FigGutEQ](https://figproaudio.com/figguteq.html): the guitar-only EQ, built to sit next to FigAMP. Eight bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut) with frequency and note readouts; Pick Attack (boost or cut only on the pick transient); Tuning Lock (marks open strings and moves the low end with the tuning, Standard E down to 8-string F#); real-time In/Out analyzer; zero latency with optional 2x/4x oversampling; STEREO/MONO switch with L/R meters; 18 presets, each in a PRE AMP and a POST AMP version. Version 1.0.0. Price: $29 launch price (MSRP $49). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figguteq. Trial: https://aldana-consulting-llc.moonbase.sh/download/figguteq.
 - [FigSTRIP](https://figproaudio.com/figstrip.html): channel strip plugin. Six sections in any order: Preamp (stepped or continuous gain, level-matched Drive, transformer), Filters (18 dB/oct high-pass, 12 dB/oct low-pass, can feed the sidechain), Dynamics (compressor with RMS/peak detection, auto release and auto make-up, plus gate/expander, external sidechain), Color EQ (broad stepped bands with a Fine mode), G EQ (four parametric bands) and Tape (drive, saturation, Warmth, output transformer, clip at -0.3 dBFS). Output with fader, pan, polarity, Mix and Auto Gain. Channel and Bus modes; Bus mode adds a glue compressor for mix buses and groups. 2x/4x oversampling or Zero Latency mode; mono, stereo and mono-to-stereo; undo/redo, A/B, 32 factory presets and your own presets in folders. Version 1.0.2. Price: $39 launch price (MSRP $79). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figstrip. Trial: https://aldana-consulting-llc.moonbase.sh/download/figstrip.
 - [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modelled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Analog panel: response display, INPUT, level-compensated DRIVE, MIX, WIDTH, analog pair variance, tube hum and noise (50/60 Hz), Off/2x/4x/8x oversampling with minimum or linear phase and a separate offline render setting. 15 factory presets, A/B, copy and paste. Audio Unit, VST3, CLAP and standalone; macOS 12 or later (Apple Silicon or Intel) or Windows 10/11 64-bit. Version 1.0.0. Price: $49 introductory price (MSRP $99). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figtecheq. Trial: https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
@@ -123,14 +123,16 @@ Modern high gain
 
 Tight, aggressive modern high gain: thick saturated lows, cutting mids, fast attack. New in 1.3
 
-Audio demos: each amp's Classic Tone preset with its matched cabinet, delay and room as saved. Black Panel's second clip adds the compressor pedal (Sustain 5, Level 5). The Fuzz, FigChorus, Flanger and Phaser clips are the same presets with only that effect switched on (the Fuzz clip also sets Gain to 2 and Master to 8). Every riff was recorded by Fig Audio: the clean riff on Singer, Brit 45, Chime 30 and Black Panel, and the heavy riff on Hot 20, Liquid 100, Cali V and Steel 50.
+Audio demos: each amp's Classic Tone preset with its matched cabinet, delay and room as saved. Black Panel's second clip adds the compressor pedal (Sustain 5, Level 5). The fuzz, FigChorus, Flanger and Phaser clips are the same presets with only that effect switched on (the fuzz clip also sets Gain to 2 and Master to 8). These clips were recorded with FigAMP 2.1, so the Brit 45 clip is the older circuit. Every riff was recorded by Fig Audio: the clean riff on Singer, Brit 45, Chime 30 and Black Panel, and the heavy riff on Hot 20, Liquid 100, Cali V and Steel 50.
 
 ### A whole studio chain
-- Fuzz on every amp. A switch next to Bass Mode puts a big, sustaining fuzz in front of the amp: a thick, scooped wall of sound. For a 90s alt-rock rhythm tone, keep Gain low, turn Master up and let the fuzz do the work. New in 2.0
+- Wall Fuzz. A big, sustaining op-amp fuzz pedal on the PRE page, with one Sustain knob: a thick, scooped wall of sound that works on every amp. For a 90s alt-rock rhythm tone, keep Gain low, turn Master up and let the fuzz do the work. New in 3.0
+- 7-band graphic EQ. After the cabinet, with a live spectrum and nodes you drag. New in 3.0
+- FET input. A switch on Singer, Hot 20, Liquid 100, Cali V and Steel 50 for a tighter, hotter front end. New in 3.0
 - FigChorus. A lush three-voice stereo chorus with Rate, Depth and Mix. New in 2.0
 - Flanger. The classic jet-plane sweep in stereo, with Rate, Depth, Regen and Mix. New in 2.0
-- Phaser. A four-stage phaser pedal in front of the amp, with one Speed knob that goes from a slow swoosh to a fast warble. Flip Light Phase for the smooth, slow sweep heard on so many late-70s rock records. New in 2.1
-- Amps voiced against the real thing. Singer, Black Panel, Steel 50 and now Brit 45 are tuned against captures of real amps of their type. Brit 45, Chime 30 and Black Panel gain a power-amp phase inverter that gets richer as you crank them, and the Bright switch is clearly audible on every amp. New in 2.0
+- Phase 4-Stage. A four-stage phaser pedal in front of the amp, with one Speed knob that goes from a slow swoosh to a fast warble. Flip Light Phase for the smooth, slow sweep heard on so many late-70s rock records. New in 2.1
+- Amps voiced against the real thing. Singer, Black Panel, Steel 50 and Brit 45 are tuned against captures of real amps of their type, and 3.0 rebuilds the Brit 45 circuit from the ground up. Brit 45, Chime 30 and Black Panel gain a power-amp phase inverter that gets richer as you crank them, and the Bright switch is clearly audible on every amp. New in 2.0
 - Touch-sensitive tube stages and power amp. The stages shift their bias when you dig in and recover as the note rings, and the class-AB power amp sags, saturates its transformer and leans on the speaker harder as you turn it up. New in 1.3
 - Input level and VU meter. An INPUT knob with a level light matches FigAMP to your interface, so every preset hits the amp the way it was designed to, and a needle VU meter shows what leaves the plugin. New in 1.3
 - Bass Mode and Blend. One switch opens up the deep lows in every amp and cab for bass guitar, and the Blend knob mixes your clean DI back in under the amp, already lined up in time and phase. New in 1.3.1
@@ -138,15 +140,15 @@ Audio demos: each amp's Classic Tone preset with its matched cabinet, delay and 
 - Cabinets. Eighteen guitar cabinets and two bass cabinets (4x10 and 1x15), grouped by type in the menu, with a mic position control, or load your own impulse responses. Many are made from our own speaker captures, and your own IR files play at the same level as the built-in cabs. New in 2.0
 - Delay. Syncs to your session tempo, with warm, darkening repeats and ping-pong.
 - Room. From a small studio room to a big hall.
-- Compressor. A pedal-style compressor in front of the amp, with Sustain and Level, for even picking and longer sustain.
-- Stereo Shift. A detune doubler for wide, thick rhythm parts.
+- Studio Comp. A compressor pedal in front of the amp, with Sustain and Level, for even picking and longer sustain.
+- Doubler (Stereo Shift). A detune doubler for wide, thick rhythm parts.
 - Noise gate, Stereo/Mono and Polarity switches. Quiet high gain, the right width for any track, and a polarity flip for blending with a DI or a second amp.
 
 ### Made to be easy
 - A window that fits your screen. Press SIZE to pick anything from 60% to 150%, or drag the bottom-right corner. FigAMP remembers the size for next time. New in 2.0
-- Laid out in signal order. The boxes under the amp run left to right the way the sound flows: noise gate, compressor, phaser and preamp into the amp, then cabinet, FigChorus, Flanger, Stereo Shift, delay and room. New in 2.0
-- An amp head for every amp. Each amp has its own classic-style faceplate and knobs, so you always know which one you're playing, with metal toggle switches and lit status lights. New in 1.4
-- 34 factory presets to start from, grouped by amp in the Preset menu, including a bass preset for every amp. Bass presets new in 1.3.1
+- Laid out in signal order. Five pages along the top follow the sound: PRE (gate and pedals), AMP, EQ, CAB and POST FX (FigChorus, Flanger, Doubler, delay and room). New in 3.0
+- An amp head for every amp. Each amp has its own boutique tolex, faceplate, knobs and backdrop scene, so you always know which one you're playing, with its tubes lit behind the panel. New in 3.0
+- 38 factory presets to start from, grouped by amp in the Preset menu, including a bass preset for every amp and four pedal presets. Each one sets the pedals, EQ and effects too. New in 3.0
 - Save your own presets. Name a sound once and it's in the Preset menu under My presets, in the plugin and the app alike.
 - Level-matched amps and presets, so switching never jumps in volume. Every guitar preset is now level-matched on real guitar, so cleans and driven sounds sit close together in loudness, without changing how they play. New in 1.5.3
 - Smooth, open high gain with no fizz. 8x oversampling at 44.1 and 48 kHz keeps high lead notes clean, and the high-gain amps keep more of their top end. New in 1.5
@@ -156,8 +158,8 @@ Audio demos: each amp's Classic Tone preset with its matched cabinet, delay and 
 ### Now for bass, too
 
 Since version 1.3.1, FigAMP has everything a bass player needs to get real amp grit without losing the low end.
-- Bass Mode. Next to the Bright switch. It lets a bass guitar's deepest notes (down to a low B) through every amp and cabinet. New in 1.3.1
-- Blend. Mixes your clean DI back in under the amp, so the bottom stays solid while the amp adds growl. The two are lined up inside the plugin, so nothing goes thin or hollow. It works on guitar too, for a parallel clean sound. New in 1.3.1
+- Bass Mode. The BASS switch on every amp's faceplate. It lets a bass guitar's deepest notes (down to a low B) through every amp and cabinet. New in 1.3.1
+- DI Blend. The DI BLEND knob in the top bar mixes your clean DI back in under the amp, so the bottom stays solid while the amp adds growl. The two are lined up inside the plugin, so nothing goes thin or hollow. It works on guitar too, for a parallel clean sound. New in 1.3.1
 - Two bass cabinets. A punchy 4x10 and a deep, round 1x15. New in 1.3.1
 - A bass preset for every amp, from a clean, thumping Black Panel to a Steel 50 metal crunch. New in 1.3.1
 
@@ -930,11 +932,11 @@ Questions or problems? Email support@figproaudio.com and we'll get back to you. 
 
 Mac (FigAMP)
 
-Run the downloaded installer, FigAMP-2.1.1-Mac.pkg. The installer is signed and notarized by Apple, so there are no security warnings. It asks for your Mac password and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.
+Run the downloaded installer, FigAMP-3.0.0-Mac.pkg. The installer is signed and notarized by Apple, so there are no security warnings. It asks for your Mac password and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.
 
 Windows (FigAMP)
 
-Run the downloaded installer, FigAMP-2.1.1-Windows-Setup.exe. It installs FigAMP.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigAMP, with a Start menu entry and an uninstaller. No separate Microsoft runtime download is needed. If Windows shows the blue "Windows protected your PC" screen, click More info, then Run anyway. Then restart your DAW and rescan plugins if it asks.
+Run the downloaded installer, FigAMP-3.0.0-Windows-Setup.exe. It installs FigAMP.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigAMP, with a Start menu entry and an uninstaller. No separate Microsoft runtime download is needed. If Windows shows the blue "Windows protected your PC" screen, click More info, then Run anyway. Then restart your DAW and rescan plugins if it asks.
 
 Mac (FigGutEQ)
 
@@ -1030,9 +1032,9 @@ How do I make the FigAMP window bigger or smaller?
 
 Press SIZE at the top and pick a size from 60% to 150%, or drag the bottom-right corner of the window. FigAMP remembers the size for next time.
 
-What does the Fuzz switch do?
+What does the Wall Fuzz pedal do?
 
-It puts a big, sustaining fuzz in front of the amp, for a thick, scooped wall of sound. It works on every amp and is off in all the factory presets. For a 90s alt-rock rhythm tone, try low Gain and high Master and let the fuzz do the work.
+It's an op-amp fuzz pedal on the PRE page, with one Sustain knob, that puts a big, sustaining fuzz in front of the amp for a thick, scooped wall of sound. It works on every amp and replaces the Fuzz switch from FigAMP 2. For a 90s alt-rock rhythm tone, try low Gain and high Master and let the fuzz do the work.
 
 What are FigChorus and Flanger?
 
@@ -1235,7 +1237,7 @@ FigAMP has eight amps, each with its own faceplate and knobs so you always know 
 
 Choose the one closest to the style of the song, then press its Classic Tone button. That loads the amp's sweet spot with a matched cabinet. It's the fastest way to hear what each amp is about, and because the amps are level-matched, flicking between them won't fool you with a volume jump.
 
-If you'd rather start from a finished sound, open the Preset menu. There are 34 factory presets grouped by amp, including a bass preset for every amp.
+If you'd rather start from a finished sound, open the Preset menu. There are 38 factory presets grouped by amp, including a bass preset for every amp.
 
 ### Play it, then adjust
 
