@@ -10,11 +10,11 @@
   var BUY = "https://aldana-consulting-llc.moonbase.sh/buy/";
   var TRY = "https://aldana-consulting-llc.moonbase.sh/download/";
   var UNITS = [
-    { id: "gut", name: "FigGutEQ", role: "Guitar EQ", page: "figguteq.html", slug: "figguteq", price: "$29", was: "$49" },
+    { id: "gut", name: "FigGutEQ", role: "Guitar EQ", page: "figguteq.html", slug: "figguteq", price: "Free", free: true, freeLabel: "Download free" },
     { id: "amp", name: "FigAMP", role: "Amp, cab and pedals", page: "/", slug: "figamp", price: "$49", was: "$99" },
     { id: "strip", name: "FigSTRIP", role: "Channel strip", page: "figstrip.html", slug: "figstrip", price: "$39", was: "$79" },
     { id: "tech", name: "FigTECH EQ", role: "Tube program EQ", page: "figtecheq.html", slug: "figtecheq", price: "$49", was: "$99" },
-    { id: "verb", name: "FigVERB", role: "Guitar reverb", page: "figverb.html", slug: "figverb", price: "Free", free: true }
+    { id: "verb", name: "FigVERB", role: "Guitar reverb", page: "figverb.html", slug: "figverb", price: "Free", free: true, freeLabel: "Download free, Mac" }
   ];
   var RIFFS = {
     clean: {
@@ -215,7 +215,7 @@
         buy.href = BUY + u.slug;
         item.appendChild(buy);
       }
-      var a = el("a", "rig-get-try", u.free ? "Download free, Mac" : "Free trial");
+      var a = el("a", "rig-get-try", u.free ? u.freeLabel : "Free trial");
       a.href = TRY + u.slug;
       item.appendChild(a);
       list.appendChild(item);
