@@ -40,7 +40,7 @@
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
     },
     figtecheq: {
-      name: "FigTECH EQ", role: "Tube program EQ", page: "figtecheq.html", img: "img/figtecheq-1.0.0.png",
+      name: "FigTECH EQ", role: "Tube program EQ", page: "figtecheq.html", img: "img/figtecheq-1.1.0.png",
       price: 49, msrp: 99, priceNote: "Introductory price", mac: true, win: true,
       line: "Two 1960s-style passive tube program EQs racked as a pair, in Link, Dual or Mid-Side.",
       install: { mac: "run the FigTECH EQ Mac installer (.pkg). It's signed and notarized by Apple; its Customize page lists the Audio Unit, VST3 and CLAP plugins and the standalone app, all ticked, so untick any you don't want.",
