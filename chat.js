@@ -31,7 +31,7 @@
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
     },
     figstrip: {
-      name: "FigSTRIP", role: "Channel strip", page: "figstrip.html", img: "img/figstrip-channel-1.0.2.png", tall: true,
+      name: "FigSTRIP", role: "Channel strip", page: "figstrip.html", img: "img/figstrip-channel-1.0.5.png", tall: true,
       price: 39, msrp: 79, priceNote: "Launch price", mac: true, win: true,
       line: "Preamp, filters, dynamics, two EQs and tape in any order on every track, plus a Bus mode with its own glue compressor.",
       install: { mac: "run the FigSTRIP Mac installer (.pkg). It's signed and notarized by Apple, asks for your Mac password and installs the Audio Unit, VST3 and standalone app.",
