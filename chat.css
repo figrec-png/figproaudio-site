@@ -6,7 +6,7 @@
   background: var(--plum); color: #fff; font: 600 15px/1 inherit; font-family: inherit;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
 }
-.fb-launch:hover { background: #a347a6; }
+.fb-launch:hover { filter: brightness(1.15); }
 .fb-launch svg { width: 18px; height: 18px; }
 
 .fb-nudge {
@@ -44,7 +44,7 @@
 .fb-chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .fb-chip { background: none; border: 1px solid var(--line); color: var(--text); border-radius: 999px; padding: 6px 11px; font: inherit; font-size: 13px; cursor: pointer; }
 .fb-chip:hover { background: var(--panel-2); border-color: var(--plum-light); }
-.fb-chip-strong { border-color: rgba(194, 123, 192, 0.55); }
+.fb-chip-strong { border-color: rgba(230, 182, 86, 0.55); }
 
 /* Product cards and the signal chain */
 .fb-cards { display: flex; flex-direction: column; gap: 8px; }
