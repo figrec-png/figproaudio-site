@@ -63,7 +63,9 @@ header.top .wrap { display: flex; align-items: center; gap: 16px; height: 66px; 
 .brand { display: flex; white-space: nowrap; align-items: center; gap: 11px; color: var(--text); text-decoration: none;
   font-family: var(--display); font-weight: 600; font-size: 19px; letter-spacing: 0.1px; }
 .brand:hover { color: var(--text); }
-.brand img { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 0 0 1px rgba(230, 182, 86, 0.35), 0 4px 14px rgba(0, 0, 0, 0.5); }
+.brand span { font-family: "Barlow Condensed", var(--display); font-weight: 700; font-size: 25px; letter-spacing: 0.4px; color: #ECE8DC; text-shadow: 1px 2px 0 rgba(0, 0, 0, 0.55); }
+.brand span b { color: #E8BE5A; font-weight: 700; }
+.brand img { width: 40px; height: 40px; border-radius: 50%; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5); }
 nav { margin-left: auto; display: flex; gap: 24px; align-items: center; }
 nav a { color: var(--muted); text-decoration: none; font-size: 14.5px; transition: color 0.15s ease; }
 nav a:hover { color: var(--text); }
