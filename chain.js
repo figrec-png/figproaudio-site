@@ -14,7 +14,7 @@
     { id: "amp", name: "FigAMP", role: "Amp, cab and pedals", page: "/", slug: "figamp", price: "$49", was: "$99" },
     { id: "strip", name: "FigSTRIP", role: "Channel strip", page: "figstrip.html", slug: "figstrip", price: "$39", was: "$79" },
     { id: "tech", name: "FigTECH EQ", role: "Tube program EQ", page: "figtecheq.html", slug: "figtecheq", price: "$49", was: "$99" },
-    { id: "verb", name: "FigVERB", role: "Guitar reverb", page: "figverb.html", slug: "figverb", price: "Free", free: true, freeLabel: "Download free, Mac" }
+    { id: "verb", name: "FigVERB", role: "Guitar reverb", page: "figverb.html", slug: "figverb", price: "Free", free: true, freeLabel: "Download free" }
   ];
   var RIFFS = {
     clean: {
@@ -82,6 +82,13 @@
     if (this.focus && this.focus !== "amp") {
       this.on = { gut: false, amp: true, strip: false, tech: false, verb: false };
       this.on[this.focus] = true;
+    }
+    // A shared link contains only the riff and the five switches, never visitor data.
+    var params = new URLSearchParams(window.location.search);
+    var riff = params.get("riff"), switches = params.get("fx");
+    if ((riff === "clean" || riff === "heavy") && /^[01]{5}$/.test(switches)) {
+      this.riff = riff;
+      UNITS.forEach(function (u, i) { self.on[u.id] = switches[i] === "1"; });
     }
     this.playing = false;
     this.src = null; this.gain = null; this.buf = null;
@@ -162,6 +169,35 @@
     tr.appendChild(this.time);
     root.appendChild(tr);
 
+    var share = el("div", "rig-share");
+    this.copy = el("button", "btn btn-ghost", "Copy link to this sound");
+    this.copy.type = "button";
+    this.copyStatus = el("span", "rig-note");
+    this.copyStatus.setAttribute("role", "status");
+    this.manual = el("input", "rig-url");
+    this.manual.readOnly = true;
+    this.manual.hidden = true;
+    this.manual.setAttribute("aria-label", "Link to this sound");
+    this.copy.addEventListener("click", async function () {
+      var url = new URL("/", window.location.origin);
+      url.searchParams.set("riff", self.riff);
+      url.searchParams.set("fx", UNITS.map(function (u) { return self.on[u.id] ? "1" : "0"; }).join(""));
+      url.hash = "chain";
+      try {
+        await navigator.clipboard.writeText(url.href);
+        self.copyStatus.textContent = "Link copied. It opens with your riff and plugin settings.";
+      } catch (err) {
+        self.manual.value = url.href;
+        self.manual.hidden = false;
+        self.manual.focus();
+        self.manual.select();
+        self.copyStatus.textContent = "Copy the selected link to share your sound.";
+      }
+    });
+    share.appendChild(this.copy);
+    share.appendChild(this.copyStatus);
+    share.appendChild(this.manual);
+    root.appendChild(share);
     this.get = el("div", "rig-get");
     root.appendChild(this.get);
     root.appendChild(el("p", "rig-note",
@@ -179,6 +215,8 @@
   };
 
   Board.prototype.render = function () {
+    this.copyStatus.textContent = "";
+    this.manual.hidden = true;
     var self = this, r = RIFFS[this.riff];
     Object.keys(this.riffBtns).forEach(function (k) {
       self.riffBtns[k].setAttribute("aria-pressed", k === self.riff ? "true" : "false");

@@ -518,3 +518,21 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 720px; font-s
   .audition .listen { gap: 4px; padding: 4px 6px 4px 4px; font-size: 13px; }
   .audition .ico { transform: scale(.85); }
 }
+
+.rig-share { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; }
+.rig-share .btn { font: inherit; font-size: 14px; padding: 9px 16px; cursor: pointer; }
+.rig-share .rig-note { margin: 0; }
+.rig-url { width: 100%; padding: 8px; }
+.tone-guide { text-align: center; margin: 28px auto; }
+.fpa-guide .audition { justify-content: flex-start; }
+.fpa-guide .listen { color: var(--text); }
+.fpa-guide .tip { color: var(--muted); font-size: 15px; }
+.fpa-guide .btn-primary { color: #191109; text-decoration: none; }
+@media print {
+  .print-chart .top, .print-chart footer, .print-chart .fb-launch, .print-chart .fb-nudge, .print-chart .fb-panel, .print-chart .online, .print-chart .page::before { display: none !important; }
+  .print-chart, .print-chart * { color: black !important; background: white !important; box-shadow: none !important; }
+  .print-chart .page { padding: 0; }
+  .print-chart .page h1 { font-size: 25pt; }
+  .print-chart .page table { width: 100%; font-size: 11pt; }
+  .print-chart .page td, .print-chart .page th { padding: 7px; }
+}
