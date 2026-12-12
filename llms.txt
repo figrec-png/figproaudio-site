@@ -1,6 +1,6 @@
 # Fig Pro Audio
 
-> Fig Pro Audio (also called Fig Audio; a brand of Aldana Consulting LLC, Mission Viejo, California) makes audio plugins for Mac and Windows: FigAMP, a guitar amp simulator; FigGutEQ, a free EQ made only for guitar; FigSTRIP, a channel strip for mixing; FigTECH EQ, a stereo tube program EQ; and FigVERB, a free reverb made for guitar on Mac and Windows. FigAMP, FigSTRIP and FigTECH EQ are one-time purchases with a free, fully featured 14-day trial, sold through Moonbase; FigVERB is free, activated with a free account. Formats: Audio Unit (Mac), VST3 (Mac and Windows) and a standalone app; FigTECH EQ adds CLAP. Requirements: macOS 11 or later (FigTECH EQ: macOS 12 or later) (Apple Silicon or Intel), or Windows 10/11 64-bit. No subscription, no dongle. There is no AAX version yet, so the plugins don't load in Pro Tools.
+> Fig Pro Audio (also called Fig Audio; a brand of Aldana Consulting LLC, Mission Viejo, California) makes audio plugins for Mac and Windows: FigAMP, a guitar amp simulator; FigGutEQ, a free EQ made only for guitar; FigSTRIP, a channel strip for mixing; FigTECH EQ, a stereo tube program EQ; and FigVERB, a free reverb made for guitar on Mac and Windows. FigAMP, FigSTRIP and FigTECH EQ are one-time purchases sold through Moonbase. Each includes a full 14-day trial that starts on first load without signing in. FigGutEQ and FigVERB are free and use a free account for activation. Formats: Audio Unit (Mac), VST3 (Mac and Windows) and a standalone app; FigTECH EQ adds CLAP. Requirements: macOS 11 or later (FigTECH EQ: macOS 12 or later) (Apple Silicon or Intel), or Windows 10/11 64-bit. No subscription, no dongle. There is no AAX version yet, so the plugins don't load in Pro Tools.
 
 ## Products
 
@@ -20,7 +20,7 @@
 
 ## Licensing
 
-Buy once, activate on your own computers by signing in with your Fig Pro Audio (Moonbase) account inside the plugin. The trial is fully featured for 14 days; afterwards the plugin passes audio through unprocessed until activated (FigTECH EQ instead keeps working but drops out for two seconds every 45 seconds). FigGutEQ and FigVERB are free: activate them once with a free account, with no trial and no time limit.
+FigAMP, FigSTRIP and FigTECH EQ each give you 14 days with every feature. Each trial starts automatically when the plugin first loads, sometimes during a DAW scan. No sign-in or purchase is needed. When the trial ends, FigAMP and FigSTRIP pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. Your sessions and settings are kept. FigGutEQ and FigVERB are free with a free account and have no time limit. After purchase, activate with your Fig Pro Audio account in the plugin. [Trial help](https://figproaudio.com/support.html#trials).
 
 ## Also on
 

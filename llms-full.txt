@@ -1,6 +1,6 @@
 # Fig Pro Audio
 
-> Fig Pro Audio (also called Fig Audio; a brand of Aldana Consulting LLC, Mission Viejo, California) makes audio plugins for Mac and Windows: FigAMP, a guitar amp simulator; FigGutEQ, a free EQ made only for guitar; FigSTRIP, a channel strip for mixing; FigTECH EQ, a stereo tube program EQ; and FigVERB, a free reverb made for guitar on Mac and Windows. FigAMP, FigSTRIP and FigTECH EQ are one-time purchases with a free, fully featured 14-day trial, sold through Moonbase; FigVERB is free, activated with a free account. Formats: Audio Unit (Mac), VST3 (Mac and Windows) and a standalone app; FigTECH EQ adds CLAP. Requirements: macOS 11 or later (FigTECH EQ: macOS 12 or later) (Apple Silicon or Intel), or Windows 10/11 64-bit. No subscription, no dongle. There is no AAX version yet, so the plugins don't load in Pro Tools.
+> Fig Pro Audio (also called Fig Audio; a brand of Aldana Consulting LLC, Mission Viejo, California) makes audio plugins for Mac and Windows: FigAMP, a guitar amp simulator; FigGutEQ, a free EQ made only for guitar; FigSTRIP, a channel strip for mixing; FigTECH EQ, a stereo tube program EQ; and FigVERB, a free reverb made for guitar on Mac and Windows. FigAMP, FigSTRIP and FigTECH EQ are one-time purchases sold through Moonbase. Each includes a full 14-day trial that starts on first load without signing in. FigGutEQ and FigVERB are free and use a free account for activation. Formats: Audio Unit (Mac), VST3 (Mac and Windows) and a standalone app; FigTECH EQ adds CLAP. Requirements: macOS 11 or later (FigTECH EQ: macOS 12 or later) (Apple Silicon or Intel), or Windows 10/11 64-bit. No subscription, no dongle. There is no AAX version yet, so the plugins don't load in Pro Tools.
 
 ## Products
 
@@ -20,7 +20,7 @@
 
 ## Licensing
 
-Buy once, activate on your own computers by signing in with your Fig Pro Audio (Moonbase) account inside the plugin. The trial is fully featured for 14 days; afterwards the plugin passes audio through unprocessed until activated (FigTECH EQ instead keeps working but drops out for two seconds every 45 seconds). FigVERB is free: activate it once with a free account, with no trial and no time limit.
+FigAMP, FigSTRIP and FigTECH EQ each give you 14 days with every feature. Each trial starts automatically when the plugin first loads, sometimes during a DAW scan. No sign-in or purchase is needed. When the trial ends, FigAMP and FigSTRIP pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. Your sessions and settings are kept. FigGutEQ and FigVERB are free with a free account and have no time limit. After purchase, activate with your Fig Pro Audio account in the plugin. [Trial help](https://figproaudio.com/support.html#trials).
 
 ## Also on
 
@@ -55,7 +55,7 @@ The Fig Pro Audio line-up
 
 Guitar amp Guitar EQ Channel strip Tube program EQ Free guitar reverb
 
-Five plugins · one account · a free trial for each
+Five plugins · two free · three with free trials
 
 ### What are you working on?
 
@@ -215,7 +215,7 @@ Windows 10 or 11, 64-bit. VST3 and standalone app.
 
 #### Licence
 
-Activate on your own computers with your Fig Pro Audio account. The trial is fully featured for 14 days.
+Try every feature for 14 days without signing in. After purchase, activate with your Fig Pro Audio account. One licence covers Mac and Windows.
 
 ---
 
@@ -490,7 +490,7 @@ Windows 10 or 11, 64-bit. VST3 and standalone app.
 
 #### Licence
 
-Activate on your own computers with your Fig Pro Audio account, the same one FigAMP and FigGutEQ use. One licence covers Mac and Windows. The trial is fully featured for 14 days.
+Try every feature for 14 days without signing in. After purchase, activate with your Fig Pro Audio account. One licence covers Mac and Windows.
 
 ---
 
@@ -641,7 +641,7 @@ Windows 10 or 11, 64-bit. VST3, CLAP and standalone app.
 
 #### Licence
 
-Activate on your own computers with your Fig Pro Audio account, the same one FigAMP, FigGutEQ and FigSTRIP use, online or offline. One licence covers Mac and Windows. The trial is fully featured for 14 days.
+Try every feature for 14 days without signing in. After purchase, activate with your Fig Pro Audio account. One licence covers Mac and Windows.
 
 ---
 
@@ -853,7 +853,7 @@ No. You buy once and activate by signing in with your Fig Pro Audio account insi
 
 #### Is there a free trial?
 
-Yes. FigAMP, FigSTRIP and FigTECH EQ each have a fully featured free 14-day trial (FigGutEQ and FigVERB are free, with no trial needed). After it ends, FigAMP and FigSTRIP pass audio through unprocessed until you activate; FigTECH EQ keeps working but drops out for two seconds every 45 seconds. Your sessions and settings are kept.
+Yes. FigAMP, FigSTRIP and FigTECH EQ each give you 14 days with every feature. Each trial starts automatically when the plugin first loads, sometimes during a DAW scan. No sign-in or purchase is needed. When the trial ends, FigAMP and FigSTRIP pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. Your sessions and settings are kept. FigGutEQ and FigVERB are free with a free account and have no time limit.
 
 #### How many computers can I use a licence on?
 
@@ -989,15 +989,33 @@ Buy now Download the free trial
 
 Questions or problems? Email support@figproaudio.com and we'll get back to you. Questions about formats, DAWs, prices and licences are answered in the FAQ.
 
+### Starting your 14-day trial
+
+FigAMP, FigSTRIP and FigTECH EQ each give you 14 days with every feature. No sign-in, purchase or activation is needed to try them.
+
+Choose the free trial on the product page. Pick Mac or Windows on the Moonbase download page, close your DAW and run the installer.
+
+Restart your DAW and insert the plugin on a track, or open the standalone app. Look for TRIAL and the number of days left. You’re ready to play.
+
+Why did my trial start early or show as expired?
+
+The clock starts the first time your computer loads the plugin. Some DAWs load plugins while scanning them. Downloading the installer alone doesn’t start the clock. If the remaining time looks wrong, check that your computer can save files in your user account. Email support@figproaudio.com with the plugin name and version, your operating system, your DAW and the message you see.
+
+Using FigGutEQ or FigVERB? Click ACTIVATE FREE in the plugin and sign in or create a free account. There’s no time limit.
+
 ### Installing
+
+What if I see a security warning?
+
+The current Windows installers for FigAMP, FigSTRIP and FigTECH EQ are unsigned, so Windows may show a warning. Aldana Consulting, LLC signs the Mac installers and Apple notarizes them. If your computer blocks the installer or you’re unsure about a warning, stop and email support@figproaudio.com with the filename and the exact message. Leave your security settings in place.
 
 Mac (FigAMP)
 
-Run the downloaded installer, FigAMP-3.0.4-Mac.pkg. The installer is signed and notarized by Apple, so there are no security warnings. It asks for your Mac password and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.
+Run the downloaded installer, FigAMP-3.0.4-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. It asks for your Mac password and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.
 
 Windows (FigAMP)
 
-Run the downloaded installer, FigAMP-3.0.4-Windows-Setup.exe. It installs FigAMP.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigAMP, with a Start menu entry and an uninstaller. No separate Microsoft runtime download is needed. If Windows shows the blue "Windows protected your PC" screen, click More info, then Run anyway. Then restart your DAW and rescan plugins if it asks.
+Run the downloaded installer, FigAMP-3.0.4-Windows-Setup.exe. It installs FigAMP.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigAMP, with a Start menu entry and an uninstaller. No separate Microsoft runtime download is needed. Restart your DAW and rescan plugins if it asks.
 
 Mac (FigGutEQ)
 
@@ -1005,15 +1023,15 @@ Quit your DAW and open FigGutEQ-1.2.0-Mac.pkg. Aldana Consulting, LLC signs the 
 
 Windows (FigGutEQ)
 
-Download FigGutEQ-1.2.0-Windows-Setup.exe from your Fig Pro Audio account. This Windows installer is unsigned, so Windows may display a warning. Close your DAW before installing. The installer puts the VST3 in the shared VST3 folder and the standalone app in Program Files › Fig Audio › FigGutEQ. Reopen your DAW and rescan your plugins if needed.
+Download FigGutEQ-1.2.0-Windows-Setup.exe. This Windows installer is unsigned, so Windows may display a warning. Close your DAW before installing. The installer puts the VST3 in the shared VST3 folder and the standalone app in Program Files › Fig Audio › FigGutEQ. Reopen your DAW and rescan your plugins if needed.
 
 Mac (FigSTRIP)
 
-Run the downloaded installer, FigSTRIP-1.1.0-Mac.pkg. It is signed and notarized by Apple, asks for your Mac password, and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.
+Run the downloaded installer, FigSTRIP-1.1.0-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. It asks for your Mac password and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.
 
 Windows (FigSTRIP)
 
-Run the downloaded installer, FigSTRIP-1.1.0-Windows-Setup.exe. It installs FigSTRIP.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigSTRIP, with an uninstaller. If Windows shows the blue "Windows protected your PC" screen, click More info, then Run anyway. Then restart your DAW and rescan plugins if it asks.
+Run the downloaded installer, FigSTRIP-1.1.0-Windows-Setup.exe. It installs FigSTRIP.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigSTRIP, with an uninstaller. Restart your DAW and rescan plugins if it asks.
 
 Mac (FigTECH EQ)
 
@@ -1021,21 +1039,25 @@ Quit your DAW and open FigTECH-EQ-1.2.0-Mac.pkg. Aldana Consulting, LLC signs th
 
 Windows (FigTECH EQ)
 
-Download FigTECH-EQ-1.2.0-Windows-Setup.exe from your Fig Pro Audio account. This Windows installer is unsigned, so Windows may display a warning. Close your DAW before installing. Choose VST3, CLAP or the standalone app, then reopen your DAW and rescan your plugins if needed.
+Download FigTECH-EQ-1.2.0-Windows-Setup.exe. This Windows installer is unsigned, so Windows may display a warning. Close your DAW before installing. Choose VST3, CLAP or the standalone app, then reopen your DAW and rescan your plugins if needed.
 
 Mac (FigVERB)
 
-Run the downloaded installer, FigVERB-1.1.0-Mac.pkg. It is signed and notarized by Apple, asks for your Mac password, and installs the Audio Unit and VST3 into the standard folders. Then restart your DAW. On Windows, run FigVERB-1.1.0-Windows-Setup.exe for the 64-bit VST3 and restart your DAW.
+Run the downloaded installer, FigVERB-1.1.0-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. It asks for your Mac password and installs the Audio Unit and VST3 into the standard folders. Then restart your DAW.
+
+Windows (FigVERB)
+
+Close your DAW and run FigVERB-1.1.0-Windows-Setup.exe. Restart your DAW, rescan VST3 plugins if needed and insert FigVERB on a track. Click ACTIVATE FREE.
 
 ### Activating
 
-How do I activate my licence?
+How do I activate a purchased licence?
 
-Open FigAMP or FigSTRIP and click Buy / Activate in the top right. In FigGutEQ or FigVERB, click ACTIVATE FREE. In FigTECH EQ, click TRIAL in the top bar, or use the gear menu. Sign in with the account you used to buy, and the plugin activates on that computer. One account covers every Fig Pro Audio plugin. You can also activate offline with a machine file from your account page.
+Open FigAMP or FigSTRIP and click Buy / Activate in the top right. In FigTECH EQ, click TRIAL in the top bar, or use the gear menu. Sign in with the account you used to buy, and the plugin activates on that computer. One account covers every Fig Pro Audio plugin. You can also activate offline with a machine file from your account page.
 
-Is FigVERB really free?
+Are FigGutEQ and FigVERB really free?
 
-Yes. Open FigVERB in your DAW and click ACTIVATE FREE. Your browser opens: sign in with your Fig Pro Audio account, or make one for free, and FigVERB activates on that computer. There's no trial and no time limit. Until you activate it, FigVERB passes your guitar through dry. MORE OPTIONS has offline activation.
+Yes. Open FigGutEQ or FigVERB in your DAW and click ACTIVATE FREE. When your browser opens, sign in with your Fig Pro Audio account or make one for free. The plugin activates on that computer. There's no trial and no time limit. Until you activate it, the plugin passes your guitar through unprocessed. MORE OPTIONS has offline activation.
 
 What happens when the trial ends?
 
@@ -1271,7 +1293,9 @@ FigAMP is built so you can pick an amp, press one button and play. This guide wa
 
 ### Install it and open it
 
-Download the free 14-day trial, which has every feature working. Run the installer, then restart your DAW and let it rescan plugins if it asks. On a Mac, LUNA and Logic use the Audio Unit version and most other DAWs use VST3; on Windows it's VST3. The Support page has the details for each system.
+Download the free 14-day trial. Run the installer, then restart your DAW and let it rescan plugins if it asks. On a Mac, LUNA and Logic use the Audio Unit version and most other DAWs use VST3; on Windows it's VST3. The Support page has the details for each system.
+
+Load FigAMP on a track and look for TRIAL with the days remaining. You can use every feature without signing in. The 14 days start when FigAMP first loads, which can happen during a DAW scan. Trouble starting the trial? (https://figproaudio.com/support.html#trials)
 
 Put FigAMP on a mono audio track with your guitar's DI signal coming in. If you just want to play without a DAW, open the standalone app, choose your audio interface and the input your guitar is plugged into in its audio settings, and on a Mac allow microphone access in System Settings › Privacy & Security › Microphone.
 
@@ -1414,7 +1438,9 @@ FigSTRIP puts a whole recording chain on one track: a preamp, filters, a compres
 
 ### Install it and pick Channel or Bus
 
-Download the free 14-day trial, which has every feature working, run the installer and restart your DAW. One licence covers Mac and Windows.
+Download the free 14-day trial. Run the installer and restart your DAW.
+
+Load FigSTRIP on a track and look for TRIAL with the days remaining. You can use every feature without signing in. The 14 days start when FigSTRIP first loads, which can happen during a DAW scan. Trouble starting the trial? (https://figproaudio.com/support.html#trials)
 
 FigSTRIP has two modes, switched with one control:
 - Channel is the full strip for a single track: vocal, guitar, kick, snare and so on.
@@ -1510,7 +1536,9 @@ FigTECH EQ is a stereo program equalizer inspired by classic 1960s passive tube 
 
 ### Install it and put it in the right place
 
-Download the free 14-day trial, which has every feature working, run the installer, and restart your DAW. On Mac it comes as an Audio Unit, VST3, CLAP and standalone app; on Windows as VST3, CLAP and standalone.
+Download the free 14-day trial. Run the installer and restart your DAW. On Mac it comes as an Audio Unit, VST3, CLAP and standalone app; on Windows as VST3, CLAP and standalone.
+
+Load FigTECH EQ on a track and look for TRIAL with the days remaining. You can use every feature without signing in. The 14 days start when FigTECH EQ first loads, which can happen during a DAW scan. Trouble starting the trial? (https://figproaudio.com/support.html#trials)
 
 FigTECH EQ is a tone shaper, not a surgical fixer. Put it where you want broad colour:
 - On a single track such as kick, bass, vocal or a guitar bus, after any corrective EQ.
