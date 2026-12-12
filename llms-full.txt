@@ -149,6 +149,9 @@ Audio demos: each amp's Classic Tone preset with its matched cabinet, delay and 
 - Laid out in signal order. Five pages along the top follow the sound: PRE (gate and pedals), AMP, EQ, CAB and POST FX (FigChorus, Flanger, Doubler, delay and room). New in 3.0
 - An amp head for every amp. Each amp has its own boutique tolex, faceplate, knobs and backdrop scene, so you always know which one you're playing, with its tubes lit behind the panel. New in 3.0
 - 38 factory presets to start from, grouped by amp in the Preset menu, including a bass preset for every amp and four pedal presets. Each one sets the pedals, EQ and effects too. New in 3.0
+- Smooth switching. Changing cabinets, or turning the gate, Studio Comp, Doubler, delay or room on and off, crossfades instead of cutting over, so you can switch while you play. New in 3.0.3
+- Echoes that ring out. FigAMP reports the real length of its delay and room tail to your DAW, so the last repeats can ring out in full, and ping-pong delay plays both sides on a mono track. New in 3.0.3
+- Your own IR, recalled reliably. An impulse response you loaded comes back with the session and with your saved presets. If the file has moved, FigAMP says so and plays a 1x12 until it's back. New in 3.0.3
 - Save your own presets. Name a sound once and it's in the Preset menu under My presets, in the plugin and the app alike.
 - Level-matched amps and presets, so switching never jumps in volume. Every guitar preset is now level-matched on real guitar, so cleans and driven sounds sit close together in loudness, without changing how they play. New in 1.5.3
 - Smooth, open high gain with no fizz. 8x oversampling at 44.1 and 48 kHz keeps high lead notes clean, and the high-gain amps keep more of their top end. New in 1.5

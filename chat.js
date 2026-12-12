@@ -13,7 +13,7 @@
   // ---------- Products ----------
   var P = {
     figamp: {
-      name: "FigAMP", role: "Guitar amp", page: "./", img: "img/figamp-3.0.jpg",
+      name: "FigAMP", role: "Guitar amp", page: "./", img: "img/figamp-3.0.4.jpg",
       price: 49, msrp: 99, priceNote: "On sale", mac: true, win: true,
       line: "Eight touch-sensitive classic amps, fuzz, phaser, chorus, flanger, guitar and bass cabinets, compressor, delay and room in one resizable window.",
       install: { mac: "run the installer, FigAMP-3.0.4-Mac.pkg. It's signed and notarized by Apple, asks for your Mac password and puts the Audio Unit, VST3 and standalone app in the right places.",
