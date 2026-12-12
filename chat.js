@@ -16,7 +16,7 @@
       name: "FigAMP", role: "Guitar amp", page: "./", img: "img/figamp-3.0.jpg",
       price: 49, msrp: 99, priceNote: "On sale", mac: true, win: true,
       line: "Eight touch-sensitive classic amps, fuzz, phaser, chorus, flanger, guitar and bass cabinets, compressor, delay and room in one resizable window.",
-      install: { mac: "run the installer, FigAMP-3.0.4-Mac.pkg. It's signed and notarized by Apple, asks for your Mac password and puts the Audio Unit, VST3 and standalone app in the right places.",
+      install: { mac: "run the installer, FigAMP-3.0.4-Mac.pkg. It's signed and notarized, asks for your Mac password and puts the Audio Unit, VST3 and standalone app in the right places.",
         win: "run FigAMP-3.0.4-Windows-Setup.exe. It installs the VST3 into C:\\Program Files\\Common Files\\VST3 and the standalone app into Program Files, with a Start menu entry and an uninstaller. No extra Microsoft runtime is needed." },
       activate: "click Buy / Activate in the top right of FigAMP",
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
@@ -25,7 +25,7 @@
       name: "FigGutEQ", role: "Free guitar EQ", page: "figguteq.html", img: "img/figguteq-1.0.0.png",
       price: 0, mac: true, win: true,
       line: "Eight bands named for where a guitar lives, plus Pick Attack and Tuning Lock. Zero latency. Free, no time limit.",
-      install: { mac: "run the FigGutEQ Mac installer (.pkg). It's signed and notarized by Apple, asks for your Mac password and installs the Audio Unit, VST3 and standalone app.",
+      install: { mac: "run the FigGutEQ Mac installer (.pkg). It's signed and notarized, asks for your Mac password and installs the Audio Unit, VST3 and standalone app.",
         win: "run the FigGutEQ Windows setup. It installs FigGutEQ.vst3 into C:\\Program Files\\Common Files\\VST3 and the standalone app, with an uninstaller." },
       activate: "click ACTIVATE FREE in FigGutEQ, then sign in with your Fig Pro Audio account or make one for free",
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
@@ -34,7 +34,7 @@
       name: "FigSTRIP", role: "Channel strip", page: "figstrip.html", img: "img/figstrip-channel-1.1.0.png", tall: true,
       price: 39, msrp: 79, priceNote: "Launch price", mac: true, win: true,
       line: "Preamp, filters, dynamics, two EQs and tape in any order on every track, plus a Bus mode with its own glue compressor.",
-      install: { mac: "run the FigSTRIP Mac installer (.pkg). It's signed and notarized by Apple, asks for your Mac password and installs the Audio Unit, VST3 and standalone app.",
+      install: { mac: "run the FigSTRIP Mac installer (.pkg). It's signed and notarized, asks for your Mac password and installs the Audio Unit, VST3 and standalone app.",
         win: "run the FigSTRIP Windows setup. It installs FigSTRIP.vst3 into C:\\Program Files\\Common Files\\VST3 and the standalone app, with an uninstaller." },
       activate: "click Buy / Activate in the top right of FigSTRIP",
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
@@ -43,7 +43,7 @@
       name: "FigTECH EQ", role: "Tube program EQ", page: "figtecheq.html", img: "img/figtecheq-1.1.0.png",
       price: 49, msrp: 99, priceNote: "Introductory price", mac: true, win: true,
       line: "Two 1960s-style passive tube program EQs racked as a pair, in Link, Dual or Mid-Side.",
-      install: { mac: "run the FigTECH EQ Mac installer (.pkg). It's signed and notarized by Apple; its Customize page lists the Audio Unit, VST3 and CLAP plugins and the standalone app, all ticked, so untick any you don't want.",
+      install: { mac: "run the FigTECH EQ Mac installer (.pkg). It's signed and notarized. Its Customize page lists the Audio Unit, VST3 and CLAP plugins and the standalone app, all ticked, so untick any you don't want.",
         win: "run the FigTECH EQ Windows setup. It installs the VST3 and CLAP plugins and the standalone app, each optional, with an uninstaller." },
       activate: "click TRIAL in the top bar of FigTECH EQ, or use the gear menu",
       formats: "Mac: macOS 12 or later, Apple Silicon or Intel, Audio Unit, VST3, CLAP and standalone. Windows: 10 or 11, 64-bit, VST3, CLAP and standalone."
@@ -52,7 +52,7 @@
       name: "FigVERB", role: "Free guitar reverb", page: "figverb.html", img: "img/figverb-1.1.0.png",
       price: 0, mac: true, win: true,
       line: "Free guitar reverb with 28 presets in Hall, Plate, Room, Chamber and Ambience. FigVERB 1.1.0 adds Mix Lock and an interactive decay graph. Low Cut and Duck keep your notes clear.",
-      install: { mac: "run the installer, FigVERB-1.1.0-Mac.pkg. It's signed and notarized by Apple, asks for your Mac password and installs the Audio Unit and VST3.",
+      install: { mac: "run the installer, FigVERB-1.1.0-Mac.pkg. It's signed and notarized, asks for your Mac password and installs the Audio Unit and VST3.",
         win: "close your DAW, run FigVERB-1.1.0-Windows-Setup.exe and restart your DAW to scan the VST3." },
       activate: "click ACTIVATE FREE in FigVERB, then sign in with your Fig Pro Audio account or make one for free",
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit and VST3. Windows: 64-bit VST3."
@@ -102,19 +102,26 @@
         var s = "";
         if (plat !== "win") s += "On a Mac, " + p.install.mac + "\n";
         if (plat !== "mac") s += "On Windows, " + p.install.win + "\n";
-        return s + "Then restart your DAW and rescan plugins if it asks." }, also: ["activate", "daw"] },
-    { id: "smartscreen", label: "\"Windows protected your PC\"",
-      keys: ["smartscreen", "protected your pc", "windows protected", "run anyway", "unknown publisher", "blocked"],
-      answer: function () { return "That blue \"Windows protected your PC\" screen can appear the first time you run a Fig Pro Audio setup file or standalone app, because we're a new publisher to Windows. Click More info, then Run anyway. It never affects the plugin inside your DAW."; } },
-    { id: "mac-warning", label: "Mac says it can't be opened",
-      keys: ["cannot be opened", "can't be opened", "damaged", "unidentified developer", "gatekeeper", "apple could not verify", "malware", "security warning"],
-      answer: function () { return "Every Fig Pro Audio Mac installer is signed and notarized by Apple, so macOS shouldn't warn at all. If you still see a warning (for example from an older download), open System Settings › Privacy & Security, scroll down and click Open Anyway next to the message."; } },
+        return s + "Restart your DAW, rescan if needed and load " + p.name + " on a track. " +
+          (p.price ? "The 14-day trial starts automatically on first load. Look for TRIAL and the days left. No sign-in required." : "To get started, " + p.activate + ".");
+      }, also: ["activate", "daw"] },
+    { id: "smartscreen", label: "Installer warning",
+      keys: ["smartscreen", "protected your pc", "windows protected", "run anyway", "unknown publisher", "blocked", "warning", "unsigned", "cannot be opened", "can't be opened", "damaged", "unidentified developer", "gatekeeper", "apple could not verify", "malware"],
+      answer: function (p, plat) {
+        var mac = "Our Mac installers are signed and notarized. ";
+        var win = "The current Windows installers for FigAMP, FigSTRIP and FigTECH EQ are unsigned. ";
+        return (plat === "mac" ? mac : plat === "win" ? win : mac + win) +
+          "If your computer blocks an installer or you’re unsure about a warning, stop and email " + mail + " with your operating system, the filename and the exact message. Leave your security settings in place.";
+      } },
     { id: "activate", label: "Activate my licence", perProduct: true,
       keys: ["activate", "activation", "licence", "license", "serial", "key", "unlock", "register", "sign in", "login", "log in", "account"],
-      answer: function (p) { return "To activate, " + p.activate + ". Sign in with the account you bought with, and it activates on that computer. One Fig Pro Audio account covers every plugin, and you can also activate offline with a machine file from your account page."; } },
+      answer: function (p) {
+        if (!p.price) return "To get started, " + p.activate + ". There’s no purchase or time limit.";
+        return "To try " + p.name + ", just load it. The full 14-day trial starts automatically without signing in. After purchase, " + p.activate + ". Sign in with the account you used to buy. You can also activate offline with a machine file from your account page.";
+      } },
     { id: "trial", label: "Free trials",
       keys: ["trial", "demo", "try", "expire", "expired", "14 day", "days left", "trial ended", "evaluate"],
-      answer: function () { return "Every paid plugin has a free, fully featured 14-day trial, and FigGutEQ and FigVERB are simply free.\nWhen a trial ends, FigAMP and FigSTRIP pass your audio through unprocessed until you activate. FigTECH EQ keeps working but drops out for two seconds every 45 seconds. Your sessions and settings are kept."; },
+      answer: function () { return "FigAMP, FigSTRIP and FigTECH EQ each start a full 14-day trial on first load, sometimes during a DAW scan. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP and FigSTRIP pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
       cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq"]; } },
     { id: "price", label: "Prices",
       keys: ["price", "cost", "how much", "buy", "purchase", "sale", "discount", "pay", "checkout", "cheap", "\\$"],
@@ -334,7 +341,7 @@
     var introEl = add(intro, "bot");
     cards(chain.map(function (c) { return c[0]; }), chain.map(function (c) { return c[1]; }), true);
     var after = [];
-    if (chain.some(function (c) { return P[c[0]].price; })) after.push("Every paid plugin has a full 14-day trial, and one free Fig Pro Audio account activates them all.");
+    if (chain.some(function (c) { return P[c[0]].price; })) after.push("Each paid plugin starts a full 14-day trial on first load. No sign-in required.");
     if (dropped) after.push("Only compatible plugins are shown.");
     if (it.guide) after.push('Guide: <a href="' + url(it.guide[0]) + '">' + it.guide[1] + "</a>.");
     if (after.length) add(after.join(" "), "bot");
@@ -386,6 +393,7 @@
     else if (/\bmac\b|macbook|imac|macos/.test(t)) setPlat("mac");
     var best = null, bestScore = 0;
     FAQ.forEach(function (f) { var s = score(t, f.keys); if (s > bestScore) { bestScore = s; best = f; } });
+    if (score(t, byId("smartscreen").keys)) return reply(function () { answerFaq(byId("smartscreen"), prod); });
     var finder = score(t, FINDER_KEYS);
     var intent = null;
     if (/\b(vocal|drum|mixing|mix)\b/.test(t)) intent = "mixing";
@@ -410,7 +418,7 @@
   function greet() {
     if (onSupport) {
       add("Hi! Ask a question about installing, activating or trials, or pick one below. A person also reads " + mail + ".", "bot");
-      return chips([["faq:install", "Install"], ["faq:activate", "Activate my licence"], ["faq:trial", "Free trials"], ["faq:daw", "My DAW doesn't show it"], ["faq:smartscreen", "Windows warning"], ["faq:human", "Talk to a person"]]);
+      return chips([["faq:install", "Install"], ["faq:activate", "Activate my licence"], ["faq:trial", "Free trials"], ["faq:daw", "My DAW doesn't show it"], ["faq:smartscreen", "Installer warning"], ["faq:human", "Talk to a person"]]);
     }
     if (pageProduct && !isHome) {
       var p = P[pageProduct];
