@@ -24,6 +24,7 @@
 body[data-fig="guteq"] { --plum: #2a8a45; --plum-light: #93dba4; --hero-img: url("/img/bg/bg-live-room-2.webp"); }
 body[data-fig="strip"] { --plum: #2f55d4; --plum-light: #a3b8ff; --hero-img: url("/img/bg/bg-control-room.webp"); }
 body[data-fig="tech"]  { --plum: #c4601a; --plum-light: #ffc084; --hero-img: url("/img/bg/bg-tubes-2.webp"); }
+body[data-fig="split"] { --plum: #285b87; --plum-light: #a8d9ff; --hero-img: url("/img/bg/bg-control-room-2.webp"); }
 body[data-fig="verb"]  { --plum: #12897c; --plum-light: #8be4d7; --hero-img: url("/img/bg/bg-live-room-3.webp"); }
 
 * { box-sizing: border-box; }
