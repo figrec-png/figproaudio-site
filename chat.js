@@ -50,12 +50,12 @@
     },
     figverb: {
       name: "FigVERB", role: "Free guitar reverb", page: "figverb.html", img: "img/figverb-1.0.0.png",
-      price: 0, mac: true, win: false,
+      price: 0, mac: true, win: true,
       line: "A studio reverb made for guitar: Hall, Plate, Room, Chamber and Ambience, with Low Cut and Duck. Free, no time limit.",
-      install: { mac: "run the installer, FigVERB-1.0.0-Mac.pkg. It's signed and notarized by Apple, asks for your Mac password and installs the Audio Unit and VST3.",
-        win: "FigVERB is Mac only for now, so there's no Windows installer." },
+      install: { mac: "run the installer, FigVERB-1.0.3-Mac.pkg. It's signed and notarized by Apple, asks for your Mac password and installs the Audio Unit and VST3.",
+        win: "close your DAW, run FigVERB-1.0.3-Windows-Setup.exe and restart your DAW to scan the VST3." },
       activate: "click ACTIVATE FREE in FigVERB, then sign in with your Fig Pro Audio account or make one for free",
-      formats: "Mac only: macOS 11 or later, Apple Silicon or Intel, Audio Unit and VST3."
+      formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit and VST3. Windows: 64-bit VST3."
     }
   };
   var ORDER = ["figamp", "figguteq", "figstrip", "figtecheq", "figverb"];
@@ -121,8 +121,8 @@
       answer: function () { return "Every paid plugin is a one-time purchase, not a subscription:\n" + ORDER.map(function (id) { var p = P[id]; return "• " + p.name + ": " + priceText(p); }).join("\n") + "\nMoonbase takes the payment as our reseller, and every paid plugin has a 14-day trial first."; } },
     { id: "free", label: "Is anything free?",
       keys: ["free", "no cost", "freebie", "gratis"],
-      answer: function (p, plat) { return plat === "win" ? "Yes, FigGutEQ is free on Windows and Mac: the guitar-only EQ, with no trial and no time limit. Click ACTIVATE FREE inside it and sign in with a free account. FigVERB, our free reverb, is Mac only for now." : "Yes, two of them, with no trial and no time limit: FigGutEQ, the guitar-only EQ, and FigVERB, a studio reverb made for guitar. Click ACTIVATE FREE inside either one and sign in with a free account."; },
-      cards: function (p, plat) { return plat === "win" ? ["figguteq"] : ["figguteq", "figverb"]; } },
+      answer: function () { return "Yes, two of them, with no trial and no time limit: FigGutEQ, the guitar-only EQ, and FigVERB, a studio reverb made for guitar. Click ACTIVATE FREE inside either one and sign in with a free account."; },
+      cards: function () { return ["figguteq", "figverb"]; } },
     { id: "mic", label: "App doesn't hear my guitar",
       keys: ["no sound", "no input", "silence", "silent", "doesn't hear", "can't hear", "microphone", "mic access", "input", "interface", "apollo", "focusrite", "audio settings"],
       answer: function () { return "In a standalone app:\n1. On a Mac, allow microphone access: System Settings › Privacy & Security › Microphone, switch the app on, then reopen it.\n2. In the app's audio settings, pick your audio interface and the input your guitar is plugged into.\nIn a DAW, set the track's input to your guitar's input and arm or monitor the track."; } },
@@ -175,7 +175,7 @@
       cards: function () { return ["figstrip"]; } },
     { id: "compare", label: "How do the plugins differ?",
       keys: ["difference", "differ", "compare", "versus", " vs ", "which eq", "both eq", "guteq or", "tech eq or", "which one"],
-      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigVERB is a free guitar reverb (Mac).\nTell me what you're working on and I'll show you which to try."; },
+      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
       intents: true },
     { id: "human", label: "Talk to a person",
       keys: ["human", "person", "contact", "email", "support", "help me", "agent", "talk", "someone"],
@@ -327,7 +327,7 @@
     var chain = it.chain.filter(function (c) { return P[c[0]][state.plat]; });
     var dropped = it.chain.length - chain.length;
     if (!chain.length) {
-      add("FigVERB is Mac only for now. FigGutEQ is free on Windows and Mac. On Windows, every paid plugin has a fully featured 14-day trial, so you can try any of them free first. What are you working on?", "bot");
+      add("No compatible plugins found for this selection. What are you working on?", "bot");
       return chips(INTENT_ORDER.filter(function (k) { return k !== "free"; }).map(function (k) { return ["intent:" + k, INTENTS[k].label]; }));
     }
     var intro = "<strong>" + it.title + ".</strong> " + (chain.length > 1 ? "Here they are in signal-chain order:" : "Here it is:");
@@ -335,7 +335,7 @@
     cards(chain.map(function (c) { return c[0]; }), chain.map(function (c) { return c[1]; }), true);
     var after = [];
     if (chain.some(function (c) { return P[c[0]].price; })) after.push("Every paid plugin has a full 14-day trial, and one free Fig Pro Audio account activates them all.");
-    if (dropped) after.push("FigVERB would go last, but it's Mac only for now.");
+    if (dropped) after.push("Only compatible plugins are shown.");
     if (it.guide) after.push('Guide: <a href="' + url(it.guide[0]) + '">' + it.guide[1] + "</a>.");
     if (after.length) add(after.join(" "), "bot");
     chips([["faq:install", "How do I install?"], ["faq:price", "All prices"],

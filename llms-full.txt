@@ -1,6 +1,6 @@
 # Fig Pro Audio
 
-> Fig Pro Audio (also called Fig Audio; a brand of Aldana Consulting LLC, Mission Viejo, California) makes audio plugins for Mac and Windows: FigAMP, a guitar amp simulator; FigGutEQ, a free EQ made only for guitar; FigSTRIP, a channel strip for mixing; FigTECH EQ, a stereo tube program EQ; and FigVERB, a free reverb made for guitar (Mac). FigAMP, FigGutEQ, FigSTRIP and FigTECH EQ are one-time purchases with a free, fully featured 14-day trial, sold through Moonbase; FigVERB is free, activated with a free account. Formats: Audio Unit (Mac), VST3 (Mac and Windows) and a standalone app; FigTECH EQ adds CLAP. Requirements: macOS 11 or later (FigTECH EQ: macOS 12 or later) (Apple Silicon or Intel), or Windows 10/11 64-bit. No subscription, no dongle. There is no AAX version yet, so the plugins don't load in Pro Tools.
+> Fig Pro Audio (also called Fig Audio; a brand of Aldana Consulting LLC, Mission Viejo, California) makes audio plugins for Mac and Windows: FigAMP, a guitar amp simulator; FigGutEQ, a free EQ made only for guitar; FigSTRIP, a channel strip for mixing; FigTECH EQ, a stereo tube program EQ; and FigVERB, a free reverb made for guitar on Mac and Windows. FigAMP, FigSTRIP and FigTECH EQ are one-time purchases with a free, fully featured 14-day trial, sold through Moonbase; FigVERB is free, activated with a free account. Formats: Audio Unit (Mac), VST3 (Mac and Windows) and a standalone app; FigTECH EQ adds CLAP. Requirements: macOS 11 or later (FigTECH EQ: macOS 12 or later) (Apple Silicon or Intel), or Windows 10/11 64-bit. No subscription, no dongle. There is no AAX version yet, so the plugins don't load in Pro Tools.
 
 ## Products
 
@@ -8,7 +8,7 @@
 - [FigGutEQ](https://figproaudio.com/figguteq.html): the guitar-only EQ, built to sit next to FigAMP. Eight bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut) with frequency and note readouts; Pick Attack (boost or cut only on the pick transient); Tuning Lock (marks open strings and moves the low end with the tuning, Standard E down to 8-string F#); real-time In/Out analyzer; zero latency with optional 2x/4x oversampling; STEREO/MONO switch with L/R meters; 18 presets, each in a PRE AMP and a POST AMP version. Version 1.2.0. Price: free, activated once with a free account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figguteq.
 - [FigSTRIP](https://figproaudio.com/figstrip.html): channel strip plugin. Six sections in any order: Preamp (stepped or continuous gain, level-matched Drive, transformer), Filters (18 dB/oct high-pass, 12 dB/oct low-pass, can feed the sidechain), Dynamics (compressor with RMS/peak detection, auto release and auto make-up, plus gate/expander, external sidechain), Color EQ (broad stepped bands with a Fine mode), G EQ (four parametric bands) and Tape (drive, saturation, Warmth, output transformer, clip at -0.3 dBFS). Output with fader, pan, polarity, Mix and Auto Gain. Channel and Bus modes; Bus mode adds a glue compressor for mix buses and groups. 2x/4x oversampling or Zero Latency mode; mono, stereo and mono-to-stereo; undo/redo, A/B, 52 factory presets and your own presets in folders. Version 1.1.0. Price: $39 launch price (MSRP $79). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figstrip. Trial: https://aldana-consulting-llc.moonbase.sh/download/figstrip.
 - [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modelled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Analog panel: response display, INPUT, level-compensated DRIVE, MIX, WIDTH, analog pair variance, tube hum and noise (50/60 Hz), Off/2x/4x/8x oversampling with minimum or linear phase and a separate offline render setting. 15 factory presets, A/B, copy and paste. Audio Unit, VST3, CLAP and standalone; macOS 12 or later (Apple Silicon or Intel) or Windows 10/11 64-bit. Version 1.2.0. Price: $49 introductory price (MSRP $99). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figtecheq. Trial: https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
-- [FigVERB](https://figproaudio.com/figverb.html): free reverb plugin made for guitar, Mac only (Audio Unit and VST3, macOS 11 or later, Apple Silicon or Intel). Five modes, each its own reverb: Hall, Plate, Room, Chamber and Ambience. Controls: Mode, Decay (0.2 to 20 s, scaled per mode, with the real seconds on the LED readout), Pre-Delay (0 to 250 ms), Size, Tone, Low Cut on the reverb only (20 to 500 Hz), Mod, Duck, Mix (equal power), Output and Bypass. Click-free mode switching, zero latency, mono or stereo in, 44.1 to 192 kHz. 13 guitar presets and your own presets. Version 1.0.0. Price: free; activate with a free Fig Pro Audio account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figverb.
+- [FigVERB](https://figproaudio.com/figverb.html): free reverb plugin made for guitar on Mac (Audio Unit and VST3, macOS 11 or later, Apple Silicon or Intel) and Windows (64-bit VST3). Five modes, each its own reverb: Hall, Plate, Room, Chamber and Ambience. Controls: Mode, Decay (0.2 to 20 s, scaled per mode, with the real seconds on the LED readout), Pre-Delay (0 to 250 ms), Size, Tone, Low Cut on the reverb only (20 to 500 Hz), Mod, Duck, Mix (equal power), Output and Bypass. Click-free mode switching, zero latency, mono or stereo in, 44.1 to 192 kHz. 13 guitar presets and your own presets. Version 1.0.3. Price: free; activate with a free Fig Pro Audio account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figverb.
 
 ## Pages
 
@@ -61,7 +61,7 @@ Five plugins · one account · a free trial for each
 
 Pick one and we'll line up the Fig Pro Audio plugins for it, in signal-chain order, with a free trial or download for each.
 
-Recording guitar FigGutEQ›FigAMP›FigVERB Shape the pick, play through the amp, add a real space. Show me my chain   Playing bass FigAMP›FigSTRIP Amp grit with Bass Mode and Blend, then a strip for the mix. Show me my chain   Guitar already recorded FigGutEQ›FigVERB Tame fizz and mud, sit it in the mix, put it in a room. Show me my chain   Mixing every track FigSTRIP›FigTECH EQ A full channel strip on vocals, drums and keys, plus tube EQ colour. Show me my chain   Mix bus and mastering FigSTRIP Bus›FigTECH EQ M-S Glue compression, then weight in the centre and air at the edges. Show me my chain   Something free FigVERB A studio reverb made for guitar. Free for Mac, no time limit. Get it free
+Recording guitar FigGutEQ›FigAMP›FigVERB Shape the pick, play through the amp, add a real space. Show me my chain   Playing bass FigAMP›FigSTRIP Amp grit with Bass Mode and Blend, then a strip for the mix. Show me my chain   Guitar already recorded FigGutEQ›FigVERB Tame fizz and mud, sit it in the mix, put it in a room. Show me my chain   Mixing every track FigSTRIP›FigTECH EQ A full channel strip on vocals, drums and keys, plus tube EQ colour. Show me my chain   Mix bus and mastering FigSTRIP Bus›FigTECH EQ M-S Glue compression, then weight in the centre and air at the edges. Show me my chain   Something free FigGutEQ and FigVERB. Free guitar EQ and reverb for Mac and Windows.
 
 Hear every Fig plugin
 
@@ -181,7 +181,7 @@ New · Free plugin
 
 ### Get FigVERB free
 
-FigVERB is a studio reverb made for guitar, and it's free: Hall, Plate, Room, Chamber and Ambience modes, a Low Cut and Duck that keep the guitar clear, and 13 guitar presets. Put it after FigAMP for a real space behind your amp. Mac, Audio Unit and VST3.
+FigVERB is a studio reverb made for guitar, and it's free: Hall, Plate, Room, Chamber and Ambience modes, a Low Cut and Duck that keep the guitar clear, and 13 guitar presets. Put it after FigAMP for a real space behind your amp. Mac (Audio Unit and VST3) and Windows (VST3).
 
 Download FigVERB free Meet FigVERB
 
@@ -656,7 +656,7 @@ FigVERB is a reverb made for guitar, in the spirit of the studio rack reverbs of
 
 Download FigVERB free See the five modes
 
-Mac (Apple Silicon and Intel) · Audio Unit and VST3
+Mac · AU and VST3 · Windows · 64-bit VST3
 
 Hear every Fig plugin
 
@@ -772,7 +772,7 @@ macOS 11 or later, Apple Silicon or Intel. Audio Unit and VST3, from a signed an
 
 #### Windows
 
-FigVERB is for Mac only. FigAMP, FigGutEQ and FigSTRIP run on Windows too.
+FigVERB runs as a 64-bit VST3 plugin on Windows. Open it in a compatible DAW.
 
 #### Licence
 
@@ -790,7 +790,7 @@ Short answers to what people ask before they buy. For installing and activating,
 
 #### What is Fig Pro Audio?
 
-Fig Pro Audio, also called Fig Audio, is a small audio plugin maker in Mission Viejo, California, and a brand of Aldana Consulting LLC. It makes five plugins for Mac and Windows: FigAMP (guitar amp simulator), FigGutEQ (EQ made only for guitar), FigSTRIP (channel strip), FigTECH EQ (stereo tube program EQ) and FigVERB (free reverb made for guitar, Mac only).
+Fig Pro Audio, also called Fig Audio, is a small audio plugin maker in Mission Viejo, California, and a brand of Aldana Consulting LLC. It makes five plugins for Mac and Windows: FigAMP (guitar amp simulator), FigGutEQ (EQ made only for guitar), FigSTRIP (channel strip), FigTECH EQ (stereo tube program EQ) and FigVERB (free reverb made for guitar on Mac and Windows).
 
 #### Where do I buy Fig Pro Audio plugins?
 
@@ -800,7 +800,7 @@ On this site. Every Buy button goes to our store on Moonbase, our reseller and m
 
 #### Which plugin formats do you make?
 
-FigAMP, FigGutEQ and FigSTRIP come as Audio Unit (Mac), VST3 (Mac and Windows) and a standalone app. FigTECH EQ adds CLAP. FigVERB is Audio Unit and VST3 on Mac.
+FigAMP, FigGutEQ and FigSTRIP come as Audio Unit (Mac), VST3 (Mac and Windows) and a standalone app. FigTECH EQ adds CLAP. FigVERB supports Audio Unit on Mac and VST3 on Mac and Windows.
 
 #### Do they run on Apple Silicon Macs?
 
@@ -808,7 +808,7 @@ Yes. Every plugin runs natively on Apple Silicon and on Intel Macs. FigAMP, FigG
 
 #### Do they run on Windows?
 
-FigAMP, FigGutEQ, FigSTRIP and FigTECH EQ run on Windows 10 and 11 (64-bit) as VST3, plus CLAP for FigTECH EQ. FigVERB is Mac only.
+FigAMP, FigGutEQ, FigSTRIP and FigTECH EQ run on Windows 10 and 11 (64-bit) as VST3, plus CLAP for FigTECH EQ. FigVERB is available as a 64-bit VST3 on Windows.
 
 #### Which DAWs work with Fig plugins?
 
@@ -848,7 +848,7 @@ FigGutEQ is a free EQ made only for guitar, for Mac and Windows (Audio Unit, VST
 
 #### What is a good free reverb plugin for guitar on Mac?
 
-FigVERB is a free reverb made for guitar, for Mac (Audio Unit and VST3, Apple Silicon or Intel). It has five modes (Hall, Plate, Room, Chamber and Ambience) in the spirit of late-'80s studio rack reverbs, Decay from 0.2 to 20 seconds, Pre-Delay up to 250 ms, a Low Cut on the reverb only, Duck, Mod, zero latency and 13 guitar presets. Activate it once with a free account: no trial and no time limit.
+FigVERB is a free reverb made for guitar on Mac (Audio Unit and VST3) and Windows (64-bit VST3). It has five modes (Hall, Plate, Room, Chamber and Ambience) in the spirit of late-'80s studio rack reverbs, Decay from 0.2 to 20 seconds, Pre-Delay up to 250 ms, a Low Cut on the reverb only, Duck, Mod, zero latency and 13 guitar presets. Activate it once with a free account: no trial and no time limit.
 
 #### What is a simple, affordable guitar amp simulator plugin for Mac and Windows?
 
@@ -1002,7 +1002,7 @@ Download FigTECH-EQ-1.2.0-Windows-Setup.exe from your Fig Pro Audio account. Thi
 
 Mac (FigVERB)
 
-Run the downloaded installer, FigVERB-1.0.0-Mac.pkg. It is signed and notarized by Apple, asks for your Mac password, and installs the Audio Unit and VST3 into the standard folders. Then restart your DAW. FigVERB is for Mac only.
+Run the downloaded installer, FigVERB-1.0.3-Mac.pkg. It is signed and notarized by Apple, asks for your Mac password, and installs the Audio Unit and VST3 into the standard folders. Then restart your DAW. On Windows, install the 64-bit VST3 and restart your DAW.
 
 ### Activating
 
@@ -1022,7 +1022,7 @@ FigAMP and FigSTRIP pass your audio through unprocessed until you activate a lic
 
 Do you offer refunds?
 
-No. Every plugin has a fully featured free 14-day trial, and that trial is the evaluation period, so purchases are final. Please install the trial and run it on the computer and in the DAW you plan to use before you buy. If something you bought will not install, activate or run on a system we list as supported, email support@figproaudio.com and we will work with you to get it running. See our terms for the full policy.
+No. Every paid plugin has a fully featured free 14-day trial, and that trial is the evaluation period, so purchases are final. Please install the trial and run it on the computer and in the DAW you plan to use before you buy. If something you bought will not install, activate or run on a system we list as supported, email support@figproaudio.com and we will work with you to get it running. See our terms for the full policy.
 
 Who takes my payment?
 
@@ -1550,7 +1550,7 @@ FigVERB is a free reverb made for guitar, in the spirit of the studio rack rever
 
 ### Install it and activate it free
 
-Download FigVERB and run the installer. It's for Mac only (macOS 11 or later, Apple Silicon or Intel) and installs the Audio Unit and VST3. Restart your DAW afterwards.
+Download FigVERB and run the installer. Choose the Mac installer for Audio Unit and VST3 (macOS 11 or later, Apple Silicon or Intel) or the Windows installer for 64-bit VST3. Restart your DAW afterwards.
 
 Open FigVERB on a track and click ACTIVATE FREE. Your browser opens; sign in with your Fig Pro Audio account, or make one for free, and FigVERB is yours on that computer. There's no trial and no time limit. Until you activate, it passes your guitar through dry. MORE OPTIONS has offline activation.
 
