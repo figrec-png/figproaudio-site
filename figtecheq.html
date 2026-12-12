@@ -26,7 +26,7 @@
  "applicationCategory": "MultimediaApplication",
  "applicationSubCategory": "Audio plugin (AU, VST3, CLAP, standalone)",
  "operatingSystem": "macOS 12 or later, Windows 10 or 11",
- "softwareVersion": "1.0.0",
+ "softwareVersion": "1.2.0",
  "image": "https://figproaudio.com/img/figtecheq-1.1.0.png",
  "screenshot": "https://figproaudio.com/img/figtecheq-panel-1.1.0.png",
  "featureList": [
@@ -67,6 +67,7 @@
 </script>
 <style>
 .hero .shot { max-width: 1100px; }
+#whats-new { scroll-margin-top: 88px; }
 .wide { margin: 36px auto 0; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55); }
 .trick { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 15px; }
 .trick th, .trick td { text-align: left; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); }
@@ -143,7 +144,7 @@ ul.ticks.cols li { break-inside: avoid; }
       <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/download/figtecheq">Try it free for 14 days</a>
     </div>
     <button type="button" class="listen listen-tour" data-src="audio/tour/figtecheq.mp3" aria-label="Play a 24-second spoken introduction to FigTECH EQ"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear what it does</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:24</span></button>
-    <p class="small">Mac (Apple Silicon and Intel) and Windows · AU, VST3, CLAP and standalone app</p>
+    <p class="small"><a href="#whats-new">New in 1.2.0</a> · Mac (Apple Silicon and Intel) and Windows · AU, VST3, CLAP and standalone app</p>
     <div class="shot"><img src="img/figtecheq-1.1.0.png" width="1440" height="445" alt="The FigTECH EQ plugin window: a black rack faceplate with the gold fig logo on the brand plate, the LOW FREQUENCY section on the left, two glowing makeup tubes behind smoked glass in the centre over EQ in/out and OUTPUT, the HIGH FREQUENCY section with BANDWIDTH, KCS, ATTEN SEL and POWER on the right, and VU meters down the right edge"></div>
   </div>
 </section>
@@ -232,6 +233,18 @@ ul.ticks.cols li { break-inside: avoid; }
   </div>
 </section>
 
+<section id="whats-new" aria-labelledby="update-title" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="update-title">What’s new in FigTECH EQ 1.2.0</h2>
+    <ul class="ticks">
+      <li><strong>Smoother DRIVE automation.</strong> Level compensation now follows the dial sample by sample, even when your DAW uses a large buffer.</li>
+      <li><strong>Refined high frequencies.</strong> HIGH BOOST and the 20 kHz HIGH ATTEN setting follow the circuit model more closely. If you reopen a mix, check the top end, especially with oversampling off.</li>
+      <li><strong>Cleaner Mid-Side changes.</strong> Switching into or out of M-S clears the old filter tails during the fade.</li>
+      <li><strong>Preserve the first attack on export.</strong> Offline oversampling now starts with the first sample, so a kick or snare right at the start of a bounce keeps its attack.</li>
+    </ul>
+  </div>
+</section>
+
 <section class="buy" id="buy">
   <div class="wrap">
     <h2>Get FigTECH EQ</h2>
@@ -247,7 +260,7 @@ ul.ticks.cols li { break-inside: avoid; }
 
 <section>
   <div class="wrap specs">
-    <div class="card"><h3>Mac</h3><p>macOS 12 or later, Apple Silicon or Intel. Audio Unit, VST3, CLAP and standalone app, from a signed and notarized installer that lets you pick the formats.</p></div>
+    <div class="card"><h3>Mac</h3><p>macOS 12 Monterey or later, including macOS Tahoe. Supports Apple silicon and Intel Macs. Choose Audio Unit, VST3, CLAP or the standalone app in the signed and notarized installer.</p></div>
     <div class="card"><h3>Windows</h3><p>Windows 10 or 11, 64-bit. VST3, CLAP and standalone app.</p></div>
     <div class="card"><h3>Licence</h3><p>Activate on your own computers with your Fig Pro Audio account, the same one FigAMP, FigGutEQ and FigSTRIP use, online or offline. One licence covers Mac and Windows. The trial is fully featured for 14 days.</p></div>
   </div>
@@ -255,7 +268,7 @@ ul.ticks.cols li { break-inside: avoid; }
 </main>
 <footer>
   <div class="wrap">
-    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigTECH EQ 1.0.0</div>
+    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigTECH EQ 1.2.0</div>
     <div><a href="/">FigAMP</a> · <a href="figguteq.html">FigGutEQ</a> · <a href="figstrip.html">FigSTRIP</a> · <a href="figtecheq.html">FigTECH EQ</a> · <a href="figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="support.html">Support</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
   </div>
   <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigTECH EQ is inspired by classic 1960s passive tube program EQs and isn't affiliated with or endorsed by any maker of EQ hardware.</div>
