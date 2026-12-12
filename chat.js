@@ -89,7 +89,7 @@
               ["figtecheq", "Mid-Side mode: add weight to the centre and air to the edges, then decode back to left and right."]],
       guide: ["guides/getting-started-with-figtecheq/", "Getting started with FigTECH EQ"] },
     free: { label: "Something free", title: "Free, with no time limit",
-      chain: [["figverb", "A big studio reverb made for guitar. No trial and no time limit, activated with a free account."]] }
+      chain: [["figguteq", "Free guitar EQ for Mac and Windows."], ["figverb", "A big studio reverb made for guitar. No trial and no time limit, activated with a free account."]] }
   };
   var INTENT_ORDER = ["guitar", "bass", "recorded", "mixing", "master", "free"];
 
@@ -243,6 +243,21 @@
   document.body.appendChild(panel);
   document.body.appendChild(nudge);
   document.body.appendChild(launch);
+  // Keep the assistant in the page flow on phones so it cannot cover controls.
+  var phone = window.matchMedia("(max-width: 700px)");
+  function placeLaunch() {
+    var footer = document.querySelector("footer");
+    if (phone.matches && footer) {
+      footer.parentNode.insertBefore(launch, footer);
+      launch.style.cssText = "position:static;margin:20px auto";
+      hideNudge();
+    } else {
+      launch.style.cssText = "";
+      document.body.appendChild(launch);
+    }
+  }
+  placeLaunch();
+  phone.addListener(placeLaunch);
 
   var log = panel.querySelector(".fb-log");
   var input = panel.querySelector("input");
@@ -312,7 +327,7 @@
     var chain = it.chain.filter(function (c) { return P[c[0]][state.plat]; });
     var dropped = it.chain.length - chain.length;
     if (!chain.length) {
-      add("FigVERB, our free plugin, is Mac only for now. On Windows, every paid plugin has a fully featured 14-day trial, so you can try any of them free first. What are you working on?", "bot");
+      add("FigVERB is Mac only for now. FigGutEQ is free on Windows and Mac. On Windows, every paid plugin has a fully featured 14-day trial, so you can try any of them free first. What are you working on?", "bot");
       return chips(INTENT_ORDER.filter(function (k) { return k !== "free"; }).map(function (k) { return ["intent:" + k, INTENTS[k].label]; }));
     }
     var intro = "<strong>" + it.title + ".</strong> " + (chain.length > 1 ? "Here they are in signal-chain order:" : "Here it is:");
@@ -475,7 +490,7 @@
   // ---------- Nudge ----------
   function hideNudge() { nudge.classList.remove("show"); }
   function showNudge() {
-    if (isOpen() || store.get("fb-nudge-off", true) || store.get("fb-nudge-x")) return;
+    if (phone.matches || isOpen() || store.get("fb-nudge-off", true) || store.get("fb-nudge-x")) return;
     nudge.classList.add("show");
   }
   nudge.querySelector(".fb-nudge-go").addEventListener("click", function () { open(true); });

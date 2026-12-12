@@ -207,7 +207,7 @@ ul.ticks li::before { content: ""; position: absolute; left: 5px; top: 19px; wid
 .buy-also-price .was { font-size: 16px; color: var(--muted); margin-right: 8px; }
 .buy-also .ctas { margin-top: 18px; }
 
-.specs { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.specs { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
 .specs .card h3 { font-family: var(--mono); font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
 
 details { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; margin-bottom: 10px;
@@ -240,7 +240,7 @@ footer a:hover { color: var(--gold); }
   .hero { padding: 56px 0 36px; }
   .buy .price { font-size: 52px; }
 }
-@media (max-width: 440px) {
+@media (max-width: 600px) {
   /* keep the name for screen readers; the logo alone fits beside Plugins and the buy button */
   .brand span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
@@ -463,4 +463,58 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 720px; font-s
 @media (prefers-reduced-motion: reduce) {
   .rig-board[data-playing] .rig-cable, .rig-board[data-loading] .rig-play .ico::after { animation: none; }
   .rig-unit { transition: none; }
+}
+
+/* Listen and download */
+.quick.hero { padding-top: 36px; }
+.quick .plugin-logo { width: 86px; height: 86px; margin-bottom: 16px; }
+.quick p.lead { max-width: 640px; margin-bottom: 18px; }
+.audition { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 0 auto 22px; }
+.audition .listen { width: auto; margin: 0; min-height: 46px; }
+.quick .small a, nav .free-link { color: var(--gold); }
+.duo { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; max-width: 960px; margin: 28px auto; }
+.duo .card { display: flex; flex-direction: column; align-items: center; padding: 24px; }
+.duo .card img { width: 100%; height: 165px; object-fit: contain; margin-bottom: 20px; }
+.duo .card h2 { margin-bottom: 6px; }
+.duo .card strong { color: var(--gold); }
+.duo .card p { margin: 12px 0 18px; }
+.duo .audition { margin-top: auto; }
+@media (max-width: 1050px) {
+  nav { gap: 14px; }
+  nav > a:not(.btn):not(.free-link) { display: none; }
+  nav > a.free-link { display: block; white-space: nowrap; }
+}
+@media (max-width: 700px) {
+  .quick.hero { padding-top: 22px; }
+  .quick .plugin-logo { width: 64px; height: 64px; margin-bottom: 10px; }
+  .quick h1 { font-size: clamp(32px,9vw,44px); margin-bottom: 12px; }
+  .quick p.lead { font-size: 16px; line-height: 1.45; }
+  .audition { gap: 6px; margin-bottom: 16px; }
+  .audition .listen { padding: 6px 10px 6px 6px; gap: 5px; font-size: 14px; }
+  .duo { grid-template-columns: 1fr; }
+  .duo .card { padding: 18px 12px; }
+  .duo .card img { height: 110px; }
+  .top nav { gap: 10px; }
+  .top nav .btn { padding: 8px 11px; }
+}
+@media (max-width: 410px) {
+  .top nav a.free-link { white-space: normal; width: 47px; line-height: 1.1; font-size: 13px; }
+  .top nav .btn { font-size: 12px; padding: 8px; }
+}
+
+.brand img { flex-shrink: 0; }
+.send-link { display: none; }
+@media (max-width: 700px) {
+  .send-link { display: inline-block; padding: 10px; font-size: 14px; }
+}
+@media (max-width: 369px) {
+  header.top .wrap { padding: 0 10px; gap: 4px; }
+  .top nav { gap: 6px; }
+  .top .brand img { width: 30px; height: 30px; }
+  .top nav .btn { font-size: 11px; }
+  .top .menu-toggle { font-size: 13px; }
+}
+@media (max-width: 369px) {
+  .audition .listen { gap: 4px; padding: 4px 6px 4px 4px; font-size: 13px; }
+  .audition .ico { transform: scale(.85); }
 }
