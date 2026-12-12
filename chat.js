@@ -48,6 +48,16 @@
       activate: "click TRIAL in the top bar of FigTECH EQ, or use the gear menu",
       formats: "Mac: macOS 12 or later, Apple Silicon or Intel, Audio Unit, VST3, CLAP and standalone. Windows: 10 or 11, 64-bit, VST3, CLAP and standalone."
     },
+    figspliteq: {
+      name: "FigSplitEQ", role: "Transient and tonal EQ", page: "figspliteq.html", img: "img/figspliteq-1.3.1.png",
+      get price() { return window.figSplitIntro && window.figSplitIntro() ? 49 : 99; },
+      msrp: 99, priceNote: "Launch price, $39 for existing paid customers", mac: true, win: true,
+      line: "Shape attack and sustain separately with eight EQ bands, dynamics and 70 presets.",
+      install: { mac: "open the signed and notarized FigSplitEQ package. Choose AU or VST3 under Customize.",
+        win: "use the FigSplitEQ x64 VST3 installer. It is unsigned and Windows may show a SmartScreen warning." },
+      activate: "click TRIAL or choose Activate license in FigSplitEQ settings",
+      formats: "AU and VST3 for macOS 12 or later on Apple silicon or Intel. VST3 on Windows x64."
+    },
     figverb: {
       name: "FigVERB", role: "Free guitar reverb", page: "figverb.html", img: "img/figverb-1.1.0.png",
       price: 0, mac: true, win: true,
@@ -58,7 +68,7 @@
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit and VST3. Windows: 64-bit VST3."
     }
   };
-  var ORDER = ["figamp", "figguteq", "figstrip", "figtecheq", "figverb"];
+  var ORDER = ["figamp", "figguteq", "figstrip", "figtecheq", "figspliteq", "figverb"];
   Object.keys(P).forEach(function (id) {
     P[id].id = id;
     P[id].buy = STORE + "/buy/" + id;
@@ -82,6 +92,7 @@
       guide: ["guides/amp-sim-tone-for-the-mix/", "Make an amp sim tone sit in the mix"] },
     mixing: { label: "Mixing every track", title: "A recording chain on every track",
       chain: [["figstrip", "The everyday strip for vocals, drums, bass, guitar and keys: preamp, filters, compressor and gate, two EQs and tape, with 52 presets."],
+              ["figspliteq", "Treat attack and sustain separately on drums, bass and vocals."],
               ["figtecheq", "Broad, musical tube EQ moves on kick, bass, vocals and buses, including the low boost and cut trick."]],
       guide: ["guides/getting-started-with-figstrip/", "Getting started with FigSTRIP"] },
     master: { label: "Mix bus and mastering", title: "Glue and polish on the mix bus",
@@ -109,7 +120,7 @@
       keys: ["smartscreen", "protected your pc", "windows protected", "run anyway", "unknown publisher", "blocked", "warning", "unsigned", "cannot be opened", "can't be opened", "damaged", "unidentified developer", "gatekeeper", "apple could not verify", "malware"],
       answer: function (p, plat) {
         var mac = "Our Mac installers are signed and notarized. ";
-        var win = "The current Windows installers for FigAMP, FigSTRIP and FigTECH EQ are unsigned. ";
+        var win = "The current Windows installers for FigAMP, FigSTRIP, FigTECH EQ and FigSplitEQ are unsigned. ";
         return (plat === "mac" ? mac : plat === "win" ? win : mac + win) +
           "If your computer blocks an installer or you’re unsure about a warning, stop and email " + mail + " with your operating system, the filename and the exact message. Leave your security settings in place.";
       } },
@@ -121,8 +132,8 @@
       } },
     { id: "trial", label: "Free trials",
       keys: ["trial", "demo", "try", "expire", "expired", "14 day", "days left", "trial ended", "evaluate"],
-      answer: function () { return "FigAMP, FigSTRIP and FigTECH EQ each start a full 14-day trial on first load, sometimes during a DAW scan. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP and FigSTRIP pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
-      cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq"]; } },
+      answer: function () { return "FigAMP, FigSTRIP, FigTECH EQ and FigSplitEQ each start a full 14-day trial on first load, sometimes during a DAW scan. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
+      cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq", "figspliteq"]; } },
     { id: "price", label: "Prices",
       keys: ["price", "cost", "how much", "buy", "purchase", "sale", "discount", "pay", "checkout", "cheap", "\\$"],
       answer: function () { return "Every paid plugin is a one-time purchase, not a subscription:\n" + ORDER.map(function (id) { var p = P[id]; return "• " + p.name + ": " + priceText(p); }).join("\n") + "\nMoonbase takes the payment as our reseller, and every paid plugin has a 14-day trial first."; } },
@@ -152,7 +163,7 @@
         return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 38 factory presets, FigGutEQ 18, FigSTRIP 52, FigTECH EQ 15 and FigVERB 28."; } },
     { id: "latency", label: "Latency for tracking",
       keys: ["latency", "delay when", "lag", "tracking", "real time", "realtime", "zero latency"],
-      answer: function () { return "FigVERB adds no latency, and neither does FigGutEQ at 1x (its optional 2x and 4x oversampling adds under a tenth of a millisecond). FigSTRIP has a Zero Latency mode for tracking, next to its 2x and 4x oversampling. FigTECH EQ lets you turn oversampling off while you play and keep it on for offline bounces."; } },
+      answer: function () { return "FigVERB adds no latency, and neither does FigGutEQ at 1x (its optional 2x and 4x oversampling adds under a tenth of a millisecond). FigSTRIP has a Zero Latency mode for tracking, next to its 2x and 4x oversampling. FigTECH EQ lets you turn oversampling off while you play and keep it on for offline bounces. FigSplitEQ has a lower-latency Live mode for tracking."; } },
     { id: "amps", label: "Which amps are in FigAMP?",
       keys: ["which amp", "amps", "amp list", "models", "steel 50", "singer", "brit 45", "chime", "black panel", "hot 20", "liquid", "cali v", "metal", "high gain", "clean amp"],
       answer: function () { return "Eight amps, each with a Classic Tone button: Singer (clean to smooth overdrive), Brit 45 (British crunch), Chime 30 (class-A chime), Black Panel (American clean), Hot 20 (hot-rodded crunch), Liquid 100 (liquid high-gain lead), Cali V (focused lead with a graphic EQ) and Steel 50 (tight modern high gain). The tube stages respond to your picking, so they bloom when you dig in and clean up when you back off."; },
@@ -182,7 +193,7 @@
       cards: function () { return ["figstrip"]; } },
     { id: "compare", label: "How do the plugins differ?",
       keys: ["difference", "differ", "compare", "versus", " vs ", "which eq", "both eq", "guteq or", "tech eq or", "which one"],
-      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
+      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigSplitEQ shapes attack and sustain with separate EQ curves.\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
       intents: true },
     { id: "human", label: "Talk to a person",
       keys: ["human", "person", "contact", "email", "support", "help me", "agent", "talk", "someone"],
@@ -216,6 +227,7 @@
   // ---------- UI ----------
   function priceText(p) {
     if (!p.price) return "Free";
+    if (p.price === p.msrp) return "$" + p.price;
     return "$" + p.price + " (MSRP $" + p.msrp + ", " + p.priceNote.toLowerCase() + ")";
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -299,7 +311,7 @@
 
   function card(id, why, step) {
     var p = P[id];
-    var price = p.price ? '<span class="fb-price">$' + p.price + '</span> <s>$' + p.msrp + "</s>" : '<span class="fb-price">Free</span>';
+    var price = p.price ? '<span class="fb-price">$' + p.price + '</span>' + (p.price < p.msrp ? ' <s>$' + p.msrp + '</s>' : '') : '<span class="fb-price">Free</span>';
     var btns = p.price
       ? '<a class="fb-btn fb-btn-try" href="' + p.trial + '">Try free 14 days</a><a class="fb-btn fb-btn-buy" href="' + p.buy + '">Buy $' + p.price + "</a>"
       : '<a class="fb-btn fb-btn-buy" href="' + p.trial + '">Download free</a>';
@@ -370,6 +382,7 @@
   function norm(s) { return " " + s.toLowerCase().replace(/[’']/g, "'").replace(/[?!.,]/g, " ").replace(/\s+/g, " ") + " "; }
   function mentionedProduct(t) {
     var al = { figamp: ["figamp", "fig amp"], figguteq: ["figguteq", "gut eq", "guteq", "guitar eq"], figstrip: ["figstrip", "fig strip", "channel strip"],
+      figspliteq: ["figspliteq", "figsplit", "fig split", "split eq", "transient eq", "tonal eq"],
       figtecheq: ["figtech", "fig tech", "tech eq", "tube eq", "program eq", "pultec"], figverb: ["figverb", "fig verb", "reverb"] };
     for (var id in al) for (var i = 0; i < al[id].length; i++) if (t.indexOf(al[id][i]) >= 0) return id;
     return null;
