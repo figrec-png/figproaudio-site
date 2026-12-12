@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Get Started with FigVERB: Free Guitar Reverb</title>
-<meta name="description" content="How to activate and use FigVERB, the free guitar reverb: insert or send, the five modes, Decay and Size, and Pre-Delay, Low Cut and Duck to keep the guitar clear.">
+<meta name="description" content="Set up FigVERB 1.1.0 on a track or send. Learn the decay graph, try Mix Lock and find the settings and playing tips for all 15 new guitar presets.">
 <link rel="canonical" href="https://figproaudio.com/guides/getting-started-with-figverb/">
 <link rel="icon" type="image/png" href="/img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,9 +14,9 @@
 <link rel="stylesheet" href="/chat.css">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Get Started with FigVERB: Free Guitar Reverb">
-<meta property="og:description" content="How to activate and use FigVERB, the free guitar reverb: insert or send, the five modes, Decay and Size, and Pre-Delay, Low Cut and Duck to keep the guitar clear.">
+<meta property="og:description" content="Set up FigVERB 1.1.0 on a track or send. Learn the decay graph, try Mix Lock and find the settings and playing tips for all 15 new guitar presets.">
 <meta property="og:url" content="https://figproaudio.com/guides/getting-started-with-figverb/">
-<meta property="og:image" content="https://figproaudio.com/img/figverb-1.0.0.png">
+<meta property="og:image" content="https://figproaudio.com/img/figverb-1.1.0.png">
 <style>
 /* Guide-page extras, prefixed .fpa- so nothing else on the site shifts. */
 .fpa-guide .fpa-byline { margin: 0 0 28px; }
@@ -36,12 +36,12 @@
    "@type": "TechArticle",
    "@id": "https://figproaudio.com/guides/getting-started-with-figverb/#article",
    "headline": "How to get started with FigVERB",
-   "description": "How to activate and use FigVERB, the free guitar reverb: insert or send, the five modes, Decay and Size, and Pre-Delay, Low Cut and Duck to keep the guitar clear.",
+   "description": "Set up FigVERB 1.1.0 on a track or send. Learn the decay graph, try Mix Lock and find the settings and playing tips for all 15 new guitar presets.",
    "url": "https://figproaudio.com/guides/getting-started-with-figverb/",
    "mainEntityOfPage": "https://figproaudio.com/guides/getting-started-with-figverb/",
-   "image": "https://figproaudio.com/img/figverb-1.0.0.png",
+   "image": "https://figproaudio.com/img/figverb-1.1.0.png",
    "datePublished": "2026-10-27",
-   "dateModified": "2026-10-27",
+   "dateModified": "2026-12-12",
    "author": {
     "@type": "Person",
     "name": "Al",
@@ -136,7 +136,7 @@
 <article class="fpa-guide">
 <h1>How to get started with FigVERB</h1>
 <p class="fpa-byline"><em>By Al, developer of FigVERB</em></p>
-<p>FigVERB is a free reverb made for guitar, in the spirit of the studio rack reverbs of the late '80s. It has five modes and one row of knobs, so it's quick to learn. This guide covers activating it, choosing a mode, and the three controls that keep a reverb from swamping your guitar: Pre-Delay, Low Cut and Duck.</p>
+<p>FigVERB is a free guitar reverb with five modes and 28 presets. In version 1.1.0 you can shape the tail on the graph and keep your wet/dry balance while you browse. Start with your amp sound, then use Pre-Delay, Low Cut and Duck to leave room for the guitar.</p>
 <h2>Install it and activate it free</h2>
 <p><a href="https://aldana-consulting-llc.moonbase.sh/download/figverb">Download FigVERB</a> and run the installer. Choose the Mac installer for Audio Unit and VST3 (macOS 11 or later, Apple Silicon or Intel) or the Windows installer for 64-bit VST3. Restart your DAW afterwards.</p>
 <p>Open FigVERB on a track and click <strong>ACTIVATE FREE</strong>. Your browser opens; sign in with your Fig Pro Audio account, or make one for free, and FigVERB is yours on that computer. There's no trial and no time limit. Until you activate, it passes your guitar through dry. <strong>MORE OPTIONS</strong> has offline activation.</p>
@@ -146,7 +146,7 @@
 <li><strong>On the guitar track</strong>, after your amp plugin. Use <strong>Mix</strong> to set how much reverb you hear. Mix is equal power, so the overall level stays steady as you turn it.</li>
 <li><strong>On an aux or send track</strong>, with Mix all the way to wet. Then each track's send decides how much reverb it gets, and several guitars can share one space.</li>
 </ul>
-<p>Either works. A send is handy when more than one part needs the same room.</p>
+<p>Set Mix to 100% on a send and turn on Mix Lock before browsing. On an insert, dial in the blend you like and lock that instead. Turn Mix Lock off to hear each preset’s saved balance. Your session remembers the lock.</p>
 <h2>Choose a mode</h2>
 <p>Each mode is its own reverb, not a preset of one algorithm. Mode changes crossfade between two complete reverbs, so you can switch while you play without clicks.</p>
 <ul>
@@ -156,9 +156,10 @@
 <li><strong>Chamber:</strong> mid-size, very dense and a little darker. Lovely on clean tones.</li>
 <li><strong>Ambience:</strong> mostly early reflections and a very short tail, for space around the guitar without a wash.</li>
 </ul>
-<p>Or start from one of the 13 guitar presets, from Clean Arp Hall and 80s Lead Hall to Rhythm Room and Tight Ambience, then turn a knob or two.</p>
+<p>Click the preset name to browse 28 factory presets by mode. Try Fingerstyle Air for alternating bass notes or Live Club for a small stage sound.</p>
 <h2>Set Decay and Size</h2>
-<p><strong>Decay</strong> runs from 0.2 to 20 seconds, and each mode scales it to suit its space. The LED readout shows the real seconds you get, so you don't have to guess. A useful check: play a phrase, stop, and listen to how long the tail hangs. If it's still going when the next phrase starts on a busy part, shorten it. <strong>Size</strong> changes how big the space is, and like Mode it crossfades so it doesn't click.</p>
+<img src="/img/figverb-chamber-1.1.0.png" width="960" height="454" loading="lazy" alt="The Chamber mode in FigVERB 1.1.0 with the decay graph and all nine controls" style="width:100%;height:auto;border-radius:12px">
+<p><strong>Decay</strong> runs from 0.2 to 20 seconds, and each mode scales it to suit its space. Drag left or right on the graph to change Decay and up or down for Tone. Hold Shift for fine adjustments. The curves illustrate your settings. The time display accounts for the mode you selected. Play a phrase, stop and listen to how long the tail hangs. If it's still going when the next phrase starts on a busy part, shorten it. <strong>Size</strong> changes how big the space is, and like Mode it crossfades so it doesn't click.</p>
 <h2>Keep the guitar in front</h2>
 <p>These three controls are what make FigVERB a guitar reverb:</p>
 <ul>
@@ -169,7 +170,34 @@
 <h2>Shape the tail</h2>
 <p><strong>Tone</strong> darkens the tail as it decays, the way air does; turn it toward bright for more sparkle. <strong>Mod</strong> adds slow, random movement for a smooth shimmer, with no audible pitch wobble at the default setting. <strong>Output</strong> sets the level leaving the plugin, and <strong>Bypass</strong> lets you compare with and without.</p>
 <h2>Save your own presets</h2>
-<p>When you find a space you like for a song, save it as your own preset so you can use it again. The LED readout shows the preset name, the decay in seconds, or whichever knob you're touching.</p>
+<p>Click Save to name your preset. The preset name stays at the top, with the value of each knob below it and left and right output levels beside the graph.</p>
+<h2 id="new-presets" style="scroll-margin-top:88px">15 new presets in FigVERB 1.1.0</h2>
+<p>Choose a mode below to see the settings. The first 13 presets stay in their original slots. <a href="/figverb.html#presets">Hear all 15 additions on the same guitar take</a>.</p>
+<details><summary>Hall · Midnight Lead, Fingerstyle Air, Slow Bloom</summary>
+<p><strong>14 · Midnight Lead</strong><br>Leave the pick attack out front and let a dark hall fill the space between lead phrases.<br><small>4.25 s decay · 58 ms pre-delay · 34% mix</small></p>
+<p><strong>15 · Fingerstyle Air</strong><br>Give alternating bass notes a short, clear space that keeps the upper strings distinct.<br><small>1.85 s decay · 24 ms pre-delay · 21% mix</small></p>
+<p><strong>16 · Slow Bloom</strong><br>Let volume swells unfold into a wide moving tail, with the low end rolled back.<br><small>9.80 s decay · 115 ms pre-delay · 54% mix</small></p>
+</details>
+<details><summary>Plate · Twang Plate, Silk Sustain, Bright Doubles</summary>
+<p><strong>17 · Twang Plate</strong><br>Separate a bright, short plate from the snap of a clean country part.<br><small>967 ms decay · 47 ms pre-delay · 23% mix</small></p>
+<p><strong>18 · Silk Sustain</strong><br>Soften the top of sustained bends with a long, dark plate.<br><small>4.17 s decay · 37 ms pre-delay · 31% mix</small></p>
+<p><strong>19 · Bright Doubles</strong><br>Put a little sheen around doubled rhythm guitars without crowding the center.<br><small>1.34 s decay · 11 ms pre-delay · 17% mix</small></p>
+</details>
+<details><summary>Room · Combo Corner, Palm Mute Room, Live Club</summary>
+<p><strong>20 · Combo Corner</strong><br>Bring a close guitar cabinet into a small, still room with very little top end.<br><small>418 ms decay · 1 ms pre-delay · 22% mix</small></p>
+<p><strong>21 · Palm Mute Room</strong><br>Keep low chugs tight while the space opens between muted notes.<br><small>562 ms decay · 17 ms pre-delay · 20% mix</small></p>
+<p><strong>22 · Live Club</strong><br>Add the early reflections and longer decay of a small stage.<br><small>1.67 s decay · 21 ms pre-delay · 32% mix</small></p>
+</details>
+<details><summary>Chamber · Velvet Jazz, Nylon Chamber, Slide Afterglow</summary>
+<p><strong>23 · Velvet Jazz</strong><br>Round the edge of a neck pickup while keeping chord changes clear.<br><small>1.31 s decay · 14 ms pre-delay · 23% mix</small></p>
+<p><strong>24 · Nylon Chamber</strong><br>Preserve finger noise and the front of the note with a smooth chamber behind it.<br><small>2.20 s decay · 31 ms pre-delay · 27% mix</small></p>
+<p><strong>25 · Slide Afterglow</strong><br>Let a rounded tail follow sustained slide notes and recede beneath the next phrase.<br><small>4.25 s decay · 76 ms pre-delay · 41% mix</small></p>
+</details>
+<details><summary>Ambience · Pick Detail, Wide Chords, Soft Focus</summary>
+<p><strong>26 · Pick Detail</strong><br>Add a hint of early reflections to dry picking with no modulation.<br><small>154 ms decay · 3 ms pre-delay · 16% mix</small></p>
+<p><strong>27 · Wide Chords</strong><br>Spread a clean chord across the stereo return without a long wash.<br><small>608 ms decay · 13 ms pre-delay · 29% mix</small></p>
+<p><strong>28 · Soft Focus</strong><br>Take the hard edge off a direct guitar with a short, dark halo.<br><small>944 ms decay · 28 ms pre-delay · 33% mix</small></p>
+</details>
 <h2>Where to go next</h2>
 <p>Put FigVERB after <a href="/guides/getting-started-with-figamp/">FigAMP</a> for a studio hall, plate or chamber behind your amp, and <a href="/guides/getting-started-with-figguteq/">FigGutEQ</a> in front to shape the guitar first. The same free account activates them all, and FigVERB's <strong>MORE FIG AUDIO</strong> key takes you straight to them.</p>
 <p class="fpa-related"><strong>Related guides:</strong> <a href="/guides/amp-sim-tone-for-the-mix/">How to dial an amp sim for the mix, not for solo</a> · <a href="/guides/getting-started-with-figamp/">How to get started with FigAMP</a> · <a href="/guides/getting-started-with-figstrip/">How to get started with FigSTRIP</a></p>
@@ -182,7 +210,7 @@
 </div>
 <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigAMP models classic amplifier styles and isn't affiliated with or endorsed by any amplifier or console maker.</div>
 </footer>
-<script src="/chat.js?v=20261212b" defer></script>
+<script src="/chat.js?v=20261212b-verb110" defer></script>
 <script src="/nav.js" defer></script>
 </body>
 </html>
