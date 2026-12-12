@@ -26,7 +26,7 @@
  "applicationCategory": "MultimediaApplication",
  "applicationSubCategory": "Audio plugin (AU, VST3, standalone)",
  "operatingSystem": "macOS 11 or later, Windows 10 or 11",
- "softwareVersion": "1.1.0",
+ "softwareVersion": "1.2.0",
  "image": "https://figproaudio.com/img/figguteq-1.0.0.png",
  "screenshot": "https://figproaudio.com/img/figguteq-1.0.0.png",
  "featureList": [
@@ -119,7 +119,7 @@
       <a class="btn btn-ghost" href="#bands">See the eight bands</a>
     </div>
     <button type="button" class="listen listen-tour" data-src="audio/tour/figguteq.mp3" aria-label="Play a 27-second spoken introduction to FigGutEQ"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear what it does</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:27</span></button>
-    <p class="small">Mac (Apple Silicon and Intel) and Windows · AU, VST3 and standalone app</p>
+    <p class="small"><a href="#whats-new">New in 1.2.0</a> · Mac (Apple Silicon and Intel) and Windows · AU, VST3 and standalone app</p>
     <div class="shot"><img src="img/figguteq-1.0.0.png" width="1000" height="700" alt="The FigGutEQ plugin window: the EQ curve over a live In and Out analyzer, eight band buttons, the band controls, Pick Attack, Tuning Lock, oversampling and the L and R output meters"></div>
   </div>
 </section>
@@ -214,6 +214,18 @@
   </div>
 </section>
 
+<section id="whats-new" aria-labelledby="update-title" style="padding-top:0;scroll-margin-top:88px">
+  <div class="wrap">
+    <h2 id="update-title">What’s new in FigGutEQ 1.2.0</h2>
+    <ul class="ticks">
+      <li><strong>Pick Attack hears both channels.</strong> If your two guitar mics have opposite polarity, their signals can cancel when combined. Pick Attack now checks each channel separately and applies the same boost or cut to both.</li>
+      <li><strong>A steadier stereo level.</strong> When a silent input comes back, FigGutEQ fades out the copied guitar as the original signal fades in. This prevents a sudden jump in volume.</li>
+      <li><strong>Smoother filter changes.</strong> Switch the low or high cut on or off, change its slope or switch oversampling while you play. A short crossfade smooths the change.</li>
+      <li><strong>Consistent automation.</strong> EQ moves follow the same timing at different buffer sizes, from tracking through mixdown.</li>
+    </ul>
+  </div>
+</section>
+
 <section class="buy" id="buy">
   <div class="wrap">
     <h2>Get FigGutEQ</h2>
@@ -238,7 +250,7 @@
 
 <section>
   <div class="wrap specs">
-    <div class="card"><h3>Mac</h3><p>macOS 11 or later, Apple Silicon or Intel. Audio Unit, VST3 and standalone app, from a signed and notarized installer.</p></div>
+    <div class="card"><h3>Mac</h3><p>macOS 11 Big Sur or later, including macOS Tahoe. The signed and notarized installer includes Audio Unit, VST3 and standalone versions for Apple silicon and Intel Macs.</p></div>
     <div class="card"><h3>Windows</h3><p>Windows 10 or 11, 64-bit. VST3 and standalone app.</p></div>
     <div class="card"><h3>Licence</h3><p>Free. Activate on each of your computers with your free Fig Pro Audio account, the same one FigAMP uses. Until you activate, FigGutEQ passes your guitar through unprocessed.</p></div>
   </div>
@@ -246,7 +258,7 @@
 </main>
 <footer>
   <div class="wrap">
-    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigGutEQ 1.1.0</div>
+    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigGutEQ 1.2.0</div>
     <div><a href="/">FigAMP</a> · <a href="why.html">Why FigAMP</a> · <a href="figstrip.html">FigSTRIP</a> · <a href="figtecheq.html">FigTECH EQ</a> · <a href="figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="support.html">Support</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
   </div>
   <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigGutEQ and FigAMP aren't affiliated with or endorsed by any amplifier, guitar or console maker.</div>
