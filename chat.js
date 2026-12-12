@@ -49,11 +49,11 @@
       formats: "Mac: macOS 12 or later, Apple Silicon or Intel, Audio Unit, VST3, CLAP and standalone. Windows: 10 or 11, 64-bit, VST3, CLAP and standalone."
     },
     figverb: {
-      name: "FigVERB", role: "Free guitar reverb", page: "figverb.html", img: "img/figverb-1.0.0.png",
+      name: "FigVERB", role: "Free guitar reverb", page: "figverb.html", img: "img/figverb-1.1.0.png",
       price: 0, mac: true, win: true,
-      line: "A studio reverb made for guitar: Hall, Plate, Room, Chamber and Ambience, with Low Cut and Duck. Free, no time limit.",
-      install: { mac: "run the installer, FigVERB-1.0.3-Mac.pkg. It's signed and notarized by Apple, asks for your Mac password and installs the Audio Unit and VST3.",
-        win: "close your DAW, run FigVERB-1.0.3-Windows-Setup.exe and restart your DAW to scan the VST3." },
+      line: "Free guitar reverb with 28 presets in Hall, Plate, Room, Chamber and Ambience. FigVERB 1.1.0 adds Mix Lock and an interactive decay graph. Low Cut and Duck keep your notes clear.",
+      install: { mac: "run the installer, FigVERB-1.1.0-Mac.pkg. It's signed and notarized by Apple, asks for your Mac password and installs the Audio Unit and VST3.",
+        win: "close your DAW, run FigVERB-1.1.0-Windows-Setup.exe and restart your DAW to scan the VST3." },
       activate: "click ACTIVATE FREE in FigVERB, then sign in with your Fig Pro Audio account or make one for free",
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit and VST3. Windows: 64-bit VST3."
     }
@@ -142,7 +142,7 @@
       keys: ["preset", "presets", "save", "my presets", "delete preset", "presets folder", "favorite", "favourite", "my sound"],
       answer: function (p) {
         if (p.id === "figamp") return "Dial in a sound, open the Preset menu and choose Save preset…. It appears under My presets, in the plugin and the app. Presets live in Library › Audio › Presets › Fig Audio › FigAMP on a Mac and %APPDATA%\\Fig Audio\\FigAMP\\Presets on Windows.";
-        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 38 factory presets, FigGutEQ 18, FigSTRIP 52, FigTECH EQ 15 and FigVERB 13."; } },
+        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 38 factory presets, FigGutEQ 18, FigSTRIP 52, FigTECH EQ 15 and FigVERB 28."; } },
     { id: "latency", label: "Latency for tracking",
       keys: ["latency", "delay when", "lag", "tracking", "real time", "realtime", "zero latency"],
       answer: function () { return "FigVERB adds no latency, and neither does FigGutEQ at 1x (its optional 2x and 4x oversampling adds under a tenth of a millisecond). FigSTRIP has a Zero Latency mode for tracking, next to its 2x and 4x oversampling. FigTECH EQ lets you turn oversampling off while you play and keep it on for offline bounces."; } },

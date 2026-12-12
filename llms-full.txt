@@ -8,7 +8,7 @@
 - [FigGutEQ](https://figproaudio.com/figguteq.html): the guitar-only EQ, built to sit next to FigAMP. Eight bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut) with frequency and note readouts; Pick Attack (boost or cut only on the pick transient); Tuning Lock (marks open strings and moves the low end with the tuning, Standard E down to 8-string F#); real-time In/Out analyzer; zero latency with optional 2x/4x oversampling; STEREO/MONO switch with L/R meters; 18 presets, each in a PRE AMP and a POST AMP version. Version 1.2.0. Price: free, activated once with a free account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figguteq.
 - [FigSTRIP](https://figproaudio.com/figstrip.html): channel strip plugin. Six sections in any order: Preamp (stepped or continuous gain, level-matched Drive, transformer), Filters (18 dB/oct high-pass, 12 dB/oct low-pass, can feed the sidechain), Dynamics (compressor with RMS/peak detection, auto release and auto make-up, plus gate/expander, external sidechain), Color EQ (broad stepped bands with a Fine mode), G EQ (four parametric bands) and Tape (drive, saturation, Warmth, output transformer, clip at -0.3 dBFS). Output with fader, pan, polarity, Mix and Auto Gain. Channel and Bus modes; Bus mode adds a glue compressor for mix buses and groups. 2x/4x oversampling or Zero Latency mode; mono, stereo and mono-to-stereo; undo/redo, A/B, 52 factory presets and your own presets in folders. Version 1.1.0. Price: $39 launch price (MSRP $79). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figstrip. Trial: https://aldana-consulting-llc.moonbase.sh/download/figstrip.
 - [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modelled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Analog panel: response display, INPUT, level-compensated DRIVE, MIX, WIDTH, analog pair variance, tube hum and noise (50/60 Hz), Off/2x/4x/8x oversampling with minimum or linear phase and a separate offline render setting. 15 factory presets, A/B, copy and paste. Audio Unit, VST3, CLAP and standalone; macOS 12 or later (Apple Silicon or Intel) or Windows 10/11 64-bit. Version 1.2.0. Price: $49 introductory price (MSRP $99). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figtecheq. Trial: https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
-- [FigVERB](https://figproaudio.com/figverb.html): free reverb plugin made for guitar on Mac (Audio Unit and VST3, macOS 11 or later, Apple Silicon or Intel) and Windows (64-bit VST3). Five modes, each its own reverb: Hall, Plate, Room, Chamber and Ambience. Controls: Mode, Decay (0.2 to 20 s, scaled per mode, with the real seconds on the LED readout), Pre-Delay (0 to 250 ms), Size, Tone, Low Cut on the reverb only (20 to 500 Hz), Mod, Duck, Mix (equal power), Output and Bypass. Click-free mode switching, zero latency, mono or stereo in, 44.1 to 192 kHz. 13 guitar presets and your own presets. Version 1.0.3. Price: free; activate with a free Fig Pro Audio account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figverb.
+- [FigVERB](https://figproaudio.com/figverb.html): free reverb plugin made for guitar on Mac (Audio Unit and VST3, macOS 11 or later, Apple Silicon or Intel) and Windows (64-bit VST3). Five modes, each its own reverb: Hall, Plate, Room, Chamber and Ambience. Controls: Mode, Decay (0.2 to 20 s, scaled per mode, shown on the interactive decay graph), Pre-Delay (0 to 250 ms), Size, Tone, Low Cut on the reverb only (20 to 500 Hz), Mod, Duck, Mix (equal power), Output and Bypass. Click-free mode switching, zero latency, mono or stereo in, 44.1 to 192 kHz. 28 factory presets and user presets. Version 1.1.0 adds Mix Lock, stereo output meters and 15 guitar presets. Drag horizontally for Decay and vertically for Tone. Hear the new sounds at https://figproaudio.com/figverb.html#presets. Decay, Tone and Mod follow Mode and Size changes, pending notes survive Pre-Delay and automation and ducking stay consistent across buffer sizes. Price: free; activate with a free Fig Pro Audio account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figverb.
 
 ## Pages
 
@@ -181,7 +181,7 @@ New · Free plugin
 
 ### Get FigVERB free
 
-FigVERB is a studio reverb made for guitar, and it's free: Hall, Plate, Room, Chamber and Ambience modes, a Low Cut and Duck that keep the guitar clear, and 13 guitar presets. Put it after FigAMP for a real space behind your amp. Mac (Audio Unit and VST3) and Windows (VST3).
+FigVERB 1.1.0 puts 28 guitar presets behind one interactive decay graph. Try a tight room on rhythm or a long hall on lead. Mix Lock holds your blend as you switch. Free on Mac (AU and VST3) and Windows (VST3).
 
 Download FigVERB free Meet FigVERB
 
@@ -652,7 +652,7 @@ Free plugin
 ## Big studio reverb
 for guitar, free.
 
-FigVERB is a reverb made for guitar, in the spirit of the studio rack reverbs of the late '80s: dense, smooth, lush tails that sit behind your guitar instead of on top of it. Five modes, one row of knobs, zero latency. It costs nothing, and there's no trial and no time limit.
+Choose from 28 guitar presets across five spaces. Drag the decay graph to shape the tail, then use Duck to keep your picking clear. Free for Mac and Windows.
 
 Download FigVERB free See the five modes
 
@@ -664,9 +664,16 @@ Hear every Fig plugin
 
 A guitar riff through FigAMP and the rest of the Fig plugins, with FigVERB at the end. Switch it in and out while it plays: the riff keeps its place, so you hear only the space it adds.
 
+### What’s new in FigVERB 1.1.0
+
+- Shape the tail by ear and by eye. Drag across the graph to set Decay and up or down to set Tone. Hold Shift for finer moves. Read all nine knob values and both output meters at a glance.
+- Compare 15 new presets. Click the preset name to browse all 28. Turn on Mix Lock to keep the same blend, or set Mix to 100% and lock it for a send.
+- Hear every pick after a pause. A note waiting in Pre-Delay now reaches the reverb even when the previous tail fades to silence.
+- Keep control as you change spaces. Decay, Tone and Mod keep responding after Mode and Size changes. Smoother transitions and consistent timing keep automation and ducking predictable across buffer sizes.
+
 ### Five spaces, each its own reverb
 
-Every mode has its own delay lengths, diffusion, damping and movement, not a preset of one algorithm. Decay runs from 0.2 to 20 seconds, each mode scales it to suit the space, and the readout shows the seconds you actually get.
+Each mode has its own delay lengths, diffusion, damping and movement. The Decay knob runs from 0.2 to 20 seconds. Each space scales that range, and the graph shows the resulting time.
 
 0.2 to 20 s
 
@@ -708,49 +715,65 @@ Mostly early reflections and a very short tail: space around the guitar without 
 ### Easy to live with
 - Switch modes while you play. Mode and Size changes crossfade between two complete reverbs, with no clicks.
 - Zero latency, mono in to stereo out or stereo in and out, 44.1 to 192 kHz.
-- Light on your computer: well under 1 % of one Apple Silicon core per instance.
-- A rack faceplate with an LED readout that shows the preset, the decay in seconds, or the knob you're touching. The window resizes from 70 to 200 %.
+- Low CPU use. Across two Apple silicon tests at 48 kHz and a 256-sample buffer, the five modes used 0.48% to 0.72% of one core per stereo instance.
+- Five mode icons and a resizable display. The graph shows how the tail changes with your settings. The window scales from 70% to 200%.
 - Works in your DAW: LUNA, Logic Pro, Ableton Live, Reaper, Cubase, Studio One and more.
 
-### 13 presets for guitar
+### 28 presets for guitar
 
-Start from a sound made for the part you're playing, then turn a knob or two. Save your own presets too.
+Hear one clean guitar take through FigGutEQ and FigAMP. Switch presets while the riff plays to compare the spaces. Each clip uses the preset’s own Mix setting. Listen to the last chord ring out before the preview fades at 12 seconds.
 
-Hall
+#### Hall
 
-#### Clean Arp Hall · 80s Lead Hall · Huge Solo Hall · Big Ducked Solo · Ambient Swell
+- Midnight Lead (4.25 s decay · 58 ms pre-delay · 34% mix). Leave the pick attack out front and let a dark hall fill the space between lead phrases.
+- Fingerstyle Air (1.85 s decay · 24 ms pre-delay · 21% mix). Give alternating bass notes a short, clear space that keeps the upper strings distinct.
+- Slow Bloom (9.80 s decay · 115 ms pre-delay · 54% mix). Let volume swells unfold into a wide moving tail, with the low end rolled back.
 
-From a clean arpeggio wash to a huge solo that ducks out of the way while you play.
+Also included · Clean Arp Hall · 80s Lead Hall · Huge Solo Hall · Big Ducked Solo · Ambient Swell
 
-Plate
+#### Plate
 
-#### Bright Plate · Vintage Plate · Ducked Lead Plate
+- Twang Plate (967 ms decay · 47 ms pre-delay · 23% mix). Separate a bright, short plate from the snap of a clean country part.
+- Silk Sustain (4.17 s decay · 37 ms pre-delay · 31% mix). Soften the top of sustained bends with a long, dark plate.
+- Bright Doubles (1.34 s decay · 11 ms pre-delay · 17% mix). Put a little sheen around doubled rhythm guitars without crowding the center.
 
-Instant, dense plates for rhythm and lead.
+Also included · Bright Plate · Vintage Plate · Ducked Lead Plate
 
-Room
+#### Room
 
-#### Rhythm Room · Crunch Room · Tiled Room
+- Combo Corner (418 ms decay · 1 ms pre-delay · 22% mix). Bring a close guitar cabinet into a small, still room with very little top end.
+- Palm Mute Room (562 ms decay · 17 ms pre-delay · 20% mix). Keep low chugs tight while the space opens between muted notes.
+- Live Club (1.67 s decay · 21 ms pre-delay · 32% mix). Add the early reflections and longer decay of a small stage.
 
-Natural rooms for rhythm and crunch, and a bright, splashy tiled room.
+Also included · Rhythm Room · Crunch Room · Tiled Room
 
-Chamber and Ambience
+#### Chamber
 
-#### Clean Chamber · Tight Ambience
+- Velvet Jazz (1.31 s decay · 14 ms pre-delay · 23% mix). Round the edge of a neck pickup while keeping chord changes clear.
+- Nylon Chamber (2.20 s decay · 31 ms pre-delay · 27% mix). Preserve finger noise and the front of the note with a smooth chamber behind it.
+- Slide Afterglow (4.25 s decay · 76 ms pre-delay · 41% mix). Let a rounded tail follow sustained slide notes and recede beneath the next phrase.
 
-A dense chamber for cleans, and space without a tail.
+Also included · Clean Chamber
+
+#### Ambience
+
+- Pick Detail (154 ms decay · 3 ms pre-delay · 16% mix). Add a hint of early reflections to dry picking with no modulation.
+- Wide Chords (608 ms decay · 13 ms pre-delay · 29% mix). Spread a clean chord across the stereo return without a long wash.
+- Soft Focus (944 ms decay · 28 ms pre-delay · 33% mix). Take the hard edge off a direct guitar with a short, dark halo.
+
+Also included · Tight Ambience
 
 ### Why is it free?
 
 FigVERB is our way of saying hello. Download it, open it in your DAW and click ACTIVATE FREE. Sign in with your Fig Pro Audio account, or make one for free, and FigVERB is yours on that computer. No trial, no time limit, no catch.
 
-The same account activates FigAMP, FigGutEQ and FigSTRIP, so trying them is one click away. FigVERB's MORE FIG AUDIO key takes you straight to them.
+One Fig Pro Audio account covers FigVERB, FigGutEQ, FigAMP, FigSTRIP and FigTECH EQ. Open MORE FIG AUDIO to explore the other plugins.
 
 Pair it with FigAMP
 
 #### Your amp, in a real space
 
-Put FigVERB after FigAMP for a studio hall, plate or chamber behind your amp tone, and FigGutEQ in front to shape the guitar first. One account activates all three.
+Start with FigGutEQ before FigAMP. Use FigSTRIP to steady the level and FigTECH EQ to shape the amp tone. Put FigVERB last so the reverb follows the finished sound.
 
 ### Get FigVERB
 
@@ -848,7 +871,7 @@ FigGutEQ is a free EQ made only for guitar, for Mac and Windows (Audio Unit, VST
 
 #### What is a good free reverb plugin for guitar on Mac?
 
-FigVERB is a free reverb made for guitar on Mac (Audio Unit and VST3) and Windows (64-bit VST3). It has five modes (Hall, Plate, Room, Chamber and Ambience) in the spirit of late-'80s studio rack reverbs, Decay from 0.2 to 20 seconds, Pre-Delay up to 250 ms, a Low Cut on the reverb only, Duck, Mod, zero latency and 13 guitar presets. Activate it once with a free account: no trial and no time limit.
+FigVERB 1.1.0 is a free guitar reverb for Mac (Audio Unit and VST3) and Windows (64-bit VST3). It has 28 factory presets across Hall, Plate, Room, Chamber and Ambience. Drag the graph to set Decay and Tone. Use Mix Lock to keep your wet/dry balance when switching presets. Pre-Delay, Low Cut and Duck keep the guitar clear, with zero added latency. Activate with a free account. There’s no trial or time limit.
 
 #### What is a simple, affordable guitar amp simulator plugin for Mac and Windows?
 
@@ -1002,7 +1025,7 @@ Download FigTECH-EQ-1.2.0-Windows-Setup.exe from your Fig Pro Audio account. Thi
 
 Mac (FigVERB)
 
-Run the downloaded installer, FigVERB-1.0.3-Mac.pkg. It is signed and notarized by Apple, asks for your Mac password, and installs the Audio Unit and VST3 into the standard folders. Then restart your DAW. On Windows, install the 64-bit VST3 and restart your DAW.
+Run the downloaded installer, FigVERB-1.1.0-Mac.pkg. It is signed and notarized by Apple, asks for your Mac password, and installs the Audio Unit and VST3 into the standard folders. Then restart your DAW. On Windows, run FigVERB-1.1.0-Windows-Setup.exe for the 64-bit VST3 and restart your DAW.
 
 ### Activating
 
@@ -1546,7 +1569,7 @@ Related guides: How to get started with FigSTRIP · How to get started with FigG
 
 By Al Figlioli, developer of FigVERB
 
-FigVERB is a free reverb made for guitar, in the spirit of the studio rack reverbs of the late '80s. It has five modes and one row of knobs, so it's quick to learn. This guide covers activating it, choosing a mode, and the three controls that keep a reverb from swamping your guitar: Pre-Delay, Low Cut and Duck.
+FigVERB is a free guitar reverb with five modes and 28 presets. In version 1.1.0 you can shape the tail on the graph and keep your wet/dry balance while you browse. Start with your amp sound, then use Pre-Delay, Low Cut and Duck to leave room for the guitar.
 
 ### Install it and activate it free
 
@@ -1560,7 +1583,7 @@ You can use FigVERB two ways:
 - On the guitar track, after your amp plugin. Use Mix to set how much reverb you hear. Mix is equal power, so the overall level stays steady as you turn it.
 - On an aux or send track, with Mix all the way to wet. Then each track's send decides how much reverb it gets, and several guitars can share one space.
 
-Either works. A send is handy when more than one part needs the same room.
+Set Mix to 100% on a send and turn on Mix Lock before browsing. On an insert, dial in the blend you like and lock that instead. Turn Mix Lock off to hear each preset’s saved balance. Your session remembers the lock.
 
 ### Choose a mode
 
@@ -1571,11 +1594,11 @@ Each mode is its own reverb, not a preset of one algorithm. Mode changes crossfa
 - Chamber: mid-size, very dense and a little darker. Lovely on clean tones.
 - Ambience: mostly early reflections and a very short tail, for space around the guitar without a wash.
 
-Or start from one of the 13 guitar presets, from Clean Arp Hall and 80s Lead Hall to Rhythm Room and Tight Ambience, then turn a knob or two.
+Click the preset name to browse 28 factory presets by mode. Try Fingerstyle Air for alternating bass notes or Live Club for a small stage sound.
 
 ### Set Decay and Size
 
-Decay runs from 0.2 to 20 seconds, and each mode scales it to suit its space. The LED readout shows the real seconds you get, so you don't have to guess. A useful check: play a phrase, stop, and listen to how long the tail hangs. If it's still going when the next phrase starts on a busy part, shorten it. Size changes how big the space is, and like Mode it crossfades so it doesn't click.
+Decay runs from 0.2 to 20 seconds, and each mode scales it to suit its space. Drag left or right on the graph to change Decay and up or down for Tone. Hold Shift for fine adjustments. The curves illustrate your settings. The time display accounts for the mode you selected. Play a phrase, stop and listen to how long the tail hangs. If it's still going when the next phrase starts on a busy part, shorten it. Size changes how big the space is, and like Mode it crossfades so it doesn't click.
 
 ### Keep the guitar in front
 
@@ -1590,7 +1613,7 @@ Tone darkens the tail as it decays, the way air does; turn it toward bright for 
 
 ### Save your own presets
 
-When you find a space you like for a song, save it as your own preset so you can use it again. The LED readout shows the preset name, the decay in seconds, or whichever knob you're touching.
+Click Save to name your preset. The preset name stays at the top, with the value of each knob below it and left and right output levels beside the graph.
 
 ### Where to go next
 
