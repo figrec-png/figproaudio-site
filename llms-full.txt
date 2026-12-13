@@ -75,7 +75,7 @@ One guitar riff, played by Fig Audio, running through five Fig plugins in signal
 
 Each amp is modelled from its circuit, from the gain stages to the tone stack and the power amp, and since 1.3 the tubes respond to how hard you play: dig in and they bloom and squish, roll your guitar volume back and they clean up. Every amp has a Classic Tone button that loads its sweet spot with a matched cabinet, and since 1.4 each one looks the part, with its own tolex, grille cloth, control panel and knobs.
 
-Compare the clean riff on Singer, Brit 45, Chime 30 and Black Panel, or the heavy riff on Hot 20 and Liquid 100. Switching amps on the same riff keeps your place. Cali V and Steel 50 each have their own riff. We matched the playback levels across all eight amps.
+Compare the clean riff on Singer, Brit 45, Chime 30 and Black Panel, or the heavy riff on Hot 20 and Liquid 100. Switching amps on the same riff keeps your place. Liquid 100, Cali V and Steel 50 also have their own riffs. We matched the playback levels across all eight amps.
 
 Clean to smooth
 
@@ -111,7 +111,7 @@ High gain
 
 #### Liquid 100
 
-Thick, liquid lead tone that sustains for days.
+Thick high gain with a singing sustain. Hear the palm mutes open into a ringing chord on “Rhythm 22 V2.”
 
 Focused lead
 
@@ -125,7 +125,7 @@ Modern high gain
 
 Fast attack, thick lows and cutting mids. Two rhythm guitars dig into “Fault Line” in Drop C♯. New in 1.3
 
-We ran the pitch-corrected clean and heavy riffs through the Classic Tone presets. For “Redline” and “Fault Line,” we used the Brit 73 console preamp and a British 4×12 cabinet. All three Black Panel demos use Classic Clean with the NY 312 console preamp, Drive at 3 and Level at 0 dB. For With comp, we set Studio Comp’s Sustain and Level to 5. For the Tremolo demo, we built “Night Tide” from those guitar samples and set Rate to 3.2 Hz, Room Size to 7.1 and Mix to 37.5%. On Brit 45, FigChorus, Flanger and Phaser each play the clean riff with one effect switched on. Wall Fuzz plays the heavy riff through Brit 45 with Gain at 2 and Master at 8.
+We ran the pitch-corrected clean and heavy riffs through the Classic Tone presets. “Rhythm 22 V2,” “Redline” and “Fault Line” use the Brit 73 console preamp and a British 4×12 cabinet. On “Rhythm 22 V2,” we switched on Liquid 100’s FET input and the stereo Doubler. All three Black Panel demos use Classic Clean with the NY 312 console preamp, Drive at 3 and Level at 0 dB. For With comp, we set Studio Comp’s Sustain and Level to 5. For the Tremolo demo, we built “Night Tide” from those guitar samples and set Rate to 3.2 Hz, Room Size to 7.1 and Mix to 37.5%. On Brit 45, FigChorus, Flanger and Phaser each play the clean riff with one effect switched on. Wall Fuzz plays the heavy riff through Brit 45 with Gain at 2 and Master at 8.
 
 ### A whole studio chain
 - Black Panel tremolo. Flip the switch beside Master and turn Rate from 0.5 to 10 Hz. Double-click Rate to return to 4 Hz. New in 3.0.6
