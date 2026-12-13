@@ -75,7 +75,7 @@ One guitar riff, played by Fig Audio, running through five Fig plugins in signal
 
 Each amp is modelled from its circuit, from the gain stages to the tone stack and the power amp, and since 1.3 the tubes respond to how hard you play: dig in and they bloom and squish, roll your guitar volume back and they clean up. Every amp has a Classic Tone button that loads its sweet spot with a matched cabinet, and since 1.4 each one looks the part, with its own tolex, grille cloth, control panel and knobs.
 
- Play Heavy at the top of the page to hear the dry guitar. Switch to Steel 50 here to hear the same riff through the amp. You can also switch between Hot 20 and Liquid 100 without losing your place. Compare the clean riff on Singer, Brit 45, Chime 30 and Black Panel. We matched the playback levels across all eight amps.
+ Play Clean dry or Heavy dry at the top of the page to hear the guitar before it goes into FigAMP. Switch from Heavy dry to Steel 50 to hear the same riff through the amp. You can also switch between Hot 20 and Liquid 100 without losing your place. Compare the clean riff on Singer, Brit 45, Chime 30 and Black Panel. We matched the playback levels across all eight amps.
 
 Clean to smooth
 
