@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;600;700;800&family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261212s">
+<link rel="stylesheet" href="style.css?v=20261212m">
 <link rel="stylesheet" href="chat.css">
 <meta property="og:title" content="Guitar Amp Simulator for Mac &amp; Windows | FigAMP">
 <meta property="og:description" content="FigAMP · Pick an amp, press Classic Tone and play. Eight amps, 38 presets and a full pedalboard for guitar and bass. Try free for 14 days.">
@@ -146,6 +146,7 @@
           <a href="figstrip.html"><img src="img/logos/figstrip-96.webp" width="34" height="34" alt=""><strong>FigSTRIP</strong><span>Channel strip</span></a>
           <a href="figtecheq.html"><img src="img/logos/figtecheq-96.webp" width="34" height="34" alt=""><strong>FigTECH EQ</strong><span>Tube program EQ</span></a>
           <a href="figspliteq.html"><img src="img/logos/figspliteq-96.png" width="34" height="34" alt=""><strong>FigSplitEQ</strong><span>Transient and tonal EQ</span></a>
+          <a href="figmeridian.html"><img src="img/logos/figmeridian-256.png" width="34" height="34" alt=""><strong>FigMeridian</strong><span>Two-layer synthesizer</span></a>
           <a href="figverb.html"><img src="img/logos/figverb-96.webp" width="34" height="34" alt=""><strong>FigVERB</strong><span>Free guitar reverb</span></a>
         </div>
       </div>
@@ -180,14 +181,16 @@
 <section class="lineup" aria-labelledby="lineup-title">
   <div class="wrap">
     <div class="tag">The Fig Pro Audio line-up</div>
-    <p class="small"><a href="figspliteq.html">New · Hear FigSplitEQ split a guitar into attack and sustain →</a></p>
-    <h2 id="lineup-title">Six plugins, each with its own fig</h2>
+    <p class="small"><a href="figspliteq.html">Hear FigSplitEQ split a guitar into attack and sustain →</a></p>
+    <p class="small"><a href="figmeridian.html">New · Hear six sounds from FigMeridian →</a></p>
+    <h2 id="lineup-title">Seven plugins, each with its own fig</h2>
     <div class="lineup-row">
       <a href="#amps"><img src="img/logos/figamp-320.webp" srcset="img/logos/figamp-320.webp 1x, img/logos/figamp-640.webp 2x" width="150" height="150" loading="lazy" alt="FigAMP"><span>Guitar amp</span></a>
       <a href="figguteq.html"><img src="img/logos/figguteq-320.webp" srcset="img/logos/figguteq-320.webp 1x, img/logos/figguteq-640.webp 2x" width="150" height="150" loading="lazy" alt="FigGutEQ"><span>Free guitar EQ</span></a>
       <a href="figstrip.html"><img src="img/logos/figstrip-320.webp" srcset="img/logos/figstrip-320.webp 1x, img/logos/figstrip-640.webp 2x" width="150" height="150" loading="lazy" alt="FigSTRIP"><span>Channel strip</span></a>
       <a href="figtecheq.html"><img src="img/logos/figtecheq-320.webp" srcset="img/logos/figtecheq-320.webp 1x, img/logos/figtecheq-640.webp 2x" width="150" height="150" loading="lazy" alt="FigTECH EQ"><span>Tube program EQ</span></a>
       <a href="figspliteq.html"><img src="img/logos/figspliteq-256.png" width="150" height="150" loading="lazy" alt="FigSplitEQ"><span>Transient and tonal EQ</span></a>
+      <a href="figmeridian.html"><img src="img/logos/figmeridian-256.png" width="150" height="150" loading="lazy" alt="FigMeridian"><span>Two-layer synthesizer</span></a>
       <a href="figverb.html"><img src="img/logos/figverb-320.webp" srcset="img/logos/figverb-320.webp 1x, img/logos/figverb-640.webp 2x" width="150" height="150" loading="lazy" alt="FigVERB"><span>Free guitar reverb</span></a>
     </div>
   </div>
@@ -196,11 +199,16 @@
 <section class="finder" id="finder" aria-labelledby="finder-title">
   <div class="wrap">
     <div class="finder-head">
-      <div class="tag">Six plugins · two free · four with free trials</div>
+      <div class="tag">Seven plugins · two free · five with free trials</div>
       <h2 id="finder-title">What are you working on?</h2>
       <p class="sub">Pick one and we'll line up the Fig Pro Audio plugins for it, in signal-chain order, with a free trial or download for each.</p>
     </div>
     <div class="finder-grid">
+      <a class="finder-tile finder-synth" href="figmeridian.html" data-fb-intent="synth">
+        <strong>Playing synths</strong>
+        <span class="chain"><b>FigMeridian</b></span>
+        <span class="what">Build a bass line, layer a pad or turn a chord into a sequence.</span>
+      </a>
       <a class="finder-tile" href="figguteq.html" data-fb-intent="guitar">
         <strong>Recording guitar</strong>
         <span class="chain"><b>FigGutEQ</b><i>›</i><b>FigAMP</b><i>›</i><b>FigVERB</b></span>
@@ -417,6 +425,19 @@
 
 <section style="padding-top:0">
   <div class="wrap split">
+    <div>
+      <img class="plugin-logo-sm" src="img/logos/figmeridian-256.png" width="72" height="72" loading="lazy" alt="The FigMeridian logo">
+      <div class="tag">New · Two-layer synthesizer</div>
+      <h2>Meet FigMeridian</h2>
+      <p class="sub" style="margin-bottom:20px">Play a bass line and a pad on the same keyboard. Hold a chord and let the arpeggiator take over. Hear six of the 260 presets in 26 seconds.</p>
+      <a class="btn btn-ghost" href="figmeridian.html">Hear FigMeridian<span data-meridian-price></span></a>
+    </div>
+    <a href="figmeridian.html"><img src="img/figmeridian-0.3.1.png" width="1360" height="864" loading="lazy" alt="The FigMeridian synthesizer with its arpeggiator and keyboard"></a>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap split">
     <a href="figtecheq.html"><img src="img/figtecheq-1.2.0.png" width="1680" height="519" loading="lazy" alt="The FigTECH EQ tube program EQ plugin window"></a>
     <div>
       <img class="plugin-logo-sm" src="img/logos/figtecheq-320.webp" width="72" height="72" loading="lazy" alt="The FigTECH EQ logo">
@@ -463,12 +484,13 @@
 <footer>
   <div class="wrap">
     <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigAMP 3.0.4</div>
-    <div><a href="why.html">Why FigAMP</a> · <a href="figguteq.html">FigGutEQ</a> · <a href="figstrip.html">FigSTRIP</a> · <a href="figtecheq.html">FigTECH EQ</a> · <a href="figspliteq.html">FigSplitEQ</a> · <a href="figverb.html">FigVERB</a> · <a href="https://aldana-consulting-llc.moonbase.sh/download/figguteq">Get FigGutEQ free</a> · <a href="/guides/">Guides</a> · <a href="support.html">Support</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
+    <div><a href="why.html">Why FigAMP</a> · <a href="figguteq.html">FigGutEQ</a> · <a href="figstrip.html">FigSTRIP</a> · <a href="figtecheq.html">FigTECH EQ</a> · <a href="figspliteq.html">FigSplitEQ</a> · <a href="figmeridian.html">FigMeridian</a> · <a href="figverb.html">FigVERB</a> · <a href="https://aldana-consulting-llc.moonbase.sh/download/figguteq">Get FigGutEQ free</a> · <a href="/guides/">Guides</a> · <a href="support.html">Support</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
   </div>
   <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigAMP models classic amplifier styles and isn't affiliated with or endorsed by any amplifier or console maker.</div>
 </footer>
 <script src="split-launch.js?v=131" defer></script>
-<script src="chat.js?v=20261212s" defer></script>
+<script src="meridian-launch.js?v=031" defer></script>
+<script src="chat.js?v=20261212m" defer></script>
 <script src="nav.js" defer></script>
 <script src="audio-demos.js" defer></script>
 <script src="chain.js?v=20261212b" defer></script>
