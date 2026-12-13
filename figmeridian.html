@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FigMeridian | Two-layer synthesizer for Mac &amp; Windows</title>
+<meta name="description" content="Hear FigMeridian’s two synth layers, 16-step sequencer and 260 presets. Play standalone or in your DAW with a 14-day free trial.">
+<link rel="canonical" href="https://figproaudio.com/figmeridian.html">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;600;700;800&family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261212m">
+<link rel="stylesheet" href="chat.css">
+<meta property="og:title" content="FigMeridian | Two-layer synthesizer for Mac &amp; Windows">
+<meta property="og:description" content="Hear FigMeridian’s two synth layers, 16-step sequencer and 260 presets. Play standalone or in your DAW with a 14-day free trial.">
+<meta property="og:image" content="https://figproaudio.com/img/figmeridian-0.3.1.png">
+<script id="meridian-software" type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "@id": "https://figproaudio.com/figmeridian.html#software",
+ "name": "FigMeridian",
+ "url": "https://figproaudio.com/figmeridian.html",
+ "description": "Hear FigMeridian’s two synth layers, 16-step sequencer and 260 presets. Play standalone or in your DAW with a 14-day free trial.",
+ "applicationCategory": "MultimediaApplication",
+ "applicationSubCategory": "Synthesizer (AU, VST3 and standalone)",
+ "operatingSystem": "macOS 11 or later, Windows x64",
+ "softwareVersion": "0.3.1",
+ "image": "https://figproaudio.com/img/figmeridian-0.3.1.png",
+ "featureList": [
+  "Two synth layers with keyboard splits",
+  "16-step sequencer and seven arpeggiator patterns",
+  "260 factory presets including 130 industrial sounds",
+  "Analog-style oscillators and ten wavetables"
+ ],
+ "downloadUrl": "https://aldana-consulting-llc.moonbase.sh/download/figmeridian",
+ "offers": {
+  "@type": "Offer",
+  "price": "99",
+  "priceCurrency": "USD",
+  "url": "https://aldana-consulting-llc.moonbase.sh/buy/figmeridian",
+  "availability": "https://schema.org/InStock",
+  "category": "Perpetual licence with a free 14-day trial"
+ },
+ "publisher": {
+  "@id": "https://figproaudio.com/#org"
+ }
+}
+</script>
+<style>
+.hero .shot { max-width: 1100px; }
+.meridian-offer { margin: 14px auto 0; max-width: 650px; font-size: 15px; color: var(--muted); }
+.meridian-offer strong, .meridian-offer a { color: var(--gold-hi); }
+body[data-fig="meridian"] .hero::before { height: clamp(620px, 56.25vw, 1180px); background-position: center 45%; }
+body[data-fig="meridian"] .hero::after { height: clamp(620px, 56.25vw, 1180px); background: radial-gradient(ellipse 44% 57% at 50% 39%, rgba(12,8,5,.93) 12%,rgba(12,8,5,.76) 55%, transparent 100%), linear-gradient(180deg,rgba(13,10,8,.25) 0%,rgba(13,10,8,.18) 46%,var(--bg) 100%); }
+body[data-fig="meridian"] .listen-tour { margin-bottom: 22px; }
+body[data-fig="meridian"] .hero p.lead { color: #f4e8d7; max-width: 635px; }
+body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 93%, rgba(12,8,5,.95) 5%, rgba(12,8,5,.78) 58%, rgba(12,8,5,.23) 100%); }
+#listen .grid { gap: 18px; }
+#listen .card { display: flex; flex-direction: column; }
+#listen .card p { flex: 1; }
+#listen .card h3 { margin-top: 6px; }
+#controls img, #sounds img { width: 100%; }
+@media(max-width:900px) {
+  body[data-fig="meridian"] .hero::before { height: 56.25vw; background-position: center top; }
+  body[data-fig="meridian"] .hero.quick { padding-top: clamp(80px, 26vw, 180px); }
+  body[data-fig="meridian"] .hero::after { height: 56.25vw; }
+  body[data-fig="meridian"] .hero::after { background: linear-gradient(180deg, rgba(13,10,8,.07) 25%,rgba(13,10,8,.35) 62%,var(--bg) 100%); }
+  body[data-fig="meridian"] .buy::after { background: rgba(13,10,8,.78); }
+}
+#controls, #listen, #buy { scroll-margin-top: 72px; }
+#controls .grid, #listen .grid { grid-template-columns: repeat(auto-fit, minmax(min(283px, 100%), 1fr)); }
+#buy .price { margin-bottom: 12px; }
+[hidden] { display: none !important; }
+</style>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Organization",
+ "@id": "https://figproaudio.com/#org",
+ "name": "Fig Pro Audio",
+ "alternateName": [
+  "Fig Audio",
+  "FigProAudio"
+ ],
+ "legalName": "Aldana Consulting LLC",
+ "url": "https://figproaudio.com/",
+ "logo": "https://figproaudio.com/img/logo.png",
+ "email": "support@figproaudio.com",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Mission Viejo",
+  "addressRegion": "CA",
+  "addressCountry": "US"
+ },
+ "contactPoint": {
+  "@type": "ContactPoint",
+  "contactType": "customer support",
+  "email": "support@figproaudio.com"
+ },
+ "sameAs": [
+  "https://www.kvraudio.com/marketplace/fig-pro-audio"
+ ]
+}
+</script>
+</head>
+<body data-fig="meridian">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="img/logo.png" alt=""><span><b>Fig</b> Pro Audio</span></a>
+    <nav>
+      <a class="free-link" href="/free-plugins.html">Free plugins</a>
+      <div class="menu">
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="plugins-menu">Plugins</button>
+        <div class="menu-list" id="plugins-menu">
+          <a href="/"><img src="img/logos/figamp-96.webp" width="34" height="34" alt=""><strong>FigAMP</strong><span>Guitar amp plugin</span></a>
+          <a href="figguteq.html"><img src="img/logos/figguteq-96.webp" width="34" height="34" alt=""><strong>FigGutEQ</strong><span>Free guitar EQ</span></a>
+          <a href="figstrip.html"><img src="img/logos/figstrip-96.webp" width="34" height="34" alt=""><strong>FigSTRIP</strong><span>Channel strip</span></a>
+          <a href="figtecheq.html"><img src="img/logos/figtecheq-96.webp" width="34" height="34" alt=""><strong>FigTECH EQ</strong><span>Tube program EQ</span></a>
+          <a href="figspliteq.html"><img src="img/logos/figspliteq-96.png" width="34" height="34" alt=""><strong>FigSplitEQ</strong><span>Transient and tonal EQ</span></a>
+          <a href="figmeridian.html" aria-current="page"><img src="img/logos/figmeridian-256.png" width="34" height="34" alt=""><strong>FigMeridian</strong><span>Two-layer synthesizer</span></a>
+          <a href="figverb.html"><img src="img/logos/figverb-96.webp" width="34" height="34" alt=""><strong>FigVERB</strong><span>Free guitar reverb</span></a>
+        </div>
+      </div>
+      <a href="figmeridian.html#controls">Controls</a>
+      <a href="figmeridian.html#listen">Listen</a>
+      <a href="/guides/">Guides</a>
+      <a href="support.html">Support</a>
+      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figmeridian">Free trial</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero quick">
+  <div class="wrap">
+    <img class="plugin-logo" src="img/logos/figmeridian-256.png" srcset="img/logos/figmeridian-512.png 2x" width="132" height="132" alt="FigMeridian">
+    <h1>Hold a chord.<br><span>Hear it move.</span></h1>
+    <p class="lead"><strong>FigMeridian</strong> is a two-layer synthesizer. Put a slow pad under a pulsing arpeggio, or split the keys and play bass with your left hand. Start with one of 260 presets.</p>
+    <button type="button" class="listen listen-tour" data-src="audio/figmeridian/afterhours.mp3" aria-label="Play six FigMeridian presets in 26 seconds"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear six presets</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:26</span></button>
+    <div class="ctas">
+      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figmeridian">Download 14-day free trial</a>
+      <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/buy/figmeridian">Buy FigMeridian<span data-meridian-price></span></a>
+    </div>
+    <p class="meridian-offer" data-meridian-offer hidden></p>
+    <p class="small">Trial starts on first load · No sign-in for the trial · <a href="/guides/getting-started-with-figmeridian/">First session guide</a></p>
+    <p class="small">0.3.1 · Standalone and VST3 on Mac and Windows · AU on Mac · <a href="#requirements">Windows installer is unsigned</a></p>
+    <div class="shot"><a href="img/figmeridian-0.3.1.png"><img src="img/figmeridian-0.3.1.png" width="1360" height="864" alt="FigMeridian with the arpeggiator open on the Prism Orchard preset"></a></div>
+  </div>
+</section>
+<section id="listen">
+  <div class="wrap">
+    <div class="tag">From the Afterhours bank</div>
+    <h2>Six sounds, straight from the synth</h2>
+    <p class="sub">Compare the first two patches. Both play the same chords. Listen for the way the accents change the rhythm.</p>
+    <div class="grid">
+      <div class="card"><div class="tag">Arpeggio</div><h3>Prism Orchard</h3><p>Hold a minor seventh and follow the bright notes as they climb.</p><button type="button" class="listen" data-src="audio/figmeridian/prism-orchard.mp3" aria-label="Play Prism Orchard"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:06</span></button></div>
+      <div class="card"><div class="tag">Industrial arpeggio</div><h3>Rivet Waltz</h3><p>The same two chords take on a harder, metallic pulse.</p><button type="button" class="listen" data-src="audio/figmeridian/rivet-waltz.mp3" aria-label="Play Rivet Waltz"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:06</span></button></div>
+      <div class="card"><div class="tag">Industrial bass</div><h3>Soot Engine</h3><p>Short notes leave space between the low, gritty hits.</p><button type="button" class="listen" data-src="audio/figmeridian/soot-engine.mp3" aria-label="Play Soot Engine"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:06</span></button></div>
+      <div class="card"><div class="tag">Industrial percussion</div><h3>Loose Bearings</h3><p>Listen for the softer taps answering the accented hits.</p><button type="button" class="listen" data-src="audio/figmeridian/loose-bearings.mp3" aria-label="Play Loose Bearings"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:06</span></button></div>
+      <div class="card"><div class="tag">Pad</div><h3>Slow Aurora</h3><p>Let the first chord swell and spill into the next.</p><button type="button" class="listen" data-src="audio/figmeridian/slow-aurora.mp3" aria-label="Play Slow Aurora"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:06</span></button></div>
+      <div class="card"><div class="tag">Layered</div><h3>Cloud Observatory</h3><p>Follow the top notes as the bass moves underneath.</p><button type="button" class="listen" data-src="audio/figmeridian/cloud-observatory.mp3" aria-label="Play Cloud Observatory"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:06</span></button></div>
+    </div>
+  </div>
+</section>
+<section id="controls">
+  <div class="wrap split">
+    <div>
+      <div class="tag">16-step sequencer</div>
+      <h2>Play the pattern from the keys</h2>
+      <p class="sub">Set the pitch and velocity of each step. Leave a few gaps, then play a different key to transpose the whole phrase in time with your session.</p>
+      <ul class="ticks">
+        <li>Layer two sounds or give each its own keyboard range</li>
+        <li>Choose from analog-style waves and ten original wavetables</li>
+        <li>Shape each layer with six modulation slots</li>
+        <li>Add grit with the wavefolder, then spread the sound with ensemble, tape delay and reverb</li>
+      </ul>
+    </div>
+    <a href="img/figmeridian-sequencer-0.3.1.png"><img src="img/figmeridian-sequencer-0.3.1.png" width="1360" height="864" loading="lazy" alt="The 16 steps and performance keyboard in FigMeridian"></a>
+  </div>
+</section>
+<section id="sounds">
+  <div class="wrap split">
+    <a href="img/figmeridian-browser-0.3.1.png"><img src="img/figmeridian-browser-0.3.1.png" width="1360" height="864" loading="lazy" alt="The FigMeridian sound browser with preset categories and filters"></a>
+    <div>
+      <div class="tag">260 factory presets</div>
+      <h2>Keep the groove. Change the sound.</h2>
+      <p class="sub">Lock the sequence while you try another patch. Half the library explores industrial sounds. Search for <strong>Afterhours</strong> to find the 40 programs that include the six demos above.</p>
+      <a class="btn btn-ghost" href="/guides/getting-started-with-figmeridian/">Play your first chords</a>
+    </div>
+  </div>
+</section>
+<section class="buy" id="buy">
+  <div class="wrap">
+    <h2>Get FigMeridian</h2>
+    <div class="sale" data-meridian-sale hidden>30-day launch price</div>
+    <div class="price" data-meridian-total>MSRP $99</div>
+    <p style="color:var(--muted);margin:0">One-time purchase. Yours to keep.</p>
+    <p class="meridian-offer" data-meridian-offer hidden></p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figmeridian">Buy now</a>
+      <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/download/figmeridian">Download the free 14-day trial</a>
+    </div>
+    <p class="small"><a href="https://github.com/figrec-png/FigMeridian-Releases/releases/tag/v0.3.1">Installer checksums and release notes</a></p>
+  </div>
+</section>
+<section id="requirements">
+  <div class="wrap specs">
+    <div class="card"><h3>Mac</h3><p>macOS 11 Big Sur or later. Apple silicon and Intel. The signed and notarized installer includes Audio Unit, VST3 and the standalone synth.</p></div>
+    <div class="card"><h3>Windows</h3><p>VST3 and standalone for Windows x64. <strong>The Windows installer is unsigned.</strong> SmartScreen may show a warning. <a href="support.html">Get installation help</a>.</p></div>
+    <div class="card"><h3>Licence</h3><p>Try every feature for 14 days from first load, which can happen during a DAW scan. Click TRIAL or ACTIVATE at the top to sign in with your Moonbase account. After expiry, the synth stays silent until activated. Your settings are preserved.</p></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigMeridian 0.3.1</div>
+    <div><a href="/">FigAMP</a> · <a href="figguteq.html">FigGutEQ</a> · <a href="figstrip.html">FigSTRIP</a> · <a href="figtecheq.html">FigTECH EQ</a> · <a href="figspliteq.html">FigSplitEQ</a> · <a href="figmeridian.html">FigMeridian</a> · <a href="figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="support.html">Support</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
+  </div>
+</footer>
+<script src="split-launch.js?v=131" defer></script>
+<script src="meridian-launch.js?v=031" defer></script>
+<script src="chat.js?v=20261212m" defer></script>
+<script src="nav.js" defer></script>
+<script src="audio-demos.js" defer></script>
+</body>
+</html>

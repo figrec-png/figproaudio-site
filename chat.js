@@ -58,6 +58,16 @@
       activate: "click TRIAL or choose Activate license in FigSplitEQ settings",
       formats: "AU and VST3 for macOS 12 or later on Apple silicon or Intel. VST3 on Windows x64."
     },
+    figmeridian: {
+      name: "FigMeridian", role: "Two-layer synthesizer", page: "figmeridian.html", img: "img/figmeridian-0.3.1.png",
+      get price() { return window.figMeridianIntro && window.figMeridianIntro() ? 49 : 99; },
+      msrp: 99, priceNote: "Launch price, $39 for existing paid customers", mac: true, win: true,
+      line: "Play two layers, 260 factory sounds, a 16-step sequencer and an arpeggiator.",
+      install: { mac: "open the signed and notarized FigMeridian package. Choose AU, VST3 or standalone under Customize.",
+        win: "use the FigMeridian x64 VST3 and standalone installer. It is unsigned and Windows may show a SmartScreen warning." },
+      activate: "click TRIAL or ACTIVATE at the top of FigMeridian",
+      formats: "AU, VST3 and standalone for macOS 11 or later on Apple silicon or Intel. VST3 and standalone on Windows x64."
+    },
     figverb: {
       name: "FigVERB", role: "Free guitar reverb", page: "figverb.html", img: "img/figverb-1.1.0.png",
       price: 0, mac: true, win: true,
@@ -68,7 +78,7 @@
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit and VST3. Windows: 64-bit VST3."
     }
   };
-  var ORDER = ["figamp", "figguteq", "figstrip", "figtecheq", "figspliteq", "figverb"];
+  var ORDER = ["figamp", "figguteq", "figstrip", "figtecheq", "figspliteq", "figmeridian", "figverb"];
   Object.keys(P).forEach(function (id) {
     P[id].id = id;
     P[id].buy = STORE + "/buy/" + id;
@@ -77,6 +87,9 @@
 
   // ---------- What the visitor is working on ----------
   var INTENTS = {
+    synth: { label: "Playing synths", title: "Start with a chord",
+      chain: [["figmeridian", "Try Prism Orchard, then hold the same chord on Rivet Waltz. Both are in the Afterhours bank."]],
+      guide: ["guides/getting-started-with-figmeridian/", "Get started with FigMeridian"] },
     guitar: { label: "Recording guitar", title: "A full guitar rig: EQ, amp and reverb",
       chain: [["figguteq", "In PRE AMP mode in front of the amp: tighten the low end and shape the pick attack the amp hears."],
               ["figamp", "The amp: pick one of eight, press Classic Tone and play. Cabinet, delay and room are built in."],
@@ -102,7 +115,7 @@
     free: { label: "Something free", title: "Free, with no time limit",
       chain: [["figguteq", "Free guitar EQ for Mac and Windows."], ["figverb", "A big studio reverb made for guitar. No trial and no time limit, activated with a free account."]] }
   };
-  var INTENT_ORDER = ["guitar", "bass", "recorded", "mixing", "master", "free"];
+  var INTENT_ORDER = ["guitar", "synth", "bass", "recorded", "mixing", "master", "free"];
 
   // ---------- Questions and answers ----------
   // answer(p, plat) gets the product in context and "mac", "win" or "" when unknown.
@@ -120,7 +133,7 @@
       keys: ["smartscreen", "protected your pc", "windows protected", "run anyway", "unknown publisher", "blocked", "warning", "unsigned", "cannot be opened", "can't be opened", "damaged", "unidentified developer", "gatekeeper", "apple could not verify", "malware"],
       answer: function (p, plat) {
         var mac = "Our Mac installers are signed and notarized. ";
-        var win = "The current Windows installers for FigAMP, FigSTRIP, FigTECH EQ and FigSplitEQ are unsigned. ";
+        var win = "The current Windows installers for FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian are unsigned. ";
         return (plat === "mac" ? mac : plat === "win" ? win : mac + win) +
           "If your computer blocks an installer or you’re unsure about a warning, stop and email " + mail + " with your operating system, the filename and the exact message. Leave your security settings in place.";
       } },
@@ -132,8 +145,8 @@
       } },
     { id: "trial", label: "Free trials",
       keys: ["trial", "demo", "try", "expire", "expired", "14 day", "days left", "trial ended", "evaluate"],
-      answer: function () { return "FigAMP, FigSTRIP, FigTECH EQ and FigSplitEQ each start a full 14-day trial on first load, sometimes during a DAW scan. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
-      cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq", "figspliteq"]; } },
+      answer: function () { return "FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each start a full 14-day trial on first load, sometimes during a DAW scan. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
+      cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq", "figspliteq", "figmeridian"]; } },
     { id: "price", label: "Prices",
       keys: ["price", "cost", "how much", "buy", "purchase", "sale", "discount", "pay", "checkout", "cheap", "\\$"],
       answer: function () { return "Every paid plugin is a one-time purchase, not a subscription:\n" + ORDER.map(function (id) { var p = P[id]; return "• " + p.name + ": " + priceText(p); }).join("\n") + "\nMoonbase takes the payment as our reseller, and every paid plugin has a 14-day trial first."; } },
@@ -193,7 +206,7 @@
       cards: function () { return ["figstrip"]; } },
     { id: "compare", label: "How do the plugins differ?",
       keys: ["difference", "differ", "compare", "versus", " vs ", "which eq", "both eq", "guteq or", "tech eq or", "which one"],
-      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigSplitEQ shapes attack and sustain with separate EQ curves.\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
+      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigSplitEQ shapes attack and sustain with separate EQ curves.\n• FigMeridian is a two-layer synthesizer with 260 presets.\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
       intents: true },
     { id: "human", label: "Talk to a person",
       keys: ["human", "person", "contact", "email", "support", "help me", "agent", "talk", "someone"],
@@ -382,6 +395,7 @@
   function norm(s) { return " " + s.toLowerCase().replace(/[’']/g, "'").replace(/[?!.,]/g, " ").replace(/\s+/g, " ") + " "; }
   function mentionedProduct(t) {
     var al = { figamp: ["figamp", "fig amp"], figguteq: ["figguteq", "gut eq", "guteq", "guitar eq"], figstrip: ["figstrip", "fig strip", "channel strip"],
+      figmeridian: ["figmeridian", "fig meridian", "meridian", "synth", "arpeggiator", "fig meridium"],
       figspliteq: ["figspliteq", "figsplit", "fig split", "split eq", "transient eq", "tonal eq"],
       figtecheq: ["figtech", "fig tech", "tech eq", "tube eq", "program eq", "pultec"], figverb: ["figverb", "fig verb", "reverb"] };
     for (var id in al) for (var i = 0; i < al[id].length; i++) if (t.indexOf(al[id][i]) >= 0) return id;
