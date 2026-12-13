@@ -22,8 +22,8 @@
       presets: { gut: "Clean Sparkle", amp: "Singer, Classic Singer, Gain 6", strip: "Electric Track", tech: "Stereo Gtr Spread", verb: "Clean Chamber" }
     },
     heavy: {
-      label: "Heavy riff", amp: "Steel 50", dir: "/audio/chain/heavy/",
-      presets: { gut: "Tight Low End", amp: "Steel 50, Modern Rhythm", strip: "Electric Track", tech: "Distorted Gtr Focus", verb: "Crunch Room" }
+      label: "Heavy riff", amp: "Steel 50", dir: "/audio/figamp/heavy/", version: "3720239749",
+      presets: { gut: "Tight Low End", amp: "Steel 50, custom Modern Rhythm", strip: "Electric Track", tech: "Distorted Gtr Focus", verb: "Crunch Room" }
     }
   };
 
@@ -201,9 +201,8 @@
     this.get = el("div", "rig-get");
     root.appendChild(this.get);
     root.appendChild(el("p", "rig-note",
-      "Every clip is Fig Audio's own DI riff run through the plugins themselves, one factory preset each " +
-      "(on the clean riff, FigAMP's Classic Singer has its Gain at 6), level-matched so you hear tone, not volume. FigAMP's own delay and room are off here so FigVERB is the only space. " +
-      "With FigAMP off you hear the dry DI."));
+      "Clean uses Classic Singer with Gain at 6. Heavy uses the same two guitar takes and settings as the Steel 50 demo, including a touch of room. " +
+      "We matched the playback levels. Switch FigAMP off to hear the dry guitar."));
 
     this.render();
   }
@@ -211,8 +210,8 @@
   Board.prototype.url = function () {
     var r = RIFFS[this.riff], o = this.on;
     var dir = this.root.getAttribute("data-" + this.riff + "-dir") || r.dir;
-    if (!o.amp) return dir + "di.mp3";
-    return dir + (o.gut ? 1 : 0) + "" + (o.strip ? 1 : 0) + (o.tech ? 1 : 0) + (o.verb ? 1 : 0) + ".mp3";
+    var take = o.amp ? [o.gut, o.strip, o.tech, o.verb].map(function (on) { return on ? "1" : "0"; }).join("") : "di";
+    return dir + take + ".mp3" + (r.version ? "?v=" + r.version : "");
   };
 
   Board.prototype.render = function () {
