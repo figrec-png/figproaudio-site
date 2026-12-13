@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FigMeridian | Two-layer synthesizer for Mac &amp; Windows</title>
-<meta name="description" content="Hear FigMeridian’s two synth layers, 16-step sequencer and 260 presets. Play standalone or in your DAW with a 14-day free trial.">
+<meta name="description" content="Compare eight heavy industrial arpeggios and hear a track made entirely with FigMeridian. Explore 130 industrial presets in a 14-day trial for Mac and Windows.">
 <link rel="canonical" href="https://figproaudio.com/figmeridian.html">
 <link rel="icon" type="image/png" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,8 +13,8 @@
 <link rel="stylesheet" href="style.css?v=20261212m">
 <link rel="stylesheet" href="chat.css">
 <meta property="og:title" content="FigMeridian | Two-layer synthesizer for Mac &amp; Windows">
-<meta property="og:description" content="Hear FigMeridian’s two synth layers, 16-step sequencer and 260 presets. Play standalone or in your DAW with a 14-day free trial.">
-<meta property="og:image" content="https://figproaudio.com/img/figmeridian-0.3.1.png">
+<meta property="og:description" content="Compare eight heavy industrial arpeggios and hear a track made entirely with FigMeridian. Explore 130 industrial presets in a 14-day trial for Mac and Windows.">
+<meta property="og:image" content="https://figproaudio.com/img/figmeridian-rivet-waltz.webp">
 <script id="meridian-software" type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -22,12 +22,12 @@
  "@id": "https://figproaudio.com/figmeridian.html#software",
  "name": "FigMeridian",
  "url": "https://figproaudio.com/figmeridian.html",
- "description": "Hear FigMeridian’s two synth layers, 16-step sequencer and 260 presets. Play standalone or in your DAW with a 14-day free trial.",
+ "description": "Compare eight heavy industrial arpeggios and hear a track made entirely with FigMeridian. Explore 130 industrial presets in a 14-day trial for Mac and Windows.",
  "applicationCategory": "MultimediaApplication",
  "applicationSubCategory": "Synthesizer (AU, VST3 and standalone)",
  "operatingSystem": "macOS 11 or later, Windows x64",
  "softwareVersion": "0.3.1",
- "image": "https://figproaudio.com/img/figmeridian-0.3.1.png",
+ "image": "https://figproaudio.com/img/figmeridian-rivet-waltz.webp",
  "featureList": [
   "Two synth layers with keyboard splits",
   "16-step sequencer and seven arpeggiator patterns",
@@ -57,10 +57,6 @@ body[data-fig="meridian"] .hero::after { height: clamp(620px, 56.25vw, 1180px); 
 body[data-fig="meridian"] .listen-tour { margin-bottom: 22px; }
 body[data-fig="meridian"] .hero p.lead { color: #f4e8d7; max-width: 635px; }
 body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 93%, rgba(12,8,5,.95) 5%, rgba(12,8,5,.78) 58%, rgba(12,8,5,.23) 100%); }
-#listen .grid { gap: 18px; }
-#listen .card { display: flex; flex-direction: column; }
-#listen .card p { flex: 1; }
-#listen .card h3 { margin-top: 6px; }
 #controls img, #sounds img { width: 100%; }
 @media(max-width:900px) {
   body[data-fig="meridian"] .hero::before { height: 56.25vw; background-position: center top; }
@@ -70,10 +66,10 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
   body[data-fig="meridian"] .buy::after { background: rgba(13,10,8,.78); }
 }
 #controls, #listen, #buy { scroll-margin-top: 72px; }
-#controls .grid, #listen .grid { grid-template-columns: repeat(auto-fit, minmax(min(283px, 100%), 1fr)); }
 #buy .price { margin-bottom: 12px; }
 [hidden] { display: none !important; }
 </style>
+<link rel="stylesheet" href="meridian-demos.css?v=1">
 
 <script type="application/ld+json">
 {
@@ -137,8 +133,11 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
   <div class="wrap">
     <img class="plugin-logo" src="img/logos/figmeridian-256.png" srcset="img/logos/figmeridian-512.png 2x" width="132" height="132" alt="FigMeridian">
     <h1>Hold a chord.<br><span>Hear it move.</span></h1>
-    <p class="lead"><strong>FigMeridian</strong> is a two-layer synthesizer. Put a slow pad under a pulsing arpeggio, or split the keys and play bass with your left hand. Start with one of 260 presets.</p>
-    <button type="button" class="listen listen-tour" data-src="audio/figmeridian/afterhours.mp3" aria-label="Play six FigMeridian presets in 26 seconds"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear six presets</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:26</span></button>
+    <p class="lead"><strong>FigMeridian</strong> packs 130 industrial sounds into its 260 presets. Hear the grinding bass, metal percussion and pulsing arpeggios in <em>Night Shift</em>. Every sound comes from the synth.</p>
+    <div class="meridian-players">
+      <button type="button" class="listen listen-tour" data-src="audio/figmeridian/industrial/night-shift.mp3" aria-label="Play Night Shift · Full mix"><span class="ico" aria-hidden="true"></span><span class="lbl">Night Shift · Full mix</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:34</span></button>
+      <a class="meridian-skip" href="#listen">Hear eight industrial arps ↓</a>
+    </div>
     <div class="ctas">
       <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figmeridian">Download 14-day free trial</a>
       <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/buy/figmeridian">Buy FigMeridian<span data-meridian-price></span></a>
@@ -146,22 +145,117 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
     <p class="meridian-offer" data-meridian-offer hidden></p>
     <p class="small">Trial starts on first load · No sign-in for the trial · <a href="/guides/getting-started-with-figmeridian/">First session guide</a></p>
     <p class="small">0.3.1 · Standalone and VST3 on Mac and Windows · AU on Mac · <a href="#requirements">Windows installer is unsigned</a></p>
-    <div class="shot"><a href="img/figmeridian-0.3.1.png"><img src="img/figmeridian-0.3.1.png" width="1360" height="864" alt="FigMeridian with the arpeggiator open on the Prism Orchard preset"></a></div>
+    <div class="shot"><a href="img/figmeridian-rivet-waltz.webp"><img src="img/figmeridian-rivet-waltz.webp" width="1360" height="864" alt="FigMeridian with the arpeggiator open on the Rivet Waltz preset"></a></div>
   </div>
 </section>
-<section id="listen">
+<section id="listen" aria-labelledby="industrial-title">
   <div class="wrap">
-    <div class="tag">From the Afterhours bank</div>
-    <h2>Six sounds, straight from the synth</h2>
-    <p class="sub">Compare the first two patches. Both play the same chords. Listen for the way the accents change the rhythm.</p>
-    <div class="grid">
-      <div class="card"><div class="tag">Arpeggio</div><h3>Prism Orchard</h3><p>Hold a minor seventh and follow the bright notes as they climb.</p><button type="button" class="listen" data-src="audio/figmeridian/prism-orchard.mp3" aria-label="Play Prism Orchard"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:06</span></button></div>
-      <div class="card"><div class="tag">Industrial arpeggio</div><h3>Rivet Waltz</h3><p>The same two chords take on a harder, metallic pulse.</p><button type="button" class="listen" data-src="audio/figmeridian/rivet-waltz.mp3" aria-label="Play Rivet Waltz"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:06</span></button></div>
-      <div class="card"><div class="tag">Industrial bass</div><h3>Soot Engine</h3><p>Short notes leave space between the low, gritty hits.</p><button type="button" class="listen" data-src="audio/figmeridian/soot-engine.mp3" aria-label="Play Soot Engine"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:06</span></button></div>
-      <div class="card"><div class="tag">Industrial percussion</div><h3>Loose Bearings</h3><p>Listen for the softer taps answering the accented hits.</p><button type="button" class="listen" data-src="audio/figmeridian/loose-bearings.mp3" aria-label="Play Loose Bearings"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:06</span></button></div>
-      <div class="card"><div class="tag">Pad</div><h3>Slow Aurora</h3><p>Let the first chord swell and spill into the next.</p><button type="button" class="listen" data-src="audio/figmeridian/slow-aurora.mp3" aria-label="Play Slow Aurora"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:06</span></button></div>
-      <div class="card"><div class="tag">Layered</div><h3>Cloud Observatory</h3><p>Follow the top notes as the bass moves underneath.</p><button type="button" class="listen" data-src="audio/figmeridian/cloud-observatory.mp3" aria-label="Play Cloud Observatory"><span class="ico" aria-hidden="true"></span><span class="lbl">Listen</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:06</span></button></div>
-    </div>
+    <div class="tag">FigMeridian · 120 BPM</div>
+    <h2 id="industrial-title">Eight industrial arpeggios</h2>
+    <p class="sub">Start with the low swing of <strong>Hydraulic Skip</strong>, then switch to the fuzzed-out triplets of <strong>Arp Cell Block</strong>. Each preset plays the same four chords. Switch while it plays to keep your place.</p>
+      <div class="meridian-patches" role="group" aria-label="Eight industrial arpeggios">
+        <button type="button" class="listen wave-hydraulic-skip" data-src="audio/figmeridian/industrial/hydraulic-skip.mp3" data-riff="meridian-industrial-chords" aria-label="Play Hydraulic Skip">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Hydraulic Skip</strong><small>Swung 16ths · Fuzz</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:09</span>
+        </button>
+        <button type="button" class="listen wave-arp-cell-block" data-src="audio/figmeridian/industrial/arp-cell-block.mp3" data-riff="meridian-industrial-chords" aria-label="Play Arp Cell Block">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Arp Cell Block</strong><small>Triplets · Sub bass</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:09</span>
+        </button>
+        <button type="button" class="listen wave-rivet-waltz" data-src="audio/figmeridian/industrial/rivet-waltz.mp3" data-riff="meridian-industrial-chords" aria-label="Play Rivet Waltz">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Rivet Waltz</strong><small>16ths · Overdrive</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:09</span>
+        </button>
+        <button type="button" class="listen wave-arp-burnt-relay" data-src="audio/figmeridian/industrial/arp-burnt-relay.mp3" data-riff="meridian-industrial-chords" aria-label="Play Arp Burnt Relay">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Arp Burnt Relay</strong><small>16ths · Swing and grit</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:09</span>
+        </button>
+        <button type="button" class="listen wave-arp-static-ladder" data-src="audio/figmeridian/industrial/arp-static-ladder.mp3" data-riff="meridian-industrial-chords" aria-label="Play Arp Static Ladder">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Arp Static Ladder</strong><small>16ths · Hard sync</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:09</span>
+        </button>
+        <button type="button" class="listen wave-arc-furnace" data-src="audio/figmeridian/industrial/arc-furnace.mp3" data-riff="meridian-industrial-chords" aria-label="Play Arc Furnace">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Arc Furnace</strong><small>16ths · Bell layer</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:09</span>
+        </button>
+        <button type="button" class="listen wave-arp-rust-cage" data-src="audio/figmeridian/industrial/arp-rust-cage.mp3" data-riff="meridian-industrial-chords" aria-label="Play Arp Rust Cage">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Arp Rust Cage</strong><small>16ths · Rectifier</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:09</span>
+        </button>
+        <button type="button" class="listen wave-lift-shaft" data-src="audio/figmeridian/industrial/lift-shaft.mp3" data-riff="meridian-industrial-chords" aria-label="Play Lift Shaft">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Lift Shaft</strong><small>8ths · Three octaves</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:09</span>
+        </button>
+      </div>
+    <details>
+      <summary>More industrial sounds · Bass, drums, lead, sequence and drone</summary>
+      <div class="meridian-patches" role="group" aria-label="Industrial sounds">
+        <button type="button" class="listen wave-soot-engine" data-src="audio/figmeridian/industrial/soot-engine.mp3" aria-label="Play Soot Engine">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Soot Engine</strong><small>Bass · Overdrive</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:09</span>
+        </button>
+        <button type="button" class="listen wave-black-conveyor" data-src="audio/figmeridian/industrial/black-conveyor.mp3" aria-label="Play Black Conveyor">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Black Conveyor</strong><small>Sequence · 8 steps</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:09</span>
+        </button>
+        <button type="button" class="listen wave-vault-impact" data-src="audio/figmeridian/industrial/vault-impact.mp3" aria-label="Play Vault Impact">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Vault Impact</strong><small>Drums · Low impact</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:08</span>
+        </button>
+        <button type="button" class="listen wave-scrap-snare" data-src="audio/figmeridian/industrial/scrap-snare.mp3" aria-label="Play Scrap Snare">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Scrap Snare</strong><small>Drums · Fuzz snare</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:08</span>
+        </button>
+        <button type="button" class="listen wave-broken-semaphore" data-src="audio/figmeridian/industrial/broken-semaphore.mp3" aria-label="Play Broken Semaphore">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Broken Semaphore</strong><small>Lead · Mod wheel</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:09</span>
+        </button>
+        <button type="button" class="listen wave-carbon-chapel" data-src="audio/figmeridian/industrial/carbon-chapel.mp3" aria-label="Play Carbon Chapel">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Carbon Chapel</strong><small>Drone · Two layers</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:10</span>
+        </button>
+      </div>
+    </details>
+    <details>
+      <summary>More from the Afterhours bank</summary>
+      <div class="meridian-patches" role="group" aria-label="More from Afterhours">
+        <button type="button" class="listen wave-prism-orchard" data-src="audio/figmeridian/prism-orchard.mp3" aria-label="Play Prism Orchard">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Prism Orchard</strong><small>Arpeggio</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:06</span>
+        </button>
+        <button type="button" class="listen wave-loose-bearings" data-src="audio/figmeridian/loose-bearings.mp3" aria-label="Play Loose Bearings">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Loose Bearings</strong><small>Percussion</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:06</span>
+        </button>
+        <button type="button" class="listen wave-slow-aurora" data-src="audio/figmeridian/slow-aurora.mp3" aria-label="Play Slow Aurora">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Slow Aurora</strong><small>Pad</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:06</span>
+        </button>
+        <button type="button" class="listen wave-cloud-observatory" data-src="audio/figmeridian/cloud-observatory.mp3" aria-label="Play Cloud Observatory">
+          <span class="ico" aria-hidden="true"></span>
+          <span class="patch-info"><strong>Cloud Observatory</strong><small>Layered</small></span>
+          <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:06</span>
+        </button>
+      </div>
+      <button type="button" class="listen listen-tour" data-src="audio/figmeridian/afterhours.mp3" aria-label="Play Original six-preset tour"><span class="ico" aria-hidden="true"></span><span class="lbl">Original six-preset tour</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:26</span></button>
+    </details>
   </div>
 </section>
 <section id="controls">
@@ -177,7 +271,7 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
         <li>Add grit with the wavefolder, then spread the sound with ensemble, tape delay and reverb</li>
       </ul>
     </div>
-    <a href="img/figmeridian-sequencer-0.3.1.png"><img src="img/figmeridian-sequencer-0.3.1.png" width="1360" height="864" loading="lazy" alt="The 16 steps and performance keyboard in FigMeridian"></a>
+    <a href="img/figmeridian-black-conveyor.webp"><img src="img/figmeridian-black-conveyor.webp" width="1360" height="864" loading="lazy" alt="Black Conveyor in the FigMeridian step sequencer"></a>
   </div>
 </section>
 <section id="sounds">
@@ -186,7 +280,7 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
     <div>
       <div class="tag">260 factory presets</div>
       <h2>Keep the groove. Change the sound.</h2>
-      <p class="sub">Lock the sequence while you try another patch. Half the library explores industrial sounds. Search for <strong>Afterhours</strong> to find the 40 programs that include the six demos above.</p>
+      <p class="sub">Lock the sequence while you change patches. In All Sounds, search for <strong>Rivet Waltz</strong> to play the opening of <em>Night Shift</em>. Hold C, E-flat, G and B-flat together, then try the same chord with <strong>Hydraulic Skip</strong>.</p>
       <a class="btn btn-ghost" href="/guides/getting-started-with-figmeridian/">Play your first chords</a>
     </div>
   </div>
@@ -223,6 +317,7 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
 <script src="meridian-launch.js?v=031" defer></script>
 <script src="chat.js?v=20261212m" defer></script>
 <script src="nav.js" defer></script>
+<script src="meridian-arps.js?v=1" defer></script>
 <script src="audio-demos.js" defer></script>
 </body>
 </html>

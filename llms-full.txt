@@ -8,7 +8,7 @@
 - [FigGutEQ](https://figproaudio.com/figguteq.html): the guitar-only EQ, built to sit next to FigAMP. Eight bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut) with frequency and note readouts; Pick Attack (boost or cut only on the pick transient); Tuning Lock (marks open strings and moves the low end with the tuning, Standard E down to 8-string F#); resizable Precision editor with individual IN and OUT traces, spectrum Hold and note and level readouts; zero latency with optional 2x/4x oversampling; STEREO/MONO switch with L/R meters; 18 presets, each in a PRE AMP and a POST AMP version. Version 1.3.0. Price: free, activated once with a free account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figguteq.
 - [FigSTRIP](https://figproaudio.com/figstrip.html): channel strip plugin. Six sections in any order: Preamp (stepped or continuous gain, level-matched Drive, transformer), Filters (18 dB/oct high-pass, 12 dB/oct low-pass, can feed the sidechain), Dynamics (compressor with RMS/peak detection, auto release and auto make-up, plus gate/expander, external sidechain), Color EQ (broad stepped bands with a Fine mode), G EQ (four parametric bands) and Tape (drive, saturation, Warmth, output transformer, clip at -0.3 dBFS). Output with fader, pan, polarity, Mix and Auto Gain. Channel and Bus modes; Bus mode adds a glue compressor for mix buses and groups. 2x/4x oversampling or Zero Latency mode; mono, stereo and mono-to-stereo; undo/redo, A/B, 52 factory presets and your own presets in folders. Version 1.1.0. Price: $39 launch price (MSRP $79). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figstrip. Trial: https://aldana-consulting-llc.moonbase.sh/download/figstrip.
 - [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modelled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Analog panel: response display, INPUT, level-compensated DRIVE, MIX, WIDTH, analog pair variance, tube hum and noise (50/60 Hz), Off/2x/4x/8x oversampling with minimum or linear phase and a separate offline render setting. 15 factory presets, A/B, copy and paste. Audio Unit, VST3, CLAP and standalone; macOS 12 or later (Apple Silicon or Intel) or Windows 10/11 64-bit. Version 1.2.0. Price: $49 introductory price (MSRP $99). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figtecheq. Trial: https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
-- [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 260 presets, a 16-step sequencer and an arpeggiator. Version 0.3.1 runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. MSRP $99, first 30 days $49 or $39 for prior paid customers. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
+- [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 260 presets, including 130 industrial sounds, a 16-step sequencer and an arpeggiator. [Compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 0.3.1 runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. MSRP $99, first 30 days $49 or $39 for prior paid customers. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
 - [FigSplitEQ](https://figproaudio.com/figspliteq.html) separates attack and sustain for independent EQ and dynamics. Version 1.3.1 has 70 presets, a 14-day trial and a perpetual licence. MSRP $99. For the first 30 days the price is $49, or $39 for prior paid Fig Pro Audio customers. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figspliteq/).
 - [FigVERB](https://figproaudio.com/figverb.html): free reverb plugin made for guitar on Mac (Audio Unit and VST3, macOS 11 or later, Apple Silicon or Intel) and Windows (64-bit VST3). Five modes, each its own reverb: Hall, Plate, Room, Chamber and Ambience. Controls: Mode, Decay (0.2 to 20 s, scaled per mode, shown on the interactive decay graph), Pre-Delay (0 to 250 ms), Size, Tone, Low Cut on the reverb only (20 to 500 Hz), Mod, Duck, Mix (equal power), Output and Bypass. Click-free mode switching, zero latency, mono or stereo in, 44.1 to 192 kHz. 28 factory presets and user presets. Version 1.1.0 adds Mix Lock, stereo output meters and 15 guitar presets. Drag horizontally for Decay and vertically for Tone. Hear the new sounds at https://figproaudio.com/figverb.html#presets. Decay, Tone and Mod follow Mode and Size changes, pending notes survive Pre-Delay and automation and ducking stay consistent across buffer sizes. Price: free; activate with a free Fig Pro Audio account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figverb.
 
@@ -1781,44 +1781,59 @@ We may update these terms. The version posted here at the time of your purchase 
 
 FigSplitEQ separates the transient from the tonal part of a sound. Listen to the clean guitar before and after applying the Electric Clean preset, or solo each part. Use the trial indicator or the settings menu to activate a purchased licence. After the 14 days an unactivated instance passes dry audio.
 
-
 ## Page: https://figproaudio.com/figmeridian.html
 
 Hold a chord. Hear it move.
 
-FigMeridian is a two-layer synthesizer. Put a slow pad under a pulsing arpeggio, or split the keys and play bass with your left hand. Start with one of 260 presets.
+FigMeridian packs 130 industrial sounds into its 260 presets. Hear the grinding bass, metal percussion and pulsing arpeggios in Night Shift . Every sound comes from the synth.
 
 Trial starts on first load · No sign-in for the trial · First session guide
 
 0.3.1 · Standalone and VST3 on Mac and Windows · AU on Mac · Windows installer is unsigned
 
-Six sounds, straight from the synth
+Eight industrial arpeggios
 
-Compare the first two patches. Both play the same chords. Listen for the way the accents change the rhythm.
+Start with the low swing of Hydraulic Skip , then switch to the fuzzed-out triplets of Arp Cell Block . Each preset plays the same four chords. Switch while it plays to keep your place.
 
-Prism Orchard
+Hydraulic Skip Swung 16ths · Fuzz
 
-Hold a minor seventh and follow the bright notes as they climb.
+Arp Cell Block Triplets · Sub bass
 
-Rivet Waltz
+Rivet Waltz 16ths · Overdrive
 
-The same two chords take on a harder, metallic pulse.
+Arp Burnt Relay 16ths · Bitcrush
 
-Soot Engine
+Arp Static Ladder 16ths · Hard sync
 
-Short notes leave space between the low, gritty hits.
+Arc Furnace 16ths · Bell layer
 
-Loose Bearings
+Arp Rust Cage 16ths · Rectifier
 
-Listen for the softer taps answering the accented hits.
+Lift Shaft 8ths · Three octaves
 
-Slow Aurora
+More industrial sounds · Bass, drums, lead, sequence and drone
 
-Let the first chord swell and spill into the next.
+Soot Engine Bass · Overdrive
 
-Cloud Observatory
+Black Conveyor Sequence · 8 steps
 
-Follow the top notes as the bass moves underneath.
+Vault Impact Drums · Low impact
+
+Scrap Snare Drums · Fuzz snare
+
+Broken Semaphore Lead · Mod wheel
+
+Carbon Chapel Drone · Two layers
+
+More from the Afterhours bank
+
+Prism Orchard Arpeggio
+
+Loose Bearings Percussion
+
+Slow Aurora Pad
+
+Cloud Observatory Layered
 
 Play the pattern from the keys
 
@@ -1826,7 +1841,7 @@ Set the pitch and velocity of each step. Leave a few gaps, then play a different
 
 Layer two sounds or give each its own keyboard range
 
-Blend analog-style oscillators with ten original wavetables
+Choose from analog-style waves and ten original wavetables
 
 Shape each layer with six modulation slots
 
@@ -1834,7 +1849,7 @@ Add grit with the wavefolder, then spread the sound with ensemble, tape delay an
 
 Keep the groove. Change the sound.
 
-Lock the sequence while you try another patch. Half the library explores industrial sounds. Search for Afterhours to find the 40 programs that include the six demos above.
+Lock the sequence while you change patches. In All Sounds, search for Rivet Waltz to play the opening of Night Shift . Hold C, E-flat, G and B-flat together, then try the same chord with Hydraulic Skip .
 
 Get FigMeridian
 
@@ -1854,14 +1869,13 @@ Licence
 
 Try every feature for 14 days from first load, which can happen during a DAW scan. Click TRIAL or ACTIVATE at the top to sign in with your Moonbase account. After expiry, the synth stays silent until activated. Your settings are preserved.
 
-
 ## Page: https://figproaudio.com/guides/getting-started-with-figmeridian/
 
 Get started with FigMeridian
 
 Fig Pro Audio · Version 0.3.1
 
-Start with a four-note chord. FigMeridian can turn it into an arpeggio, a pad or a beat. You can hear six examples before you install.
+Start with a four-note chord. FigMeridian can turn it into an arpeggio, a pad or a beat. You can hear eight heavy industrial arpeggios before you install.
 
 Install the instrument
 
@@ -1871,11 +1885,11 @@ Open the standalone app or load FigMeridian on a software instrument track in yo
 
 Try a minor seventh
 
-Open the sound browser. Search for Prism Orchard in All Sounds.
+Open the sound browser. Set your session to 120 BPM. Search for Rivet Waltz in All Sounds.
 
 Hold C, E-flat, G and B-flat together. The arpeggiator plays the notes in sequence. Try releasing one key and listen for the change.
 
-Load Rivet Waltz and play the same chord. Turn the Motion macro slowly, then try the Drive control.
+Load Hydraulic Skip and play the same chord. Raise the mod wheel to open the filter. Switch to Arp Cell Block to hear the pulse change from swung sixteenths to triplets.
 
 Search for Afterhours to explore all 40 sounds in the bank. Clear the search to browse the full set of 260.
 
