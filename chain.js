@@ -210,8 +210,9 @@
 
   Board.prototype.url = function () {
     var r = RIFFS[this.riff], o = this.on;
-    if (!o.amp) return r.dir + "di.mp3";
-    return r.dir + (o.gut ? 1 : 0) + "" + (o.strip ? 1 : 0) + (o.tech ? 1 : 0) + (o.verb ? 1 : 0) + ".mp3";
+    var dir = this.riff === "clean" ? (this.root.getAttribute("data-clean-dir") || r.dir) : r.dir;
+    if (!o.amp) return dir + "di.mp3";
+    return dir + (o.gut ? 1 : 0) + "" + (o.strip ? 1 : 0) + (o.tech ? 1 : 0) + (o.verb ? 1 : 0) + ".mp3";
   };
 
   Board.prototype.render = function () {
