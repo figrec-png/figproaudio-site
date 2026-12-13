@@ -99,7 +99,7 @@ American clean
 
 #### Black Panel
 
-Full cleans with a smooth top end. Hear the tremolo pulse on “Night Tide.” Tremolo in 3.0.6.
+Full cleans with a smooth top end and optional tremolo. Tremolo in 3.0.6.
 
 Hot-rodded
 
@@ -125,7 +125,7 @@ Modern high gain
 
 Fast attack, thick lows and cutting mids.
 
-We ran the pitch-corrected clean and heavy riffs through the Classic Tone presets. The three high-gain demos use the Brit 73 console preamp and a British 4×12 cabinet. On Liquid 100, we also switched on the FET input and stereo Doubler. All three Black Panel demos use Classic Clean with the NY 312 console preamp, Drive at 3 and Level at 0 dB. For With comp, we set Studio Comp’s Sustain and Level to 5. For the Tremolo demo, we built “Night Tide” from those guitar samples and set Rate to 3.2 Hz, Room Size to 7.1 and Mix to 37.5%. On Brit 45, FigChorus, Flanger and Phaser each play the clean riff with one effect switched on. Wall Fuzz plays the heavy riff through Brit 45 with Gain at 2 and Master at 8.
+We ran the pitch-corrected clean and heavy riffs through the Classic Tone presets. The three high-gain demos use the Brit 73 console preamp and a British 4×12 cabinet. On Liquid 100, we also switched on the FET input and stereo Doubler. All three Black Panel demos use Classic Clean with the NY 312 console preamp, Drive at 3 and Level at 0 dB. For With comp, we set Studio Comp’s Sustain and Level to 5. For the Tremolo demo, we set Rate to 3.2 Hz, Room Size to 7.1 and Mix to 37.5%. On Brit 45, FigChorus, Flanger and Phaser each play the clean riff with one effect switched on. Wall Fuzz plays the heavy riff through Brit 45 with Gain at 2 and Master at 8.
 
 ### A whole studio chain
 - Black Panel tremolo. Flip the switch beside Master and turn Rate from 0.5 to 10 Hz. Double-click Rate to return to 4 Hz. New in 3.0.6

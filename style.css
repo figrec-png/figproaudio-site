@@ -334,6 +334,18 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 720px; font-s
 .listen .lbl { white-space: nowrap; }
 .dry-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 24px; }
 .dry-row .listen-dry { margin: 0; flex: 1 1 240px; }
+.amp-take .take-name { display: block; color: var(--muted); font-size: 13px; font-weight: 600; margin: 0 0 5px; }
+.amp-take.panel-take { margin-top: 10px; }
+.amp-take.panel-take .listen { margin-top: 0; }
+.dry-row .reference-take { flex: 1 1 240px; max-width: 360px; min-width: 0; }
+.dry-row .reference-take .listen { width: 100%; }
+.audition .hero-take { min-width: 0; }
+.audition .hero-take .listen { margin: 0 auto; }
+.audition .hero-take .lbl { min-width: 0; }
+@media (max-width: 410px) {
+  .audition:has(.hero-take) { gap: 6px; }
+  .audition .hero-take .listen { font-size: 13px; padding: 4px 6px 4px 4px; gap: 4px; }
+}
 /* the spoken tour under a hero's buttons (same player as the guitar demos) */
 .listen-tour { width: auto; min-width: min(100%, 360px); max-width: 420px; margin: 22px auto 0;
   background: rgba(13, 10, 8, 0.7); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border-color: rgba(244, 236, 223, 0.22); }
