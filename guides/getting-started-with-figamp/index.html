@@ -16,7 +16,7 @@
 <meta property="og:title" content="Get Started with FigAMP: Amp, Level, Presets">
 <meta property="og:description" content="A step-by-step first session with FigAMP: set the INPUT level, pick an amp and press Classic Tone, shape the sound, set the output and save your own presets.">
 <meta property="og:url" content="https://figproaudio.com/guides/getting-started-with-figamp/">
-<meta property="og:image" content="https://figproaudio.com/img/figamp-3.1.0.jpg">
+<meta property="og:image" content="https://figproaudio.com/img/figamp-3.3.0.jpg">
 <style>
 /* Guide-page extras, prefixed .fpa- so nothing else on the site shifts. */
 .fpa-guide .fpa-byline { margin: 0 0 28px; }
@@ -39,7 +39,7 @@
    "description": "A step-by-step first session with FigAMP: set the INPUT level, pick an amp and press Classic Tone, shape the sound, set the output and save your own presets.",
    "url": "https://figproaudio.com/guides/getting-started-with-figamp/",
    "mainEntityOfPage": "https://figproaudio.com/guides/getting-started-with-figamp/",
-   "image": "https://figproaudio.com/img/figamp-3.1.0.jpg",
+   "image": "https://figproaudio.com/img/figamp-3.3.0.jpg",
    "datePublished": "2026-10-27",
    "dateModified": "2026-12-17",
    "author": {
@@ -141,14 +141,14 @@
 <p>FigAMP is built so you can pick an amp, press one button and play. This guide walks through a first session in order: getting your level right, choosing an amp, shaping the sound, and saving it so you can get it back. It takes about fifteen minutes, and everything here works the same in the plugin and the standalone app.</p>
 <h2>Install it and open it</h2>
 <p>Download the <a href="https://aldana-consulting-llc.moonbase.sh/download/figamp">free 14-day trial</a>. Run the installer, then restart your DAW and let it rescan plugins if it asks. On a Mac, LUNA and Logic use the Audio Unit version and most other DAWs use VST3; on Windows it's VST3. The <a href="/support.html">Support page</a> has the details for each system.</p>
-<p>Load FigAMP on a track and look for <strong>TRIAL</strong> with the days remaining. You can use every feature without signing in. FigAMP 3.1.0 starts the trial when you first open its editor or your host prepares it to play audio. <a href="/support.html#trials">Trouble starting the trial?</a></p>
+<p>Load FigAMP on a track and look for <strong>TRIAL</strong> with the days remaining. You can use every feature without signing in. FigAMP 3.3.0 starts the trial when you first open its editor or your host prepares it to play audio. <a href="/support.html#trials">Trouble starting the trial?</a></p>
 <p>Put FigAMP on a mono audio track with your guitar's DI signal coming in. If you just want to play without a DAW, open the standalone app, choose your audio interface and the input your guitar is plugged into in its audio settings, and on a Mac allow microphone access in <em>System Settings › Privacy &amp; Security › Microphone</em>.</p>
 <p>Click <strong>Tuner</strong> and play one string at a time. Choose <strong>Mute</strong> to tune silently. Close the tuner to hear the amp again.</p>
 <h2>Set the INPUT level</h2>
-<p>This is the step people skip, and it changes everything after it. Your audio interface decides how loud your guitar arrives, and every amp and preset in FigAMP is designed to be hit at a certain level. The <strong>INPUT</strong> knob matches the two.</p>
+<p>This is the step people skip, and it changes everything after it. Your audio interface decides how loud your guitar arrives, and every amp and preset in FigAMP is designed to be hit at a certain level. The <strong>INPUT</strong> knob — or one-click <strong>CAL</strong> auto-calibration — matches the two.</p>
 <ol>
-<li>Play the hardest you'll play in the song: big open chords, digging in.</li>
-<li>Turn INPUT until the light next to it stays green with the odd amber flash.</li>
+<li>Click <strong>CAL</strong> next to the input meter and strum your loudest chord for 3 seconds (or dial <strong>INPUT</strong> manually while digging in).</li>
+<li>Aim for the input light to stay green with the odd amber flash.</li>
 <li>If it shows red, the input is clipping. Turn it down.</li>
 </ol>
 <p>INPUT is saved with your session, not with presets, so once it's set, every preset you try hits the amp the way it was meant to. If the signal from your interface is noisy or clipping before it even reaches FigAMP, fix that first with our <a href="/guides/clean-di-guitar-signal/">clean DI guide</a>.</p>
@@ -164,7 +164,7 @@
 <li><strong>Cali V:</strong> tight, focused lead with the "V" graphic EQ.</li>
 <li><strong>Steel 50:</strong> tight, aggressive modern high gain.</li>
 </ul>
-<p>Choose the one closest to the style of the song, then press its <strong>Classic Tone</strong> button. That loads the amp's sweet spot with a matched cabinet. It's the fastest way to hear what each amp is about, and because the amps are level-matched, flicking between them won't fool you with a volume jump.</p>
+<p>Choose the one closest to the style of the song, then press its <strong>Classic Tone</strong> button. That loads the amp's sweet spot with a matched cabinet. It's the fastest way to hear what each amp is about, and because the amps are level-matched, flicking between them won't fool you with a volume jump. Want to try an open-standard neural capture or run two amps in stereo? Click <strong>.NAM</strong> on the amp bar or <strong>DUAL AMP</strong> above the amp head. On Chime 30, Black Panel and Hot 20 you can also try opt-in <strong>CIRCUIT PRO</strong>.</p>
 <p>Click the preset name to browse 100 factory sounds by amp, style and gain. Search for <strong>Swamp Pulse</strong> to try Black Panel tremolo. Click the star to put it in <strong>Favs</strong>, or choose <strong>Bass</strong> to see bass presets for all eight amps.</p>
 <h2>Play it, then adjust</h2>
 <p>With A selected, click <strong>A→B</strong>, then switch to B. Change one thing and play the same riff. Switch back to A to hear the difference. Use Undo or Redo to step through your changes.</p>
@@ -172,13 +172,13 @@
 <p>When you do adjust, a few habits help:</p>
 <ul>
 <li><strong>Gain a little lower than feels perfect.</strong> It almost always sounds heavier once the band is playing. Our guide to <a href="/guides/amp-sim-tone-for-the-mix/">dialling an amp sim for the mix</a> explains why.</li>
-<li><strong>Try the console preamps.</strong> Brit 73, NY 312, Brit 4K and London A sit in front of the amp and each colour the guitar differently before it hits the gain stages.</li>
-<li><strong>Even out your picking.</strong> On PRE, switch on Studio Comp. Raise Sustain for longer notes and set Level to control how hard you hit the amp. Try Opto 2A for smoother compression.</li>
-<li><strong>Move the mic.</strong> Try Classic Tone on Liquid 100. On CAB, turn Mic Position to blend between five mic sounds, or choose Load IR file to try your own WAV or AIFF.</li>
+<li><strong>Try the pre-amp pedals and console preamps.</strong> On PRE, combine Studio Comp (with Opto 2A), Inductor Wah (Expression, Envelope or LFO), Wall Fuzz, 3-mode Overdrive/Boost (Green 808, Gold Drive, Studio Boost + Tight), Phase 4-Stage and four console preamps (Brit 73, NY 312, Brit 4K and London A).</li>
+<li><strong>Blend two cabs or IRs.</strong> On CAB, pick a primary cabinet or custom WAV/AIFF IR in Slot A, add a second cab or IR in Slot B with A↔B Blend and 0–2 ms phase alignment, and tame lows or fizz with Low Cut and High Cut. Lock the Cab/IR padlock to keep your favourite IR across presets.</li>
+<li><strong>Practice hands-free.</strong> Click <strong>PRACTICE</strong> to loop a 30-second pre-amp DI riff while you tweak amps and cabs, turn on the metronome or play along with a backing track. Use <strong>0 ST</strong> to transpose ±12 semitones without retuning, and right-click any control for <strong>MIDI Learn</strong>.</li>
 <li><strong>Turn on the noise gate for high gain</strong> so the gaps between phrases stay quiet.</li>
 </ul>
 <h2>Add space, then decide on width</h2>
-<p>On POST FX, switch on Room and choose <strong>Studio Room</strong> for a short, natural reflection. Start with Mix low. Leave Studio Room off for the original hall. Add a tempo-synced Delay for repeats, or use Stereo Shift to widen a rhythm part.</p>
+<p>On POST FX, switch on Reverb and choose <strong>Studio Room</strong> for natural early reflections, <strong>Vintage Spring</strong> for classic spring drip, <strong>Studio Plate</strong> for lush studio decay or <strong>Legacy Hall</strong> for the original FigAMP hall. Start with Mix low and shape brightness with Tone. Add a tempo-synced Delay for repeats, or use Stereo Shift to widen a rhythm part.</p>
 <p>The <strong>STEREO/MONO</strong> switch sets the width for the track. For a main rhythm part, a mono track recorded twice and panned left and right usually sounds bigger and clearer than one stereo patch. Like INPUT, STEREO/MONO is saved with your session rather than with presets.</p>
 <h2>Set the output with the VU meter</h2>
 <p>The VU meter shows the level leaving FigAMP. Aim for around 0 VU on normal playing and use the <strong>OUTPUT</strong> knob to get there. That leaves your DAW's fader near where it started and gives any plugins after FigAMP a sensible level to work with.</p>
@@ -200,7 +200,7 @@
 </footer>
 <script src="/split-launch.js?v=131" defer></script>
 <script src="/meridian-launch.js?v=031" defer></script>
-<script src="/chat.js?v=9ab65e2a03" defer></script>
+<script src="/chat.js?v=25f33a82c1" defer></script>
 <script src="/nav.js" defer></script>
 </body>
 </html>
