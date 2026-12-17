@@ -13,12 +13,12 @@
   // ---------- Products ----------
   var P = {
     figamp: {
-      name: "FigAMP", role: "Guitar amp", page: "./", img: "img/figamp-3.0.6.jpg",
+      name: "FigAMP", role: "Guitar amp", page: "./", img: "img/figamp-3.1.0.jpg",
       price: 49, msrp: 99, priceNote: "On sale", mac: true, win: true,
-      line: "Eight touch-sensitive classic amps, fuzz, phaser, chorus, flanger, guitar and bass cabinets, compressor, delay and room in one resizable window.",
-      install: { mac: "run the installer, FigAMP-3.0.6-Mac.pkg. It's signed and notarized, asks for your Mac password and puts the Audio Unit, VST3 and standalone app in the right places.",
-        win: "run FigAMP-3.0.6-Windows-Setup.exe. The Windows installer is unsigned, so SmartScreen may show a warning. It installs the VST3 into C:\\Program Files\\Common Files\\VST3 and the standalone app into Program Files, with a Start menu entry and an uninstaller. No extra Microsoft runtime is needed." },
-      activate: "click Buy / Activate in the top right of FigAMP",
+      line: "FigAMP 3.1.0 has eight amps, 20 cabinets, 100 guitar and bass presets, a chromatic tuner, A/B comparison and Studio Room reverb.",
+      install: { mac: "run the installer, FigAMP-3.1.0-Mac.pkg. It's signed and notarized, asks for your Mac password and puts the Audio Unit, VST3 and standalone app in the right places.",
+        win: "run FigAMP-3.1.0-Windows-Setup.exe. The Windows installer is unsigned, so SmartScreen may show a warning. It installs the VST3 into C:\\Program Files\\Common Files\\VST3 and the standalone app into Program Files, with a Start menu entry and an uninstaller. No extra Microsoft runtime is needed." },
+      activate: "click Buy / Activate at the bottom of FigAMP",
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
     },
     figguteq: {
@@ -145,7 +145,7 @@
       } },
     { id: "trial", label: "Free trials",
       keys: ["trial", "demo", "try", "expire", "expired", "14 day", "days left", "trial ended", "evaluate"],
-      answer: function () { return "FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each start a full 14-day trial on first load, sometimes during a DAW scan. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
+      answer: function () { return "FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each offer a full 14-day trial. FigAMP 3.1.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
       cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq", "figspliteq", "figmeridian"]; } },
     { id: "price", label: "Prices",
       keys: ["price", "cost", "how much", "buy", "purchase", "sale", "discount", "pay", "checkout", "cheap", "\\$"],
@@ -172,14 +172,20 @@
     { id: "presets", label: "Save my own presets",
       keys: ["preset", "presets", "save", "my presets", "delete preset", "presets folder", "favorite", "favourite", "my sound"],
       answer: function (p) {
-        if (p.id === "figamp") return "Dial in a sound, open the Preset menu and choose Save preset…. It appears under My presets, in the plugin and the app. Presets live in Library › Audio › Presets › Fig Audio › FigAMP on a Mac and %APPDATA%\\Fig Audio\\FigAMP\\Presets on Windows.";
-        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 38 factory presets, FigGutEQ 18, FigSTRIP 52, FigTECH EQ 15 and FigVERB 28."; } },
+        if (p.id === "figamp") return "Click the preset name in FigAMP to browse 100 factory presets. Star a sound to add it to Favs. Choose Save to name your own sound and find it under Mine. Use Export and Import to share .figamp files. Presets live in Library › Audio › Presets › Fig Audio › FigAMP on a Mac and %APPDATA%\\Fig Audio\\FigAMP\\Presets on Windows.";
+        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 100 factory presets, FigGutEQ 18, FigSTRIP 52, FigTECH EQ 15 and FigVERB 28."; } },
     { id: "latency", label: "Latency for tracking",
       keys: ["latency", "delay when", "lag", "tracking", "real time", "realtime", "zero latency"],
       answer: function () { return "FigVERB adds no latency, and neither does FigGutEQ at 1x (its optional 2x and 4x oversampling adds under a tenth of a millisecond). FigSTRIP has a Zero Latency mode for tracking, next to its 2x and 4x oversampling. FigTECH EQ lets you turn oversampling off while you play and keep it on for offline bounces. FigSplitEQ has a lower-latency Live mode for tracking."; } },
+    { id: "figamp-tuner", label: "Tune my guitar or bass",
+      keys: ["tuner", "tune silently", "tune my guitar", "tune my bass"],
+      answer: function () { return "In FigAMP 3.1.0, open Tuner and play one string at a time. Mute lets you tune silently. Close the tuner to hear the amp again."; } },
+    { id: "figamp-compare", label: "Compare two FigAMP sounds",
+      keys: ["a/b", "compare tones", "compare sounds", "compare presets"],
+      answer: function () { return "In FigAMP, start on A. Click A→B to copy the sound, select B and try a change. Switch between A and B to compare. The arrow overwrites the other slot."; } },
     { id: "tremolo", label: "Black Panel tremolo",
       keys: ["tremolo", "tremolo rate", "black panel tremolo"],
-      answer: function () { return "In FigAMP 3.0.6, choose Black Panel on the AMP page. Flip the switch beside Master and turn Rate from 0.5 to 10 Hz. Double-click Rate to return to 4 Hz. Tremolo is off by default. For a 3.2 Hz example, select Hear it under Tremolo on the Black Panel card."; },
+      answer: function () { return "In FigAMP 3.1.0, choose Black Panel on the AMP page. Flip the switch beside Master and turn Rate from 0.5 to 10 Hz. Double-click Rate to return to 4 Hz. Tremolo is off by default. For a 3.2 Hz example, select Hear it under Tremolo on the Black Panel card."; },
       cards: function () { return ["figamp"]; } },
     { id: "amps", label: "Which amps are in FigAMP?",
       keys: ["which amp", "amps", "amp list", "models", "steel 50", "singer", "brit 45", "chime", "black panel", "hot 20", "liquid", "cali v", "metal", "high gain", "clean amp"],
