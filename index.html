@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guitar Amp Simulator for Mac &amp; Windows | FigAMP</title>
-<meta name="description" content="Play guitar or bass through eight amps and 20 cabinets. FigAMP 3.1.0 includes 100 presets, a tuner and Studio Room reverb. Try it free for 14 days.">
+<meta name="description" content="Play guitar or bass through eight amps, .nam captures and 20 dual-blend cabinets. FigAMP 3.3.0 adds Dual-Amp stereo, Overdrive, Wah, Practice Studio and MIDI Learn. Free 14-day trial.">
 <link rel="canonical" href="https://figproaudio.com/">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 96x96">
 <link rel="icon" type="image/png" sizes="256x256" href="/img/logo.png">
@@ -15,8 +15,8 @@
 <link rel="stylesheet" href="style.css?v=d4f4f21545">
 <link rel="stylesheet" href="chat.css">
 <meta property="og:title" content="Guitar Amp Simulator for Mac &amp; Windows | FigAMP">
-<meta property="og:description" content="Play guitar or bass through eight amps and 20 cabinets. FigAMP 3.1.0 includes 100 presets, a tuner and Studio Room reverb. Try it free for 14 days.">
-<meta property="og:image" content="https://figproaudio.com/img/figamp-3.1.0.jpg">
+<meta property="og:description" content="Play guitar or bass through eight amps, .nam captures and 20 dual-blend cabinets. FigAMP 3.3.0 adds Dual-Amp stereo, Overdrive, Wah, Practice Studio and MIDI Learn. Free 14-day trial.">
+<meta property="og:image" content="https://figproaudio.com/img/figamp-3.3.0.jpg">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -77,26 +77,26 @@
  "@id": "https://figproaudio.com/#software",
  "name": "FigAMP",
  "url": "https://figproaudio.com/",
- "description": "Guitar and bass amp simulator for Mac and Windows with eight amps, 20 cabinets, 100 level-matched presets, a chromatic tuner, A/B comparison, pedals, EQ and Studio Room reverb.",
+ "description": "Guitar and bass amp simulator for Mac and Windows with eight amps, native .nam capture playback, True Stereo Dual-Amp mode, 20 dual-blend cabinets, 100 level-matched presets, Practice Studio, Polyphonic Transpose, MIDI Learn, tuner, pedals, EQ and four reverbs.",
  "applicationCategory": "MultimediaApplication",
  "applicationSubCategory": "Audio plugin (AU, VST3, standalone)",
  "operatingSystem": "macOS 11 or later, Windows 10 or 11",
- "softwareVersion": "3.1.0",
- "image": "https://figproaudio.com/img/figamp-3.1.0.jpg",
- "screenshot": "https://figproaudio.com/img/figamp-3.1.0.jpg",
+ "softwareVersion": "3.3.0",
+ "image": "https://figproaudio.com/img/figamp-3.3.0.jpg",
+ "screenshot": "https://figproaudio.com/img/figamp-3.3.0.jpg",
  "featureList": [
-  "Black Panel tremolo with adjustable Rate from 0.5 to 10 Hz",
-  "Eight touch-sensitive classic amp voices (Singer, Brit 45, Chime 30, Black Panel, Hot 20, Liquid 100, Cali V, Steel 50)",
-  "Bass Mode with clean Blend for bass guitar",
-  "Four studio console preamps",
-  "Studio Comp, Wall Fuzz and Phase 4-Stage pedals, FigChorus and Flanger",
-  "7-band graphic EQ with a live spectrum",
-  "FET input switch on five amps",
-  "Eighteen guitar cabinets and two bass cabinets from our own speaker captures, plus your own impulse responses",
-  "Tempo-synced delay, room reverb, Stereo Shift doubler and noise gate",
-  "100 level-matched factory presets with search, favourites and .figamp import and export",
-  "Chromatic tuner with mute, A/B comparison and undo and redo",
-  "Studio Room reverb, Opto 2A compression and five mic positions on the matched Liquid 100 cabinet",
+  "Native .nam v0.5.x Neural Amp Modeler capture engine (WaveNet, LSTM and ConvNet) with automatic resampling and loudness matching",
+  "True Stereo Dual-Amp mode with independent left/right amps, Spread, Balance and cabinet linking",
+  "Opt-in Circuit Pro stage-by-stage tube topologies on Chime 30, Black Panel and Hot 20 (plus full circuit model on Brit 45)",
+  "Eight touch-sensitive classic amp voices (Singer, Brit 45, Chime 30, Black Panel with tremolo, Hot 20, Liquid 100, Cali V, Steel 50)",
+  "Practice Studio with a 30-second pre-amp DI looper, DAW-synced metronome and WAV/AIFF/MP3/FLAC backing-track player",
+  "Global Polyphonic Transpose (-12 to +12 semitones), zero extra latency when unused at 0 st",
+  "MIDI Learn for knobs, pedals, wah and looper controls plus MIDI Program Change (0-99)",
+  "Pre-amp pedalboard: Studio Comp (with Opto 2A), Inductor Wah/Auto-Wah, Wall Fuzz, 3-mode Overdrive/Boost, Phase 4-Stage and four console preamps",
+  "Dual Cabinet and IR Blender with 18 guitar cabinets, two bass cabinets, custom WAV/AIFF IRs, phase alignment and Low/High Cut filters",
+  "Four reverb modes (Legacy Hall, Studio Room, Vintage Spring, Studio Plate), tempo-synced delay, FigChorus, Flanger, Stereo Shift doubler and 7-band graphic EQ",
+  "100 level-matched factory presets with search, favourites, section locks, Input Auto-Calibrate, A/B comparison, undo/redo and .figamp preset sharing with embedded IRs",
+  "Bass Mode with time-aligned clean DI Blend and chromatic tuner with mute",
   "Resizable window (60% to 150%)"
  ],
  "keywords": "guitar amp simulator plugin, amp sim, guitar amp VST3, Audio Unit, Mac, Windows, bass amp plugin",
@@ -165,7 +165,7 @@
 
     <img class="plugin-logo" src="img/logos/figamp-320.webp" srcset="img/logos/figamp-320.webp 1x, img/logos/figamp-640.webp 2x" width="132" height="132" alt="The FigAMP logo">
     <h1>Classic amp tone,<br><span>without the hassle.</span></h1>
-    <p class="lead">FigAMP 3.1.0 gives you eight amps and 100 level-matched presets for guitar and bass. Pick an amp, press Classic Tone and play.</p>
+    <p class="lead">FigAMP 3.3.0 gives you eight amps, native .nam capture playback and 100 level-matched presets for guitar and bass. Pick an amp, press Classic Tone and play.</p>
     <div class="audition" role="group" aria-label="Dry guitar riffs" aria-describedby="dry-riff-note">
       <div class="amp-take hero-take">
         <span class="take-name">Clean dry</span>
@@ -181,12 +181,12 @@
       <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figamp">Download 14-day free trial</a>
       <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp">Buy FigAMP · <s class="was">$99</s> $49</a>
     </div>
-    <p class="small"><a href="#new31">What’s new in 3.1.0</a> · No sign-in for the trial · <a href="/guides/getting-started-with-figamp/">First session guide</a></p>
+    <p class="small"><a href="#new33">What’s new in 3.3.0</a> · No sign-in for the trial · <a href="/guides/getting-started-with-figamp/">First session guide</a></p>
     <a class="send-link" href="mailto:?subject=Fig%20Pro%20Audio%20%E2%80%93%20figamp%20download&amp;body=https://aldana-consulting-llc.moonbase.sh/download/figamp">Email myself the download link</a>
 
     <p class="small">Mac (Apple silicon and Intel) · Windows x64 · VST3 and standalone · AU on Mac</p>
     <p class="small"><a href="free-plugins.html">Free guitar EQ &amp; reverb</a> · <a href="#chain">Mix the five-plugin chain</a> · <a href="#finder" data-fb-intent="menu">Find your plugin</a></p>
-    <div class="shot"><img src="img/figamp-3.1.0.jpg" srcset="img/figamp-3.1.0.jpg 1440w, img/figamp-3.1.0@2x.jpg 2880w" sizes="(max-width: 1088px) 94vw, 1040px" width="1440" height="900" alt="FigAMP 3.1.0 with the Black Panel Swamp Pulse preset and tremolo at 4.6 Hz"></div>
+    <div class="shot"><img src="img/figamp-3.3.0.jpg" srcset="img/figamp-3.3.0.jpg 1440w, img/figamp-3.3.0@2x.jpg 2880w" sizes="(max-width: 1088px) 94vw, 1040px" width="1440" height="900" alt="FigAMP 3.3.0 with the Black Panel Swamp Pulse preset and tremolo at 4.6 Hz"></div>
   </div>
 </section>
 
@@ -294,20 +294,22 @@
 </section>
 
 <section id="new30" style="padding-top:0">
-  <div class="wrap" id="new31" style="scroll-margin-top:96px">
-    <div class="tag">New in FigAMP 3.1.0</div>
-    <h2>Dial in a sound and compare it as you play</h2>
-    <p class="sub" style="margin-bottom:16px">Your existing FigAMP licence works with 3.1.0. Older sessions keep their original amp voicings and room sound.</p>
+  <div class="wrap" id="new33" style="scroll-margin-top:96px">
+    <div id="new31" style="scroll-margin-top:96px"></div>
+    <div class="tag">New in FigAMP 3.3.0</div>
+    <h2>Neural captures, dual-amp stereo and built-in practice tools</h2>
+    <p class="sub" style="margin-bottom:16px">Your existing FigAMP licence works with 3.3.0. Older sessions and all 100 factory presets keep their exact sound.</p>
     <div class="grid">
-      <div class="card"><a href="img/presets-3.1.0.jpg" aria-label="Enlarge the FigAMP preset browser showing Black Panel sounds and favourite stars"><img class="head" src="img/presets-3.1.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP preset browser showing Black Panel sounds and favourite stars"></a><h3>Find a starting tone</h3><p>Search 100 presets by name or style. Try Swamp Pulse, then star it so you can find it under Favs next time.</p></div>
-      <div class="card"><a href="img/tuner-3.1.0.jpg" aria-label="Enlarge the chromatic tuner showing an A at 110 Hz above the Liquid 100 amp"><img class="head" src="img/tuner-3.1.0.jpg" width="1440" height="900" loading="lazy" alt="Chromatic tuner showing an A at 110 Hz above the Liquid 100 amp"></a><h3>Tune between takes</h3><p>Open Tuner and play one string. Choose Mute to tune silently. Close the tuner to hear your amp again.</p></div>
-      <div class="card"><a href="img/cab-3.1.0.jpg" aria-label="Enlarge the Liquid 100 with its matched 4×12 cabinet and mic position control"><img class="head" src="img/cab-3.1.0.jpg" width="1440" height="900" loading="lazy" alt="Liquid 100 with its matched 4×12 cabinet and mic position control"></a><h3>Move the mic</h3><p>Load Classic Tone on Liquid 100. On the CAB page, turn Mic Position to blend smoothly between five mic sounds.</p></div>
-      <div class="card"><a href="img/postfx-3.1.0.jpg" aria-label="Enlarge the FigAMP POST FX page with Studio Room switched on"><img class="head" src="img/postfx-3.1.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP POST FX page with Studio Room switched on"></a><h3>Add a little room</h3><p>Turn on Studio Room in POST FX. Play a short chord, then raise Mix until you hear the reflections between strums.</p></div>
+      <div class="card"><a href="img/nam-3.3.0.jpg" aria-label="Enlarge the FigAMP .NAM capture deck with a loaded WaveNet file"><img class="head" src="img/nam-3.3.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP 3.3.0 .NAM capture deck with a WaveNet amp file, loudness normalisation and 3-band EQ"></a><h3>Play .nam captures</h3><p>Click .NAM to load open-standard Neural Amp Modeler v0.5.x files (WaveNet, LSTM and ConvNet) right inside FigAMP’s pedalboard, IR blender and post FX.</p></div>
+      <div class="card"><a href="img/dualamp-3.3.0.jpg" aria-label="Enlarge FigAMP True Stereo Dual-Amp mode running Black Panel and Chime 30 together"><img class="head" src="img/dualamp-3.3.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP 3.3.0 running Black Panel and Chime 30 in True Stereo Dual-Amp mode with Circuit Pro"></a><h3>Dual-Amp &amp; Circuit Pro</h3><p>Run two independent amps in stereo with Spread and L/R Balance, or switch on Circuit Pro for stage-by-stage tube topologies on Chime 30, Black Panel and Hot 20.</p></div>
+      <div class="card"><a href="img/cab-3.3.0.jpg" aria-label="Enlarge the FigAMP Dual Cabinet and IR Blender showing two blended cabinets and cut filters"><img class="head" src="img/cab-3.3.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP 3.3.0 Dual Cabinet and IR Blender with Slot A, Slot B, Blend, Phase Align and Low/High Cut filters"></a><h3>Blend two cabs or IRs</h3><p>Mix any two built-in cabinets or custom WAV/AIFF IRs with independent mics, 0–2 ms phase alignment, phase flip and Low/High Cut filters.</p></div>
+      <div class="card"><a href="img/practice-3.3.0.jpg" aria-label="Enlarge the FigAMP Practice Studio with the DI Looper, Metronome and Backing-Track Player"><img class="head" src="img/practice-3.3.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP 3.3.0 Practice Studio showing the 30-second DI Looper, Metronome and Backing-Track Player"></a><h3>Practice and reamp</h3><p>Record a 30-second pre-amp DI loop to audition amps hands-free, play to a DAW-synced metronome or loop a WAV/MP3/FLAC backing track. Silenced automatically on offline bounces.</p></div>
     </div>
     <ul class="ticks" style="margin-top:18px">
-      <li><strong>Compare two sounds.</strong> Press A→B to copy your settings, switch to B and try a different gain or cabinet. Use A and B to listen back to back.</li>
-      <li><strong>Undo an edit.</strong> Step back through knob moves and preset changes with Undo and Redo. A dot beside the preset name shows you’ve changed the sound.</li>
-      <li><strong>Share a preset.</strong> Export a .figamp file and import it on another computer. You can include your own cabinet impulse response.</li>
+      <li><strong>Overdrive &amp; Inductor Wah.</strong> Shape your front end with a 3-mode Overdrive/Boost (Green 808, Gold Drive, Studio Boost with Tight switch) and an Inductor Wah with Expression, Envelope and LFO modes on the PRE page.</li>
+      <li><strong>Four reverb voices.</strong> Choose Legacy Hall, Studio Room, Vintage Spring or Studio Plate in POST FX, each with Size, Tone and unity-dry Mix.</li>
+      <li><strong>Polyphonic Transpose &amp; MIDI Learn.</strong> Shift pitch ±12 semitones with zero extra latency when left at 0 st. Right-click any control to MIDI Learn a hardware CC, and switch presets with MIDI Program Change.</li>
+      <li><strong>Auto-Calibrate, Section Locks &amp; Sharing.</strong> Click CAL and strum for 3 seconds to match your interface, lock Gate, Cab/IR, FX or Output while browsing presets, compare tones with A/B and Undo/Redo, and share .figamp files with embedded IRs.</li>
     </ul>
   </div>
 </section>
@@ -317,33 +319,32 @@
     <div>
       <h2>A whole studio chain</h2>
       <ul class="ticks">
+        <li><strong>Overdrive &amp; Inductor Wah.</strong> A 3-mode Overdrive/Boost (Green 808, Gold Drive, Studio Boost with Tight switch) and an Inductor Wah with Expression, Envelope and LFO modes sit right on the PRE pedalboard. <span class="new">New in 3.3</span></li>
+        <li><strong>Native .nam captures &amp; Dual-Amp stereo.</strong> Load open-standard .nam v0.5.x captures alongside the eight circuit-modelled amps, run two independent amps left and right, or engage opt-in Circuit Pro topologies on Chime 30, Black Panel and Hot 20. <span class="new">New in 3.3</span></li>
         <li><strong>Black Panel tremolo.</strong> Flip the switch beside Master and turn Rate from 0.5 to 10 Hz. Double-click Rate to return to 4 Hz. Try the Desert Dusk preset for tremolo with echo.</li>
-        <li><strong>Wall Fuzz.</strong> A big, sustaining op-amp fuzz pedal on the PRE page, with one Sustain knob: a thick, scooped wall of sound that works on every amp. For a 90s alt-rock rhythm tone, keep Gain low, turn Master up and let the fuzz do the work. <span class="new">New in 3.0</span></li>
-        <li><strong>7-band graphic EQ.</strong> After the cabinet, with a live spectrum and nodes you drag. <span class="new">New in 3.0</span></li>
-        <li><strong>FET input.</strong> A switch on Singer, Hot 20, Liquid 100, Cali V and Steel 50 for a tighter, hotter front end. <span class="new">New in 3.0</span></li>
-        <li><strong>FigChorus.</strong> A lush three-voice stereo chorus with Rate, Depth and Mix. <span class="new">New in 2.0</span></li>
-        <li><strong>Flanger.</strong> The classic jet-plane sweep in stereo, with Rate, Depth, Regen and Mix. <span class="new">New in 2.0</span></li>
-        <li><strong>Phase 4-Stage.</strong> A four-stage phaser pedal in front of the amp, with one Speed knob that goes from a slow swoosh to a fast warble. Flip <strong>Light Phase</strong> for the smooth, slow sweep heard on so many late-70s rock records. <span class="new">New in 2.1</span></li>
-        <li><strong>Amps voiced against the real thing.</strong> Singer, Black Panel, Steel 50 and Brit 45 are tuned against captures of real amps of their type, and 3.0 rebuilds the Brit 45 circuit from the ground up. Brit 45, Chime 30 and Black Panel gain a power-amp phase inverter that gets richer as you crank them, and the Bright switch is clearly audible on every amp. <span class="new">New in 2.0</span></li>
-        <li><strong>Touch-sensitive tube stages and power amp.</strong> The stages shift their bias when you dig in and recover as the note rings, and the class-AB power amp sags, saturates its transformer and leans on the speaker harder as you turn it up. <span class="new">New in 1.3</span></li>
-        <li><strong>Input level and VU meter.</strong> An INPUT knob with a level light matches FigAMP to your interface, so every preset hits the amp the way it was designed to, and a VU meter shows what leaves the plugin. <span class="new">New in 1.3</span></li>
-        <li><strong>Bass Mode and Blend.</strong> One switch opens up the deep lows in every amp and cab for bass guitar, and the Blend knob mixes your clean DI back in under the amp, already lined up in time and phase. <span class="new">New in 1.3.1</span></li>
+        <li><strong>Wall Fuzz.</strong> A big, sustaining op-amp fuzz pedal on the PRE page, with one Sustain knob: a thick, scooped wall of sound that works on every amp. For a 90s alt-rock rhythm tone, keep Gain low, turn Master up and let the fuzz do the work.</li>
+        <li><strong>7-band graphic EQ.</strong> After the cabinet, with a live spectrum and nodes you drag.</li>
+        <li><strong>FET input.</strong> A switch on Singer, Hot 20, Liquid 100, Cali V and Steel 50 for a tighter, hotter front end.</li>
+        <li><strong>FigChorus &amp; Flanger.</strong> A lush three-voice stereo chorus (Rate, Depth, Mix) and a classic stereo jet-plane flanger (Rate, Depth, Regen, Mix).</li>
+        <li><strong>Phase 4-Stage.</strong> A four-stage phaser pedal in front of the amp, with one Speed knob and a <strong>Light Phase</strong> switch for the smooth, slow late-70s sweep.</li>
+        <li><strong>Touch-sensitive tube stages and power amp.</strong> The stages shift their bias when you dig in and recover as the note rings, and the class-AB power amp sags, saturates its transformer and leans on the speaker harder as you turn it up.</li>
+        <li><strong>Input Auto-Calibrate, level light &amp; VU meter.</strong> Click CAL and strum for 3 seconds (or dial INPUT manually) to match FigAMP to your interface so every preset hits the amp right, and watch the output VU meter.</li>
+        <li><strong>Bass Mode and Blend.</strong> One switch opens up the deep lows in every amp and cab for bass guitar, and DI Blend mixes your clean DI back in under the amp, already lined up in time and phase.</li>
         <li><strong>Console preamps.</strong> Four studio preamp flavours in front of the amp: Brit 73, NY 312, Brit 4K and London A.</li>
-        <li><strong>Cabinets.</strong> Eighteen guitar cabinets and two bass cabinets (4x10 and 1x15), grouped by type in the menu, with a mic position control, or load your own impulse responses. Many are made from our own speaker captures, and your own IR files play at the same level as the built-in cabs. <span class="new">New in 2.0</span></li>
-        <li><strong>Delay.</strong> Syncs to your session tempo, with warm, darkening repeats and ping-pong.</li>
-        <li><strong>Room.</strong> Switch on Studio Room for early reflections and a short decay, or leave it off for the original hall.</li>
-        <li><strong>Studio Comp.</strong> Even out your picking before it hits the amp. Switch to Opto 2A for a smoother response.</li>
-        <li><strong>Doubler (Stereo Shift).</strong> A detune doubler for wide, thick rhythm parts.</li>
-        <li><strong>Noise gate, Stereo/Mono and Polarity switches.</strong> Quiet high gain, the right width for any track, and a polarity flip for blending with a DI or a second amp.</li>
+        <li><strong>Dual Cabinet &amp; IR Blender.</strong> Eighteen guitar cabinets, two bass cabinets (4x10 and 1x15) and two custom WAV/AIFF IR slots with A↔B Blend, 0–2 ms phase alignment, phase flip and Low/High Cut filters.</li>
+        <li><strong>Delay &amp; four reverbs.</strong> Tempo-synced stereo echo with warm darkening repeats and ping-pong, plus Legacy Hall, Studio Room, Vintage Spring and Studio Plate reverbs with Tone.</li>
+        <li><strong>Studio Comp &amp; Opto 2A.</strong> Even out your picking before it hits the amp, or switch to Opto 2A for smoother optical levelling.</li>
+        <li><strong>Doubler (Stereo Shift), Transpose, MIDI Learn &amp; Practice Studio.</strong> Widen rhythm parts, shift tuning ±12 semitones, map any control to a MIDI controller, and practice with the built-in 30-second DI looper, metronome and backing-track player.</li>
+        <li><strong>Noise gate, section locks, Stereo/Mono &amp; Polarity.</strong> Quiet high gain, lock Gate, Cab/IR, FX or Output across presets, choose stereo or mono width, and flip polarity when blending with a DI or second amp.</li>
       </ul>
     </div>
-    <img src="img/amp-Liquid100-3.1.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP 3.1.0 with Liquid 100 selected and the Classic Lead preset loaded">
+    <img src="img/amp-Liquid100-3.3.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP 3.3.0 with Liquid 100 selected and the Classic Lead preset loaded">
   </div>
 </section>
 
 <section>
   <div class="wrap split">
-    <img src="img/pedals-3.1.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP PRE page with Opto 2A compression, Light Phase and the Brit 73 console preamp enabled">
+    <img src="img/pedals-3.3.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP 3.3.0 PRE page with Opto 2A compression, Inductor Wah, Wall Fuzz, Overdrive, Light Phase and the Brit 73 console preamp">
     <div>
       <h2>Made to be easy</h2>
       <ul class="ticks">
@@ -374,7 +375,7 @@
       </ul>
       <p style="margin-top:16px"><a href="/guides/record-bass-di-and-amp-at-home/">Read the bass DI and amp guide</a></p>
     </div>
-    <img src="img/amp-BassMode-3.1.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP 3.1.0 on Black Panel Bass Clean Thump with Bass Mode on, DI Blend at 50% and Tremolo off">
+    <img src="img/amp-BassMode-3.3.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP 3.3.0 on Black Panel Bass Clean Thump with Bass Mode on, DI Blend at 50% and Tremolo off">
   </div>
 </section>
 
@@ -494,14 +495,14 @@
 </main>
 <footer>
   <div class="wrap">
-    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigAMP 3.1.0</div>
+    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigAMP 3.3.0</div>
     <div><a href="why.html">Why FigAMP</a> · <a href="figguteq.html">FigGutEQ</a> · <a href="figstrip.html">FigSTRIP</a> · <a href="figtecheq.html">FigTECH EQ</a> · <a href="figspliteq.html">FigSplitEQ</a> · <a href="figmeridian.html">FigMeridian</a> · <a href="figverb.html">FigVERB</a> · <a href="https://aldana-consulting-llc.moonbase.sh/download/figguteq">Get FigGutEQ free</a> · <a href="/guides/">Guides</a> · <a href="support.html">Support</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
   </div>
   <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigAMP models classic amplifier styles and isn't affiliated with or endorsed by any amplifier or console maker.</div>
 </footer>
 <script src="split-launch.js?v=131" defer></script>
 <script src="meridian-launch.js?v=031" defer></script>
-<script src="chat.js?v=9ab65e2a03" defer></script>
+<script src="chat.js?v=25f33a82c1" defer></script>
 <script src="nav.js" defer></script>
 <script src="audio-demos.js" defer></script>
 <script src="chain.js?v=823f063e34" defer></script>
