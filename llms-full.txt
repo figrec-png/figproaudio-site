@@ -127,20 +127,25 @@ Fast attack, thick lows and cutting mids.
 
 We ran the same dry guitar take through Hot 20 and Liquid 100 with the FET input on. Hot 20 uses the NY 312 preamp, a 4×12 Hot Rod 20W cabinet and a touch of delay. Liquid 100, Cali V and Steel 50 use the Brit 73 preamp and British 4×12 cabinets. On Liquid 100, the stereo Doubler widens the single guitar. The Black Panel demos use Classic Clean with the NY 312 console preamp, Drive at 3 and Level at 0 dB. For the Tremolo demo, we set Rate to 3.2 Hz, Room Size to 7.1 and Mix to 37.5%. For FigChorus on Black Panel, we set Rate to 0.77 Hz and Mix to 85%, with light compression, a 16% Doubler mix and a 324 ms delay. The Flanger and Phaser demos use the clean riff on Brit 45. For Wall Fuzz on Liquid 100, we switched off the FET input and set Sustain to 8.1, amp Gain to 2.5 and the stereo Doubler mix to 30%.
 
-### New in FigAMP 3.4.0
+### New in FigAMP 3.4.0 · Official A2 NAM
 
 Your existing FigAMP licence works with 3.4.0. Older sessions and all 100 factory presets remain bit-exact.
 
-- Play A1 & A2 .nam captures. Click .NAM to load Neural Amp Modeler v0.5.x–v0.7.0 files—including official A2 Full & A2 Lite slimmable captures—on a custom alligator-tolex tube head that displays your capture name right on the faceplate.
-- Official A2 NAM Core v0.7.0 & A2 Fast Path. Switch between A2 Full and A2 Lite quality tiers live without reloading, run Slimmable WaveNets, FiLM/conditioned models, LSTM, ConvNet, Linear (direct & FFT) and Sequential captures with automatic 44.1–192 kHz resampling and loudness matching.
-- Dual-Amp & Circuit Pro. Run two independent amps in stereo with Spread, L/R Balance and phase-coherent Clean DI blend, or switch on Circuit Pro for stage-by-stage tube topologies on Chime 30, Black Panel and Hot 20.
-- Hardened IO & signal-chain clarity. Unclipped top-bar Output & VU metering, true signal-flow page order (PRE → AMP → CAB → EQ → POST FX), smooth latency-compensated .NAM switching, and rock-solid Auto-Calibrate & MIDI tuner mute handling.
-- Blend two cabs or IRs. Mix any two built-in cabinets or custom WAV/AIFF IRs with independent mics, 0–2 ms phase alignment, phase flip and Low/High Cut filters.
-- Practice and reamp. Record a 30-second pre-amp DI loop to audition amps hands-free, play to a DAW-synced metronome or loop a WAV/MP3/FLAC backing track. Silenced automatically on offline bounces.
-- Overdrive & Inductor Wah. Shape your front end with a 3-mode Overdrive/Boost (Green 808, Gold Drive, Studio Boost with Tight switch) and an Inductor Wah with Expression, Envelope and LFO modes on the PRE page.
-- Four reverb voices. Choose Legacy Hall, Studio Room, Vintage Spring or Studio Plate in POST FX, each with Size, Tone and unity-dry Mix.
-- Polyphonic Transpose & MIDI Learn. Shift pitch ±12 semitones with zero extra latency when left at 0 st. Right-click any control to MIDI Learn a hardware CC, and switch presets with MIDI Program Change.
-- Auto-Calibrate, Section Locks & Sharing. Click CAL and strum for 3 seconds to match your interface, lock Gate, Cab/IR, FX or Output while browsing presets, compare tones with A/B and Undo/Redo, and share .figamp files with embedded IRs.
+What you can do in the .NAM amp head:
+- Load official A1 & A2 .nam files (v0.5.x, v0.6.x & v0.7.0). Powered by the official Neural Amp Modeler Core v0.7.0 engine with the optimized A2 fast path: supports A2 Full & A2 Lite slimmable captures, Slimmable WaveNets, full WaveNets (with FiLM & conditioning models), LSTMs, ConvNets, Direct/FFT Linear models and Sequential chains.
+- Switch A2 quality tiers live without reloading. Click A2 FULL or A2 LITE (or pick from the compact tier menu on multi-tier captures) to compare maximum studio resolution against ultra-low-CPU live playback. Your selected tier saves automatically in DAW sessions, user presets, A/B compare and Undo/Redo.
+- See your capture right on the amp & shape it fast. The loaded .nam filename shows on both the machined brass plaque and brushed faceplate of the alligator-skin tolex tube head, alongside Input Drive (−12 to +12 dB), neutral-centered Bass / Middle / Treble 3-band EQ and Output (−18 to +18 dB).
+- Automatic sample-rate conversion, loudness matching & smart cab bypass. Plays any capture rate cleanly across 44.1–192 kHz with automatic host latency compensation. Flip NORM to match embedded capture loudness metadata, and flip CAB off for full-rig captures (auto-detected on load) or on to run amp-only captures into FigAMP’s Dual Cabinet & IR Blender.
+- Build a complete studio or Dual-Amp rig around any capture. Stack all six PRE pedals in front, blend two cabinets/IRs after, sculpt with the 7-band graphic EQ and Post FX, reamp a 30-second DI loop hands-free, or pair a .NAM capture on Rig L with any of FigAMP’s eight circuit-modelled amps on Rig R in True Stereo Dual-Amp mode.
+
+All FigAMP 3.4.0 improvements:
+- Official A2 NAM Core v0.7.0 integration with A2 Fast Path, live A2 Full / A2 Lite tier switching, hardened .nam validator, and zero-allocation real-time audio execution.
+- All-new boutique alligator-skin tolex glowing-tube .NAM amp head UI with live capture filename on plaque and faceplate.
+- Unclipped top-bar IO & metering so Output, Output Lock and the stereo VU meter stay crisp and fully visible across every window size.
+- True signal-flow page order (PRE → AMP → CAB → EQ → POST FX) and Dual-Amp-aware cabinet status indicator.
+- Phase-coherent Dual-Amp Clean DI Blend (polarity-aligned across Rig L and Rig R) and smooth latency-compensated .NAM on/off switching.
+- Hardened Auto-Calibrate (CAL) against concurrent DAW automation, stream resets and session recalls, self-healing MIDI tuner mute, per-channel output safety sanitization, and clean zero-tail neural resets on offline DAW bounces.
+- 100% bit-exact backward compatibility across all 100 factory presets and existing DAW sessions.
 
 ### A whole studio chain
 - Official A1 & A2 .nam captures & tube .NAM head. Load Neural Amp Modeler v0.5.x–v0.7.0 files—including A2 Full & A2 Lite slimmable captures—on a boutique alligator-tolex tube head right inside FigAMP’s pedalboard, Dual Cab/IR Blender and post FX. New in 3.4
