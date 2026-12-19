@@ -7,7 +7,7 @@
 - [FigAMP](https://figproaudio.com/) is a guitar and bass amp simulator for Mac and Windows. Version 3.4.0 includes official A1 & A2 .nam Neural Amp Modeler v0.5.x–v0.7.0 capture playback (A2 Full & A2 Lite slimmable tiers via the A2 fast path, WaveNet, LSTM, ConvNet, Linear and Sequential) on a boutique alligator-tolex tube .NAM head with faceplate capture readout, True Stereo Dual-Amp mode with phase-coherent Clean DI blend, opt-in Circuit Pro stage-by-stage tube topologies (on Chime 30, Black Panel and Hot 20, plus full circuit modelling on Brit 45), Practice Studio (30-second pre-amp DI looper with Reamp mode, DAW-synced metronome and WAV/AIFF/MP3/FLAC backing-track player), Global Polyphonic Transpose (±12 semitones, zero extra latency at 0 st), MIDI Learn & Program Change, 3-mode Overdrive/Boost, Inductor Wah/Auto-Wah, Dual Cabinet & IR Blender with phase alignment and Low/High Cut filters, four reverbs (Legacy Hall, Studio Room, Vintage Spring, Studio Plate), Input Auto-Calibrate, global section locks, 100 level-matched presets, favourites, A/B comparison, undo and redo, a chromatic tuner with mute, and .figamp preset sharing with optional embedded cabinet IRs. The eight amps are Singer, Brit 45, Chime 30, Black Panel, Hot 20, Liquid 100, Cali V and Steel 50. Each has a Classic Tone button. Choose from 18 guitar cabinets, two bass cabinets or custom WAV/AIFF impulse responses. Bass Mode and DI Blend let you mix in the original bass. Other features include Black Panel tremolo, five mic positions on the matched Liquid 100 cabinet, four console preamps, Studio Comp with Opto 2A, Wall Fuzz, Phase 4-Stage, graphic EQ, FigChorus, Flanger, Stereo Shift and tempo-synced delay. AU on Mac, VST3 and standalone on both platforms. $49 (MSRP $99). [Buy FigAMP](https://aldana-consulting-llc.moonbase.sh/buy/figamp) or [download the 14-day trial](https://aldana-consulting-llc.moonbase.sh/download/figamp).
 - [FigGutEQ](https://figproaudio.com/figguteq.html): the guitar-only EQ, built to sit next to FigAMP. Eight bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut) with frequency and note readouts; Pick Attack (boost or cut only on the pick transient); Tuning Lock (marks open strings and moves the low end with the tuning, Standard E down to 8-string F#); resizable Precision editor with individual IN and OUT traces, spectrum Hold and note and level readouts; zero latency with optional 2x/4x oversampling; STEREO/MONO switch with L/R meters; 18 presets, each in a PRE AMP and a POST AMP version. Version 1.3.0. Price: free, activated once with a free account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figguteq.
 - [FigSTRIP](https://figproaudio.com/figstrip.html): channel strip plugin. Six sections in any order: Preamp (stepped or continuous gain, level-matched Drive, transformer), Filters (18 dB/oct high-pass, 12 dB/oct low-pass, can feed the sidechain), Dynamics (compressor with RMS/peak detection, auto release and auto make-up, plus gate/expander, external sidechain), Color EQ (broad stepped bands with a Fine mode), G EQ (four parametric bands) and Tape (drive, saturation, Warmth, output transformer, clip at -0.3 dBFS). Output with fader, pan, polarity, Mix and Auto Gain. Channel and Bus modes; Bus mode adds a glue compressor for mix buses and groups. 2x/4x oversampling or Zero Latency mode; mono, stereo and mono-to-stereo; undo/redo, A/B, 52 factory presets and your own presets in folders. Version 1.1.0. Price: $39 launch price (MSRP $79). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figstrip. Trial: https://aldana-consulting-llc.moonbase.sh/download/figstrip.
-- [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modelled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Analog panel: response display, INPUT, level-compensated DRIVE, MIX, WIDTH, analog pair variance, tube hum and noise (50/60 Hz), Off/2x/4x/8x oversampling with minimum or linear phase and a separate offline render setting. 15 factory presets, A/B, copy and paste. Audio Unit, VST3, CLAP and standalone; macOS 12 or later (Apple Silicon or Intel) or Windows 10/11 64-bit. Version 1.2.0. Price: $49 introductory price (MSRP $99). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figtecheq. Trial: https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
+- [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modelled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Each unit has optional BODY, DIP and PRESENCE bands and high-pass and low-pass filters. The analog panel includes a response display, INPUT, compensated DRIVE, MIX, WIDTH, pair variance, optional hum and noise, and up to 8x oversampling with separate offline settings. MATCH measures three seconds of active audio and holds the trim. Hold MID or SIDE to monitor in stereo. There are 150 searchable presets in 13 categories, including 30 Quick Fixes, plus A/B, copy and paste. Audio Unit, VST3, CLAP and standalone on macOS 12 or later (Apple silicon or Intel). VST3, CLAP and standalone on Windows 10 or 11 x64. Version 1.3.0. Introductory price $49 (MSRP $99). Buy at https://aldana-consulting-llc.moonbase.sh/buy/figtecheq. Download the trial at https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
 - [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 260 presets, including 130 industrial sounds, a 16-step sequencer and an arpeggiator. [Compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 0.3.1 runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. MSRP $99, first 30 days $49 or $39 for prior paid customers. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
 - [FigSplitEQ](https://figproaudio.com/figspliteq.html) separates attack and sustain for independent EQ and dynamics. Version 1.4.0 improves separation, Natural and Linear phase modes, Auto Gain and Band Solo. It includes 120 factory presets in 12 categories, a 14-day trial and a perpetual licence. MSRP $99. For the first 30 days the price is $49, or $39 for prior paid Fig Pro Audio customers. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figspliteq/).
 - [FigVERB](https://figproaudio.com/figverb.html): free reverb plugin made for guitar on Mac (Audio Unit and VST3, macOS 11 or later, Apple Silicon or Intel) and Windows (64-bit VST3). Five modes, each its own reverb: Hall, Plate, Room, Chamber and Ambience. Controls: Mode, Decay (0.2 to 20 s, scaled per mode, shown on the interactive decay graph), Pre-Delay (0 to 250 ms), Size, Tone, Low Cut on the reverb only (20 to 500 Hz), Mod, Duck, Mix (equal power), Output and Bypass. Click-free mode switching, zero latency, mono or stereo in, 44.1 to 192 kHz. 28 factory presets and user presets. Version 1.1.0 adds Mix Lock, stereo output meters and 15 guitar presets. Drag horizontally for Decay and vertically for Tone. Hear the new sounds at https://figproaudio.com/figverb.html#presets. Decay, Tone and Mod follow Mode and Size changes, pending notes survive Pre-Delay and automation and ducking stay consistent across buffer sizes. Price: free; activate with a free Fig Pro Audio account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figverb.
@@ -212,7 +212,7 @@ New · Tube program EQ
 
 ### Meet FigTECH EQ
 
-FigTECH EQ is a stereo program equalizer inspired by classic 1960s passive tube program EQs: the low-end boost-and-cut trick, a sweet high boost, tubes and transformers, and two units racked as a pair in Link, Dual or Mid-Side. 15 factory presets for drums, vocals, guitars, the mix bus and mastering. Meet FigTECH EQ
+FigTECH EQ pairs two vintage-style tube equalizers. Boost and cut the lows together, shape the mids or add air to the sides of your mix. Start with one of 150 presets, then use MATCH to compare at a similar volume. Meet FigTECH EQ
 
 ### Get FigAMP
 
@@ -522,13 +522,11 @@ Try every feature for 14 days without signing in. After purchase, activate with 
 ## Two tube EQs,
 racked as a pair.
 
-FigTECH EQ is a stereo program equalizer inspired by classic 1960s passive tube program EQs. The passive network is modelled part by part, then a tube makeup stage and input and output transformers bring back the level and add the colour. Two complete units share one window: link them, run left and right apart, or split mid and side.
+Give a kick more weight, bring a vocal forward or clear rumble from the sides of a mix. Shape the lows, mids and highs, then match levels to hear what changed.
 
-Buy FigTECH EQ · $99 $49 Try it free for 14 days
+Download 14-day free trial · Buy FigTECH EQ · $99 $49
 
-New in 1.2.0 · Mac (Apple Silicon and Intel) and Windows · AU, VST3, CLAP and standalone app
-
-Hear every Fig plugin
+New in 1.3.0 · Mac (Apple Silicon and Intel) and Windows · AU, VST3, CLAP and standalone app
 
 ### Hear FigTECH EQ in a real chain
 
@@ -560,7 +558,7 @@ Colour
 
 #### Tubes and transformers
 
-EQ OUT takes the network out but leaves the tubes and transformers in circuit, as on the hardware. Push them and the tubes add mostly second harmonic while the transformers thicken the lows.
+EQ OUT bypasses the EQ bands and filters while the tubes and transformers stay in circuit. Push them and the tubes add mostly second harmonic while the transformers thicken the lows.
 
 Level
 
@@ -590,7 +588,7 @@ CPSBoth at 5Both at 10
 
 ### Link, Dual or Mid-Side
 
-Every control exists twice, once for each unit. The keys on the brand plate decide how the pair is used, and switching fades so it never clicks.
+Each unit has its own EQ settings. Choose how the pair processes your track with the three keys on the left.
 
 #### LINK
 
@@ -608,41 +606,49 @@ COPY L>R and COPY R>L copy one unit's settings to the other, and on a mono track
 
 ### The analog panel
 
-Open ANALOG PANEL for the response curve and the controls the original panel never had.
+Open ANALOG PANEL to shape the midrange and compare levels. The graph shows the EQ at your current sample rate and oversampling setting, including the MIX blend. Hover for values or click to change the scale.
 
-#### Input and Drive
+#### Shape the mids
 
-INPUT sets the level into the units. DRIVE sets how hard the hardware works and scales the output back by the same amount, so it changes the colour, not the level.
+Use BODY to fill out a thin guitar, DIP to soften a nasal vocal and PRESENCE to bring the words forward. Use HIGH PASS and LOW PASS to trim the frequency extremes.
+
+#### Match the level
+
+Play a phrase and click MATCH. After three seconds of active audio, FigTECH EQ holds the gain correction. Switch POWER off and on to compare. RESET clears the trim.
+
+#### Listen to the sides
+
+Hold MID or SIDE during stereo playback to hear each part on its own. Try Side Rumble to filter low frequencies on the sides while leaving the centre EQ flat.
+
+#### Tube and transformer colour
+
+Set the input level with INPUT. Turn up DRIVE to push the tubes and transformers. PAIR VARIANCE adds small differences between channels. HUM & NOISE adds optional hiss and 50 or 60 Hz hum.
 
 #### Mix and Width
 
-MIX blends in the dry signal, kept in time and in phase so it never sounds hollow. WIDTH runs from mono to twice the side signal.
+Blend in the dry signal with MIX. Try a strong EQ setting on a drum bus, then turn MIX down until the transients feel right. WIDTH goes from mono to twice the original side level.
 
-#### Pair variance and hum
+#### Playback and export
 
-PAIR VARIANCE gives each channel its own small component tolerances and tube match, like two real units. HUM & NOISE adds the hardware's faint mains hum and hiss, at 50 or 60 Hz, if you want it.
-
-#### Oversampling
-
-Off, 2x, 4x or 8x while playing, with minimum or linear phase filters, and its own setting for offline bounces.
+Choose up to 8x oversampling, with separate settings for playback and offline export. Pick minimum phase for lower latency or linear phase for the oversampling filters.
 
 ### Made for real sessions
-- 15 factory presets for drums, bass, vocals, guitars, the mix bus and mastering, from Kick Weight to M/S Master Air, plus your own presets in folders.
+- 150 factory presets in 13 categories. Search for Vocal Mud, Guitar Cab Fizz or Kick and Bass Clash among the 30 Quick Fixes. Save your own settings in folders.
 - A/B compare, with each slot keeping its own edits.
 - Copy and paste settings between instances, sessions and computers.
-- Unity gain when flat, so with every boost and cut at 0 the level through the unit doesn't change.
+- Neutral starting point. Init (Flat) resets the EQ and clears the matching trim.
 - A resizable window, from 75% to 200%, that remembers its size.
 - Works in your DAW as an Audio Unit, VST3 or CLAP plugin, or on its own as a standalone app.
 
-### What’s new in FigTECH EQ 1.2.0
+### What’s new in FigTECH EQ 1.3.0
 
-Smoother DRIVE automation. Level compensation now follows the dial sample by sample, even when your DAW uses a large buffer.
+135 new presets. The 15 originals are still here. We added 105 starting points for instruments and mixes, plus 30 Quick Fixes for common recording problems.
 
-Refined high frequencies. HIGH BOOST and the 20 kHz HIGH ATTEN setting follow the circuit model more closely. If you reopen a mix, check the top end, especially with oversampling off.
+Three mid bands and two filters per unit. Shape each side of a guitar pair independently or filter the stereo sides of a mix. Older sessions open with the new bands and filters off.
 
-Cleaner Mid-Side changes. Switching into or out of M-S clears the old filter tails during the fade.
+Level matching and solo monitoring. Compare the processed and bypassed sound at a similar volume. Hold MID or SIDE to check what you’re changing, then release to hear the full mix.
 
-Preserve the first attack on export. Offline oversampling now starts with the first sample, so a kick or snare right at the start of a bounce keeps its attack.
+Smoother transitions. Changes to routing, oversampling and pair variance now fade more smoothly. The graph also follows MIX and the active processing rate.
 
 ### Get FigTECH EQ
 
@@ -906,7 +912,7 @@ Yes. Turn on Bass Mode, pick the 4x10 or 1x15 bass cabinet and turn up Blend to 
 
 #### Is there a Fig plugin for the classic tube EQ low-end boost-and-cut trick?
 
-Yes: FigTECH EQ, a stereo tube program EQ inspired by classic 1960s passive tube program EQs. Boost and attenuate the same low frequency (20, 30, 60 or 100 Hz) together for the tight low end, and add a sweet high boost from 3 to 16 kHz. Two units are racked as a pair in Link, Dual (L/R) or Mid-Side. AU, VST3, CLAP and standalone, $49 (MSRP $99).
+Yes. FigTECH EQ lets you boost and attenuate at 20, 30, 60 or 100 Hz at the same time. Try Kick Weight, then adjust LOW BOOST and LOW ATTEN to taste. Version 1.3.0 adds three mid bands, two cut filters and level matching. The 150 presets include 30 Quick Fixes. Choose Link, Dual or Mid-Side in AU, VST3, CLAP or standalone. The introductory price is $49 (MSRP $99).
 
 #### What is an EQ made specifically for guitar?
 
@@ -1058,11 +1064,11 @@ Run the downloaded installer, FigSTRIP-1.1.0-Windows-Setup.exe. It installs FigS
 
 Mac (FigTECH EQ)
 
-Quit your DAW and open FigTECH-EQ-1.2.0-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. Choose the formats you need on the Customize screen, then reopen your DAW.
+Quit your DAW and open FigTECH-EQ-1.3.0-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. Choose the formats you need on the Customize screen, then reopen your DAW.
 
 Windows (FigTECH EQ)
 
-Download FigTECH-EQ-1.2.0-Windows-Setup.exe. This Windows installer is unsigned, so Windows may display a warning. Close your DAW before installing. Choose VST3, CLAP or the standalone app, then reopen your DAW and rescan your plugins if needed.
+Download FigTECH-EQ-1.3.0-Windows-Setup.exe. This Windows installer is unsigned, so Windows may display a warning. Close your DAW before installing. Choose VST3, CLAP or the standalone app, then reopen your DAW and rescan your plugins if needed.
 
 Mac (FigVERB)
 
@@ -1597,7 +1603,7 @@ Related guides: How to dial an amp sim for the mix, not for solo · How to recor
 
 By Al, developer of FigAMP and FigTECH EQ
 
-FigTECH EQ is a stereo program equalizer inspired by classic 1960s passive tube program EQs. It doesn't have many controls, and that's the point: a few broad, musical moves, then tubes and transformers to round them off. This guide covers where to put it, how to set up the pair of units, the low-end trick these equalizers are famous for, and the analog panel.
+FigTECH EQ puts two tube program equalizers in one window. Start with a preset, adjust the lows and highs on the faceplate, then open the analog panel to work on the mids and compare at a similar level.
 
 ### Install it and put it in the right place
 
@@ -1605,13 +1611,13 @@ Download the free 14-day trial. Run the installer and restart your DAW. On Mac i
 
 Load FigTECH EQ on a track and look for TRIAL with the days remaining. You can use every feature without signing in. The 14 days start when FigTECH EQ first loads, which can happen during a DAW scan. Trouble starting the trial? (https://figproaudio.com/support.html#trials)
 
-FigTECH EQ is a tone shaper, not a surgical fixer. Put it where you want broad colour:
+Try FigTECH EQ on individual tracks or across a mix.
 - On a single track such as kick, bass, vocal or a guitar bus, after any corrective EQ.
 - On the mix bus or master, for gentle weight and air across the whole mix.
 
 ### Choose Link, Dual or Mid-Side
 
-Two complete units share one window, and every control exists twice. The keys on the brand plate decide how the pair is used:
+Use the buttons on the left to choose how the two sets of EQ controls work together.
 - LINK: one set of controls for both channels. Each channel still has its own circuit, so the two sides saturate on their own, like two hardware units. Start here.
 - DUAL: unit A on the left and unit B on the right, each with its own settings. Good for doubled guitars, stereo pairs or fixing a lopsided mix.
 - M-S: unit A on the mid and unit B on the side. Add weight to the centre and air to the edges of a master.
@@ -1620,7 +1626,7 @@ COPY L>R and COPY R>L copy one unit's settings to the other. On a mono track Fig
 
 ### Start from a preset
 
-There are 15 factory presets for drums, bass, vocals, guitars, the mix bus and mastering, from Kick Weight to M/S Master Air. Pick the one closest to your source, then adjust. Save your own presets in folders, and use A/B to compare two settings, each keeping its own edits.
+Open PRESETS and search the 150 factory sounds by name or description. Try Vocal Mud on a close vocal or Guitar Cab Fizz on a bright amp track. Both are in Quick Fixes, a set of 30 presets for specific problems. Click to audition, press Enter to load and close, then use SAVE to keep your edits.
 
 ### Use the low-end trick
 
@@ -1636,13 +1642,23 @@ Try it on a kick drum or bass: set CPS to 60 Hz, bring LOW BOOST up until the bo
 
 Hover over any dial to see its setting and what it does in dB.
 
+### Shape the midrange
+
+Open ANALOG PANEL. Bring up BODY for weight or PRESENCE for definition. If a vocal sounds boxy, set DIP to 400 Hz and try a 2 dB cut. Turn the amount back to zero to hear the difference. Use HIGH PASS for rumble and LOW PASS for unwanted top end.
+
+### Check the sides of a stereo mix
+
+On a stereo track, load Side Rumble from Quick Fixes. It selects M-S and sets a 120 Hz high-pass filter on the side channel. Hold SIDE to hear the filtered signal. Release it to hear the full mix, then hold MID to check the kick and bass. The solo buttons are for monitoring and stay out of offline exports.
+
 ### Set the level and compare fairly
 
-Boosts make things louder, and louder always sounds better. Use OUTPUT (off to +12 dB) and the VU meters, where 0 VU is -18 dBFS, to match the level, then flip EQ IN/OUT to hear the difference. EQ OUT takes the equalizer out but leaves the tubes and transformers in circuit, as on the hardware. POWER off is a true bypass. With every boost and cut at 0, the level through the unit doesn't change.
+Loop a representative phrase, open ANALOG PANEL and click MATCH. After three seconds of active audio, the level correction stays fixed. Toggle POWER to compare with the unprocessed sound. Watch the peak lights because matching average level can still raise peaks. If you change the EQ or MIX, measure again. RESET clears the trim.
+
+Use EQ OUT to hear the tubes and transformers without the EQ bands or filters. Use POWER for full bypass.
 
 ### Open the analog panel
 
-Click ANALOG PANEL for the response curve and the controls the original panel never had:
+Hover over the graph to read the response at a frequency. Click it to change the vertical scale. The curve follows the EQ and MIX settings.
 - INPUT and DRIVE: DRIVE sets how hard the tubes and transformers work and scales the output back by the same amount, so it changes the colour, not the level. The tubes add mostly second harmonic and the transformers thicken the lows.
 - MIX and WIDTH: MIX blends in the dry signal, kept in time and in phase. WIDTH runs from mono to twice the side signal.
 - PAIR VARIANCE and HUM & NOISE: small differences between the two channels like two real units, and the hardware's faint mains hum and hiss at 50 or 60 Hz, if you want them.
