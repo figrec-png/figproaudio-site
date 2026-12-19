@@ -49,12 +49,12 @@
       formats: "Mac: macOS 12 or later, Apple Silicon or Intel, Audio Unit, VST3, CLAP and standalone. Windows: 10 or 11, 64-bit, VST3, CLAP and standalone."
     },
     figspliteq: {
-      name: "FigSplitEQ", role: "Transient and tonal EQ", page: "figspliteq.html", img: "img/figspliteq-1.3.1.png",
+      name: "FigSplitEQ", role: "Transient and tonal EQ", page: "figspliteq.html", img: "img/figspliteq-1.4.0.png",
       get price() { return window.figSplitIntro && window.figSplitIntro() ? 49 : 99; },
       msrp: 99, priceNote: "Launch price, $39 for existing paid customers", mac: true, win: true,
-      line: "Shape attack and sustain separately with eight EQ bands, dynamics and 70 presets.",
-      install: { mac: "open the signed and notarized FigSplitEQ package. Choose AU or VST3 under Customize.",
-        win: "use the FigSplitEQ x64 VST3 installer. It is unsigned and Windows may show a SmartScreen warning." },
+      line: "FigSplitEQ 1.4.0 gives attack and sustain separate EQ curves, with eight bands, spectral dynamics and 120 factory presets.",
+      install: { mac: "open the signed and notarized installer FigSplitEQ-1.4.0-Mac.pkg. Choose AU or VST3 under Customize.",
+        win: "use the FigSplitEQ-1.4.0-Windows-Setup.exe x64 VST3 installer. It is unsigned and Windows may show a SmartScreen warning." },
       activate: "click TRIAL or choose Activate license in FigSplitEQ settings",
       formats: "AU and VST3 for macOS 12 or later on Apple silicon or Intel. VST3 on Windows x64."
     },
@@ -173,7 +173,8 @@
       keys: ["preset", "presets", "save", "my presets", "delete preset", "presets folder", "favorite", "favourite", "my sound"],
       answer: function (p) {
         if (p.id === "figamp") return "Click the preset name in FigAMP to browse 100 factory presets. Star a sound to add it to Favs. Choose Save to name your own sound and find it under Mine. Use Export and Import to share .figamp files. Presets live in Library › Audio › Presets › Fig Audio › FigAMP on a Mac and %APPDATA%\\Fig Audio\\FigAMP\\Presets on Windows.";
-        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 100 factory presets, FigGutEQ 18, FigSTRIP 52, FigTECH EQ 15 and FigVERB 28."; } },
+        if (p.id === "figspliteq") return "Click the preset name to browse 120 factory presets in 12 categories, plus Init. Click SAVE to name your own setting. Find saved presets in ~/Library/Audio/Presets/Fig Audio/FigSplitEQ on Mac or %APPDATA%\\Fig Audio\\FigSplitEQ\\Presets on Windows.";
+        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 100 factory presets, FigGutEQ 18, FigSTRIP 52, FigTECH EQ 15, FigSplitEQ 120 and FigVERB 28."; } },
     { id: "latency", label: "Latency for tracking",
       keys: ["latency", "delay when", "lag", "tracking", "real time", "realtime", "zero latency"],
       answer: function () { return "FigVERB adds no latency, and neither does FigGutEQ at 1x (its optional 2x and 4x oversampling adds under a tenth of a millisecond). FigSTRIP has a Zero Latency mode for tracking, next to its 2x and 4x oversampling. FigTECH EQ lets you turn oversampling off while you play and keep it on for offline bounces. FigSplitEQ has a lower-latency Live mode for tracking."; } },
