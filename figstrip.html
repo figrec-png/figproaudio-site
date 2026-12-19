@@ -79,6 +79,20 @@
 #presets .listen-dry { width: 100%; max-width: none; margin: 16px 0 0; }
 .split img.tall { max-width: 420px; justify-self: center; width: 100%; height: auto; }
 @media (max-width: 640px) { .shots { grid-template-columns: 1fr; } }
+#uc1 { padding: 0 0 72px; scroll-margin-top: 90px; }
+.uc1-strip { display: grid; gap: 34px; grid-template-columns: 1.55fr 1fr; align-items: center; }
+.uc1-strip p { color: var(--muted); margin: 10px 0; }
+.uc1-strip strong { color: var(--text); }
+.uc1-strip .uc1-note { font-size: 14px; margin-bottom: 0; }
+.uc1-actions { margin: 20px 0 12px; display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; }
+.uc1-keys { background: linear-gradient(140deg,#202636,#12151a); border: 1px solid #42485a; border-radius: var(--radius); padding: 25px; }
+.uc1-keys h3 { margin: 0; font: 700 14px var(--mono); text-transform: uppercase; letter-spacing: 1.8px; color: var(--gold-hi); }
+.uc1-keys ol { list-style: none; padding: 0; counter-reset: key; display: grid; gap: 12px; margin: 22px 0; grid-template-columns: 1fr 1fr; }
+.uc1-keys li { counter-increment: key; display: flex; gap: 9px; align-items: center; font-size: 14px; line-height: 1.3; }
+.uc1-keys li::before { content: counter(key); flex: 0 0 30px; line-height: 30px; text-align: center; background: #101622; color: var(--plum-light); font-family: var(--mono); border: 1px solid #596582; border-radius: 5px; }
+.uc1-keys a { font-size: 15px; }
+@media (max-width: 900px) { .uc1-strip { grid-template-columns: minmax(0,1fr); gap: 22px; } }
+@media (max-width: 430px) { .uc1-keys { padding: 16px; } .uc1-keys ol { grid-template-columns: 1fr; gap: 8px; } .uc1-actions .btn { font-size: 14px; padding: 12px 16px; } }
 </style>
 <script type="application/ld+json">
 {
@@ -202,7 +216,7 @@
       </div>
     </div>
     </div>
-    <p class="strip-notes">AU on Mac · VST3 and standalone on Mac and Windows · <a href="/guides/getting-started-with-figstrip/">First session guide</a> · <a href="#whats-new">New in 1.3.0</a> · <a href="#presets">Hear six guitar presets</a></p>
+    <p class="strip-notes">AU on Mac · VST3 and standalone on Mac and Windows · <a href="/guides/getting-started-with-figstrip/">First session guide</a> · <a href="#uc1">Free UC1 map</a> · <a href="#whats-new">New in 1.3.0</a> · <a href="#presets">Hear six guitar presets</a></p>
     <div class="shots">
       <figure><img src="img/figstrip-channel-1.3.0.png" width="984" height="1260" alt="FigSTRIP 1.3 in Channel mode with parallel compression, a sidechain filter and a linked output limiter"><figcaption>Channel mode · Compressor and gate</figcaption></figure>
       <figure><img src="img/figstrip-bus-1.3.0.png" width="984" height="1260" alt="FigSTRIP 1.3 in Bus mode with the compressor set to a 50 ms release and the gain reduction meter above the fader"><figcaption>Bus mode · Stereo bus compressor</figcaption></figure>
@@ -304,6 +318,29 @@
         <li><strong>A tall, resizable console-strip window</strong> that stays sharp at any size.</li>
         <li><strong>AU on Mac and VST3 on both platforms</strong> for Logic Pro, LUNA, Ableton Live, REAPER, Cubase, Studio One, FL Studio and more.</li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<section id="uc1" aria-labelledby="uc1-title">
+  <div class="wrap uc1-strip">
+    <div>
+      <div class="tag">Free download · Beta 1</div>
+      <h2 id="uc1-title">Control FigSTRIP with SSL UC1</h2>
+      <p>Reach for the filters, four-band G EQ, compressor, gate and tape from your controller. This free map connects 42 controls in SSL 360° Link to FigSTRIP 1.3.0.</p>
+      <p>Load the FigSTRIP VST3 inside SSL 360° Link. Choose <strong>Channel</strong> and <strong>Linked</strong>. The ZIP includes the user map and a two-page guide. FigSTRIP is available separately with a free 14-day trial.</p>
+      <div class="uc1-actions">
+        <a class="btn btn-primary" download href="/downloads/FigSTRIP-UC1-1.3.0-beta1.zip">Download free UC1 map · ZIP</a>
+        <a href="/downloads/FigSTRIP-UC1-Guide.pdf">Control reference (PDF)</a>
+      </div>
+      <p class="uc1-note">All 42 assignments were checked against the Mac VST3. Import into Link, Windows and physical UC1 operation remain unverified. Independent map by Fig Pro Audio.</p>
+    </div>
+    <div class="uc1-keys">
+      <h3>Quick Access</h3>
+      <ol>
+        <li>High-pass on</li><li>Low-pass on</li><li>Compressor in</li><li>Gate in</li><li>Auto release</li><li>External sidechain</li>
+      </ol>
+      <a href="/guides/getting-started-with-figstrip/#uc1">Set up your map on Mac or Windows →</a>
     </div>
   </div>
 </section>
