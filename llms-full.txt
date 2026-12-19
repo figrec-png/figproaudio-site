@@ -6,7 +6,7 @@
 
 - [FigAMP](https://figproaudio.com/) is a guitar and bass amp simulator for Mac and Windows. Version 3.4.0 includes official A1 & A2 .nam Neural Amp Modeler v0.5.x–v0.7.0 capture playback (A2 Full & A2 Lite slimmable tiers via the A2 fast path, WaveNet, LSTM, ConvNet, Linear and Sequential) on a boutique alligator-tolex tube .NAM head with faceplate capture readout, True Stereo Dual-Amp mode with phase-coherent Clean DI blend, opt-in Circuit Pro stage-by-stage tube topologies (on Chime 30, Black Panel and Hot 20, plus full circuit modelling on Brit 45), Practice Studio (30-second pre-amp DI looper with Reamp mode, DAW-synced metronome and WAV/AIFF/MP3/FLAC backing-track player), Global Polyphonic Transpose (±12 semitones, zero extra latency at 0 st), MIDI Learn & Program Change, 3-mode Overdrive/Boost, Inductor Wah/Auto-Wah, Dual Cabinet & IR Blender with phase alignment and Low/High Cut filters, four reverbs (Legacy Hall, Studio Room, Vintage Spring, Studio Plate), Input Auto-Calibrate, global section locks, 100 level-matched presets, favourites, A/B comparison, undo and redo, a chromatic tuner with mute, and .figamp preset sharing with optional embedded cabinet IRs. The eight amps are Singer, Brit 45, Chime 30, Black Panel, Hot 20, Liquid 100, Cali V and Steel 50. Each has a Classic Tone button. Choose from 18 guitar cabinets, two bass cabinets or custom WAV/AIFF impulse responses. Bass Mode and DI Blend let you mix in the original bass. Other features include Black Panel tremolo, five mic positions on the matched Liquid 100 cabinet, four console preamps, Studio Comp with Opto 2A, Wall Fuzz, Phase 4-Stage, graphic EQ, FigChorus, Flanger, Stereo Shift and tempo-synced delay. AU on Mac, VST3 and standalone on both platforms. $49 (MSRP $99). [Buy FigAMP](https://aldana-consulting-llc.moonbase.sh/buy/figamp) or [download the 14-day trial](https://aldana-consulting-llc.moonbase.sh/download/figamp).
 - [FigGutEQ](https://figproaudio.com/figguteq.html): the guitar-only EQ, built to sit next to FigAMP. Eight bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut) with frequency and note readouts; Pick Attack (boost or cut only on the pick transient); Tuning Lock (marks open strings and moves the low end with the tuning, Standard E down to 8-string F#); resizable Precision editor with individual IN and OUT traces, spectrum Hold and note and level readouts; zero latency with optional 2x/4x oversampling; STEREO/MONO switch with L/R meters; 18 presets, each in a PRE AMP and a POST AMP version. Version 1.3.0. Price: free, activated once with a free account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figguteq.
-- [FigSTRIP](https://figproaudio.com/figstrip.html): channel strip plugin. Six sections in any order: Preamp (stepped or continuous gain, level-matched Drive, transformer), Filters (18 dB/oct high-pass, 12 dB/oct low-pass, can feed the sidechain), Dynamics (compressor with RMS/peak detection, auto release and auto make-up, plus gate/expander, external sidechain), Color EQ (broad stepped bands with a Fine mode), G EQ (four parametric bands) and Tape (drive, saturation, Warmth, output transformer, clip at -0.3 dBFS). Output with fader, pan, polarity, Mix and Auto Gain. Channel and Bus modes; Bus mode adds a glue compressor for mix buses and groups. 2x/4x oversampling or Zero Latency mode; mono, stereo and mono-to-stereo; undo/redo, A/B, 52 factory presets and your own presets in folders. Version 1.1.0. Price: $39 launch price (MSRP $79). Buy: https://aldana-consulting-llc.moonbase.sh/buy/figstrip. Trial: https://aldana-consulting-llc.moonbase.sh/download/figstrip.
+- [FigSTRIP](https://figproaudio.com/figstrip.html) 1.3.0 is a channel strip for tracks and buses. Drag the Preamp, Filters, Dynamics, Color EQ, G EQ and Tape into any order. Use parallel compression, an external sidechain, 25 ms release, a gate or expander, Width, linear-phase Bass Mono, Auto Gain, Mix and a linked final sample limiter. Choose 2× or 4× oversampling or Zero Latency for tracking. There are 100 searchable factory presets, including 48 additions. AU on Mac, VST3 and standalone on Mac and Windows. [Try every feature free for 14 days](https://aldana-consulting-llc.moonbase.sh/download/figstrip) without signing in. The trial starts on first load, including a DAW scan. [Buy FigSTRIP](https://aldana-consulting-llc.moonbase.sh/buy/figstrip) for $39 at launch (MSRP $79).
 - [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modelled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Each unit has optional BODY, DIP and PRESENCE bands and high-pass and low-pass filters. The analog panel includes a response display, INPUT, compensated DRIVE, MIX, WIDTH, pair variance, optional hum and noise, and up to 8x oversampling with separate offline settings. MATCH measures three seconds of active audio and holds the trim. Hold MID or SIDE to monitor in stereo. There are 150 searchable presets in 13 categories, including 30 Quick Fixes, plus A/B, copy and paste. Audio Unit, VST3, CLAP and standalone on macOS 12 or later (Apple silicon or Intel). VST3, CLAP and standalone on Windows 10 or 11 x64. Version 1.3.0. Introductory price $49 (MSRP $99). Buy at https://aldana-consulting-llc.moonbase.sh/buy/figtecheq. Download the trial at https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
 - [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 260 presets, including 130 industrial sounds, a 16-step sequencer and an arpeggiator. [Compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 0.3.1 runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. MSRP $99, first 30 days $49 or $39 for prior paid customers. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
 - [FigSplitEQ](https://figproaudio.com/figspliteq.html) separates attack and sustain for independent EQ and dynamics. Version 1.4.0 improves separation, Natural and Linear phase modes, Auto Gain and Band Solo. It includes 120 factory presets in 12 categories, a 14-day trial and a perpetual licence. MSRP $99. For the first 30 days the price is $49, or $39 for prior paid Fig Pro Audio customers. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figspliteq/).
@@ -198,7 +198,7 @@ New · Channel strip
 
 ### Meet FigSTRIP
 
-FigSTRIP is a complete channel strip for every track in your mix: preamp, filters, dynamics, two EQs and tape in any order, plus a Bus mode with its own glue compressor. 52 factory presets for vocals, drums, bass, guitar, keys and buses. Meet FigSTRIP
+FigSTRIP 1.3.0 brings 48 new presets to the channel strip, for 100 in all. Dial in faster compression, centre the low end with linear-phase Bass Mono and catch peaks with the final limiter. Try every feature free for 14 days. [Hear six presets](https://figproaudio.com/figstrip.html#presets)
 
 New · Free plugin
 
@@ -409,99 +409,118 @@ Free. Activate on each of your computers with your free Fig Pro Audio account, t
 
 ## Page: https://figproaudio.com/figstrip.html
 
-## One strip,
-every stage of the signal.
+## One strip, every stage of the signal.
 
-FigSTRIP puts a complete recording chain on every track: a preamp that warms and thickens, clean high- and low-pass filters, a compressor and gate, two EQs with different personalities, and a tape stage that rounds off transients and tames harsh highs. Drag the sections into any order, or flip one switch to turn it into a bus processor.
+Start with one of 100 presets. Move the preamp, filters, dynamics, two EQs and tape into any order. Switch to Bus mode to bring a drum group or a whole mix together.
 
-Buy FigSTRIP · $79 $39 Try it free for 14 days
+[Download the free 14-day trial](https://aldana-consulting-llc.moonbase.sh/download/figstrip) [Buy FigSTRIP for $39 (MSRP $79)](https://aldana-consulting-llc.moonbase.sh/buy/figstrip)
 
-New in 1.1.0 · Mac (Apple Silicon and Intel) and Windows · AU, VST3 and standalone app
+All features · No sign-in · Starts on first load, including a DAW scan · [First session guide](https://figproaudio.com/guides/getting-started-with-figstrip/)
 
-Channel mode Bus mode
+[New in 1.3.0](https://figproaudio.com/figstrip.html#whats-new) · [Hear six new presets](https://figproaudio.com/figstrip.html#presets) · AU on Mac · VST3 and standalone on Mac and Windows
 
-Hear every Fig plugin
+Channel mode · Compressor and gate
+
+Bus mode · Stereo bus compressor
 
 ### Hear FigSTRIP in a real chain
 
-A guitar riff through FigAMP and the rest of the Fig plugins, with FigSTRIP after the amp. Switch it in and out while it plays: the riff keeps its place, so you hear only what the strip adds.
+A guitar riff through FigAMP and four more Fig plugins, with FigSTRIP after the amp. Switch FigSTRIP in and out as the riff plays to hear what the strip adds.
+
+### Six new guitar presets
+
+Start with FigSTRIP off, then switch presets as the guitar plays. Each group uses the same FigAMP recording, matched for level and timing.
+
+#### Clean picking
+
+Compare the pick attack and the warmth of the lower notes.
+- [FigSTRIP off](https://figproaudio.com/audio/figstrip-1.3.0/clean-before.mp3)
+- [Nashville Snap](https://figproaudio.com/audio/figstrip-1.3.0/nashville-snap.mp3)
+- [Jazz Box](https://figproaudio.com/audio/figstrip-1.3.0/jazz-box.mp3)
+
+#### High gain
+
+Listen to the gaps between chords and the edge of the distortion.
+- [FigSTRIP off](https://figproaudio.com/audio/figstrip-1.3.0/heavy-before.mp3)
+- [Palm Mute Tight](https://figproaudio.com/audio/figstrip-1.3.0/palm-mute-tight.mp3)
+- [Fuzz Fizz Control](https://figproaudio.com/audio/figstrip-1.3.0/fuzz-fizz-control.mp3)
+
+#### Stereo chords
+
+Check the low strings and the width of the chorus on headphones.
+- [FigSTRIP off](https://figproaudio.com/audio/figstrip-1.3.0/chords-before.mp3)
+- [Acoustic Strum Lift](https://figproaudio.com/audio/figstrip-1.3.0/acoustic-strum-lift.mp3)
+- [Shimmer Pedals](https://figproaudio.com/audio/figstrip-1.3.0/shimmer-pedals.mp3)
+
+[Find a preset for your track →](https://figproaudio.com/guides/getting-started-with-figstrip/#new-presets)
 
 ### Six sections, in any order
 
 Every section has its own IN switch. Drag them into the order you want, or flip Dynamics before or after the EQ with one switch.
 
-Warmth and weight
-
 #### Preamp
 
 Gain in 5 dB steps or continuous, and a Drive control that adds rich, mostly even harmonics, with a transformer that saturates the low end first. Drive is level matched, so more character never just means louder.
-
-Clean up
 
 #### Filters
 
 An 18 dB per octave high-pass and a 12 dB per octave low-pass that can also feed the compressor's sidechain.
 
-Control
-
 #### Dynamics
 
-A compressor with soft knee, RMS or peak detection, fast attack, auto release and auto make-up, plus a gate that turns into a gentle expander. Live gain-reduction needle and a transfer curve that shows where your signal sits.
-
-Musical broad strokes
+Blend compression with COMP MIX while the gate keeps working. Filter the detector with SC HPF and press LISTEN to hear what triggers the compressor. Choose manual or automatic release.
 
 #### Color EQ
 
 Low and mid bands on hand-picked frequency steps, a smooth high shelf and a stepped high-pass, all with a broad, forgiving shape: boosts widen, cuts tighten. A Fine mode frees every frequency.
 
-Precision
-
 #### G EQ
 
 Four fully parametric bands, with shelf or bell on the outer bands and x3 and ÷3 range switches on the mids.
 
-Glue and polish
-
 #### Tape
 
-Input drive, saturation with odd-harmonic density, a Warmth control that smooths only the top end, an output transformer, and a clip that never lets a peak past -0.3 dBFS.
+Drive the tape, smooth the top end with Warmth and catch peaks at the Tape stage with Clip. Later stages can raise the level. Use LIMIT to set a ceiling after the output fader.
 
 ### Channel or Bus, one switch
 - Channel is the full strip for a single track, with the channel compressor and gate, both EQs and Tape.
-- Bus swaps in a glue compressor built for mix buses, drum buses, stems and groups: threshold, stepped attack and release with a two-stage Auto release, 2, 4 and 10 to 1 ratios, make-up, a sidechain high-pass and Mix for parallel compression.
-- Sets itself up for the job. Switching to Bus links the stereo channels and sets the rest of the strip up for a bus, but only on sections you haven't touched. It's one undo step, and it crossfades so you can switch while playing.
-- The big meter follows the mode, from VU on a channel to gain reduction on a bus, and the scope opens.
+- Bus swaps in a glue compressor built for mix buses, drum buses, stems and groups. It has stepped attack and release, a two-stage Auto release, 2, 4 and 10 to 1 ratios, make-up, a sidechain high-pass and Mix for parallel compression.
+- Switching to Bus links the stereo channels and adjusts only the sections you haven’t touched. The two modes crossfade during playback. Undo takes you back in one step.
+- The large meter shows VU on a channel and gain reduction on a bus.
 
 #### Output
 
-Fader, pan, polarity, Mix for parallel processing, and Auto Gain that keeps the processed sound at the level you started with, so you hear the tone, not the loudness. Peak meters, a correlation meter and a scribble strip that shows the preset name.
+Use Auto Gain to compare levels. Set Width and Bass Mono on the processed signal, blend it with the original using Mix, then set the fader, pan and polarity. Hold MONO for a quick check. LIMIT links both channels and shows gain reduction in dB.
 
 ### Made for real sessions
-- 52 factory presets across vocals, drums, bass, guitar, keys and buses, plus your own presets in folders.
+- 100 searchable presets for vocals, drums, bass, guitar, keys, buses and utility tasks. Save your own in folders.
 - Undo, redo and A/B compare, so you can try an idea and get back.
 - 2x or 4x oversampling, or a Zero Latency mode for tracking.
 - Mono, stereo and mono-to-stereo, with Linked, Dual Mono and Left/Right Independent stereo modes, and an external sidechain.
-- Click-free automation on every control.
+- Sidechain status shows when an external key is missing, quiet or active.
 - A tall, resizable console-strip window that stays sharp at any size.
-- Works in your DAW: LUNA, Logic Pro, Ableton Live, Reaper, Cubase, Studio One, FL Studio and more.
+- AU on Mac and VST3 on both platforms for Logic Pro, LUNA, Ableton Live, REAPER, Cubase, Studio One, FL Studio and more.
 
-### What’s new in FigSTRIP 1.1.0
+### What’s new in FigSTRIP 1.3.0
+- Find a starting point. Search by instrument or task, or choose NEW 48 for 36 Channel and 12 Bus presets. The original 52 keep their slots.
+- Let the compressor recover sooner. Both modes now go down to 25 ms. Try Sibilance Tamer on a vocal or Ghost Note Lift on a snare.
+- Keep the low end centred. Linear-phase Bass Mono narrows the lows while keeping the stereo difference aligned with the mono sum. Hold MONO to check the result.
+- Catch the last peak. Turn on LIMIT to control sample peaks after the fader. The ceiling starts at −1 dBFS and stays put when you change presets.
+- Track without delay. Zero Latency uses a minimum-phase bass filter and instantaneous limiting. The gear menu shows the current delay.
 
-- 20 new factory presets. Choose from 15 new Channel sounds and five Bus setups. Try Intimate Lead on a close vocal or Drum Parallel on a drum group. The original 32 presets keep their places in the bank of 52.
-- A darker strip. Colored knob arcs and bright switch lights show your settings at a glance. Read the output level in dBFS right beside the stereo meters.
-- Stereo Bus compression. New settings measure the energy in each channel. Even when the two sides have opposite polarity, the compressor still responds and applies the same gain to both.
-- Hear the sidechain. Press LISTEN in Bus mode to hear the signal driving the compressor as you adjust the sidechain high-pass filter.
-- Steadier Auto Gain. New settings measure levels over the same length of time at any buffer size. Older sessions and saved user presets keep their original Bus detection and Auto Gain behavior.
+[Explore the 48 additions by instrument](https://figproaudio.com/guides/getting-started-with-figstrip/#new-presets) · [Updating from 1.1?](https://figproaudio.com/guides/getting-started-with-figstrip/#updating)
+
+[How to mix double-tracked guitars →](https://figproaudio.com/guides/double-tracked-guitars/)
 
 ### Get FigSTRIP
 
 Launch price
 
-MSRP $79 $39
+$39 (MSRP $79)
 
 One-time purchase. Yours to keep.
 
-Buy now Download the free 14-day trial
+[Buy now](https://aldana-consulting-llc.moonbase.sh/buy/figstrip) [Download the free 14-day trial](https://aldana-consulting-llc.moonbase.sh/download/figstrip)
 
 #### Mac
 
@@ -513,7 +532,8 @@ Windows 10 or 11, 64-bit. VST3 and standalone app.
 
 #### Licence
 
-Try every feature for 14 days without signing in. After purchase, activate with your Fig Pro Audio account. One licence covers Mac and Windows.
+Try every feature free for 14 days without signing in. The clock starts on first load, including a DAW scan. After purchase, choose Activate licence in the gear menu. One licence covers Mac and Windows.
+
 
 ---
 
@@ -947,7 +967,7 @@ FigGutEQ is an 8-band EQ made only for guitar, with bands named for where a guit
 
 #### What is an affordable channel strip plugin?
 
-FigSTRIP is a channel strip with Preamp, Filters, Dynamics, Color EQ, G EQ and Tape in any order, and a Bus mode with its own glue compressor for mix buses. It has 52 factory presets, A/B, undo and a Zero Latency mode. AU, VST3 and standalone, $39 (MSRP $79).
+FigSTRIP 1.3.0 puts Preamp, Filters, Dynamics, Color EQ, G EQ and Tape in any order. Use Channel mode for a single track or Bus mode for a group. It includes 100 factory presets, linear-phase Bass Mono, a final limiter and Zero Latency mode for tracking. Try every feature free for 14 days without signing in. The launch price is $39 (MSRP $79) for AU on Mac and VST3 and standalone on Mac and Windows.
 
 ---
 
@@ -1083,11 +1103,11 @@ Download FigGutEQ-1.3.0-Windows-Setup.exe. This Windows installer is unsigned, s
 
 Mac (FigSTRIP)
 
-Run the downloaded installer, FigSTRIP-1.1.0-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. It asks for your Mac password and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.
+Run the downloaded installer, FigSTRIP-1.3.0-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. It asks for your Mac password and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.
 
 Windows (FigSTRIP)
 
-Run the downloaded installer, FigSTRIP-1.1.0-Windows-Setup.exe. It installs FigSTRIP.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigSTRIP, with an uninstaller. Restart your DAW and rescan plugins if it asks.
+Run the downloaded installer, FigSTRIP-1.3.0-Windows-Setup.exe. This installer is unsigned, so Windows may show a warning. It installs FigSTRIP.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigSTRIP, with an uninstaller. Restart your DAW and rescan plugins if it asks.
 
 Mac (FigTECH EQ)
 
@@ -1109,7 +1129,7 @@ Close your DAW and run FigVERB-1.2.0-Windows-Setup.exe. The installer is unsigne
 
 How do I activate a purchased licence?
 
-Click Buy / Activate at the bottom of FigAMP or in the top right of FigSTRIP. In FigTECH EQ, click TRIAL in the top bar, or use the gear menu. Sign in with the account you used to buy, and the plugin activates on that computer. One account covers every Fig Pro Audio plugin. You can also activate offline with a machine file from your account page.
+Click Buy / Activate at the bottom of FigAMP. In FigSTRIP, open the gear menu and choose Activate licence…. In FigTECH EQ or FigSplitEQ, click TRIAL in the top bar, or use the gear menu. In FigMeridian, click TRIAL or ACTIVATE at the top. Sign in with the account you used to buy, and the plugin activates on that computer. One account covers every Fig Pro Audio plugin. You can also activate offline with a machine file from your account page.
 
 Are FigGutEQ and FigVERB really free?
 
@@ -1532,53 +1552,126 @@ Related guides: How to dial an amp sim for the mix, not for solo · How to get s
 
 By Al, developer of FigSTRIP
 
-FigSTRIP puts a whole recording chain on one track: a preamp, filters, a compressor and gate, two EQs and a tape stage. That's a lot of controls in one window, so this guide gives you an order to work in. Start from a preset, set the filters, control the dynamics, shape the tone, then add colour and set the level.
+Start with a track you know well. Use one of the 100 presets to get close, then listen in the mix as you adjust the filters, compression, EQ and tape. You can [hear six guitar presets](https://figproaudio.com/figstrip.html#presets) on the same recordings with FigSTRIP on and off.
 
 ### Install it and pick Channel or Bus
 
-Download the free 14-day trial. Run the installer and restart your DAW.
+Download the [free 14-day trial](https://aldana-consulting-llc.moonbase.sh/download/figstrip). Run the installer and restart your DAW.
 
-Load FigSTRIP on a track and look for TRIAL with the days remaining. You can use every feature without signing in. The 14 days start when FigSTRIP first loads, which can happen during a DAW scan. Trouble starting the trial? (https://figproaudio.com/support.html#trials)
+Load FigSTRIP on a track and look for TRIAL with the days remaining. You can use every feature without signing in. The 14 days start when FigSTRIP first loads, which can happen during a DAW scan. [Trouble starting the trial?](https://figproaudio.com/support.html#trials)
 
-FigSTRIP has two modes, switched with one control:
-- Channel is the full strip for a single track: vocal, guitar, kick, snare and so on.
+Choose a mode for the job.
+- Channel is the full strip for a single track such as a lead vocal, guitar, kick or snare.
 - Bus swaps in a glue compressor built for mix buses, drum buses, stems and groups.
 
 Switching to Bus links the stereo channels and sets the rest of the strip up for a bus, but only on sections you haven't touched. It's one undo step, and it crossfades, so you can switch while the song plays.
 
 ### Start from a preset
 
-There are 52 factory presets for vocals, drums, bass, guitar, keys and buses. Pick the one closest to your track, then adjust. You can save your own presets into folders, and A/B plus undo and redo mean you can always try an idea and get back to where you were.
+Open PRESETS and choose ALL MODES to see all 100 sounds. Search for an instrument or a problem such as “snare bleed”. Click to audition. Double-click or press Return to keep the sound and close the browser.
 
-#### 20 new presets in FigSTRIP 1.1.0
-Choose Channel or Bus on the strip, then open the preset browser. Select ALL to see both modes. Match the level with bypass as you listen, then adjust the settings for your track.
+A preset can change the whole strip, including the section order. Save your current settings in A/B first or use Undo to go back. To check your mix in mono without changing your settings, hold MONO.
 
-Vocal · Channel mode
+#### 48 new presets by instrument and task
+
+Choose NEW 48 to see the additions across both modes. The first 52 factory sounds keep their places. Adjust the threshold on your own material.
+
+##### Vocal · Channel mode (7)
+- Sibilance Tamer. Wideband de-esser. Tune the key near 6.5 kHz with LISTEN.
+- Chesty Mic Rescue. Cut proximity boom before compression on a close vocal.
+- Soul Parallel. Blend a driven, compressed vocal under the original phrasing.
+- Podcast Room Trim. Reduce room noise in speech gaps. Set gate threshold by ear.
+- Air Without Bite. Lift breath detail on dull singers and dip the 4 kHz edge.
+- Ad Lib Radio. Band-limit ad libs for a narrow telephone vocal effect.
+- Vocal Double Spread. Widen stereo doubles and leave the centre clear for the lead.
+
+##### Drums · Channel mode (7)
+- Kick Tail Trim. Shorten a boomy kick. Match gate hold to the groove.
+- Snare Trigger Clean. Feed a clean snare to EXT SC to gate bleed on a second mic.
+- Ghost Note Lift. Raise quiet snare strokes with parallel peak compression.
+- Hi Hat Edge. Soften brittle hi-hats without losing stick articulation.
+- Floor Tom Bloom. Let a low tom ring past the hit and fade the spill gently.
+- Overhead Centre. Anchor the kick in stereo overheads while opening the cymbals.
+- Breakbeat Dust. Run a loop through tape before compression for a rough edge.
+
+##### Bass · Channel mode (5)
+- Kick Pocket Duck. Send kick to EXT SC, then set threshold for 2 to 4 dB dips.
+- Small Speaker Bass. Add mid harmonics so a deep bass reads on a phone speaker.
+- Slap Peak Catch. Catch loud pops and keep the thumb attack with Comp Mix.
+- 808 Long Notes. Keep sustained sub notes centred and soften the upper click.
+- Fretless Voice. Emphasize the singing mids and even out long slides.
+
+##### Guitar · Channel mode (6)
+- Nashville Snap. Parallel squash for clean country picking and quick runs.
+- Palm Mute Tight. Clean up stops in high-gain metal riffs. Set gate to the rests.
+- Acoustic Strum Lift. Shape boomy acoustic chords before smoothing the strums.
+- Jazz Box. Warm a hollow body and soften hard pick noise.
+- Fuzz Fizz Control. Tame abrasive fuzz above the notes and keep the mid growl.
+- Shimmer Pedals. Spread stereo delay and chorus above a stable low end.
+
+##### Keys · Channel mode (5)
+- Grand Piano Anchor. Centre the low octaves of a wide grand and retain hammer detail.
+- Organ Grind. Drive the rotary speaker mids and round the top with tape.
+- Synth Pluck Softener. Round sharp synth transients while keeping the tail clear.
+- Pad Under Voice. Key from the lead vocal to tuck stereo pads under each line.
+- Clav Pocket. Cut excess lows and bring out the syncopated clav attack.
+
+##### Utility · Channel mode (6)
+- Mono Fold Down. Clean mono strip. Hold MONO to check your current mix instead.
+- Narrow Bass 100. Reduce stereo sub-bass below 100 Hz without narrowing the highs.
+- Wide Return. Open a stereo reverb return and roll off low-end wash.
+- Room Tone Expander. Lower background noise between phrases with gentle expansion.
+- Levelled Preamp. Start with driven preamp colour. Let Auto Gain settle.
+- Surgical Harshness. Sweep the upper mids to find a narrow resonance near 3 kHz.
+
+##### Bus mode (12)
+- Low End Free. Filter the key at 145 Hz so kick hits drive less compression.
+- Master Side Tidy. Centre sub-bass and catch louder sections of a stereo master.
+- Kick Snare Bond. Glue the main drum pair and let the first strike through.
+- Parallel Room Lift. Bring up room decay under the kit with short, firm compression.
+- Backing Stack. Spread layered backing vocals and leave room for the lead.
+- Strings In Motion. Smooth orchestral swells and preserve the bow attack.
+- Horn Section Round. Ease brass glare before gentle peak control on a horn stem.
+- Acoustic Band. Keep bass centred while gluing mandolin and acoustic guitar.
+- Dance Mix Punch. Hold the stereo bass steady and recover quickly between kicks.
+- Dialogue Bed Duck. Send dialogue to EXT SC to dip a music bed under speech.
+- Tape Into Glue. Round hot peaks with tape before the stereo compressor.
+- Spacious Master. Try a subtle stereo lift above centred lows on a narrow mix.
+
+#### Connect an external sidechain
+
+Four presets use a second track as a trigger. Send a clean snare to Snare Trigger Clean, the kick to Kick Pocket Duck, a vocal to Pad Under Voice or dialogue to Dialogue Bed Duck. In your DAW, route that track to FigSTRIP’s sidechain. Use LISTEN to check what the detector hears.
+
+A green EXT SC light means signal is arriving. QUIET means the bus is connected but has received no recent signal. With NO BUS, the detector uses the track itself.
+
+##### More starting points from the earlier bank (20)
+
+##### Vocal · Channel mode (3)
 - Intimate Lead. Close vocals with less chest buildup and a little air.
 - Harmony Air. Open up backing parts and leave space below the lead.
 - Close Dialogue. Control proximity bass and keep consonants clear on spoken word.
 
-Drums · Channel mode
+##### Drums · Channel mode (4)
 - Kick Beater. Bring out the beater while clearing boxy low mids.
 - Snare Body. Add low-mid weight and round the top of a thin snare.
 - Smooth Cymbals. Soften splashy cymbals and roll off low-frequency spill.
 - Room Crush. Fast peak compression and tape blended with the original room mics.
 
-Bass · Channel mode
+##### Bass · Channel mode (3)
 - Upright Focus. Keep the wooden attack while reducing body resonance.
 - Pick Definition. A firm midrange edge for picked electric bass.
 - Sub Control. Steady the lowest octave and contain extra highs on synth bass.
 
-Guitar · Channel mode
+##### Guitar · Channel mode (3)
 - Fingerstyle. Balance plucked notes and reduce acoustic body boom.
 - Rhythm Doubles. Make room for bass and take the edge off layered electric guitars.
 - Singing Lead. Push the vocal mids and smooth a sustained electric solo.
 
-Keys · Channel mode
+##### Keys · Channel mode (2)
 - Felt Piano. Round the hammers and keep the soft midrange of a close piano.
 - Electric Tines. Bring out the bell attack with light transformer color.
 
-Bus mode
+##### Bus mode (5)
 - Acoustic Ensemble. Slow, gentle compression that keeps the first attack clear.
 - Drum Parallel. Blend a fast, dense drum return under the original hits.
 - Choir Blend. Even out stacked voices without pushing sibilance forward.
@@ -1588,39 +1681,56 @@ Bus mode
 ### Understand the six sections
 
 Every section has its own IN switch, and you can drag them into any order. If you only want to change one thing, flip Dynamics before or after the EQ with a single switch.
-- Preamp: Gain in 5 dB steps or continuous, and Drive for rich, mostly even harmonics, with a transformer that saturates the low end first. Drive is level matched, so more character never just means louder.
-- Filters: an 18 dB per octave high-pass and a 12 dB per octave low-pass. They can also feed the compressor's sidechain.
-- Dynamics: a compressor with soft knee, RMS or peak detection, fast attack, auto release and auto make-up, plus a gate that turns into a gentle expander.
-- Color EQ: broad, forgiving bands on hand-picked frequency steps. A Fine mode frees every frequency.
-- G EQ: four fully parametric bands for precise work.
-- Tape: drive, saturation, a Warmth control that smooths only the top end, an output transformer and a clip that never lets a peak past -0.3 dBFS.
+- Preamp gives you stepped or continuous gain. Turn up Drive for thicker harmonics and a transformer that saturates the low end first.
+- Filters roll off the lows at 18 dB per octave and the highs at 12 dB per octave. You can also send them to the compressor’s sidechain.
+- Dynamics combines a compressor with a gate that can work as an expander. The compressor has RMS and peak detection, fast attack, auto release and auto make-up.
+- Color EQ offers broad bands on selected frequency steps. Fine mode gives you continuous control.
+- G EQ has four fully parametric bands for precise work.
+- Tape adds saturation and an output transformer. Use Warmth to smooth the top end. Clip catches peaks at the Tape stage. The rest of the chain can raise them again.
 
 ### Work in this order
 - Clean up with the Filters. Raise the high-pass until the track stops sounding muddy with the rest of the song playing, but before it sounds thin. Bring the low-pass down only if the top is harsh or noisy.
 - Control the level with Dynamics. Set the compressor so the gain-reduction needle moves on the loud parts and rests on the quiet ones. The transfer curve shows where your signal sits against the threshold. Use the gate or expander only if there's bleed or noise between phrases.
-- Shape broadly with Color EQ. Its wide bands are made for quick, musical moves: a little more body, a little more top.
+- Shape broadly with Color EQ. Try a broad boost for a little more body or air.
 - Fix precisely with G EQ. Use a narrow band for one resonance or a clash with another instrument. Small cuts usually beat big boosts.
 - Add colour with Preamp and Tape. Drive in the Preamp thickens, Tape glues and rounds off transients. Switch each one in and out to check it's actually helping.
 
-This is a starting order, not a rule. If you want the compressor to react to the EQ'd sound, or the tape to sit before the EQ, drag the sections around.
+Drag the sections to change the order. Try EQ before Dynamics to change what the compressor reacts to, or put Tape before EQ to shape the harmonics it adds.
+
+### Set the compressor release
+
+In Channel mode, switch off AUTO REL to set a release between 25 ms and 4 seconds. Try a short release on a snare so the compressor recovers between hits. Start around 100 ms or longer on bass and listen for distortion on sustained low notes. In Bus mode, the two fastest choices are 25 and 50 ms.
+
+If the kick makes the whole mix dip, raise SC HPF and use LISTEN to check the detector. COMP MIX blends compression with the gated signal, so the gate still works as you turn compression down.
 
 ### Set the output and check the level
 
-The Output section has a fader, pan, polarity, and Mix for parallel processing. Turn on Auto Gain while you work: it keeps the processed sound at the level you started with, so you hear the tone, not the loudness. Watch the peak meters, and the correlation meter on stereo tracks.
+Turn on Auto Gain for a fairer comparison with bypass. Adjust Width and Bass Mono on the processed signal, then use the output Mix to blend the whole strip with your original. Watch the correlation meter and hold MONO to check the centre.
+
+Turn on LIMIT for linked peak control after Mix and the fader. The ceiling starts at −1 dBFS and ranges from −12 to 0 dBFS. The GR readout shows gain reduction. Leave extra headroom if delivery requires a true-peak limit. Reconstructed peaks can exceed the sample ceiling, and bypass passes the original audio through.
+
+The limiter starts off. Its switch and ceiling stay where you put them as you change presets, switch A/B or load Init. Both are saved in the session.
 
 ### Using Bus mode
 
 On a drum bus, a group or the mix bus, switch to Bus. The glue compressor has threshold, stepped attack and release with a two-stage Auto release, 2, 4 and 10 to 1 ratios, make-up, a sidechain high-pass and Mix for parallel compression. For gentle glue, a low ratio and only a little gain reduction on the loudest parts is a sensible start. The big meter switches to gain reduction in this mode so you can see it.
 
-### Tracking and CPU
+### Tracking and latency
 
-FigSTRIP runs 2x or 4x oversampling for the cleanest Preamp and Tape, or a Zero Latency mode for when you're recording through it. It handles mono, stereo and mono-to-stereo, with Linked, Dual Mono and Left/Right Independent stereo modes, and an external sidechain.
+At 2× or 4× oversampling, Bass Mono uses a linear-phase filter when active on a stereo input. It adds about 14 ms. LIMIT also adds a short lookahead. Choose these settings before playback and check the total delay in the gear menu.
 
-### Where to go next
+For recording, choose Zero Latency in the gear menu. This disables oversampling, uses minimum-phase bass filtering and catches sample peaks without lookahead.
 
-The same Fig Pro Audio account that runs FigAMP and FigGutEQ activates FigSTRIP. When you're ready to keep it, click Buy / Activate in the plugin, or buy FigSTRIP here.
+### Updating from an earlier version
 
-Related guides: How to dial an amp sim for the mix, not for solo · How to record bass DI plus amp tone at home · How to get started with FigVERB
+Run the new installer and restart your DAW. Updating keeps the original trial start date. If you open an older session, listen to any automated Channel release and recheck the Bus release setting. The Channel range now starts at 25 ms, and two faster choices have shifted the older Bus positions.
+
+### Activate your licence
+
+After the free 14-day trial, unlicensed instances pass audio through unprocessed. To keep using the strip, [buy FigSTRIP](https://aldana-consulting-llc.moonbase.sh/buy/figstrip), open the gear menu, choose Activate licence… and sign in with your purchase account. You can keep the same installation.
+
+Related guides: [How to dial an amp sim for the mix, not for solo](https://figproaudio.com/guides/amp-sim-tone-for-the-mix/) · [How to record bass DI plus amp tone at home](https://figproaudio.com/guides/record-bass-di-and-amp-at-home/) · [How to get started with FigVERB](https://figproaudio.com/guides/getting-started-with-figverb/)
+
 
 ---
 

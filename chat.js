@@ -31,12 +31,12 @@
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
     },
     figstrip: {
-      name: "FigSTRIP", role: "Channel strip", page: "figstrip.html", img: "img/figstrip-channel-1.1.0.png", tall: true,
+      name: "FigSTRIP", role: "Channel strip", page: "figstrip.html", img: "img/figstrip-channel-1.3.0.png", tall: true,
       price: 39, msrp: 79, priceNote: "Launch price", mac: true, win: true,
-      line: "Preamp, filters, dynamics, two EQs and tape in any order on every track, plus a Bus mode with its own glue compressor.",
+      line: "FigSTRIP 1.3.0 combines six sections in any order with a Bus compressor, 100 presets, linear-phase Bass Mono and a final limiter. Try every feature free for 14 days.",
       install: { mac: "run the FigSTRIP Mac installer (.pkg). It's signed and notarized, asks for your Mac password and installs the Audio Unit, VST3 and standalone app.",
         win: "run the FigSTRIP Windows setup. It installs FigSTRIP.vst3 into C:\\Program Files\\Common Files\\VST3 and the standalone app, with an uninstaller." },
-      activate: "click Buy / Activate in the top right of FigSTRIP",
+      activate: "open the FigSTRIP gear menu and choose Activate licence…",
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
     },
     figtecheq: {
@@ -104,7 +104,7 @@
               ["figverb", "Put the guitar in a real space without washing out the mix. Free."]],
       guide: ["guides/amp-sim-tone-for-the-mix/", "Make an amp sim tone sit in the mix"] },
     mixing: { label: "Mixing every track", title: "A recording chain on every track",
-      chain: [["figstrip", "The everyday strip for vocals, drums, bass, guitar and keys: preamp, filters, compressor and gate, two EQs and tape, with 52 presets."],
+      chain: [["figstrip", "Mix vocals, drums, bass, guitar and keys with a preamp, filters, compressor and gate, two EQs and tape. Pick from 100 presets."],
               ["figspliteq", "Treat attack and sustain separately on drums, bass and vocals."],
               ["figtecheq", "Broad, musical tube EQ moves on kick, bass, vocals and buses, including the low boost and cut trick."]],
       guide: ["guides/getting-started-with-figstrip/", "Getting started with FigSTRIP"] },
@@ -176,10 +176,10 @@
         if (p.id === "figtecheq") return "Open PRESETS to search 150 sounds in 13 categories. Quick Fixes includes 30 starting points like Vocal Mud and Guitar Cab Fizz. Click to audition, press Enter to load and close, then use SAVE for your own settings. FOLDER shows your saved presets on disk.";
         if (p.id === "figspliteq") return "Click the preset name to browse 120 factory presets in 12 categories, plus Init. Click SAVE to name your own setting. Find saved presets in ~/Library/Audio/Presets/Fig Audio/FigSplitEQ on Mac or %APPDATA%\\Fig Audio\\FigSplitEQ\\Presets on Windows.";
         if (p.id === "figverb") return "Open PRESETS to browse 48 sounds. Choose NEW 20 for the latest additions or search by sound or technique. MIX LOCK holds your blend as you browse. Click SAVE to name your own sound or FOLDER to find it on disk.";
-        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 100 factory presets, FigGutEQ 18, FigSTRIP 52, FigTECH EQ 150, FigSplitEQ 120 and FigVERB 48."; } },
+        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 100 factory presets, FigGutEQ 18, FigSTRIP 100, FigTECH EQ 150, FigSplitEQ 120 and FigVERB 48."; } },
     { id: "latency", label: "Latency for tracking",
       keys: ["latency", "delay when", "lag", "tracking", "real time", "realtime", "zero latency"],
-      answer: function () { return "FigVERB adds no latency, and neither does FigGutEQ at 1x (its optional 2x and 4x oversampling adds under a tenth of a millisecond). FigSTRIP has a Zero Latency mode for tracking, next to its 2x and 4x oversampling. FigTECH EQ lets you turn oversampling off while you play and keep it on for offline bounces. FigSplitEQ has a lower-latency Live mode for tracking."; } },
+      answer: function () { return "FigVERB adds no latency, and neither does FigGutEQ at 1x (its optional 2x and 4x oversampling adds under a tenth of a millisecond). For FigSTRIP tracking, choose Zero Latency in the gear menu. At 2x or 4x, active stereo Bass Mono adds about 14 ms and LIMIT adds a short lookahead. Check the total in the gear menu. FigTECH EQ lets you turn oversampling off while you play and keep it on for offline bounces. FigSplitEQ has a lower-latency Live mode for tracking."; } },
     { id: "figamp-tuner", label: "Tune my guitar or bass",
       keys: ["tuner", "tune silently", "tune my guitar", "tune my bass"],
       answer: function () { return "In FigAMP 3.4.0, open Tuner and play one string at a time. Mute lets you tune silently. Close the tuner to hear the amp again."; } },
@@ -223,7 +223,7 @@
       answer: function () { return "Yes, on FigAMP's CAB page click Load IR A… or Load IR B… to load WAV or AIFF files (up to 30 s) and blend two cabinets or IRs with 0–2 ms phase alignment, phase invert and Low/High Cut filters. Your own IRs play at the same level as the built-in cabinets."; } },
     { id: "busmode", label: "FigSTRIP's Bus mode",
       keys: ["bus mode", "bus compressor", "glue", "channel mode", "drum bus", "mix bus"],
-      answer: function () { return "FigSTRIP has one switch for Channel or Bus. Channel is the full strip for a single track. Bus swaps in a glue compressor for mix buses, drum buses, stems and groups: threshold, stepped attack and release with a two-stage Auto release, 2, 4 and 10 to 1 ratios, make-up, a sidechain high-pass and Mix for parallel compression. Switching to Bus links the stereo channels and sets up only the sections you haven't touched, as one undo step."; },
+      answer: function () { return "FigSTRIP has one switch for Channel or Bus. Channel is the full strip for a single track. Bus swaps in a glue compressor for mix buses, drum buses, stems and groups. Choose a release from 25 to 1200 ms or use the two-stage Auto release. It has stepped attack, 2, 4 and 10 to 1 ratios, make-up, a sidechain high-pass and Mix for parallel compression. Switching to Bus links the stereo channels and sets up only the sections you haven't touched, as one undo step."; },
       cards: function () { return ["figstrip"]; } },
     { id: "compare", label: "How do the plugins differ?",
       keys: ["difference", "differ", "compare", "versus", " vs ", "which eq", "both eq", "guteq or", "tech eq or", "which one"],
