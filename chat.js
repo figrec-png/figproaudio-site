@@ -69,11 +69,11 @@
       formats: "AU, VST3 and standalone for macOS 11 or later on Apple silicon or Intel. VST3 and standalone on Windows x64."
     },
     figverb: {
-      name: "FigVERB", role: "Free guitar reverb", page: "figverb.html", img: "img/figverb-1.1.0.png",
+      name: "FigVERB", role: "Free guitar reverb", page: "figverb.html", img: "img/figverb-1.2.0.png",
       price: 0, mac: true, win: true,
-      line: "Free guitar reverb with 28 presets in Hall, Plate, Room, Chamber and Ambience. FigVERB 1.1.0 adds Mix Lock and an interactive decay graph. Low Cut and Duck keep your notes clear.",
-      install: { mac: "run the installer, FigVERB-1.1.0-Mac.pkg. It's signed and notarized, asks for your Mac password and installs the Audio Unit and VST3.",
-        win: "close your DAW, run FigVERB-1.1.0-Windows-Setup.exe and restart your DAW to scan the VST3." },
+      line: "Free guitar reverb with 48 presets across Hall, Plate, Room, Chamber and Ambience. FigVERB 1.2.0 adds 20 sounds and a Shape tab for Stereo In, Width, Early, High Cut and Release.",
+      install: { mac: "run the installer, FigVERB-1.2.0-Mac.pkg. It's signed and notarized, asks for your Mac password and installs the Audio Unit and VST3.",
+        win: "close your DAW, run FigVERB-1.2.0-Windows-Setup.exe and restart your DAW to scan the VST3. The installer is unsigned and Windows may show a SmartScreen warning." },
       activate: "click ACTIVATE FREE in FigVERB, then sign in with your Fig Pro Audio account or make one for free",
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit and VST3. Windows: 64-bit VST3."
     }
@@ -175,7 +175,8 @@
         if (p.id === "figamp") return "Click the preset name in FigAMP to browse 100 factory presets. Star a sound to add it to Favs. Choose Save to name your own sound and find it under Mine. Use Export and Import to share .figamp files. Presets live in Library › Audio › Presets › Fig Audio › FigAMP on a Mac and %APPDATA%\\Fig Audio\\FigAMP\\Presets on Windows.";
         if (p.id === "figtecheq") return "Open PRESETS to search 150 sounds in 13 categories. Quick Fixes includes 30 starting points like Vocal Mud and Guitar Cab Fizz. Click to audition, press Enter to load and close, then use SAVE for your own settings. FOLDER shows your saved presets on disk.";
         if (p.id === "figspliteq") return "Click the preset name to browse 120 factory presets in 12 categories, plus Init. Click SAVE to name your own setting. Find saved presets in ~/Library/Audio/Presets/Fig Audio/FigSplitEQ on Mac or %APPDATA%\\Fig Audio\\FigSplitEQ\\Presets on Windows.";
-        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 100 factory presets, FigGutEQ 18, FigSTRIP 52, FigTECH EQ 150, FigSplitEQ 120 and FigVERB 28."; } },
+        if (p.id === "figverb") return "Open PRESETS to browse 48 sounds. Choose NEW 20 for the latest additions or search by sound or technique. MIX LOCK holds your blend as you browse. Click SAVE to name your own sound or FOLDER to find it on disk.";
+        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 100 factory presets, FigGutEQ 18, FigSTRIP 52, FigTECH EQ 150, FigSplitEQ 120 and FigVERB 48."; } },
     { id: "latency", label: "Latency for tracking",
       keys: ["latency", "delay when", "lag", "tracking", "real time", "realtime", "zero latency"],
       answer: function () { return "FigVERB adds no latency, and neither does FigGutEQ at 1x (its optional 2x and 4x oversampling adds under a tenth of a millisecond). FigSTRIP has a Zero Latency mode for tracking, next to its 2x and 4x oversampling. FigTECH EQ lets you turn oversampling off while you play and keep it on for offline bounces. FigSplitEQ has a lower-latency Live mode for tracking."; } },

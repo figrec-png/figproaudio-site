@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free Guitar Reverb Plugin for Mac &amp; Windows | FigVERB</title>
-<meta name="description" content="FigVERB · Free guitar reverb for Mac and Windows. Hear 15 new presets, shape the tail on the decay graph and keep your wet/dry balance with Mix Lock.">
+<meta name="description" content="Free guitar reverb for Mac and Windows. Hear all 48 FigVERB presets, try 20 new sounds and compare stereo settings on the same guitar take.">
 <link rel="canonical" href="https://figproaudio.com/figverb.html">
 <link rel="icon" type="image/png" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,8 +13,8 @@
 <link rel="stylesheet" href="style.css?v=20261212m">
 <link rel="stylesheet" href="chat.css">
 <meta property="og:title" content="Free Guitar Reverb Plugin for Mac &amp; Windows | FigVERB">
-<meta property="og:description" content="FigVERB · Free guitar reverb for Mac and Windows. Hear 15 new presets, shape the tail on the decay graph and keep your wet/dry balance with Mix Lock.">
-<meta property="og:image" content="https://figproaudio.com/img/figverb-1.1.0.png">
+<meta property="og:description" content="Free guitar reverb for Mac and Windows. Hear all 48 FigVERB presets, try 20 new sounds and compare stereo settings on the same guitar take.">
+<meta property="og:image" content="https://figproaudio.com/img/figverb-1.2.0.png">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -22,19 +22,20 @@
  "@id": "https://figproaudio.com/figverb.html#software",
  "name": "FigVERB",
  "url": "https://figproaudio.com/figverb.html",
- "description": "A free reverb plugin made for guitar: Hall, Plate, Room, Chamber and Ambience modes, Decay, Pre-Delay, Size, Tone, Low Cut on the reverb only, Mod, Duck and Mix. Zero latency, 28 factory presets, interactive decay graph and Mix Lock.",
+ "description": "Free guitar reverb with 48 factory presets in Hall, Plate, Room, Chamber and Ambience. Shape the stereo field, early reflections and ducking, drag the decay graph and use Mix Lock when comparing sounds.",
  "applicationCategory": "MultimediaApplication",
  "applicationSubCategory": "Audio plugin (AU, VST3)",
  "operatingSystem": ["macOS 11 or later", "Windows 64-bit"],
- "softwareVersion": "1.1.0",
- "image": "https://figproaudio.com/img/figverb-1.1.0.png",
- "screenshot": "https://figproaudio.com/img/figverb-1.1.0.png",
+ "softwareVersion": "1.2.0",
+ "image": "https://figproaudio.com/img/figverb-1.2.0.png",
+ "screenshot": "https://figproaudio.com/img/figverb-1.2.0.png",
  "featureList": [
   "Five modes: Hall, Plate, Room, Chamber, Ambience",
   "Decay 0.2 to 20 s, Pre-Delay 0 to 250 ms",
+  "Stereo In, Width, Early, High Cut and Release on the Shape tab",
   "Low Cut on the reverb only, Duck and Mod",
   "Zero latency, mono or stereo in, 44.1 to 192 kHz",
-  "28 guitar presets including 15 new sounds, plus user presets",
+  "48 guitar presets including 20 new sounds, searchable descriptions and user presets",
   "Interactive Decay and Tone graph, stereo meters and Mix Lock",
   "Consistent automation, ducking and transitions across buffer sizes"
  ],
@@ -116,17 +117,21 @@
     <img class="plugin-logo" src="img/logos/figverb-320.webp" srcset="img/logos/figverb-320.webp 1x, img/logos/figverb-640.webp 2x" width="132" height="132" alt="The FigVERB logo">
     <div class="sale" style="margin-bottom:16px">Free plugin</div>
     <h1>Big studio reverb<br><span>for guitar, free.</span></h1>
-    <p class="lead">Choose from 28 guitar presets across five spaces. Drag the decay graph to shape the tail, then use Duck to keep your picking clear. Free for Mac and Windows.</p>
-    <div class="audition" role="group" aria-label="Compare FigVERB guitar recordings"><button type="button" class="listen" data-riff="clean" data-src="audio/chain/clean/0000.mp3" aria-label="FigVERB before demo"><span class="ico" aria-hidden="true"></span>Before</button><button type="button" class="listen" data-riff="clean" data-src="audio/chain/clean/0001.mp3" aria-label="FigVERB after demo"><span class="ico" aria-hidden="true"></span>After</button></div>
+    <p class="lead">Choose from 48 presets across five spaces. Give a rhythm part a tight room or let a stereo delay spill into a wide hall. Free for Mac and Windows.</p>
+    <div class="audition" role="group" aria-label="Compare a clean guitar with and without Stereo Swells">
+      <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/dry.mp3" aria-label="Play or pause guitar before FigVERB"><span class="ico" aria-hidden="true"></span>Before</button>
+      <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/stereo-swells.mp3" aria-label="Play or pause guitar with Stereo Swells"><span class="ico" aria-hidden="true"></span>Stereo Swells</button>
+    </div>
+
     <div class="ctas">
       <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figverb">Download FigVERB free</a>
-      <a class="btn btn-ghost" href="#modes">See the five modes</a>
+      <a class="btn btn-ghost" href="#presets">Hear the presets</a>
     </div>
     <p class="small">Click ACTIVATE FREE in your DAW · <a href="/guides/getting-started-with-figverb/">First session guide</a></p>
     <a class="send-link" href="mailto:?subject=Fig%20Pro%20Audio%20%E2%80%93%20figverb%20download&amp;body=https://aldana-consulting-llc.moonbase.sh/download/figverb">Email myself the download link</a>
 
-    <p class="small"><a href="#whats-new">New in 1.1.0</a> · <a href="#presets">Hear the new presets</a> · Mac · AU and VST3 · Windows · 64-bit VST3</p>
-    <div class="shot"><img src="img/figverb-1.1.0.png" width="1440" height="681" alt="FigVERB 1.1.0 showing Clean Arp Hall, the interactive decay graph, stereo output meters and Mix Lock"></div>
+    <p class="small"><a href="#whats-new">New in 1.2.0</a> · <a href="#presets">Hear all 48 presets</a> · Mac · AU and VST3 · Windows · 64-bit VST3</p>
+    <div class="shot"><img src="img/figverb-1.2.0.png" width="1440" height="681" alt="FigVERB 1.2.0 with Stereo Swells selected and the Tail graph showing an 8.2 second Hall decay"></div>
   </div>
 </section>
 
@@ -135,7 +140,7 @@
     <div class="rig-head">
       <div class="tag">Hear the five-plugin chain</div>
       <h2 id="chain-title">Hear FigVERB in a real chain</h2>
-      <p class="sub">A guitar riff through FigAMP and four more Fig plugins, with FigVERB at the end. Switch it in and out while it plays: the riff keeps its place, so you hear only the space it adds.</p>
+      <p class="sub">A guitar riff through FigAMP and four more Fig plugins, with FigVERB at the end. Switch the reverb in and out while the riff plays to hear the space it adds.</p>
     </div>
     <div class="rig-board" data-focus="verb"><p class="rig-noscript">Turn on JavaScript to play the Fig chain.</p></div>
   </div>
@@ -143,15 +148,27 @@
 
 <section id="whats-new" aria-labelledby="update-title" style="padding-top:0;scroll-margin-top:88px">
   <div class="wrap">
-    <div class="tag">FigVERB 1.1.0</div>
-    <h2 id="update-title">What’s new in FigVERB</h2>
-    <ul class="ticks">
-      <li><strong>Shape the tail by ear and by eye.</strong> Drag across the graph to set Decay and up or down to set Tone. Hold Shift for finer moves. Read all nine knob values and both output meters at a glance.</li>
-      <li><strong>Compare 15 new presets.</strong> Click the preset name to browse all 28. Turn on Mix Lock to keep the same blend, or set Mix to 100% and lock it for a send.</li>
-      <li><strong>Hear every pick after a pause.</strong> A note waiting in Pre-Delay now reaches the reverb even when the previous tail fades to silence.</li>
-      <li><strong>Keep control as you change spaces.</strong> Decay, Tone and Mod keep responding after Mode and Size changes. Smoother transitions and consistent timing keep automation and ducking predictable across buffer sizes.</li>
-    </ul>
-    <p class="small"><a href="#presets">Hear the 15 new presets</a> · <a href="/guides/getting-started-with-figverb/">Explore the new controls</a></p>
+    <div class="tag">New in FigVERB 1.2.0</div>
+    <h2 id="update-title">Give each repeat its own space</h2>
+    <div class="split">
+      <div>
+        <p class="sub">Open <strong>Shape</strong> to control how your guitar enters the reverb and how the space comes back between notes.</p>
+        <ul class="ticks">
+          <li><strong>Stereo In</strong> keeps the left and right sides of a chorus or delay separate as they enter the reverb. <strong>Width</strong> spreads or narrows the reverb without moving your dry guitar.</li>
+          <li><strong>Early</strong> brings the first reflections forward or softens them. <strong>High Cut</strong> takes the edge off a bright amp across the whole reverb.</li>
+          <li><strong>Release</strong> sets how quickly the reverb returns after Duck turns it down. Try 90 ms for quick picking or 500 ms for a slower swell.</li>
+        </ul>
+      </div>
+      <div>
+        <img src="img/figverb-shape-1.2.0.png" width="1440" height="681" loading="lazy" alt="Shape controls for Chorus Glass with Stereo In at 100%, Width at 119% and High Cut at 11600 Hz" style="width:100%;height:auto;border-radius:12px">
+        <p class="small">Try headphones. Hear a guitar with alternating left and right delay repeats through Stereo Swells at 100% wet. The clips are level matched. Switch between them while the riff plays.</p>
+        <div role="group" aria-label="Compare Stereo In on the same stereo delay">
+          <button type="button" class="listen" data-riff="verb-stereo" data-src="audio/figverb-1.2.0/stereo-0.mp3" aria-label="Play or pause Stereo In 0% · Mono feed"><span class="ico" aria-hidden="true"></span><span>Stereo In 0% · Mono feed</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="verb-stereo" data-src="audio/figverb-1.2.0/stereo-100.mp3" aria-label="Play or pause Stereo In 100% · Separate feeds"><span class="ico" aria-hidden="true"></span><span>Stereo In 100% · Separate feeds</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        </div>
+      </div>
+    </div>
+    <p class="small">Pre-Delay changes keep held notes in tune. Size sweeps make fewer transitions. A bass fix can make custom Hall and Chamber settings sound leaner at large sizes and short decays. <a href="/guides/getting-started-with-figverb/#shape">Read the guide</a>.</p>
   </div>
 </section>
 
@@ -174,11 +191,11 @@
     <div>
       <h2>Made for guitar</h2>
       <ul class="ticks">
-        <li><strong>Low Cut on the reverb only.</strong> Takes 20 to 500 Hz out of the tail, so the reverb stays out of the bass and kick while your dry guitar keeps its low end.</li>
+        <li><strong>Low Cut on the reverb only.</strong> Set the cutoff between 20 and 500 Hz to clear space for the bass and kick. Your dry guitar keeps its low end.</li>
         <li><strong>Duck.</strong> The reverb dips while you play and blooms in the gaps, so fast parts stay clear and the tail fills the space between phrases.</li>
         <li><strong>Pre-Delay up to 250 ms</strong> keeps your pick attack in front of the reverb.</li>
         <li><strong>Mod.</strong> Slow, random movement in the tail for a smooth shimmer, with no audible pitch wobble at the default setting.</li>
-        <li><strong>Tone</strong> darkens the tail as it decays, the way air does, from dark to bright.</li>
+        <li><strong>Tail.</strong> Drag across the graph to set Decay or up and down to change Tone. Hold Shift for fine adjustments.</li>
       </ul>
     </div>
     <div>
@@ -186,9 +203,9 @@
       <ul class="ticks">
         <li><strong>Switch modes while you play.</strong> Mode and Size changes crossfade between two complete reverbs.</li>
         <li><strong>Zero latency</strong>, mono in to stereo out or stereo in and out, 44.1 to 192 kHz.</li>
-        <li><strong>Low CPU use.</strong> Across two Apple silicon tests at 48 kHz and a 256-sample buffer, the five modes used 0.48% to 0.72% of one core per stereo instance.</li>
+        <li><strong>Low CPU use.</strong> On an Apple M5 Pro at 48 kHz with a 256-sample buffer, one stereo instance used 0.35% to 0.38% of one core across the five modes. CPU use varies by host and settings.</li>
         <li><strong>Five mode icons and a resizable display.</strong> The graph shows how the tail changes with your settings. The window scales from 70% to 200%.</li>
-        <li><strong>Works in your DAW:</strong> LUNA, Logic Pro, Ableton Live, Reaper, Cubase, Studio One and more.</li>
+        <li><strong>Works in DAWs</strong> including LUNA, Logic Pro, Ableton Live, Reaper, Cubase and Studio One.</li>
       </ul>
     </div>
   </div>
@@ -196,54 +213,98 @@
 
 <section id="presets" aria-labelledby="presets-title" style="padding-top:0;scroll-margin-top:88px">
   <div class="wrap">
-    <div class="tag">15 new sounds · Three per mode</div>
-    <h2 id="presets-title">28 presets for guitar</h2>
-    <p class="sub">Hear one clean guitar take through FigGutEQ and FigAMP. Switch presets while the riff plays to compare the spaces. Each clip uses the preset’s own Mix setting. Listen to the last chord ring out before the preview fades at 12 seconds.</p>
-    <button type="button" class="listen listen-dry" style="width:100%;max-width:340px" data-riff="figverb110" data-src="audio/figverb-1.1.0/dry.mp3" aria-label="Play or pause Reverb off"><span class="ico" aria-hidden="true"></span><span>Reverb off</span><span class="bar" aria-hidden="true"><i></i></span></button>
-    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
+    <div class="tag">20 new sounds · Four per mode</div>
+    <h2 id="presets-title">Hear all 48 guitar presets</h2>
+    <p class="sub">One clean guitar take through FigGutEQ and FigAMP. Switch sounds while it plays to hear the same phrase in a different space. Each clip uses the preset’s saved Mix and fades out at 12 seconds.</p>
+    <button type="button" class="listen listen-dry" style="width:100%;max-width:340px" data-riff="figverb120" data-src="audio/figverb-1.2.0/dry.mp3" aria-label="Play or pause Reverb off"><span class="ico" aria-hidden="true"></span><span>Reverb off</span><span class="bar" aria-hidden="true"><i></i></span></button>
+    <div class="grid" style="align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
       <div class="card">
         <h3>Hall</h3>
-        <button type="button" class="listen" data-riff="figverb110" data-src="audio/figverb-1.1.0/midnight-lead.mp3" aria-label="Play or pause Midnight Lead"><span class="ico" aria-hidden="true"></span><span>Midnight Lead</span><span class="bar" aria-hidden="true"><i></i></span></button>
-        <button type="button" class="listen" data-riff="figverb110" data-src="audio/figverb-1.1.0/fingerstyle-air.mp3" aria-label="Play or pause Fingerstyle Air"><span class="ico" aria-hidden="true"></span><span>Fingerstyle Air</span><span class="bar" aria-hidden="true"><i></i></span></button>
-        <button type="button" class="listen" data-riff="figverb110" data-src="audio/figverb-1.1.0/slow-bloom.mp3" aria-label="Play or pause Slow Bloom"><span class="ico" aria-hidden="true"></span><span>Slow Bloom</span><span class="bar" aria-hidden="true"><i></i></span></button>
-        <p style="margin-top:18px">Also included · Clean Arp Hall · 80s Lead Hall · Huge Solo Hall · Big Ducked Solo · Ambient Swell</p>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/shoegaze-cloud.mp3" aria-label="Play or pause Shoegaze Cloud"><span class="ico" aria-hidden="true"></span><span>Shoegaze Cloud</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/doom-cathedral.mp3" aria-label="Play or pause Doom Cathedral"><span class="ico" aria-hidden="true"></span><span>Doom Cathedral</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/stereo-swells.mp3" aria-label="Play or pause Stereo Swells"><span class="ico" aria-hidden="true"></span><span>Stereo Swells</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/arena-rhythm.mp3" aria-label="Play or pause Arena Rhythm"><span class="ico" aria-hidden="true"></span><span>Arena Rhythm</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <details style="padding:12px 0 0;border:0;margin:14px 0 0">
+          <summary>8 more Hall sounds</summary>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/clean-arp-hall.mp3" aria-label="Play or pause Clean Arp Hall"><span class="ico" aria-hidden="true"></span><span>Clean Arp Hall</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/80s-lead-hall.mp3" aria-label="Play or pause 80s Lead Hall"><span class="ico" aria-hidden="true"></span><span>80s Lead Hall</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/huge-solo-hall.mp3" aria-label="Play or pause Huge Solo Hall"><span class="ico" aria-hidden="true"></span><span>Huge Solo Hall</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/big-ducked-solo.mp3" aria-label="Play or pause Big Ducked Solo"><span class="ico" aria-hidden="true"></span><span>Big Ducked Solo</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/ambient-swell.mp3" aria-label="Play or pause Ambient Swell"><span class="ico" aria-hidden="true"></span><span>Ambient Swell</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/midnight-lead.mp3" aria-label="Play or pause Midnight Lead"><span class="ico" aria-hidden="true"></span><span>Midnight Lead</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/fingerstyle-air.mp3" aria-label="Play or pause Fingerstyle Air"><span class="ico" aria-hidden="true"></span><span>Fingerstyle Air</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/slow-bloom.mp3" aria-label="Play or pause Slow Bloom"><span class="ico" aria-hidden="true"></span><span>Slow Bloom</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        </details>
       </div>
       <div class="card">
         <h3>Plate</h3>
-        <button type="button" class="listen" data-riff="figverb110" data-src="audio/figverb-1.1.0/twang-plate.mp3" aria-label="Play or pause Twang Plate"><span class="ico" aria-hidden="true"></span><span>Twang Plate</span><span class="bar" aria-hidden="true"><i></i></span></button>
-        <button type="button" class="listen" data-riff="figverb110" data-src="audio/figverb-1.1.0/silk-sustain.mp3" aria-label="Play or pause Silk Sustain"><span class="ico" aria-hidden="true"></span><span>Silk Sustain</span><span class="bar" aria-hidden="true"><i></i></span></button>
-        <button type="button" class="listen" data-riff="figverb110" data-src="audio/figverb-1.1.0/bright-doubles.mp3" aria-label="Play or pause Bright Doubles"><span class="ico" aria-hidden="true"></span><span>Bright Doubles</span><span class="bar" aria-hidden="true"><i></i></span></button>
-        <p style="margin-top:18px">Also included · Bright Plate · Vintage Plate · Ducked Lead Plate</p>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/surf-splash.mp3" aria-label="Play or pause Surf Splash"><span class="ico" aria-hidden="true"></span><span>Surf Splash</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/chorus-glass.mp3" aria-label="Play or pause Chorus Glass"><span class="ico" aria-hidden="true"></span><span>Chorus Glass</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/steel-ribbon.mp3" aria-label="Play or pause Steel Ribbon"><span class="ico" aria-hidden="true"></span><span>Steel Ribbon</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/funk-chops.mp3" aria-label="Play or pause Funk Chops"><span class="ico" aria-hidden="true"></span><span>Funk Chops</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <details style="padding:12px 0 0;border:0;margin:14px 0 0">
+          <summary>6 more Plate sounds</summary>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/bright-plate.mp3" aria-label="Play or pause Bright Plate"><span class="ico" aria-hidden="true"></span><span>Bright Plate</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/vintage-plate.mp3" aria-label="Play or pause Vintage Plate"><span class="ico" aria-hidden="true"></span><span>Vintage Plate</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/ducked-lead-plate.mp3" aria-label="Play or pause Ducked Lead Plate"><span class="ico" aria-hidden="true"></span><span>Ducked Lead Plate</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/twang-plate.mp3" aria-label="Play or pause Twang Plate"><span class="ico" aria-hidden="true"></span><span>Twang Plate</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/silk-sustain.mp3" aria-label="Play or pause Silk Sustain"><span class="ico" aria-hidden="true"></span><span>Silk Sustain</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/bright-doubles.mp3" aria-label="Play or pause Bright Doubles"><span class="ico" aria-hidden="true"></span><span>Bright Doubles</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        </details>
       </div>
       <div class="card">
         <h3>Room</h3>
-        <button type="button" class="listen" data-riff="figverb110" data-src="audio/figverb-1.1.0/combo-corner.mp3" aria-label="Play or pause Combo Corner"><span class="ico" aria-hidden="true"></span><span>Combo Corner</span><span class="bar" aria-hidden="true"><i></i></span></button>
-        <button type="button" class="listen" data-riff="figverb110" data-src="audio/figverb-1.1.0/palm-mute-room.mp3" aria-label="Play or pause Palm Mute Room"><span class="ico" aria-hidden="true"></span><span>Palm Mute Room</span><span class="bar" aria-hidden="true"><i></i></span></button>
-        <button type="button" class="listen" data-riff="figverb110" data-src="audio/figverb-1.1.0/live-club.mp3" aria-label="Play or pause Live Club"><span class="ico" aria-hidden="true"></span><span>Live Club</span><span class="bar" aria-hidden="true"><i></i></span></button>
-        <p style="margin-top:18px">Also included · Rhythm Room · Crunch Room · Tiled Room</p>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/rockabilly-slap.mp3" aria-label="Play or pause Rockabilly Slap"><span class="ico" aria-hidden="true"></span><span>Rockabilly Slap</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/open-back-blues.mp3" aria-label="Play or pause Open Back Blues"><span class="ico" aria-hidden="true"></span><span>Open Back Blues</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/drop-tune-booth.mp3" aria-label="Play or pause Drop Tune Booth"><span class="ico" aria-hidden="true"></span><span>Drop Tune Booth</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/acoustic-studio.mp3" aria-label="Play or pause Acoustic Studio"><span class="ico" aria-hidden="true"></span><span>Acoustic Studio</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <details style="padding:12px 0 0;border:0;margin:14px 0 0">
+          <summary>6 more Room sounds</summary>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/rhythm-room.mp3" aria-label="Play or pause Rhythm Room"><span class="ico" aria-hidden="true"></span><span>Rhythm Room</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/crunch-room.mp3" aria-label="Play or pause Crunch Room"><span class="ico" aria-hidden="true"></span><span>Crunch Room</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/tiled-room.mp3" aria-label="Play or pause Tiled Room"><span class="ico" aria-hidden="true"></span><span>Tiled Room</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/combo-corner.mp3" aria-label="Play or pause Combo Corner"><span class="ico" aria-hidden="true"></span><span>Combo Corner</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/palm-mute-room.mp3" aria-label="Play or pause Palm Mute Room"><span class="ico" aria-hidden="true"></span><span>Palm Mute Room</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/live-club.mp3" aria-label="Play or pause Live Club"><span class="ico" aria-hidden="true"></span><span>Live Club</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        </details>
       </div>
       <div class="card">
         <h3>Chamber</h3>
-        <button type="button" class="listen" data-riff="figverb110" data-src="audio/figverb-1.1.0/velvet-jazz.mp3" aria-label="Play or pause Velvet Jazz"><span class="ico" aria-hidden="true"></span><span>Velvet Jazz</span><span class="bar" aria-hidden="true"><i></i></span></button>
-        <button type="button" class="listen" data-riff="figverb110" data-src="audio/figverb-1.1.0/nylon-chamber.mp3" aria-label="Play or pause Nylon Chamber"><span class="ico" aria-hidden="true"></span><span>Nylon Chamber</span><span class="bar" aria-hidden="true"><i></i></span></button>
-        <button type="button" class="listen" data-riff="figverb110" data-src="audio/figverb-1.1.0/slide-afterglow.mp3" aria-label="Play or pause Slide Afterglow"><span class="ico" aria-hidden="true"></span><span>Slide Afterglow</span><span class="bar" aria-hidden="true"><i></i></span></button>
-        <p style="margin-top:18px">Also included · Clean Chamber</p>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/nashville-bends.mp3" aria-label="Play or pause Nashville Bends"><span class="ico" aria-hidden="true"></span><span>Nashville Bends</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/baritone-velvet.mp3" aria-label="Play or pause Baritone Velvet"><span class="ico" aria-hidden="true"></span><span>Baritone Velvet</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/echo-throw.mp3" aria-label="Play or pause Echo Throw"><span class="ico" aria-hidden="true"></span><span>Echo Throw</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/tremolo-chapel.mp3" aria-label="Play or pause Tremolo Chapel"><span class="ico" aria-hidden="true"></span><span>Tremolo Chapel</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <details style="padding:12px 0 0;border:0;margin:14px 0 0">
+          <summary>4 more Chamber sounds</summary>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/clean-chamber.mp3" aria-label="Play or pause Clean Chamber"><span class="ico" aria-hidden="true"></span><span>Clean Chamber</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/velvet-jazz.mp3" aria-label="Play or pause Velvet Jazz"><span class="ico" aria-hidden="true"></span><span>Velvet Jazz</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/nylon-chamber.mp3" aria-label="Play or pause Nylon Chamber"><span class="ico" aria-hidden="true"></span><span>Nylon Chamber</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/slide-afterglow.mp3" aria-label="Play or pause Slide Afterglow"><span class="ico" aria-hidden="true"></span><span>Slide Afterglow</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        </details>
       </div>
       <div class="card">
         <h3>Ambience</h3>
-        <button type="button" class="listen" data-riff="figverb110" data-src="audio/figverb-1.1.0/pick-detail.mp3" aria-label="Play or pause Pick Detail"><span class="ico" aria-hidden="true"></span><span>Pick Detail</span><span class="bar" aria-hidden="true"><i></i></span></button>
-        <button type="button" class="listen" data-riff="figverb110" data-src="audio/figverb-1.1.0/wide-chords.mp3" aria-label="Play or pause Wide Chords"><span class="ico" aria-hidden="true"></span><span>Wide Chords</span><span class="bar" aria-hidden="true"><i></i></span></button>
-        <button type="button" class="listen" data-riff="figverb110" data-src="audio/figverb-1.1.0/soft-focus.mp3" aria-label="Play or pause Soft Focus"><span class="ico" aria-hidden="true"></span><span>Soft Focus</span><span class="bar" aria-hidden="true"><i></i></span></button>
-        <p style="margin-top:18px">Also included · Tight Ambience</p>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/bass-di-air.mp3" aria-label="Play or pause Bass DI Air"><span class="ico" aria-hidden="true"></span><span>Bass DI Air</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/chicken-pickin.mp3" aria-label="Play or pause Chicken Pickin"><span class="ico" aria-hidden="true"></span><span>Chicken Pickin</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/bedroom-double.mp3" aria-label="Play or pause Bedroom Double"><span class="ico" aria-hidden="true"></span><span>Bedroom Double</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/lo-fi-walls.mp3" aria-label="Play or pause Lo-Fi Walls"><span class="ico" aria-hidden="true"></span><span>Lo-Fi Walls</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <details style="padding:12px 0 0;border:0;margin:14px 0 0">
+          <summary>4 more Ambience sounds</summary>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/tight-ambience.mp3" aria-label="Play or pause Tight Ambience"><span class="ico" aria-hidden="true"></span><span>Tight Ambience</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/pick-detail.mp3" aria-label="Play or pause Pick Detail"><span class="ico" aria-hidden="true"></span><span>Pick Detail</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/wide-chords.mp3" aria-label="Play or pause Wide Chords"><span class="ico" aria-hidden="true"></span><span>Wide Chords</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button type="button" class="listen" data-riff="figverb120" data-src="audio/figverb-1.2.0/soft-focus.mp3" aria-label="Play or pause Soft Focus"><span class="ico" aria-hidden="true"></span><span>Soft Focus</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        </details>
       </div>
       <div class="card">
         <div class="tag">In your DAW</div>
         <h3>Start with the last chord</h3>
-        <p>Try Pick Detail, then Slow Bloom. If the tail covers the next chord, drag left to shorten it. Use Duck to let the tail rise in the gaps.</p>
-        <p style="margin-top:16px"><a href="/guides/getting-started-with-figverb/#new-presets">See all 15 settings and playing tips</a></p>
+        <p>Compare Rockabilly Slap with Shoegaze Cloud. Listen for the short bounce behind the pick, then the long wash after the chord.</p>
+        <p style="margin-top:16px">Open <strong>Presets</strong> and choose <strong>New 20</strong>. Search by technique or sound. Use <strong>Mix Lock</strong> to keep your blend as you switch.</p>
+        <p style="margin-top:16px"><a href="/guides/getting-started-with-figverb/#new-presets">See settings and playing tips</a></p>
       </div>
     </div>
-    <p class="sub" style="margin-top:24px">The original 13 presets keep their program numbers. Click Save to name and keep your own sounds.</p>
+    <p class="small">Your first 28 factory presets keep their numbers. Click Save to keep your own sounds.</p>
   </div>
 </section>
 
@@ -288,21 +349,21 @@
 <section>
   <div class="wrap specs">
     <div class="card"><h3>Mac</h3><p>macOS 11 or later, Apple Silicon or Intel. Audio Unit and VST3, from a signed and notarized installer.</p></div>
-    <div class="card"><h3>Windows</h3><p>FigVERB runs as a 64-bit VST3 plugin on Windows. Open it in a compatible DAW.</p></div>
+    <div class="card"><h3>Windows</h3><p>FigVERB runs as a 64-bit VST3 plugin in a compatible Windows DAW. The Windows installer is unsigned, so SmartScreen may show a warning.</p></div>
     <div class="card"><h3>Licence</h3><p>Free. Activate on each of your computers with your free Fig Pro Audio account, the same one FigAMP uses. Until you activate, FigVERB passes your guitar through dry.</p></div>
   </div>
 </section>
 </main>
 <footer>
   <div class="wrap">
-    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigVERB 1.1.0</div>
+    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigVERB 1.2.0</div>
     <div><a href="/">FigAMP</a> · <a href="why.html">Why FigAMP</a> · <a href="figguteq.html">FigGutEQ</a> · <a href="figstrip.html">FigSTRIP</a> · <a href="figtecheq.html">FigTECH EQ</a> · <a href="figspliteq.html">FigSplitEQ</a> · <a href="figmeridian.html">FigMeridian</a> · <a href="/guides/">Guides</a> · <a href="support.html">Support</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
   </div>
   <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigVERB isn't affiliated with or endorsed by any maker of reverb hardware.</div>
 </footer>
 <script src="split-launch.js?v=131" defer></script>
 <script src="meridian-launch.js?v=031" defer></script>
-<script src="chat.js?v=7e0be14c10" defer></script>
+<script src="chat.js?v=8b6d0d8421" defer></script>
 <script src="nav.js" defer></script>
 <script src="audio-demos.js" defer></script>
 <script src="chain.js?v=823f063e34" defer></script>
