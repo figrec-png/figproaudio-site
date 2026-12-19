@@ -40,11 +40,11 @@
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
     },
     figtecheq: {
-      name: "FigTECH EQ", role: "Tube program EQ", page: "figtecheq.html", img: "img/figtecheq-1.2.0.png?v=matte",
+      name: "FigTECH EQ", role: "Tube program EQ", page: "figtecheq.html", img: "img/figtecheq-1.3.0.png",
       price: 49, msrp: 99, priceNote: "Introductory price", mac: true, win: true,
-      line: "Two 1960s-style passive tube program EQs racked as a pair, in Link, Dual or Mid-Side.",
-      install: { mac: "run the FigTECH EQ Mac installer (.pkg). It's signed and notarized. Its Customize page lists the Audio Unit, VST3 and CLAP plugins and the standalone app, all ticked, so untick any you don't want.",
-        win: "run the FigTECH EQ Windows setup. It installs the VST3 and CLAP plugins and the standalone app, each optional, with an uninstaller." },
+      line: "Two tube program EQs with three mid bands, high-pass and low-pass filters, level matching and 150 presets. Choose Link, Dual or Mid-Side.",
+      install: { mac: "run FigTECH-EQ-1.3.0-Mac.pkg. It's signed and notarized. Its Customize page lists the Audio Unit, VST3 and CLAP plugins and the standalone app, all ticked, so untick any you don't want.",
+        win: "run FigTECH-EQ-1.3.0-Windows-Setup.exe. The Windows installer is unsigned, so Windows may display a warning. It installs the VST3 and CLAP plugins and the standalone app, each optional, with an uninstaller." },
       activate: "click TRIAL in the top bar of FigTECH EQ, or use the gear menu",
       formats: "Mac: macOS 12 or later, Apple Silicon or Intel, Audio Unit, VST3, CLAP and standalone. Windows: 10 or 11, 64-bit, VST3, CLAP and standalone."
     },
@@ -173,8 +173,9 @@
       keys: ["preset", "presets", "save", "my presets", "delete preset", "presets folder", "favorite", "favourite", "my sound"],
       answer: function (p) {
         if (p.id === "figamp") return "Click the preset name in FigAMP to browse 100 factory presets. Star a sound to add it to Favs. Choose Save to name your own sound and find it under Mine. Use Export and Import to share .figamp files. Presets live in Library › Audio › Presets › Fig Audio › FigAMP on a Mac and %APPDATA%\\Fig Audio\\FigAMP\\Presets on Windows.";
+        if (p.id === "figtecheq") return "Open PRESETS to search 150 sounds in 13 categories. Quick Fixes includes 30 starting points like Vocal Mud and Guitar Cab Fizz. Click to audition, press Enter to load and close, then use SAVE for your own settings. FOLDER shows your saved presets on disk.";
         if (p.id === "figspliteq") return "Click the preset name to browse 120 factory presets in 12 categories, plus Init. Click SAVE to name your own setting. Find saved presets in ~/Library/Audio/Presets/Fig Audio/FigSplitEQ on Mac or %APPDATA%\\Fig Audio\\FigSplitEQ\\Presets on Windows.";
-        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 100 factory presets, FigGutEQ 18, FigSTRIP 52, FigTECH EQ 15, FigSplitEQ 120 and FigVERB 28."; } },
+        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 100 factory presets, FigGutEQ 18, FigSTRIP 52, FigTECH EQ 150, FigSplitEQ 120 and FigVERB 28."; } },
     { id: "latency", label: "Latency for tracking",
       keys: ["latency", "delay when", "lag", "tracking", "real time", "realtime", "zero latency"],
       answer: function () { return "FigVERB adds no latency, and neither does FigGutEQ at 1x (its optional 2x and 4x oversampling adds under a tenth of a millisecond). FigSTRIP has a Zero Latency mode for tracking, next to its 2x and 4x oversampling. FigTECH EQ lets you turn oversampling off while you play and keep it on for offline bounces. FigSplitEQ has a lower-latency Live mode for tracking."; } },

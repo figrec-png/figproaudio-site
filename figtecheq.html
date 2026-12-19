@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stereo Tube EQ Plugin for Mac &amp; Windows | FigTECH EQ</title>
-<meta name="description" content="FigTECH EQ · Add weight to the lows and air to the highs with a pair of vintage-style tube EQs. Process the stereo mix or shape the mid and sides separately. Try free for 14 days.">
+<meta name="description" content="Shape lows, mids and highs with a pair of tube EQs. Try 150 presets, solo the mid or sides and match levels before you compare. Free for 14 days.">
 <link rel="canonical" href="https://figproaudio.com/figtecheq.html">
 <link rel="icon" type="image/png" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,8 +13,8 @@
 <link rel="stylesheet" href="style.css?v=20261212m">
 <link rel="stylesheet" href="chat.css">
 <meta property="og:title" content="Stereo Tube EQ Plugin for Mac &amp; Windows | FigTECH EQ">
-<meta property="og:description" content="FigTECH EQ · Add weight to the lows and air to the highs with a pair of vintage-style tube EQs. Process the stereo mix or shape the mid and sides separately. Try free for 14 days.">
-<meta property="og:image" content="https://figproaudio.com/img/figtecheq-1.2.0.png?v=matte">
+<meta property="og:description" content="Shape lows, mids and highs with a pair of tube EQs. Try 150 presets, solo the mid or sides and match levels before you compare. Free for 14 days.">
+<meta property="og:image" content="https://figproaudio.com/img/figtecheq-1.3.0.png">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -22,20 +22,22 @@
  "@id": "https://figproaudio.com/figtecheq.html#software",
  "name": "FigTECH EQ",
  "url": "https://figproaudio.com/figtecheq.html",
- "description": "A stereo tube program equalizer inspired by classic 1960s passive tube program EQs: a passive network modelled part by part, a tube makeup stage and input and output transformers, with two units in Link, Dual or Mid-Side, an analog panel, 15 factory presets and A/B.",
+ "description": "FigTECH EQ pairs two passive tube program equalizers with three optional mid bands, high-pass and low-pass filters, Mid-Side monitoring, level matching and 150 searchable presets.",
  "applicationCategory": "MultimediaApplication",
  "applicationSubCategory": "Audio plugin (AU, VST3, CLAP, standalone)",
  "operatingSystem": "macOS 12 or later, Windows 10 or 11",
- "softwareVersion": "1.2.0",
- "image": "https://figproaudio.com/img/figtecheq-1.2.0.png?v=matte",
- "screenshot": "https://figproaudio.com/img/figtecheq-panel-1.2.0.png?v=matte",
+ "softwareVersion": "1.3.0",
+ "image": "https://figproaudio.com/img/figtecheq-1.3.0.png",
+ "screenshot": "https://figproaudio.com/img/figtecheq-panel-1.3.0.png",
  "featureList": [
   "Passive network modelled part by part, tube makeup stage, input and output transformers",
   "Low band 20/30/60/100 Hz with LOW BOOST and LOW ATTEN usable together",
   "High bell boost 3 to 16 kHz with BANDWIDTH, plus HIGH ATTEN shelf",
   "Two units racked as a pair: Link, Dual (L/R) or Mid-Side",
   "Analog panel: response display, Drive, Mix, Width, Off/2x/4x/8x oversampling",
-  "15 factory presets, A/B"
+  "BODY, DIP and PRESENCE midrange bands with high-pass and low-pass filters per unit",
+  "One-shot level matching and momentary MID or SIDE monitoring",
+  "150 searchable factory presets including 30 Quick Fixes, plus A/B comparison"
  ],
  "keywords": "tube program EQ plugin, passive tube EQ, low-end boost and cut, mid-side EQ, VST3, CLAP, Audio Unit, Mac, Windows",
  "downloadUrl": "https://aldana-consulting-llc.moonbase.sh/download/figtecheq",
@@ -67,13 +69,13 @@
 </script>
 <style>
 .hero .shot { max-width: 1100px; }
-#whats-new { scroll-margin-top: 88px; }
+#whats-new, #analog-panel { scroll-margin-top: 88px; }
 .wide { margin: 36px auto 0; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55); }
 .trick { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 15px; }
 .trick th, .trick td { text-align: left; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); }
 .trick th { color: var(--text); font-weight: 600; }
 .trick td { color: var(--muted); }
-.grid.three { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.grid.three { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
 .trick-card { max-width: 820px; margin-top: 28px; }
 ul.ticks.cols { columns: 2; column-gap: 40px; }
 ul.ticks.cols li { break-inside: avoid; }
@@ -141,7 +143,7 @@ ul.ticks.cols li { break-inside: avoid; }
   <div class="wrap">
     <img class="plugin-logo" src="img/logos/figtecheq-320.webp" srcset="img/logos/figtecheq-320.webp 1x, img/logos/figtecheq-640.webp 2x" width="132" height="132" alt="The FigTECH EQ logo">
     <h1>Two tube EQs,<br><span>racked as a pair.</span></h1>
-    <p class="lead">Add weight to the lows and air to the highs with a pair of vintage-style tube EQs. Process the stereo mix or shape the mid and sides separately.</p>
+    <p class="lead">Give a kick more weight, bring a vocal forward or clear rumble from the sides of a mix. Shape the lows, mids and highs, then match levels to hear what changed.</p>
     <div class="audition" role="group" aria-label="Compare FigTECH EQ guitar recordings"><button type="button" class="listen" data-riff="clean" data-src="audio/chain/clean/0000.mp3" aria-label="FigTECH EQ before demo"><span class="ico" aria-hidden="true"></span>Before</button><button type="button" class="listen" data-riff="clean" data-src="audio/chain/clean/0010.mp3" aria-label="FigTECH EQ after demo"><span class="ico" aria-hidden="true"></span>After</button></div>
     <div class="ctas">
       <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figtecheq">Download 14-day free trial</a>
@@ -150,8 +152,8 @@ ul.ticks.cols li { break-inside: avoid; }
     <p class="small">Trial starts on first load · No sign-in · <a href="/guides/getting-started-with-figtecheq/">First session guide</a></p>
     <a class="send-link" href="mailto:?subject=Fig%20Pro%20Audio%20%E2%80%93%20figtecheq%20download&amp;body=https://aldana-consulting-llc.moonbase.sh/download/figtecheq">Email myself the download link</a>
 
-    <p class="small"><a href="#whats-new">New in 1.2.0</a> · Mac (Apple Silicon and Intel) and Windows · AU, VST3, CLAP and standalone app</p>
-    <div class="shot"><img src="img/figtecheq-1.2.0.png?v=matte" width="1680" height="519" alt="The FigTECH EQ plugin window: a black rack faceplate with the gold fig logo on the brand plate, the LOW FREQUENCY section on the left, two glowing makeup tubes behind smoked glass in the centre over EQ in/out and OUTPUT, the HIGH FREQUENCY section with BANDWIDTH, KCS, ATTEN SEL and POWER on the right, and VU meters down the right edge"></div>
+    <p class="small"><a href="#whats-new">New in 1.3.0</a> · <a href="#analog-panel">See the new controls</a> · Mac (Apple Silicon and Intel) and Windows · AU, VST3, CLAP and standalone app</p>
+    <div class="shot"><img src="img/figtecheq-1.3.0.png" width="1680" height="519" alt="The FigTECH EQ plugin window: a black rack faceplate with the gold fig logo on the brand plate, the LOW FREQUENCY section on the left, two glowing makeup tubes behind smoked glass in the centre over EQ in/out and OUTPUT, the HIGH FREQUENCY section with BANDWIDTH, KCS, ATTEN SEL and POWER on the right, and VU meters down the right edge"></div>
   </div>
 </section>
 
@@ -174,7 +176,7 @@ ul.ticks.cols li { break-inside: avoid; }
       <div class="card"><div class="tag">Low frequency</div><h3>Boost and atten</h3><p>Pick 20, 30, 60 or 100 Hz with CPS. LOW BOOST lifts a broad shelf by up to +14 dB, LOW ATTEN cuts by up to 19 dB, and you can use both at once.</p></div>
       <div class="card"><div class="tag">High frequency</div><h3>High boost</h3><p>A bell at 3, 4, 5, 8, 10, 12 or 16 kHz with BANDWIDTH from sharp to broad. Full boost reaches +17 dB sharp and a gentle +9 dB broad, the silky top the classic units are loved for.</p></div>
       <div class="card"><div class="tag">High frequency</div><h3>High atten</h3><p>A separate shelf that rolls off the top from 5, 10 or 20 kHz. It's its own circuit, so you can lift the air and tame the fizz at the same time.</p></div>
-      <div class="card"><div class="tag">Colour</div><h3>Tubes and transformers</h3><p>EQ OUT takes the network out but leaves the tubes and transformers in circuit, as on the hardware. Push them and the tubes add mostly second harmonic while the transformers thicken the lows.</p></div>
+      <div class="card"><div class="tag">Colour</div><h3>Tubes and transformers</h3><p>EQ OUT bypasses the EQ bands and filters while the tubes and transformers stay in circuit. Push them and the tubes add mostly second harmonic while the transformers thicken the lows.</p></div>
       <div class="card"><div class="tag">Level</div><h3>Output and VU</h3><p>OUTPUT from OFF to +12 dB to match levels after a boost. VU meters calibrated so 0 VU is -18 dBFS, with a peak light that catches anything near 0 dBFS.</p></div>
       <div class="card"><div class="tag">Compare</div><h3>EQ in/out and power</h3><p>EQ IN/OUT on each unit, and POWER OFF for a true bypass that stays in time with the rest of your session.</p></div>
     </div>
@@ -200,7 +202,7 @@ ul.ticks.cols li { break-inside: avoid; }
 <section id="stereo" style="padding-top:0">
   <div class="wrap">
     <h2>Link, Dual or Mid-Side</h2>
-    <p class="sub">Every control exists twice, once for each unit. The keys on the brand plate decide how the pair is used, and switching fades so it never clicks.</p>
+    <p class="sub">Each unit has its own EQ settings. Choose how the pair processes your track with the three keys on the left.</p>
     <div class="grid">
       <div class="card"><h3>LINK</h3><p>One set of controls for both channels. Each channel still has its own circuit, so the two sides saturate on their own, as two hardware units would.</p></div>
       <div class="card"><h3>DUAL</h3><p>Unit A on the left, unit B on the right, each with its own settings. Made for doubled guitars, stereo pairs and fixing a lopsided mix.</p></div>
@@ -210,16 +212,18 @@ ul.ticks.cols li { break-inside: avoid; }
   </div>
 </section>
 
-<section style="padding-top:0">
+<section id="analog-panel" style="padding-top:0">
   <div class="wrap">
     <h2>The analog panel</h2>
-    <p class="sub">Open ANALOG PANEL for the response curve and the controls the original panel never had.</p>
-    <img class="wide" src="img/figtecheq-panel-1.2.0.png?v=matte" width="1680" height="849" loading="lazy" alt="FigTECH EQ in Dual mode with the analog panel open: the response display with left and right curves, INPUT, DRIVE, MIX and WIDTH dials, PAIR VARIANCE and HUM &amp; NOISE switches, and the oversampling, filter and offline render buttons">
-    <div class="grid" style="margin-top:28px">
-      <div class="card"><h3>Input and Drive</h3><p>INPUT sets the level into the units. DRIVE sets how hard the hardware works and scales the output back by the same amount, so it changes the colour, not the level.</p></div>
-      <div class="card"><h3>Mix and Width</h3><p>MIX blends in the dry signal, kept in time and in phase so it never sounds hollow. WIDTH runs from mono to twice the side signal.</p></div>
-      <div class="card"><h3>Pair variance and hum</h3><p>PAIR VARIANCE gives each channel its own small component tolerances and tube match, like two real units. HUM &amp; NOISE adds the hardware's faint mains hum and hiss, at 50 or 60 Hz, if you want it.</p></div>
-      <div class="card"><h3>Oversampling</h3><p>Off, 2x, 4x or 8x while playing, with minimum or linear phase filters, and its own setting for offline bounces.</p></div>
+    <p class="sub">Open ANALOG PANEL to shape the midrange and compare levels. The graph shows the EQ at your current sample rate and oversampling setting, including the MIX blend. Hover for values or click to change the scale.</p>
+    <img class="wide" src="img/figtecheq-panel-1.3.0.png" width="1680" height="1020" loading="lazy" alt="FigTECH EQ 1.3.0 in Dual mode with separate left and right curves, three mid bands, high-pass and low-pass filters, level match and MID and SIDE buttons">
+    <div class="grid three" style="margin-top:28px">
+      <div class="card"><h3>Shape the mids</h3><p>Use BODY to fill out a thin guitar, DIP to soften a nasal vocal and PRESENCE to bring the words forward. Use HIGH PASS and LOW PASS to trim the frequency extremes.</p></div>
+      <div class="card"><h3>Match the level</h3><p>Play a phrase and click MATCH. After three seconds of active audio, FigTECH EQ holds the gain correction. Switch POWER off and on to compare. RESET clears the trim.</p></div>
+      <div class="card"><h3>Listen to the sides</h3><p>Hold MID or SIDE during stereo playback to hear each part on its own. Try Side Rumble to filter low frequencies on the sides while leaving the centre EQ flat.</p></div>
+      <div class="card"><h3>Tube and transformer colour</h3><p>Set the input level with INPUT. Turn up DRIVE to push the tubes and transformers. PAIR VARIANCE adds small differences between channels. HUM &amp; NOISE adds optional hiss and 50 or 60 Hz hum.</p></div>
+      <div class="card"><h3>Mix and Width</h3><p>Blend in the dry signal with MIX. Try a strong EQ setting on a drum bus, then turn MIX down until the transients feel right. WIDTH goes from mono to twice the original side level.</p></div>
+      <div class="card"><h3>Playback and export</h3><p>Choose up to 8x oversampling, with separate settings for playback and offline export. Pick minimum phase for lower latency or linear phase for the oversampling filters.</p></div>
     </div>
   </div>
 </section>
@@ -228,25 +232,25 @@ ul.ticks.cols li { break-inside: avoid; }
   <div class="wrap">
     <h2>Made for real sessions</h2>
     <ul class="ticks cols">
-      <li><strong>15 factory presets</strong> for drums, bass, vocals, guitars, the mix bus and mastering, from Kick Weight to M/S Master Air, plus your own presets in folders.</li>
+      <li><strong>150 factory presets</strong> in 13 categories. Search for Vocal Mud, Guitar Cab Fizz or Kick and Bass Clash among the 30 Quick Fixes. Save your own settings in folders.</li>
       <li><strong>A/B compare,</strong> with each slot keeping its own edits.</li>
       <li><strong>Copy and paste</strong> settings between instances, sessions and computers.</li>
-      <li><strong>Unity gain when flat,</strong> so with every boost and cut at 0 the level through the unit doesn't change.</li>
+      <li><strong>Neutral starting point.</strong> Init (Flat) resets the EQ and clears the matching trim.</li>
       <li><strong>A resizable window,</strong> from 75% to 200%, that remembers its size.</li>
       <li><strong>Works in your DAW</strong> as an Audio Unit, VST3 or CLAP plugin, or on its own as a standalone app.</li>
     </ul>
-    <img class="wide" src="img/figtecheq-presets-1.2.0.png?v=matte" width="1680" height="519" loading="lazy" alt="The FigTECH EQ 1.2.0 preset browser with categories across the top and factory presets listed below">
+    <img class="wide" src="img/figtecheq-presets-1.3.0.png" width="1680" height="519" loading="lazy" alt="The searchable FigTECH EQ browser with categories on the left and listening notes for the Quick Fixes presets">
   </div>
 </section>
 
 <section id="whats-new" aria-labelledby="update-title" style="padding-top:0">
   <div class="wrap">
-    <h2 id="update-title">What’s new in FigTECH EQ 1.2.0</h2>
+    <h2 id="update-title">What’s new in FigTECH EQ 1.3.0</h2>
     <ul class="ticks">
-      <li><strong>Smoother DRIVE automation.</strong> Level compensation now follows the dial sample by sample, even when your DAW uses a large buffer.</li>
-      <li><strong>Refined high frequencies.</strong> HIGH BOOST and the 20 kHz HIGH ATTEN setting follow the circuit model more closely. If you reopen a mix, check the top end, especially with oversampling off.</li>
-      <li><strong>Cleaner Mid-Side changes.</strong> Switching into or out of M-S clears the old filter tails during the fade.</li>
-      <li><strong>Preserve the first attack on export.</strong> Offline oversampling now starts with the first sample, so a kick or snare right at the start of a bounce keeps its attack.</li>
+      <li><strong>135 new presets.</strong> The 15 originals are still here. We added 105 starting points for instruments and mixes, plus 30 Quick Fixes for common recording problems.</li>
+      <li><strong>Three mid bands and two filters per unit.</strong> Shape each side of a guitar pair independently or filter the stereo sides of a mix. Older sessions open with the new bands and filters off.</li>
+      <li><strong>Level matching and solo monitoring.</strong> Compare the processed and bypassed sound at a similar volume. Hold MID or SIDE to check what you’re changing, then release to hear the full mix.</li>
+      <li><strong>Smoother transitions.</strong> Changes to routing, oversampling and pair variance now fade more smoothly. The graph also follows MIX and the active processing rate.</li>
     </ul>
   </div>
 </section>
@@ -274,14 +278,14 @@ ul.ticks.cols li { break-inside: avoid; }
 </main>
 <footer>
   <div class="wrap">
-    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigTECH EQ 1.2.0</div>
+    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigTECH EQ 1.3.0</div>
     <div><a href="/">FigAMP</a> · <a href="figguteq.html">FigGutEQ</a> · <a href="figstrip.html">FigSTRIP</a> · <a href="figtecheq.html">FigTECH EQ</a> · <a href="figspliteq.html">FigSplitEQ</a> · <a href="figmeridian.html">FigMeridian</a> · <a href="figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="support.html">Support</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
   </div>
   <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigTECH EQ is inspired by classic 1960s passive tube program EQs and isn't affiliated with or endorsed by any maker of EQ hardware.</div>
 </footer>
 <script src="split-launch.js?v=131" defer></script>
 <script src="meridian-launch.js?v=031" defer></script>
-<script src="chat.js?v=d54a8cad08" defer></script>
+<script src="chat.js?v=7e0be14c10" defer></script>
 <script src="nav.js" defer></script>
 <script src="audio-demos.js" defer></script>
 <script src="chain.js?v=823f063e34" defer></script>

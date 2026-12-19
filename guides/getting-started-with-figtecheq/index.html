@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Get Started with FigTECH EQ: The Low-End Trick and More</title>
-<meta name="description" content="How to use FigTECH EQ: where to put it, Link, Dual or Mid-Side, the low boost and atten trick, the high boost and atten, Drive and the analog panel, and the presets.">
+<meta name="description" content="Learn the low-end boost and cut trick, find a Quick Fix preset, shape the mids, monitor the sides and match levels in FigTECH EQ 1.3.0.">
 <link rel="canonical" href="https://figproaudio.com/guides/getting-started-with-figtecheq/">
 <link rel="icon" type="image/png" href="/img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,9 +14,9 @@
 <link rel="stylesheet" href="/chat.css">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Get Started with FigTECH EQ: The Low-End Trick and More">
-<meta property="og:description" content="How to use FigTECH EQ: where to put it, Link, Dual or Mid-Side, the low boost and atten trick, the high boost and atten, Drive and the analog panel, and the presets.">
+<meta property="og:description" content="Learn the low-end boost and cut trick, find a Quick Fix preset, shape the mids, monitor the sides and match levels in FigTECH EQ 1.3.0.">
 <meta property="og:url" content="https://figproaudio.com/guides/getting-started-with-figtecheq/">
-<meta property="og:image" content="https://figproaudio.com/img/figtecheq-1.2.0.png?v=matte">
+<meta property="og:image" content="https://figproaudio.com/img/figtecheq-1.3.0.png">
 <style>
 /* Guide-page extras, prefixed .fpa- so nothing else on the site shifts. */
 .fpa-guide .fpa-byline { margin: 0 0 28px; }
@@ -36,12 +36,12 @@
    "@type": "TechArticle",
    "@id": "https://figproaudio.com/guides/getting-started-with-figtecheq/#article",
    "headline": "How to get started with FigTECH EQ",
-   "description": "How to use FigTECH EQ: where to put it, Link, Dual or Mid-Side, the low boost and atten trick, the high boost and atten, Drive and the analog panel, and the presets.",
+   "description": "Learn the low-end boost and cut trick, find a Quick Fix preset, shape the mids, monitor the sides and match levels in FigTECH EQ 1.3.0.",
    "url": "https://figproaudio.com/guides/getting-started-with-figtecheq/",
    "mainEntityOfPage": "https://figproaudio.com/guides/getting-started-with-figtecheq/",
-   "image": "https://figproaudio.com/img/figtecheq-1.2.0.png?v=matte",
+   "image": "https://figproaudio.com/img/figtecheq-1.3.0.png",
    "datePublished": "2026-10-29",
-   "dateModified": "2026-12-12",
+   "dateModified": "2026-12-18",
    "author": {
     "@type": "Person",
     "name": "Al Figlioli",
@@ -138,17 +138,17 @@
 <article class="fpa-guide">
 <h1>How to get started with FigTECH EQ</h1>
 <p class="fpa-byline"><em>By Al Figlioli, developer of FigAMP and FigTECH EQ</em></p>
-<p>FigTECH EQ is a stereo program equalizer inspired by classic 1960s passive tube program EQs. It doesn't have many controls, and that's the point: a few broad, musical moves, then tubes and transformers to round them off. This guide covers where to put it, how to set up the pair of units, the low-end trick these equalizers are famous for, and the analog panel.</p>
+<p>FigTECH EQ puts two tube program equalizers in one window. Start with a preset, adjust the lows and highs on the faceplate, then open the analog panel to work on the mids and compare at a similar level.</p>
 <h2>Install it and put it in the right place</h2>
 <p>Download the <a href="https://aldana-consulting-llc.moonbase.sh/download/figtecheq">free 14-day trial</a>. Run the installer and restart your DAW. On Mac it comes as an Audio Unit, VST3, CLAP and standalone app; on Windows as VST3, CLAP and standalone.</p>
 <p>Load FigTECH EQ on a track and look for <strong>TRIAL</strong> with the days remaining. You can use every feature without signing in. The 14 days start when FigTECH EQ first loads, which can happen during a DAW scan. <a href="/support.html#trials">Trouble starting the trial?</a></p>
-<p>FigTECH EQ is a tone shaper, not a surgical fixer. Put it where you want broad colour:</p>
+<p>Try FigTECH EQ on individual tracks or across a mix.</p>
 <ul>
 <li><strong>On a single track</strong> such as kick, bass, vocal or a guitar bus, after any corrective EQ.</li>
 <li><strong>On the mix bus or master</strong>, for gentle weight and air across the whole mix.</li>
 </ul>
 <h2>Choose Link, Dual or Mid-Side</h2>
-<p>Two complete units share one window, and every control exists twice. The keys on the brand plate decide how the pair is used:</p>
+<p>Use the buttons on the left to choose how the two sets of EQ controls work together.</p>
 <ul>
 <li><strong>LINK:</strong> one set of controls for both channels. Each channel still has its own circuit, so the two sides saturate on their own, like two hardware units. Start here.</li>
 <li><strong>DUAL:</strong> unit A on the left and unit B on the right, each with its own settings. Good for doubled guitars, stereo pairs or fixing a lopsided mix.</li>
@@ -156,7 +156,7 @@
 </ul>
 <p>COPY L&gt;R and COPY R&gt;L copy one unit's settings to the other. On a mono track FigTECH EQ runs as one unit.</p>
 <h2>Start from a preset</h2>
-<p>There are 15 factory presets for drums, bass, vocals, guitars, the mix bus and mastering, from Kick Weight to M/S Master Air. Pick the one closest to your source, then adjust. Save your own presets in folders, and use A/B to compare two settings, each keeping its own edits.</p>
+<p>Open <strong>PRESETS</strong> and search the 150 factory sounds by name or description. Try <strong>Vocal Mud</strong> on a close vocal or <strong>Guitar Cab Fizz</strong> on a bright amp track. Both are in <strong>Quick Fixes</strong>, a set of 30 presets for specific problems. Click to audition, press Enter to load and close, then use SAVE to keep your edits.</p>
 <h2>Use the low-end trick</h2>
 <p>Pick a frequency with <strong>CPS</strong>: 20, 30, 60 or 100 Hz. <strong>LOW BOOST</strong> lifts a broad shelf by up to +14 dB and <strong>LOW ATTEN</strong> cuts by up to 19 dB.</p>
 <p>On most equalizers, boosting and cutting the same frequency cancel out. Here they don't, because the LOW ATTEN shelf turns over higher than the LOW BOOST shelf. Turn both up at the same CPS and the deep lows get bigger while the boxy low mids clear out. At 60 Hz with both at 5, that's about +7.6 dB of lows and -4.3 dB around 1 kHz.</p>
@@ -167,10 +167,16 @@
 <li><strong>High atten:</strong> a separate shelf that rolls off the top from 5, 10 or 20 kHz, set with ATTEN SEL. It's its own circuit, so you can lift the air and tame the fizz at the same time.</li>
 </ul>
 <p>Hover over any dial to see its setting and what it does in dB.</p>
+<h2>Shape the midrange</h2>
+<img src="/img/figtecheq-panel-1.3.0.png" width="1680" height="1020" loading="lazy" alt="The analog panel with HIGH PASS, BODY, DIP, PRESENCE and LOW PASS controls along the bottom and MATCH at the right">
+<p>Open <strong>ANALOG PANEL</strong>. Bring up <strong>BODY</strong> for weight or <strong>PRESENCE</strong> for definition. If a vocal sounds boxy, set <strong>DIP</strong> to 400 Hz and try a 2 dB cut. Turn the amount back to zero to hear the difference. Use HIGH PASS for rumble and LOW PASS for unwanted top end.</p>
+<h2>Check the sides of a stereo mix</h2>
+<p>On a stereo track, load <strong>Side Rumble</strong> from Quick Fixes. It selects M-S and sets a 120 Hz high-pass filter on the side channel. Hold <strong>SIDE</strong> to hear the filtered signal. Release it to hear the full mix, then hold <strong>MID</strong> to check the kick and bass. The solo buttons are for monitoring and stay out of offline exports.</p>
 <h2>Set the level and compare fairly</h2>
-<p>Boosts make things louder, and louder always sounds better. Use <strong>OUTPUT</strong> (off to +12 dB) and the VU meters, where 0 VU is -18 dBFS, to match the level, then flip <strong>EQ IN/OUT</strong> to hear the difference. EQ OUT takes the equalizer out but leaves the tubes and transformers in circuit, as on the hardware. <strong>POWER</strong> off is a true bypass. With every boost and cut at 0, the level through the unit doesn't change.</p>
+<p>Loop a representative phrase, open <strong>ANALOG PANEL</strong> and click <strong>MATCH</strong>. After three seconds of active audio, the level correction stays fixed. Toggle <strong>POWER</strong> to compare with the unprocessed sound. Watch the peak lights because matching average level can still raise peaks. If you change the EQ or MIX, measure again. RESET clears the trim.</p>
+<p>Use <strong>EQ OUT</strong> to hear the tubes and transformers without the EQ bands or filters. Use <strong>POWER</strong> for full bypass.</p>
 <h2>Open the analog panel</h2>
-<p>Click <strong>ANALOG PANEL</strong> for the response curve and the controls the original panel never had:</p>
+<p>Hover over the graph to read the response at a frequency. Click it to change the vertical scale. The curve follows the EQ and MIX settings.</p>
 <ul>
 <li><strong>INPUT and DRIVE:</strong> DRIVE sets how hard the tubes and transformers work and scales the output back by the same amount, so it changes the colour, not the level. The tubes add mostly second harmonic and the transformers thicken the lows.</li>
 <li><strong>MIX and WIDTH:</strong> MIX blends in the dry signal, kept in time and in phase. WIDTH runs from mono to twice the side signal.</li>
@@ -191,7 +197,7 @@
 </footer>
 <script src="/split-launch.js?v=131" defer></script>
 <script src="/meridian-launch.js?v=031" defer></script>
-<script src="/chat.js?v=d54a8cad08" defer></script>
+<script src="/chat.js?v=7e0be14c10" defer></script>
 <script src="/nav.js" defer></script>
 </body>
 </html>
