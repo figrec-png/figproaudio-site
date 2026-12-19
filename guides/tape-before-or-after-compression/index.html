@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tape Before or After Compression? Hear Both on Drums | Fig Pro Audio</title>
+<meta name="description" content="Hear tape before and after a bus compressor on one drum loop. Pick a level-matched version blind, then try the exact FigSTRIP settings in your mix.">
+<link rel="canonical" href="https://figproaudio.com/guides/tape-before-or-after-compression/">
+<link rel="icon" type="image/png" href="/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=Inter:wght@400;600;700;800&amp;family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=20261212m">
+<link rel="stylesheet" href="/chat.css">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Tape Before or After Compression? Hear Both on Drums | Fig Pro Audio">
+<meta property="og:description" content="Hear tape before and after a bus compressor on one drum loop. Pick a level-matched version blind, then try the exact FigSTRIP settings in your mix.">
+<meta property="og:url" content="https://figproaudio.com/guides/tape-before-or-after-compression/">
+<meta property="og:image" content="https://figproaudio.com/img/figstrip-bus-1.3.0.png">
+<style>
+/* Guide-page extras, prefixed .fpa- so nothing else on the site shifts. */
+.fpa-guide .fpa-byline { margin: 0 0 28px; }
+.fpa-guide ul, .fpa-guide ol { padding-left: 22px; }
+.fpa-guide li { margin: 4px 0; }
+.fpa-guide strong { color: var(--text); }
+.fpa-guide .fpa-related { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); }
+.fpa-guides-list .card h2 { font-size: 20px; margin: 0 0 6px; }
+.fpa-guides-list .card h2 a { color: var(--text); text-decoration: none; }
+.fpa-guides-list .card h2 a:hover { color: var(--gold); }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://figproaudio.com/guides/tape-before-or-after-compression/#article",
+   "headline": "Should tape go before or after compression?",
+   "description": "Hear tape before and after a bus compressor on one drum loop. Pick a level-matched version blind, then try the exact FigSTRIP settings in your mix.",
+   "url": "https://figproaudio.com/guides/tape-before-or-after-compression/",
+   "mainEntityOfPage": "https://figproaudio.com/guides/tape-before-or-after-compression/",
+   "image": "https://figproaudio.com/img/figstrip-bus-1.3.0.png",
+   "datePublished": "2026-12-19",
+   "dateModified": "2026-12-19",
+   "author": {
+    "@id": "https://figproaudio.com/#org"
+   },
+   "publisher": {
+    "@id": "https://figproaudio.com/#org"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Fig Pro Audio",
+     "item": "https://figproaudio.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://figproaudio.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Should tape go before or after compression?",
+     "item": "https://figproaudio.com/guides/tape-before-or-after-compression/"
+    }
+   ]
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://figproaudio.com/#org",
+   "name": "Fig Pro Audio",
+   "alternateName": [
+    "Fig Audio",
+    "FigProAudio"
+   ],
+   "legalName": "Aldana Consulting LLC",
+   "url": "https://figproaudio.com/",
+   "logo": "https://figproaudio.com/img/logo.png",
+   "email": "support@figproaudio.com",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Mission Viejo",
+    "addressRegion": "CA",
+    "addressCountry": "US"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "support@figproaudio.com"
+   },
+   "sameAs": [
+    "https://www.kvraudio.com/marketplace/fig-pro-audio"
+   ]
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="/figstrip-listen.css?v=03e7f16bf6">
+</head>
+<body data-fig="strip">
+<header class="top">
+<div class="wrap">
+<a class="brand" href="/"><img src="/img/logo.png" alt=""><span><b>Fig</b> Pro Audio</span></a>
+<nav>
+<a href="/why.html">Why FigAMP</a>
+<a href="/#amps">Amps</a>
+<a href="/#features">Features</a>
+<div class="menu">
+  <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="plugins-menu">Plugins</button>
+  <div class="menu-list" id="plugins-menu">
+    <a href="/"><img src="/img/logos/figamp-96.webp" width="34" height="34" alt=""><strong>FigAMP</strong><span>Guitar amp plugin</span></a>
+    <a href="/figguteq.html"><img src="/img/logos/figguteq-96.webp" width="34" height="34" alt=""><strong>FigGutEQ</strong><span>Free guitar EQ</span></a>
+    <a href="/figstrip.html"><img src="/img/logos/figstrip-96.webp" width="34" height="34" alt=""><strong>FigSTRIP</strong><span>Channel strip</span></a>
+    <a href="/figtecheq.html"><img src="/img/logos/figtecheq-96.webp" width="34" height="34" alt=""><strong>FigTECH EQ</strong><span>Tube program EQ</span></a>
+    <a href="/figspliteq.html"><img src="/img/logos/figspliteq-96.png" width="34" height="34" alt=""><strong>FigSplitEQ</strong><span>Transient and tonal EQ</span></a>
+    <a href="/figmeridian.html"><img src="/img/logos/figmeridian-256.png" width="34" height="34" alt=""><strong>FigMeridian</strong><span>Two-layer synthesizer</span></a>
+    <a href="/figverb.html"><img src="/img/logos/figverb-96.webp" width="34" height="34" alt=""><strong>FigVERB</strong><span>Free guitar reverb</span></a>
+  </div>
+</div>
+<a href="/guides/">Guides</a>
+<a href="/support.html">Support</a>
+<a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figstrip">Free 14-day trial</a>
+</nav>
+</div>
+</header>
+<main class="wrap page order-guide">
+<article class="fpa-guide">
+<p class="order-links"><a href="/">Fig Pro Audio</a> / <a href="/guides/">Guides</a> / Drum bus</p>
+<h1>Should tape go before or after compression?</h1>
+<p class="fpa-byline">By Fig Pro Audio · <time datetime="2026-12-19">19 December 2026</time></p>
+<p>Try tape first if you want to round off the loudest hits before the compressor reacts. Try compression first if you want the kick and snare to drive the compressor directly, then use tape to colour the result.</p>
+<div class="blind" id="blind-test" data-blind-test="drums" role="region" aria-labelledby="listen-heading">
+      <div class="blind-label"><span>Blind listening test</span><span data-time>0:00 / 0:12</span></div>
+      <h2 id="listen-heading">Which beat would you keep?</h2>
+      <p data-cue>Hear the same performance three ways at matched levels. One version has FigSTRIP off.</p>
+      <div data-controls hidden>
+
+        <div class="blind-transport">
+          <button type="button" data-play aria-label="Play A"></button>
+          <div data-wave>
+            <svg viewBox="0 0 480 64" aria-hidden="true" preserveAspectRatio="none"><path></path></svg>
+            <svg viewBox="0 0 480 64" aria-hidden="true" preserveAspectRatio="none"><path></path></svg>
+            <input type="range" data-seek min="0" max="12" value="0" step="0.01" aria-label="Position in the 12-second loop">
+          </div>
+        </div>
+        <div class="blind-keys" role="group" aria-label="Switch versions">
+          <button type="button" data-choice><strong>A</strong><span>Listen</span></button>
+          <button type="button" data-choice><strong>B</strong><span>Listen</span></button>
+          <button type="button" data-choice><strong>C</strong><span>Listen</span></button>
+        </div>
+        <p data-status role="status">Choose A, B or C to start.</p>
+        <div class="blind-actions">
+          <button type="button" data-pick disabled>Pick A &amp; reveal</button>
+          <button type="button" data-share>Copy test link</button>
+        </div>
+        <span data-share-text role="status"></span>
+        <input data-backup hidden readonly aria-label="Test link">
+        <div data-result aria-live="polite" hidden>
+          <strong data-winner></strong>
+          <p data-tip></p>
+          <a data-lesson href="/guides/tape-before-or-after-compression/#settings">See the settings</a>
+          <div data-offer hidden>
+            <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figstrip">Free 14-day trial</a>
+            <a href="https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&amp;utm_medium=demo&amp;utm_campaign=figstrip_ears&amp;utm_content=blind_test">Buy FigSTRIP · $39</a>
+            <small>All features. No sign-in. The trial starts on first load, including a DAW scan.</small>
+          </div>
+        </div>
+      </div>
+      <div data-fallback>
+        <p>Use these labelled recordings if the interactive player is unavailable.</p>
+        <p>Drums · <a href="/audio/figstrip-order-1.3.0/beat.mp3">Bypass</a> · <a href="/audio/figstrip-order-1.3.0/tape-first.mp3">Tape first</a> · <a href="/audio/figstrip-order-1.3.0/comp-first.mp3">Compressor first</a></p>
+      </div>
+    </div>
+<h2>Listen for the quiet hits</h2>
+<p>Listen to the first full snare hit. Then follow the quiet snare notes under the hi-hat. Which version lets you hear those softer notes without losing the crack of the backbeat?</p>
+<p>With tape first, the compressor hears the peaks that get through the tape stage. With the compressor first, its attack and release change how hard each hit drives the tape. Pick the version that keeps the groove when you turn the volume down.</p>
+<h2 id="settings">Try these drum bus settings in FigSTRIP</h2>
+<p>These are two variations on a factory preset. We pushed the tape harder and changed the compression to make the difference easier to hear.</p>
+<ol>
+<li><strong>Load Tape Into Glue.</strong> In FigSTRIP 1.3.0, choose Bus mode and search PRESETS for “Tape Into Glue”. Use 2× oversampling and leave the final LIMIT off.</li>
+<li><strong>Drive the tape.</strong> Set Tape Input to +9 dB and Saturation to 80%. Keep the preset’s Tape Clip on. Start with your monitors low and adjust for the level of your own drums.</li>
+<li><strong>Set the bus compressor.</strong> Use −11 dB on the threshold dial, a 4:1 ratio, 10 ms attack, 0.1 s release and 100% Bus Mix. Leave the remaining controls at the preset values.</li>
+<li><strong>Swap two sections.</strong> Start with Preamp → Filters → Tape → Dynamics → Color EQ → G EQ. For the second pass, drag Tape immediately after Dynamics. Keep every knob in place.</li>
+<li><strong>Match the playback levels.</strong> Bounce both passes and use clip gain in your DAW to match their loudness. Listen again in the mix, with the original drums as a third choice.</li>
+</ol>
+<h2>How we matched the three versions</h2>
+<p>The source is an original four-bar drum pattern programmed at 80 BPM. We rendered both orders through FigSTRIP at 48 kHz, aligned them with the original and adjusted playback gain after processing. The three 12-second files match within 0.01 dB in average K-weighted level after decoding.</p>
+<p>In this loop, the highest peak measured about 3.9 dB higher with tape first than with the compressor first, even at the same average level. We checked peaks at four times the sample rate. The difference depends on the signal and settings. Leave headroom when you swap the order on your own track.</p>
+<p><a href="/figstrip.html#listen-chords">Try the blind test on three guitar takes</a> or <a href="/guides/getting-started-with-figstrip/#new-presets">find a preset for another instrument</a>.</p>
+<p class="fpa-related"><a href="/figstrip.html">Explore FigSTRIP for Mac and Windows</a> · <a href="https://aldana-consulting-llc.moonbase.sh/download/figstrip">Free 14-day trial</a><br>All features are included. No sign-in is needed. The trial starts on first load, including a DAW scan.</p>
+</article>
+</main>
+<footer>
+<div class="wrap">
+<div>© 2026 Fig Pro Audio · Aldana Consulting LLC</div>
+<div><a href="/why.html">Why FigAMP</a> · <a href="/figguteq.html">FigGutEQ</a> · <a href="/figstrip.html">FigSTRIP</a> · <a href="/figtecheq.html">FigTECH EQ</a> · <a href="/figspliteq.html">FigSplitEQ</a> · <a href="/figmeridian.html">FigMeridian</a> · <a href="/figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="/support.html">Support</a> · <a href="/faq.html">FAQ</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
+</div>
+<div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigAMP models classic amplifier styles and isn't affiliated with or endorsed by any amplifier or console maker.</div>
+</footer>
+<script src="/split-launch.js?v=131" defer></script>
+<script src="/meridian-launch.js?v=031" defer></script>
+<script src="/chat.js?v=eea6670fbe" defer></script>
+<script src="/nav.js" defer></script>
+<script src="/figstrip-listen.js?v=6fe063c0ea" defer></script>
+</body>
+</html>

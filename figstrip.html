@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Channel Strip Plugin for Mac &amp; Windows | FigSTRIP</title>
-<meta name="description" content="Mix tracks and buses with FigSTRIP 1.3.0. Try 100 presets, parallel compression, linear-phase Bass Mono and a final limiter. Free for 14 days on Mac and Windows.">
+<title>FigSTRIP Channel Strip Plugin for Mac &amp; Windows | Fig Pro Audio</title>
+<meta name="description" content="Take a blind listening test on guitar and drums. Reorder six sections, mix with 100 presets and try FigSTRIP free for 14 days on Mac or Windows.">
 <link rel="canonical" href="https://figproaudio.com/figstrip.html">
 <link rel="icon" type="image/png" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,8 +12,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=Inter:wght@400;600;700;800&amp;family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=20261212m">
 <link rel="stylesheet" href="chat.css">
-<meta property="og:title" content="Channel Strip Plugin for Mac &amp; Windows | FigSTRIP">
-<meta property="og:description" content="Mix tracks and buses with FigSTRIP 1.3.0. Try 100 presets, parallel compression, linear-phase Bass Mono and a final limiter. Free for 14 days on Mac and Windows.">
+<meta property="og:title" content="FigSTRIP Channel Strip Plugin for Mac &amp; Windows | Fig Pro Audio">
+<meta property="og:description" content="Take a blind listening test on guitar and drums. Reorder six sections, mix with 100 presets and try FigSTRIP free for 14 days on Mac or Windows.">
+<meta property="og:url" content="https://figproaudio.com/figstrip.html">
+<meta property="og:type" content="website">
 <meta property="og:image" content="https://figproaudio.com/img/figstrip-channel-1.3.0.png">
 <script type="application/ld+json">
 {
@@ -108,6 +110,7 @@
  ]
 }
 </script>
+<link rel="stylesheet" href="/figstrip-listen.css?v=03e7f16bf6">
 </head>
 <body data-fig="strip">
 <header class="top">
@@ -136,20 +139,70 @@
   </div>
 </header>
 <main>
-<section class="hero quick">
+<section class="hero quick strip-hero">
   <div class="wrap">
-    <img class="plugin-logo" src="img/logos/figstrip-320.webp" srcset="img/logos/figstrip-320.webp 1x, img/logos/figstrip-640.webp 2x" width="132" height="132" alt="The FigSTRIP logo">
-    <h1>One strip,<br><span>every stage of the signal.</span></h1>
-    <p class="lead">Start with one of 100 presets. Move the preamp, filters, dynamics, two EQs and tape into any order. Switch to Bus mode to bring a drum group or a whole mix together.</p>
-    <div class="audition" role="group" aria-label="Compare FigSTRIP guitar recordings"><button type="button" class="listen" data-riff="clean" data-src="audio/chain/clean/0000.mp3" aria-label="FigSTRIP before demo"><span class="ico" aria-hidden="true"></span>Before</button><button type="button" class="listen" data-riff="clean" data-src="audio/chain/clean/0100.mp3" aria-label="FigSTRIP after demo"><span class="ico" aria-hidden="true"></span>After</button></div>
-    <div class="ctas">
-      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figstrip">Download the free 14-day trial</a>
-      <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/buy/figstrip">Buy FigSTRIP · <s class="was">$79</s> $39</a>
+    <div class="strip-intro">
+      <div>
+        <div class="strip-name"><img src="img/logos/figstrip-320.webp" srcset="img/logos/figstrip-640.webp 2x" width="62" height="62" alt="">Tracks &amp; buses · v1.3.0</div>
+        <h1>FigSTRIP <span>channel strip</span></h1>
+        <p class="lead">Start with one of 100 presets. Move the preamp, filters, dynamics, two EQs and tape into any order. Switch to Bus mode to bring a drum group or a whole mix together.</p>
+        <div class="ctas">
+          <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figstrip" aria-label="Download the free 14-day FigSTRIP trial">Free 14-day trial</a>
+          <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/buy/figstrip">Buy · <s class="was">$79</s> $39</a>
+        </div>
+        <p class="small">Try every feature without signing in. The 14 days start on first load, including a DAW plugin scan.</p>
+        <a class="send-link" href="mailto:?subject=Fig%20Pro%20Audio%20%E2%80%93%20figstrip%20download&amp;body=https://aldana-consulting-llc.moonbase.sh/download/figstrip">Email myself the download link</a>
+      </div>
+      <div class="blind" id="blind-test" data-blind-test="chords" role="region" aria-labelledby="listen-heading">
+      <div class="blind-label"><span>Blind listening test</span><span data-time>0:00 / 0:12</span></div>
+      <h2 id="listen-heading">Which take would you keep?</h2>
+      <p data-cue>Hear the same performance three ways at matched levels. One version has FigSTRIP off.</p>
+      <div data-controls hidden>
+        <div class="blind-tabs" role="group" aria-label="Choose a recording">
+          <button type="button" id="listen-chords" data-take="chords">Chords</button>
+          <button type="button" id="listen-clean" data-take="clean">Picking</button>
+          <button type="button" id="listen-heavy" data-take="heavy">High gain</button>
+          <button type="button" id="listen-drums" data-take="drums">Drums</button>
+        </div>
+        <div class="blind-transport">
+          <button type="button" data-play aria-label="Play A"></button>
+          <div data-wave>
+            <svg viewBox="0 0 480 64" aria-hidden="true" preserveAspectRatio="none"><path></path></svg>
+            <svg viewBox="0 0 480 64" aria-hidden="true" preserveAspectRatio="none"><path></path></svg>
+            <input type="range" data-seek min="0" max="12" value="0" step="0.01" aria-label="Position in the 12-second loop">
+          </div>
+        </div>
+        <div class="blind-keys" role="group" aria-label="Switch versions">
+          <button type="button" data-choice><strong>A</strong><span>Listen</span></button>
+          <button type="button" data-choice><strong>B</strong><span>Listen</span></button>
+          <button type="button" data-choice><strong>C</strong><span>Listen</span></button>
+        </div>
+        <p data-status role="status">Choose A, B or C to start.</p>
+        <div class="blind-actions">
+          <button type="button" data-pick disabled>Pick A &amp; reveal</button>
+          <button type="button" data-share>Copy test link</button>
+        </div>
+        <span data-share-text role="status"></span>
+        <input data-backup hidden readonly aria-label="Test link">
+        <div data-result aria-live="polite" hidden>
+          <strong data-winner></strong>
+          <p data-tip></p>
+          <a data-lesson href="/guides/getting-started-with-figstrip/#new-presets">See the settings</a>
+          <div data-offer hidden>
+            <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figstrip">Free 14-day trial</a>
+            <a href="https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&amp;utm_medium=demo&amp;utm_campaign=figstrip_ears&amp;utm_content=blind_test">Buy FigSTRIP · $39</a>
+            <small>All features. No sign-in. The trial starts on first load, including a DAW scan.</small>
+          </div>
+        </div>
+      </div>
+      <div data-fallback>
+        <p>Use these labelled recordings if the interactive player is unavailable.</p>
+        <p><a href="#presets">Play the named guitar recordings</a></p>
+        <p>Drums · <a href="/audio/figstrip-order-1.3.0/beat.mp3">Bypass</a> · <a href="/audio/figstrip-order-1.3.0/tape-first.mp3">Tape first</a> · <a href="/audio/figstrip-order-1.3.0/comp-first.mp3">Compressor first</a></p>
+      </div>
     </div>
-    <p class="small">All features · No sign-in · Starts on first load, including a DAW scan · <a href="/guides/getting-started-with-figstrip/">First session guide</a></p>
-    <a class="send-link" href="mailto:?subject=Fig%20Pro%20Audio%20%E2%80%93%20figstrip%20download&amp;body=https://aldana-consulting-llc.moonbase.sh/download/figstrip">Email myself the download link</a>
-
-    <p class="small"><a href="#whats-new">New in 1.3.0</a> · <a href="#presets">Hear six new presets</a> · AU on Mac · VST3 and standalone on Mac and Windows</p>
+    </div>
+    <p class="strip-notes">AU on Mac · VST3 and standalone on Mac and Windows · <a href="/guides/getting-started-with-figstrip/">First session guide</a> · <a href="#whats-new">New in 1.3.0</a> · <a href="#presets">Hear six guitar presets</a></p>
     <div class="shots">
       <figure><img src="img/figstrip-channel-1.3.0.png" width="984" height="1260" alt="FigSTRIP 1.3 in Channel mode with parallel compression, a sidechain filter and a linked output limiter"><figcaption>Channel mode · Compressor and gate</figcaption></figure>
       <figure><img src="img/figstrip-bus-1.3.0.png" width="984" height="1260" alt="FigSTRIP 1.3 in Bus mode with the compressor set to a 50 ms release and the gain reduction meter above the fader"><figcaption>Bus mode · Stereo bus compressor</figcaption></figure>
@@ -164,6 +217,7 @@
       <h2 id="chain-title">Hear FigSTRIP in a real chain</h2>
       <p class="sub">A guitar riff through FigAMP and four more Fig plugins, with FigSTRIP after the amp. Switch FigSTRIP in and out as the riff plays to hear what the strip adds.</p>
     </div>
+    <div class="audition" role="group" aria-label="Compare FigSTRIP guitar recordings"><button type="button" class="listen" data-riff="clean" data-src="audio/chain/clean/0000.mp3" aria-label="FigSTRIP before demo"><span class="ico" aria-hidden="true"></span>Before</button><button type="button" class="listen" data-riff="clean" data-src="audio/chain/clean/0100.mp3" aria-label="FigSTRIP after demo"><span class="ico" aria-hidden="true"></span>After</button></div>
     <div class="rig-board" data-focus="strip"><p class="rig-noscript">Turn on JavaScript to play the Fig chain.</p></div>
   </div>
 </section>
@@ -206,7 +260,7 @@
 <section id="sections">
   <div class="wrap">
     <h2>Six sections, in any order</h2>
-    <p class="sub">Every section has its own IN switch. Drag them into the order you want, or flip Dynamics before or after the EQ with one switch.</p>
+    <p class="sub">Every section has its own IN switch. Drag them into the order you want, or flip Dynamics before or after the EQ with one switch. <a href="/guides/tape-before-or-after-compression/">Listen to tape before and after compression on a drum bus.</a></p>
     <div class="grid">
       <div class="card"><div class="tag">Warmth and weight</div><h3>Preamp</h3><p>Gain in 5 dB steps or continuous, and a Drive control that adds rich, mostly even harmonics, with a transformer that saturates the low end first. Drive is level matched, so more character never just means louder.</p></div>
       <div class="card"><div class="tag">Clean up</div><h3>Filters</h3><p>An 18 dB per octave high-pass and a 12 dB per octave low-pass that can also feed the compressor's sidechain.</p></div>
@@ -289,7 +343,7 @@
 <section>
   <div class="wrap specs">
     <div class="card"><h3>Mac</h3><p>macOS 11 or later, Apple Silicon or Intel. Audio Unit, VST3 and standalone app, from a signed and notarized installer.</p></div>
-    <div class="card"><h3>Windows</h3><p>Windows 10 or 11, 64-bit. VST3 and standalone app.</p></div>
+    <div class="card"><h3>Windows</h3><p>Windows 10 or 11, 64-bit. VST3 and standalone app. The installer is unsigned, so Windows may show a warning. <a href="/support.html">Installation help</a></p></div>
     <div class="card"><h3>Licence</h3><p>Try every feature free for 14 days without signing in. The clock starts on first load, including a DAW scan. After purchase, choose Activate licence in the gear menu. One licence covers Mac and Windows.</p></div>
   </div>
 </section>
@@ -307,5 +361,6 @@
 <script src="nav.js" defer></script>
 <script src="audio-demos.js" defer></script>
 <script src="chain.js?v=823f063e34" defer></script>
+<script src="/figstrip-listen.js?v=6fe063c0ea" defer></script>
 </body>
 </html>
