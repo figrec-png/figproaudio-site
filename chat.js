@@ -62,7 +62,7 @@
       name: "FigMeridian", role: "Two-layer synthesizer", page: "figmeridian.html", img: "img/figmeridian-0.4.0.png",
       get price() { return window.figMeridianIntro && window.figMeridianIntro() ? 49 : 99; },
       msrp: 99, priceNote: "Launch price, $39 for existing paid customers", mac: true, win: true,
-      line: "FigMeridian 0.4.0 gives you two layers, 360 factory sounds (180 industrial, including 100 new Horizon presets), 64-step Undo/Redo, A/B compare, a 16-step sequencer and an arpeggiator.",
+      line: "FigMeridian 0.4.0 has two layers, a 16-step sequencer, an arpeggiator, 64-step Undo/Redo and A/B compare. Half of its 360 factory sounds are industrial. Open Browse and choose Horizon for 50 new dark industrial and 50 new melodic presets.",
       install: { mac: "open the signed and notarized FigMeridian-0.4.0-Mac.pkg installer. Choose AU, VST3 or standalone under Customize.",
         win: "use the FigMeridian-0.4.0-Windows-Setup.exe x64 VST3 and standalone installer. It is unsigned and Windows may show a SmartScreen warning." },
       activate: "click TRIAL or ACTIVATE at the top of FigMeridian",
