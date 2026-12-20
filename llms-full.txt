@@ -29,6 +29,12 @@
 - [Can the same chords sound industrial and melodic?](https://figproaudio.com/figmeridian.html#horizon) Hear Arp Copper Coil and Arp Starlight from Horizon over the same four chords.
 - [Steel 50 guitar transcript and captions](https://figproaudio.com/#steel-transcript) and [FigSTRIP drum transcript and captions](https://figproaudio.com/figstrip.html#strip-transcript).
 
+## Reproduce the listening demos
+
+- [Steel 50 Short Stops](https://figproaudio.com/guides/getting-started-with-figamp/#short-stops) includes the FigAMP 3.4.0 preset and dry guitar. Use Import in the preset browser. The room take adds FigVERB 1.2.0 on Crunch Room after the amp. The preset is for this comparison, separate from the video.
+- [Tape Into Glue](https://figproaudio.com/guides/tape-before-or-after-compression/#settings) includes a dry 80 BPM drum loop. Choose PRESETS → ALL MODES in FigSTRIP 1.3.0, search the name and apply the listed tape and compressor edits.
+- [Horizon chords](https://figproaudio.com/guides/getting-started-with-figmeridian/#horizon-chords) includes four bars of companion MIDI at 120 BPM. In FigMeridian, open Browse → Horizon and try Arp Copper Coil and Arp Starlight on Cm7, A♭maj7, B♭add9 and Gm.
+
 ## Pages
 
 - [FAQ](https://figproaudio.com/faq.html): short answers to what buyers ask: formats, Apple Silicon and Windows support, DAWs, Pro Tools, prices, trials, licences, and which Fig plugin fits which job.
@@ -39,6 +45,8 @@
 - [Privacy](https://figproaudio.com/privacy.html) and [Terms](https://figproaudio.com/terms.html).
 
 ## Licensing
+
+[Trial ended or already paid?](https://figproaudio.com/support.html#trial-ended) Activate with the email used at checkout. Settings are kept. [Free activation help](https://figproaudio.com/support.html#free-activation) is for FigGutEQ and FigVERB, with no time limit.
 
 FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days with every feature. FigAMP 3.4.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. No sign-in or purchase is needed. When the trial ends, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your sessions and settings are kept. FigGutEQ and FigVERB require a free account and have no time limit. Choose ACTIVATE FREE in the plugin, then sign in or create an account. [Fix a missing free license](https://figproaudio.com/support.html#free-activation). After purchase, activate with your Fig Pro Audio account in the plugin. [Trial help](https://figproaudio.com/support.html#trials).
 
@@ -178,13 +186,13 @@ Steel 50 · Fault Line
 
 Listen to the stops in this high-gain riff. One take adds FigVERB. Pick A or B before Al plays the difference.
 
-Watch on YouTube · Try Steel 50 with Crunch Room
+Watch on YouTube · Try Steel 50 with Crunch Room New riff test · Download the Short Stops preset
 
 #### Try the Steel 50 and Crunch Room settings
 
 Guitar → FigAMP → FigVERB. Start with Steel 50 – Modern Rhythm in FigAMP. We customized the amp for this recording. Use the linked take as your reference.
 
-Crunch Room in FigVERB 1.2.0. Turn Mix Lock off and load the preset. Check Room mode, 1.6 s Decay, 4 ms Pre-Delay, 200 Hz Low Cut, 10% Duck and 16% Mix.
+Crunch Room in FigVERB 1.2.0. Turn Mix Lock off and load the preset. Check Room mode, 608 ms Decay, 4 ms Pre-Delay, 200 Hz Low Cut, 10% Duck and 16% Mix.
 
 Play a short chord and mute it. Switch FigVERB off and on while the riff plays. Listen to the short reflection after the stop.
 
@@ -1032,7 +1040,7 @@ Go back to Ghost Note Lift and try this on a drum loop. Quick Access 3 switches 
 
 Try that tape swap on your own drums with the whole song playing. Match the volume, close your eyes, and pick the one that makes you wanna play along. Thanks for hanging out with me.
 
-Copy the Tape Into Glue settings · Get the beta map
+Get the dry drum loop and Tape Into Glue settings · Get the beta map
 
 Channel mode · Compressor and gate
 
@@ -1596,7 +1604,9 @@ New in 0.4.0 · 100 presets
 
 Yes. Switch between Arp Copper Coil and Arp Starlight on the same four chords. Listen for the rough pulse on the first sound and the bell-like repeats on the second. Both the patch and the effects change.
 
-Open Browse → Horizon and search for each preset by name. Horizon adds 100 sounds to the original 260. If you only see 260 programs in your DAW, use the instrument’s browser to reach all 360.
+[Download four chords · MIDI, 120 BPM](https://figproaudio.com/downloads/lessons/Horizon-Chords.mid)Find both presets in FigMeridian
+
+Put the MIDI on a FigMeridian track in your DAW. Choose Browse → Horizon in the instrument to find all 100 new sounds. Your DAW’s program list may show only the original 260.
 
 Fig Pro Audio · FigMeridian 0.4.0 · Checked 20 December 2026
 
@@ -1708,6 +1718,20 @@ In FigTECH EQ, try Side Rumble. It high-passes the sides at 120 Hz and leaves th
 
 Yes. In FigMeridian, open Browse and select Horizon. Try Arp Copper Coil for a rough pulse and Arp Starlight for bell-like repeats. Hear the same four chords on both presets.
 
+### Try the demos in your DAW
+
+#### How do I import the Steel 50 Short Stops preset into FigAMP?
+
+Download Short Stops and the dry guitar. In FigAMP 3.4.0, click the preset name, choose Import and open Short-Stops.figamp. The preset uses a built-in cabinet. Add free FigVERB after FigAMP and load Crunch Room for the take with reverb.
+
+#### Where can I find Tape Into Glue in FigSTRIP?
+
+Open PRESETS, select ALL MODES and search for Tape Into Glue. Press Return to load this Bus preset. For the blind test we also changed the tape drive and compressor settings. Get the dry 80 BPM drum loop and the edits.
+
+#### What chords are in the FigMeridian Horizon demo?
+
+Play Cm7, A♭maj7, B♭add9 and Gm for one bar each at 120 BPM. In FigMeridian, open Browse, select Horizon and try Arp Copper Coil and Arp Starlight. Download the companion MIDI and find the presets.
+
 ### About Fig Pro Audio
 
 #### What is Fig Pro Audio?
@@ -1761,6 +1785,10 @@ No. You buy once and activate by signing in with your Fig Pro Audio account insi
 #### Is there a free trial?
 
 Yes. FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days with every feature. FigAMP 3.4.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. No sign-in or purchase is needed. When the trial ends, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your sessions and settings are kept. FigGutEQ and FigVERB are free with a free account and have no time limit.
+
+#### What if my trial ended but I already paid?
+
+Choose Activate inside the plugin and sign in with the email you used at checkout. Your settings are kept. Find the activation control for each plugin. If your purchase is missing, contact support before paying again.
 
 #### How many computers can I use a licence on?
 
@@ -1902,6 +1930,8 @@ Download the free trial
 
 Questions or problems? Email support@figproaudio.com and we'll get back to you. Questions about formats, DAWs, prices and licences are answered in the FAQ.
 
+Installer warning · Free activation · Trial ended or already paid?
+
 ### Starting your 14-day trial
 
 FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days with every feature. No sign-in, purchase or activation is needed to try them.
@@ -1915,6 +1945,8 @@ FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days w
 FigAMP 3.4.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Downloading the installer alone doesn’t start the clock. If the remaining time looks wrong, check that your computer can save files in your user account. Email support@figproaudio.com with the plugin name and version, your operating system, your DAW and the message you see.
 
 Using FigGutEQ or FigVERB? Click ACTIVATE FREE in the plugin and sign in or create a free account. There’s no time limit.
+
+Ready to listen? Import a Steel 50 preset · Find Tape Into Glue · Play the Horizon MIDI
 
 ### Installing
 
@@ -2004,9 +2036,27 @@ Yes. Open FigGutEQ or FigVERB in your DAW and click ACTIVATE FREE. When your bro
 
 Claim your free FigVERB or FigGutEQ license using the same email you used to sign in. Check that the total is $0. Then return to the plugin, click ACTIVATE FREE again, and choose Use License if prompted. No reinstall needed.
 
-#### What happens when the trial ends?
+### What happens when my trial ends?
 
-FigAMP, FigSTRIP and FigSplitEQ pass your audio through unprocessed until you activate a licence. FigTECH EQ keeps working but drops out for two seconds every 45 seconds, with short fades so there are no clicks. FigMeridian goes silent until activation. Your sessions and settings are kept.
+After 14 days your settings and sessions are kept. Already bought it? Activate with the same email you used at checkout. You don’t need to buy it again.
+
+- FigAMP · Guitar sounds dry. Choose Activate licence on the trial screen.
+
+- FigSTRIP · Audio passes through unchanged. Choose Activate Licence on the trial screen or in the gear menu.
+
+- FigTECH EQ · Audio cuts out for two seconds every 45 seconds. Click TRIAL ENDED, then ACTIVATE LICENCE.
+
+- FigSplitEQ · Audio passes through unchanged. Open the gear menu and choose Activate license….
+
+- FigMeridian · The instrument goes silent. Click ACTIVATE in the top bar.
+
+If the plugin still says your trial ended, check the email on your receipt and contact support with the plugin version and exact message. For FigGutEQ and FigVERB, use free activation. Neither expires.
+
+#### I’ve tried it and want a licence
+
+Choose your plugin and confirm the product and total on Moonbase before paying. Purchases are final. Check prices and any launch offer.
+
+Buy FigAMP · Buy FigSTRIP · Buy FigTECH EQ · Buy FigSplitEQ · Buy FigMeridian
 
 ### Buying
 
@@ -2222,7 +2272,7 @@ FigAMP · Amp plugin
 
 ### Get Started with FigAMP
 
-A first session step by step: set the INPUT level, pick an amp and press Classic Tone, shape the sound, set the output and save your own presets.
+Set your guitar input and try Classic Tone. Download the Steel 50 preset and dry guitar to hear the difference with and without reverb.
 
 FigGutEQ · Guitar EQ
 
@@ -2240,7 +2290,7 @@ Drum bus · Listening test
 
 ### Should tape go before or after compression?
 
-Switch between three versions of the same drum loop. Pick one by ear, then try the settings in your own mix.
+Pick one of three versions by ear. Get the dry 80 BPM loop and try both orders on your drum bus.
 
 FigSplitEQ · Transient and tonal EQ
 
@@ -2252,7 +2302,7 @@ FigMeridian · Two-layer synthesizer
 
 ### Get Started with FigMeridian
 
-Play two Afterhours patches with the same chord, split the keyboard and activate your licence.
+Start with a minor seventh and split the keyboard. Play the Horizon MIDI with two different arpeggios.
 
 FigTECH EQ · Tube program EQ
 
@@ -2568,7 +2618,7 @@ Related guides: How to record a clean DI guitar signal · How to dial an amp sim
 
 By Al, developer of FigAMP · Version 3.4.0
 
-Already have a .nam file? Choose the right cabinet setting.
+Hear and download a Steel 50 preset · Already have a .nam file? Choose the right cabinet setting.
 
 FigAMP is built so you can pick an amp, press one button and play. This guide walks through a first session in order: getting your level right, choosing an amp, shaping the sound, and saving it so you can get it back. It takes about fifteen minutes, and everything here works the same in the plugin and the standalone app.
 
@@ -2593,6 +2643,34 @@ This is the step people skip, and it changes everything after it. Your audio int
 - If it shows red, the input is clipping. Turn it down.
 
 INPUT is saved with your session, not with presets, so once it's set, every preset you try hits the amp the way it was meant to. If the signal from your interface is noisy or clipping before it even reaches FigAMP, fix that first with our clean DI guide.
+
+Steel 50 · 12 seconds
+
+### What do you hear when the guitar stops?
+
+Switch between the two takes. At 3, 7 and 11 seconds the guitar cuts out. Listen for the room that hangs behind the last chord. Both takes use the Short Stops preset below.
+
+- [Amp alone](https://figproaudio.com/audio/lessons/short-stops-amp.mp3)
+
+- [Add Crunch Room](https://figproaudio.com/audio/lessons/short-stops-room.mp3)
+
+[Get the .figamp preset](https://figproaudio.com/downloads/lessons/Short-Stops.figamp)
+
+[Dry guitar · WAV, 1.7 MB](https://figproaudio.com/downloads/lessons/Short-Stops-DI.wav)
+
+Click the preset name in FigAMP, choose Import and open Short-Stops.figamp. Find it again under Mine → Steel 50 - Short Stops. It uses a built-in cabinet. This is a new setting for this comparison, separate from Al’s video sound.
+
+#### Match the recording and add free FigVERB
+
+Drop the dry file on a mono track in a 48 kHz session. Use a fresh FigAMP with INPUT at 0 dB and stereo output. Leave clip gain at zero and normalization off. INPUT stays with your session, so importing the preset won’t reset it.
+
+For the second take, insert FigVERB after FigAMP, turn Mix Lock off and load Crunch Room. Check for 16% Mix, 608 ms decay, 4 ms pre-delay and 10% Duck. FigVERB needs a free activation and is separate from the preset.
+
+We edited three phrases from the heavy guitar take and left a second after each. Both clips use the same amp render. After adding reverb to one copy we matched average K-weighted playback levels to within 0.01 dB.
+
+Fig Pro Audio · FigAMP 3.4.0 and FigVERB 1.2.0 · Checked 20 December 2026
+
+Try FigAMP for 14 days · Help activating FigVERB
 
 ### Pick an amp and press Classic Tone
 
@@ -2796,6 +2874,8 @@ Using a controller? Download the free SSL UC1 map and follow the setup steps.
 
 Open PRESETS and choose ALL MODES to see all 100 sounds. Search for an instrument or a problem such as “snare bleed”. Click to audition. Double-click or press Return to keep the sound and close the browser.
 
+Following the drum lesson? Find Tape Into Glue and download the drum loop. The lesson changes the tape and bus compressor settings after loading the preset.
+
 A preset can change the whole strip, including the section order. Save your current settings in A/B first or use Undo to go back. To check your mix in mono without changing your settings, hold MONO.
 
 #### 48 new presets by instrument and task
@@ -2908,7 +2988,7 @@ Choose NEW 48 to see the additions across both modes. The first 52 factory sound
 
 - Dialogue Bed Duck. Send dialogue to EXT SC to dip a music bed under speech.
 
-- Tape Into Glue. Round hot peaks with tape before the stereo compressor.
+- Tape Into Glue. Round hot peaks with tape before the stereo compressor. Get the dry loop and try both orders.
 
 - Spacious Master. Try a subtle stereo lift above centred lows on a narrow mix.
 
@@ -3090,9 +3170,13 @@ With tape first, the compressor hears the peaks that get through the tape stage.
 
 ### Try these drum bus settings in FigSTRIP
 
-These are two variations on a factory preset. We pushed the tape harder and changed the compression to make the difference easier to hear.
+Drag the dry stereo loop into a 48 kHz session at 80 BPM. Leave clip gain at 0 dB and time stretching off. Repeat the four bars twice and compare the second pass so the compressor is already working.
 
-- Load Tape Into Glue. In FigSTRIP 1.3.0, choose Bus mode and search PRESETS for “Tape Into Glue”. Use 2× oversampling and leave the final LIMIT off.
+[Dry drums · WAV, 3.5 MB](https://figproaudio.com/downloads/lessons/Tape-Into-Glue-80BPM.wav)
+
+Tape Into Glue
+
+- Load Tape Into Glue. In FigSTRIP 1.3.0, open PRESETS → ALL MODES and search for “Tape Into Glue”. Press Return to load the Bus preset. The two edits below make the difference easier to hear. Use 2× oversampling and leave the final LIMIT off.
 
 - Drive the tape. Set Tape Input to +9 dB and Saturation to 80%. Keep the preset’s Tape Clip on. Start with your monitors low and adjust for the level of your own drums.
 
@@ -3256,11 +3340,27 @@ Open the standalone app or load FigMeridian on a software instrument track in yo
 
 - Load Hydraulic Skip and play the same chord. Raise the mod wheel to open the filter. Switch to Arp Cell Block to hear the pulse change from swung sixteenths to triplets.
 
-- Clear your search, then choose Horizon in the browser. Try the same chord with Arp Copper Coil and Arp Starlight. Listen for the overdrive on the first and the bell-like echoes on the second. You can also hear both presets here.
+- To try a longer progression, play four chords through two Horizon presets.
 
 - To compare an edit, use the first pair of A and B buttons next to Redo. Copy A to B, select B and turn the filter cutoff down. Switch between A and B as you play. Use Undo and Redo to step through your changes.
 
 - Select All Sounds to browse all 360 factory presets, or search for Afterhours to find the 40 sounds in that collection.
+
+### Where are the two Horizon arpeggios?
+
+Open Browse inside FigMeridian, clear the search and select Horizon. The synth shows 360 factory sounds even if your DAW lists only 260 programs.
+
+- Set your DAW to 120 BPM and drag the [four-bar MIDI file](https://figproaudio.com/downloads/lessons/Horizon-Chords.mid) onto a FigMeridian instrument track. It plays Cm7, A♭maj7, B♭add9 and Gm for one bar each.
+
+- Turn off Sound Lock so each preset loads its own pattern and effects. Search for the first sound and play from bar one. Listen for the rough edge of the bass.
+
+Arp Copper Coil
+
+- Clear the search and load the second sound. Listen for the bell-like repeats after you stop.
+
+Arp Starlight
+
+This companion file contains notes, with no sound or preset changes. In standalone mode, play the chords on your keyboard. Hear the two recordings.
 
 ### Try a keyboard split
 
@@ -3618,7 +3718,7 @@ Give the pick a head start. Try 20 ms of Pre-Delay in Chamber, then compare with
 
 - [20 ms + 55% Duck](https://figproaudio.com/audio/lessons/chamber-20-duck.mp3)
 
-Listen for the pick, then the space after the guitar stops at nine seconds. These are three edits of Clean Chamber on the same Singer take, with 2.8 s Decay, 25% Mix and a 120 Hz Low Cut. The first two have Duck off. The factory preset starts at 18 ms.
+Listen for the pick, then the space after the guitar stops at nine seconds. These are three edits of Clean Chamber on the same Singer take, with 1.74 s Decay, 25% Mix and a 120 Hz Low Cut. The first two have Duck off. The factory preset starts at 18 ms.
 
 Fig Pro Audio · FigVERB 1.2.0 · Checked 20 December 2026
 

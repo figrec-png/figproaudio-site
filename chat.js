@@ -145,6 +145,9 @@
     { id: "free-account", label: "Do I need an account for the free plugins?",
       keys: ["account for the free", "account to activate the free", "activate the free", "free plugin account", "account for figguteq", "account for figverb"],
       answer: function () { return "Yes. In FigGutEQ or FigVERB, choose ACTIVATE FREE and sign in with a free account. There’s no purchase or time limit. <a href=\"" + url("support.html#free-activation") + "\">Find a missing free license</a>."; } },
+    { id: "missing-license", label: "No available licenses",
+      keys: ["no available license", "no available licence", "missing license", "missing licence", "purchase for a free plugin", "purchase for figverb", "purchase for figguteq"],
+      answer: function () { return "For FigVERB or FigGutEQ, <a href=\"" + url("support.html#free-activation") + "\">claim the free licence</a> with the same email, check the total is $0 and click ACTIVATE FREE again. For a paid plugin, <a href=\"" + url("support.html#trial-ended") + "\">sign in with your purchase email</a> and contact support before paying again."; } },
     { id: "activate", label: "Activate my licence", perProduct: true,
       keys: ["activate", "activation", "licence", "license", "serial", "key", "unlock", "register", "sign in", "login", "log in", "account"],
       answer: function (p) {
@@ -154,8 +157,11 @@
     { id: "scan-trial", label: "Can a DAW scan start a trial?",
       keys: ["scan start", "start the trial", "start my trial", "trial start", "scan trigger", "trial during a scan"],
       answer: function () { return "A DAW scan can start the 14-day trial by loading FigSTRIP, FigTECH EQ, FigSplitEQ or FigMeridian. FigAMP 3.4.0 starts when you open its editor or the host prepares it for audio. <a href=\"" + url("support.html#trials") + "\">Check your trial</a>."; } },
+    { id: "trial-ended", label: "My trial ended or I already paid",
+      keys: ["trial ended", "trial expired", "trial ends", "trial expires", "after the trial", "already paid", "already bought", "paid but", "every 45 seconds", "goes silent", "stopped processing"],
+      answer: function () { return "Already paid? Choose Activate inside the plugin and sign in with the email used at checkout. You keep your settings. FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed after the trial. FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. <a href=\"" + url("support.html#trial-ended") + "\">Find your activation button</a>. FigGutEQ and FigVERB have <a href=\"" + url("support.html#free-activation") + "\">free activation</a> and never expire."; } },
     { id: "trial", label: "Free trials",
-      keys: ["trial", "demo", "try", "expire", "expired", "14 day", "days left", "trial ended", "evaluate"],
+      keys: ["trial", "demo", "try", "14 day", "days left", "evaluate"],
       answer: function () { return "FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each offer a full 14-day trial. FigAMP 3.4.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
       cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq", "figspliteq", "figmeridian"]; } },
     { id: "meridian-updates", label: "FigMeridian updates",
@@ -183,6 +189,15 @@
     { id: "refund", label: "Refunds",
       keys: ["refund", "money back", "return", "cancel"],
       answer: function () { return "Purchases are final, because every paid plugin has a fully featured 14-day trial as the evaluation period. Please run the trial on the computer and DAW you plan to use before you buy. If something you bought won't install, activate or run on a supported system, email " + mail + " and we'll work with you to get it running. Details are in our <a href=\"" + url("terms.html") + "\">terms</a>."; } },
+    { id: "short-stops", label: "Get the Steel 50 Short Stops preset",
+      keys: ["short stops", "short-stops", "steel 50 preset", "steel 50 settings", "download the steel 50", "import the steel 50", "dry guitar file"],
+      answer: function () { return "In FigAMP, click the preset name, choose Import and open Short-Stops.figamp. This preset is for the 12-second comparison. Add FigVERB on Crunch Room for the second take. <a href=\"" + url("/guides/getting-started-with-figamp/#short-stops") + "\">Hear it and get the preset and dry guitar</a>."; } },
+    { id: "tape-preset", label: "Find Tape Into Glue",
+      keys: ["tape into glue", "drum loop", "dry drums", "80 bpm", "drum preset"],
+      answer: function () { return "In FigSTRIP open PRESETS, choose ALL MODES and search for Tape Into Glue. Press Return to load the Bus preset. We edited the tape and compressor for the blind test. <a href=\"" + url("/guides/tape-before-or-after-compression/#settings") + "\">Download the dry drum loop and get the settings</a>."; } },
+    { id: "horizon-midi", label: "Play the Horizon chords",
+      keys: ["horizon midi", "horizon chords", "horizon demo", "horizon file", "what chords are in the figmeridian", "meridian midi", "four-bar midi"],
+      answer: function () { return "Play Cm7, A♭maj7, B♭add9 and Gm for a bar each at 120 BPM. In FigMeridian, open Browse → Horizon and try Arp Copper Coil and Arp Starlight. <a href=\"" + url("/guides/getting-started-with-figmeridian/#horizon-chords") + "\">Get the four-bar MIDI and find both sounds</a>."; } },
     { id: "presets", label: "Save my own presets",
       keys: ["preset", "presets", "save", "my presets", "delete preset", "presets folder", "favorite", "favourite", "my sound"],
       answer: function (p) {
@@ -228,7 +243,7 @@
       answer: function () { return "In FigTECH EQ, try Side Rumble. It high-passes the sides at 120 Hz and leaves the center filter off. <a href=\"" + url("/figtecheq.html#side-rumble") + "\">Hear the full drum loop and isolated sides</a>."; },
       cards: function () { return ["figtecheq"]; } },
     { id: "horizon-chords", label: "Can the same chords sound industrial and melodic?",
-      keys: ["industrial and melodic", "same chords", "arp copper coil", "arp starlight", "horizon presets"],
+      keys: ["industrial and melodic", "same chords", "arp copper coil", "arp starlight", "horizon presets", "meridian horizon"],
       answer: function () { return "Yes. In FigMeridian, open Browse and select Horizon. Try Arp Copper Coil for a rough pulse and Arp Starlight for bell-like repeats. <a href=\"" + url("/figmeridian.html#horizon") + "\">Hear the same four chords on both presets</a>."; },
       cards: function () { return ["figmeridian"]; } },
     { id: "figamp-practice", label: "Practice Studio, Looper & Transpose",
@@ -490,6 +505,18 @@
     FAQ.forEach(function (f) { var s = score(t, f.keys); if (s > bestScore) { bestScore = s; best = f; } });
     if (score(t, byId("smartscreen").keys)) return reply(function () { answerFaq(byId("smartscreen"), prod); });
     if (t.indexOf("scan") >= 0 && t.indexOf("trial") >= 0) return reply(function () { answerFaq(byId("scan-trial"), prod); });
+    if (/\btrial\b/.test(t) && /\b(ended|ends|expire[ds]?|over)\b/.test(t))
+      return reply(function () { answerFaq(byId("trial-ended"), prod); });
+    if (score(t, byId("missing-license").keys)) return reply(function () { answerFaq(byId("missing-license"), prod); });
+    if (/\balready (paid|bought)\b/.test(t) && /\b(activate|activation|licen[cs]e)\b/.test(t))
+      return reply(function () { answerFaq(byId("trial-ended"), prod); });
+    // A specific sound takes precedence over generic words such as "presets".
+    if (best && (best.id === "presets" || best.id === "amps" || best.id === "figamp-practice")) {
+      var sound = ["short-stops", "tape-preset", "horizon-midi", "horizon-chords"].find(function (id) {
+        return score(t, byId(id).keys);
+      });
+      if (sound) return reply(function () { answerFaq(byId(sound), prod); });
+    }
     var finder = score(t, FINDER_KEYS);
     var intent = null;
     if (/\b(vocal|drum|mixing|mix)\b/.test(t)) intent = "mixing";

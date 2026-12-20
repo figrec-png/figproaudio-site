@@ -19,7 +19,7 @@ SITE = 'https://figproaudio.com/'
 STORE = 'https://aldana-consulting-llc.moonbase.sh/'
 RELEASES = json.loads((ROOT / 'tools/releases.json').read_text())
 ASSETS = ['style.css', 'first-listen.css', 'store.js', 'chat.js', 'chain.js', 'nav.js',
-          'lessons.css', 'lesson-video.js', 'audio-demos.js']
+          'lessons.css', 'lesson-video.js', 'audio-demos.js', 'preset-copy.js']
 PROFILES = {'https://www.kvraudio.com/developer/fig-pro-audio',
             'https://www.kvraudio.com/marketplace/fig-pro-audio',
             'https://www.youtube.com/@FigProAudio'}
@@ -182,6 +182,77 @@ def check_metadata(url, doc):
         check(clean(spoken) in clean(transcript), url, 'transcript differs from captions')
 
 
+# Reference files checked against the plugin renders. Recheck the audio before
+# replacing a digest, even if the new file has the same format and filename.
+DEMO_FILES = {
+    '/downloads/lessons/Short-Stops.figamp': '835d5cd01ae5aecdc24260cf01924fd3113eb6a0cc7edcfc06bebc581c426d14',
+    '/downloads/lessons/Short-Stops-DI.wav': '9ad736d187974f5501fcc87f75398987d6667ccf5c55176b7ba9c75595be7027',
+    '/downloads/lessons/Tape-Into-Glue-80BPM.wav': '255ab7a3a41ad17e67a0f23129fcd8c9a3c77571ac21377b2c4bdf56e6de010e',
+    '/downloads/lessons/Horizon-Chords.mid': '1ff76ec197e419ff1ddd4bd9d52a22ac6b8cc63264a0c4a48c8e7d186c690584',
+    '/audio/lessons/short-stops-amp.mp3': 'bcf8246a00e1129aa7a242fed99907758b47354d008a4e75b9f0331e31e07374',
+    '/audio/lessons/short-stops-room.mp3': 'bb944e29b2d3c71aecacca1965bc55e1296f367b4b627abc753eb0f21ba6f30c',
+}
+
+
+def check_demos(docs, short, chat):
+    guides = SITE + 'guides/'
+    examples = [
+        ('getting-started-with-figamp/', 'short-stops', ['Short-Stops.figamp', 'Short-Stops-DI.wav'], []),
+        ('tape-before-or-after-compression/', 'settings', ['Tape-Into-Glue-80BPM.wav'], ['Tape Into Glue']),
+        ('getting-started-with-figmeridian/', 'horizon-chords', ['Horizon-Chords.mid'],
+         ['Arp Copper Coil', 'Arp Starlight']),
+    ]
+    for path, digest in DEMO_FILES.items():
+        asset = path_for(path)
+        check(asset.is_file() and hashlib.sha256(asset.read_bytes()).hexdigest() == digest,
+              path, 'missing or changed since audio verification')
+    faq = docs[SITE + 'faq.html']
+    for route, target, files, names in examples:
+        url = guides + route
+        doc = docs[url]
+        href = '/guides/' + route + '#' + target
+        check(doc.find(id=target) and faq.find('a', href=href) and SITE.rstrip('/') + href in short
+              and 'url("' + href + '")' in chat, url, 'demo missing from a help channel')
+        for name in files:
+            path = '/downloads/lessons/' + name
+            check(path in DEMO_FILES and doc.select_one(f'a[download="{name}"][href="{path}"]'), url, 'missing ' + name)
+        if names:
+            check([n.text for n in doc.select('.preset-name')] == names and
+                  doc.select_one('script[src^="/preset-copy.js"]'), url, 'preset search')
+    amp = docs[guides + examples[0][0]]
+    # The display shows the mode-scaled decay, not the raw knob value.
+    verb = docs[guides + 'getting-started-with-figverb/']
+    for name, decay, examples in (
+        ('Crunch Room', '608 ms', [docs[SITE].select_one('#steel-settings'), amp.select_one('#short-stops')]),
+        ('Clean Chamber', '1.74 s', [docs[guides + 'guitar-reverb-without-mud/'].select_one('#pre-delay')]),
+    ):
+        preset = next((el for el in verb.select('p') if name in el.text and el.find('small')), None)
+        check(preset and decay in preset.text and all(el and name in el.text and decay in el.text for el in examples),
+              name, 'match the mode-specific decay shown in FigVERB')
+    clips = [x['data-src'] for x in amp.select('#short-stops .listen[data-riff="short-stops"]')]
+    expected = [path for path in DEMO_FILES if path.endswith('.mp3')]
+    check(clips == expected == [x['href'] for x in amp.select('#short-stops noscript a')]
+          and amp.select_one('script[src^="/audio-demos.js"]'), 'Short Stops', 'A/B playback or fallback')
+    check(docs[SITE + 'figmeridian.html'].select_one('#horizon a[download][href="/downloads/lessons/Horizon-Chords.mid"]'),
+          'FigMeridian', 'missing companion MIDI')
+
+
+def check_trial_help(docs, chat):
+    support = docs[SITE + 'support.html']
+    for target in ('free-activation', 'installer-warning', 'trial-ended'):
+        check(support.find(id=target) and support.find('a', href='#' + target), target, 'missing help shortcut')
+    for slug, release in RELEASES.items():
+        if not release['priceUSD']:
+            check(support.select_one(f'#free-activation a[href="{STORE}buy/{slug}"]'), slug, 'free licence')
+            continue
+        link = support.select_one(f'#trial-purchase a[href^="{STORE}buy/{slug}?"]')
+        tags = parse_qs(urlsplit(link['href']).query) if link else {}
+        check(link and release['name'] in visible(link) and tags.get('utm_medium') == ['support']
+              and tags.get('utm_content') == ['support_trial_end_' + slug], slug, 'trial checkout')
+    check('support.html#trial-ended' in chat and 'support.html#free-activation' in chat,
+          'assistant', 'activation shortcuts')
+
+
 def check_release(slug, record, docs, summary, chat, store):
     name = record['name']
     version = record['version']
@@ -207,7 +278,7 @@ def check_release(slug, record, docs, summary, chat, store):
           offer['url'] in (record['source'], STORE + 'buy/' + slug), name, 'structured offer')
     for placement in doc.select('.hero a[href*="/buy/"], .buy a[href*="/buy/"]'):
         if price and placement.get('href').split('?')[0] == STORE + 'buy/' + slug:
-            amounts = re.findall(r'\\$(\\d+)', visible(placement))
+            amounts = re.findall(r'\$(\d+)', visible(placement))
             check(not amounts or int(amounts[-1]) == price, name, 'checkout amount')
     check(version in data['image'] and version in hero and version in description, name, 'release copy')
     check(version in visible(guide.select_one('.fpa-byline')), name, 'guide version')
@@ -296,6 +367,8 @@ def main():
         check(path_for(page).is_file() and
               (not fragment or page in docs and docs[page].find(id=fragment)), link, 'summary link')
     placements = check_links(docs)
+    check_demos(docs, short, chat)
+    check_trial_help(docs, chat)
     for slug, record in RELEASES.items():
         check_release(slug, record, docs, short, chat, store)
     print(f'{len(docs)} pages, {len(RELEASES)} releases, {placements} tagged checkout links.')

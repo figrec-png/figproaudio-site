@@ -77,3 +77,15 @@
 .lesson-extras .copy-notice { color: var(--muted); font-size: 14px; }
 .lesson-extras textarea { display: block; width: 100%; margin: 12px 0; background: var(--panel);
   border: 1px solid var(--line); color: var(--text); padding: 10px; font: inherit; }
+
+/* Exact factory names can be pasted into the plugin's preset search. */
+.preset-tools { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
+li .preset-tools { margin: 6px 0 14px; }
+.preset-tools .copy-notice { color: var(--muted); font-size: 14px; }
+.preset-name { color: var(--text); font-weight: 600; user-select: all; }
+.copy-preset { padding: 9px 10px; min-height: 42px; border: 1px solid var(--line);
+  border-radius: 8px; font: 600 14px/1.4 var(--sans, sans-serif); color: var(--gold-hi);
+  background: var(--panel); cursor: pointer; }
+.copy-preset:hover { border-color: var(--gold); }
+.copy-preset:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 2px; }
+#settings, #trial-ended, #free-activation, #installer-warning { scroll-margin-top: 100px; }
