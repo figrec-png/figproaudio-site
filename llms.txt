@@ -17,6 +17,18 @@
 
 [Compare 12 seconds of guitar](https://figproaudio.com/#listen) at matched playback levels. Switch between dry guitar, Steel 50 (custom Modern Rhythm) and the same amp with FigVERB (Crunch Room). [Open the heavy rig](https://figproaudio.com/?riff=heavy&fx=01001#chain) or [open the clean Singer rig](https://figproaudio.com/?riff=clean&fx=01001#chain).
 
+## Questions you can hear
+
+- [Which EQ should I use?](https://figproaudio.com/guides/#compare-eqs) Compare guitar tone, pick attack and stereo cleanup.
+- [Where do I cut muddy palm mutes?](https://figproaudio.com/guides/guitar-eq-frequency-chart/#palm-mutes) Try a small Bottom cut near 100 Hz before the amp. Hear the combined effect of both cuts in the Tight Low End preset.
+- [How can I keep reverb clear?](https://figproaudio.com/guides/guitar-reverb-without-mud/#pre-delay) Compare 0 ms, 20 ms and 20 ms with 55% Duck on the same Singer take. Clean Chamber starts at 18 ms.
+- [Do .nam captures need a cabinet?](https://figproaudio.com/guides/getting-started-with-figamp/#nam-routing) Use CAB with an amp-only capture. Leave it off for a full rig that already includes a cabinet. FigAMP plays A1 and A2 captures.
+- [Does tape first reduce peaks?](https://figproaudio.com/guides/tape-before-or-after-compression/#method) On the FigSTRIP drum loop, tape first peaked about 3.9 dB higher than compression first at the same average level.
+- [How do I brighten the pick alone?](https://figproaudio.com/figspliteq.html#listen) Start flat with a 3 kHz transient lift. Compare five level-matched clips. The complete Sparkle preset also changes the sustain.
+- [How do I cut stereo rumble?](https://figproaudio.com/figtecheq.html#side-rumble) Side Rumble filters the sides at 120 Hz. On this drum loop, side energy from 20 to 100 Hz fell 11.6 dB and the center changed by less than 0.1 dB.
+- [Can the same chords sound industrial and melodic?](https://figproaudio.com/figmeridian.html#horizon) Hear Arp Copper Coil and Arp Starlight from Horizon over the same four chords.
+- [Steel 50 guitar transcript and captions](https://figproaudio.com/#steel-transcript) and [FigSTRIP drum transcript and captions](https://figproaudio.com/figstrip.html#strip-transcript).
+
 ## Pages
 
 - [FAQ](https://figproaudio.com/faq.html): short answers to what buyers ask: formats, Apple Silicon and Windows support, DAWs, Pro Tools, prices, trials, licences, and which Fig plugin fits which job.
@@ -32,6 +44,8 @@ FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days w
 
 ## Also on
 
+- [Fig Pro Audio on YouTube](https://www.youtube.com/@FigProAudio)
+- [Fig Pro Audio developer profile on KVR](https://www.kvraudio.com/developer/fig-pro-audio)
 - [KVR Marketplace: FigAMP](https://www.kvraudio.com/marketplace/figamp-by-fig-pro-audio)
 
 ## Optional

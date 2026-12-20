@@ -24,7 +24,7 @@
     figguteq: {
       name: "FigGutEQ", role: "Free guitar EQ", page: "figguteq.html", img: "img/figguteq-1.3.0.png",
       price: 0, mac: true, win: true,
-      line: "Eight guitar bands, Pick Attack and Tuning Lock. The resizable Precision analyzer shows the input and output, with HOLD to freeze the spectrum. Free, no time limit.",
+      line: "Eight guitar bands, 18 presets, Pick Attack and Tuning Lock. The resizable Precision analyzer shows the input and output, with HOLD to freeze the spectrum. Free, no time limit.",
       install: { mac: "run the FigGutEQ Mac installer (.pkg). It's signed and notarized, asks for your Mac password and installs the Audio Unit, VST3 and standalone app.",
         win: "run the unsigned FigGutEQ Windows installer. It installs FigGutEQ.vst3 into C:\\Program Files\\Common Files\\VST3 and the standalone app, with an uninstaller." },
       activate: "click ACTIVATE FREE in FigGutEQ, then sign in with your Fig Pro Audio account or make one for free",
@@ -35,7 +35,7 @@
       price: 39, msrp: 79, priceNote: "Launch price", mac: true, win: true,
       line: "FigSTRIP 1.3.0 combines six sections in any order with a Bus compressor, 100 presets, linear-phase Bass Mono and a final limiter. Try every feature free for 14 days.",
       install: { mac: "run the FigSTRIP Mac installer (.pkg). It's signed and notarized, asks for your Mac password and installs the Audio Unit, VST3 and standalone app.",
-        win: "run the FigSTRIP Windows setup. It installs FigSTRIP.vst3 into C:\\Program Files\\Common Files\\VST3 and the standalone app, with an uninstaller." },
+        win: "run the unsigned FigSTRIP Windows setup. It installs FigSTRIP.vst3 into C:\\Program Files\\Common Files\\VST3 and the standalone app, with an uninstaller." },
       activate: "open the FigSTRIP gear menu and choose Activate licence…",
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
     },
@@ -142,18 +142,24 @@
         return (plat === "mac" ? mac : plat === "win" ? win : mac + win) +
           "If your computer blocks an installer or you’re unsure about a warning, stop and email " + mail + " with your operating system, the filename and the exact message. Leave your security settings in place.";
       } },
+    { id: "free-account", label: "Do I need an account for the free plugins?",
+      keys: ["account for the free", "account to activate the free", "activate the free", "free plugin account", "account for figguteq", "account for figverb"],
+      answer: function () { return "Yes. In FigGutEQ or FigVERB, choose ACTIVATE FREE and sign in with a free account. There’s no purchase or time limit. <a href=\"" + url("support.html#free-activation") + "\">Find a missing free license</a>."; } },
     { id: "activate", label: "Activate my licence", perProduct: true,
       keys: ["activate", "activation", "licence", "license", "serial", "key", "unlock", "register", "sign in", "login", "log in", "account"],
       answer: function (p) {
         if (!p.price) return "To get started, " + p.activate + ". There’s no purchase or time limit.";
         return trialInfo(p) + " After purchase, " + p.activate + ". Sign in with the account you used to buy. You can also activate offline with a machine file from your account page.";
       } },
+    { id: "scan-trial", label: "Can a DAW scan start a trial?",
+      keys: ["scan start", "start the trial", "start my trial", "trial start", "scan trigger", "trial during a scan"],
+      answer: function () { return "A DAW scan can start the 14-day trial by loading FigSTRIP, FigTECH EQ, FigSplitEQ or FigMeridian. FigAMP 3.4.0 starts when you open its editor or the host prepares it for audio. <a href=\"" + url("support.html#trials") + "\">Check your trial</a>."; } },
     { id: "trial", label: "Free trials",
       keys: ["trial", "demo", "try", "expire", "expired", "14 day", "days left", "trial ended", "evaluate"],
       answer: function () { return "FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each offer a full 14-day trial. FigAMP 3.4.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
       cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq", "figspliteq", "figmeridian"]; } },
     { id: "meridian-updates", label: "FigMeridian updates",
-      keys: ["figmeridian update", "meridian upgrades", "meridian updates", "meridian 1.x"],
+      keys: ["figmeridian update", "meridian upgrades", "meridian updates", "meridian 1 x", "meridian purchase include", "include version 1 0", "meridian 0 4 purchase"],
       answer: function () { return "A FigMeridian purchase includes version 1.0 and all 1.x updates at no extra charge."; } },
     { id: "price", label: "Prices",
       keys: ["price", "cost", "how much", "buy", "purchase", "sale", "discount", "pay", "checkout", "cheap", "\\$"],
@@ -194,10 +200,37 @@
     { id: "figamp-compare", label: "Compare two FigAMP sounds",
       keys: ["a/b", "compare tones", "compare sounds", "compare presets"],
       answer: function () { return "In FigAMP, start on A. Click A→B to copy the sound, select B and try a change. Switch between A and B to compare. The arrow overwrites the other slot."; } },
-    { id: "figamp-nam", label: "Load A1 & A2 .nam captures in FigAMP",
+    { id: "eq-compare", label: "Which Fig EQ should I use?",
+      keys: ["which eq", "which fig eq", "compare eq", "compare the eq", "compare fig eq"],
+      answer: function () { return "Use FigGutEQ to shape guitar tone, FigSplitEQ to separate the attack from the sustain, or FigTECH EQ to work on the center and sides of a stereo mix. <a href=\"" + url("/guides/#compare-eqs") + "\">Compare the three EQs</a>."; } },
+    { id: "palm-mutes", label: "Where do I cut muddy palm mutes?",
+      keys: ["palm mute", "palm-mute", "palm muting", "muddy guitar"],
+      answer: function () { return "Try a small Bottom cut near 100 Hz in FigGutEQ before the amp. If the guitar loses weight, ease off. <a href=\"" + url("/guides/guitar-eq-frequency-chart/#palm-mutes") + "\">Hear what the Tight Low End preset changes</a>."; },
+      cards: function () { return ["figguteq"]; } },
+    { id: "clear-reverb", label: "How do I keep reverb clear between fast notes?",
+      keys: ["clear reverb", "fast notes", "pre-delay", "predelay", "pre delay", "reverb clear", "muddy reverb"],
+      answer: function () { return "Try a 20 ms pre-delay, then raise Duck if the tail masks the next pick. The Clean Chamber preset starts at 18 ms. <a href=\"" + url("/guides/guitar-reverb-without-mud/#pre-delay") + "\">Compare three settings in FigVERB</a>."; },
+      cards: function () { return ["figverb"]; } },
+    { id: "figamp-nam", label: "Can I use A1 and A2 .nam captures with cabinets in FigAMP?",
       keys: ["nam", ".nam", "a2", "a2 nam", "slimmable", "neural", "capture", "wavenet", "lstm", "convnet"],
-      answer: function () { return "In FigAMP 3.4.0, click the .NAM pill on the amp bar and choose Load .NAM… to play open-standard Neural Amp Modeler v0.5.x–v0.7.0 captures—including official A2 Full & A2 Lite slimmable captures, WaveNet, LSTM, ConvNet, Linear and Sequential models—on a custom alligator-tolex tube head inside FigAMP's pedalboard, Dual Cabinet/IR Blender and post FX. Resampling across 44.1–192 kHz, A2 quality-tier switching and embedded loudness normalisation are built in."; },
+      answer: function () { return "In FigAMP 3.4.0, click .NAM and choose Load .NAM… to play A1 or A2 captures. Turn CAB on for an amp-only capture. Leave it off when the capture already includes the cabinet. FigAMP plays captures and does not train new ones. <a href=\"" + url("/guides/getting-started-with-figamp/#nam-routing") + "\">Choose the right CAB setting</a>."; },
       cards: function () { return ["figamp"]; } },
+    { id: "tape-order", label: "Should tape go before or after compression on drums?",
+      keys: ["tape go before", "tape go after", "tape before", "tape or compression", "tape after", "tape first", "compression first", "compressor first", "tape order"],
+      answer: function () { return "Try both orders at the same average level. On our drum loop, tape first peaked about 3.9 dB higher. Leave headroom and compare both with bypass. <a href=\"" + url("/guides/tape-before-or-after-compression/") + "\">Take the FigSTRIP blind test</a>."; },
+      cards: function () { return ["figstrip"]; } },
+    { id: "bright-pick", label: "Can I brighten the pick without brightening the chord?",
+      keys: ["brighten the pick", "pick attack alone", "brightening the chord", "pick without", "electric clean: sparkle"],
+      answer: function () { return "Yes. In FigSplitEQ, start flat and boost the transient band at 3 kHz. The full Sparkle preset also adds treble to the sustain. <a href=\"" + url("/figspliteq.html#listen") + "\">Hear the separate moves and the full preset</a>."; },
+      cards: function () { return ["figspliteq"]; } },
+    { id: "side-rumble", label: "How do I clear low rumble on the sides and keep the kick centered?",
+      keys: ["side rumble", "low rumble", "rumble on the sides", "kick centered", "kick centred", "stereo rumble"],
+      answer: function () { return "In FigTECH EQ, try Side Rumble. It high-passes the sides at 120 Hz and leaves the center filter off. <a href=\"" + url("/figtecheq.html#side-rumble") + "\">Hear the full drum loop and isolated sides</a>."; },
+      cards: function () { return ["figtecheq"]; } },
+    { id: "horizon-chords", label: "Can the same chords sound industrial and melodic?",
+      keys: ["industrial and melodic", "same chords", "arp copper coil", "arp starlight", "horizon presets"],
+      answer: function () { return "Yes. In FigMeridian, open Browse and select Horizon. Try Arp Copper Coil for a rough pulse and Arp Starlight for bell-like repeats. <a href=\"" + url("/figmeridian.html#horizon") + "\">Hear the same four chords on both presets</a>."; },
+      cards: function () { return ["figmeridian"]; } },
     { id: "figamp-practice", label: "Practice Studio, Looper & Transpose",
       keys: ["looper", "metronome", "backing track", "practice", "transpose", "drop tune", "pitch shift", "midi", "midi learn", "dual amp", "circuit pro"],
       answer: function () { return "FigAMP 3.4.0 includes Practice Studio (30-second pre-amp DI looper with Reamp mode, DAW-synced metronome and WAV/AIFF/MP3/FLAC backing-track player), Global Polyphonic Transpose (±12 semitones, zero extra latency at 0 st), MIDI Learn & Program Change, True Stereo Dual-Amp mode and opt-in Circuit Pro topologies."; },
@@ -456,6 +489,7 @@
     var best = null, bestScore = 0;
     FAQ.forEach(function (f) { var s = score(t, f.keys); if (s > bestScore) { bestScore = s; best = f; } });
     if (score(t, byId("smartscreen").keys)) return reply(function () { answerFaq(byId("smartscreen"), prod); });
+    if (t.indexOf("scan") >= 0 && t.indexOf("trial") >= 0) return reply(function () { answerFaq(byId("scan-trial"), prod); });
     var finder = score(t, FINDER_KEYS);
     var intent = null;
     if (/\b(vocal|drum|mixing|mix)\b/.test(t)) intent = "mixing";

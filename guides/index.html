@@ -11,12 +11,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=Inter:wght@400;600;700;800&amp;family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css?v=3120022ecf">
+<link rel="stylesheet" href="/lessons.css?v=924d94f693">
 <link rel="stylesheet" href="/chat.css">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Guitar Recording, EQ and Mixing Guides | Fig Pro Audio">
 <meta property="og:description" content="Find setup guides for Fig Pro Audio plugins, record clean guitar and bass, and hear how tape and compression interact on a drum bus.">
 <meta property="og:url" content="https://figproaudio.com/guides/">
-<meta property="og:image" content="https://figproaudio.com/img/figamp-3.0.4.jpg">
+<meta property="og:image" content="https://figproaudio.com/img/figamp-3.4.0.jpg">
 <style>
 /* Guide-page extras, prefixed .fpa- so nothing else on the site shifts. */
 .fpa-guide .fpa-byline { margin: 0 0 28px; }
@@ -28,6 +29,38 @@
 .fpa-guides-list .card h2 a { color: var(--text); text-decoration: none; }
 .fpa-guides-list .card h2 a:hover { color: var(--gold); }
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Organization",
+ "@id": "https://figproaudio.com/#org",
+ "name": "Fig Pro Audio",
+ "alternateName": [
+  "Fig Audio",
+  "FigProAudio"
+ ],
+ "legalName": "Aldana Consulting LLC",
+ "url": "https://figproaudio.com/",
+ "logo": "https://figproaudio.com/img/logo.png",
+ "email": "support@figproaudio.com",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Mission Viejo",
+  "addressRegion": "CA",
+  "addressCountry": "US"
+ },
+ "contactPoint": {
+  "@type": "ContactPoint",
+  "contactType": "customer support",
+  "email": "support@figproaudio.com"
+ },
+ "sameAs": [
+  "https://www.kvraudio.com/developer/fig-pro-audio",
+  "https://www.kvraudio.com/marketplace/fig-pro-audio",
+  "https://www.youtube.com/@FigProAudio"
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top">
@@ -58,6 +91,28 @@
 </header>
 <main class="wrap page">
 <h1>Guitar recording and mixing guides</h1>
+<div class="eq-compare" id="compare-eqs">
+  <h2 id="eq-question">Which Fig EQ should I use?</h2>
+  <table aria-labelledby="eq-question">
+    <tbody>
+      <tr>
+        <th scope="row"><a href="/figguteq.html">FigGutEQ</a><span>Free</span></th>
+        <td>For boomy palm mutes, shape the guitar before it hits the amp. Start with a small Bottom cut near 100 Hz.
+          <a href="/guides/guitar-eq-frequency-chart/#palm-mutes">Hear Tight Low End on Steel 50</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="/figspliteq.html">FigSplitEQ</a><span>14-day trial</span></th>
+        <td>For a pick that gets lost in the chord, lift the attack separately from the ringing strings.
+          <a href="/figspliteq.html#listen">Compare the attack and sustain</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="/figtecheq.html">FigTECH EQ</a><span>14-day trial</span></th>
+        <td>For stereo drums with rumble at the edges, filter the sides while leaving the center alone.
+          <a href="/figtecheq.html#side-rumble">Hear the drum mix and the sides alone</a></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 <div class="grid fpa-guides-list" style="grid-template-columns:1fr;margin-top:16px"><div class="card"><div class="tag">Guitar · Audio example</div><h2><a href="/guides/guitar-eq-frequency-chart/">Guitar EQ frequency chart</a></h2><p>Find mud, pick attack and fizz on a printable guitar EQ chart. Hear a heavy guitar with and without the Tight Low End preset.</p></div>
 <div class="card"><div class="tag">Guitar · Audio example</div><h2><a href="/guides/remove-amp-sim-fizz/">How to remove amp sim fizz</a></h2><p>Separate harsh pick attack from high-frequency fizz, then tune the cabinet and EQ while the full mix plays.</p></div>
 <div class="card"><div class="tag">Guitar · Audio example</div><h2><a href="/guides/guitar-reverb-without-mud/">How to keep guitar reverb clear</a></h2><p>Use pre-delay, low cut and ducking to keep fast notes clear while the reverb rings between phrases.</p></div>
@@ -135,7 +190,7 @@
 <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigAMP models classic amplifier styles and isn't affiliated with or endorsed by any amplifier or console maker.</div>
 </footer>
 <script src="/store.js?v=22acf5f926" defer></script>
-<script src="/chat.js?v=a37255880c" defer></script>
+<script src="/chat.js?v=361651f16f" defer></script>
 <script src="/nav.js?v=72797b22a6" defer></script>
 </body>
 </html>

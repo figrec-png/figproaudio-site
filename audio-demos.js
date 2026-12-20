@@ -1,12 +1,19 @@
-/* FigAMP audio demos: one player shared by every "Hear it" button on the page.
-   Each clip is the same dry DI riff played through one amp's Classic Tone, so switching
-   amps while it plays keeps your place in the riff and you hear only the amp change. */
+/* One player per page. Buttons with the same data-riff refer to the
+   same performance, so switching sounds keeps the playback position. */
 (function () {
   var buttons = Array.prototype.slice.call(document.querySelectorAll(".listen[data-src]"));
   if (!buttons.length) return;
   var audio = new Audio();
   audio.preload = "none";
   var current = null;
+  var pendingTime = 0;
+  var request = 0;
+
+  audio.addEventListener("loadedmetadata", function () {
+    if (!pendingTime) return;
+    audio.currentTime = Math.min(pendingTime, audio.duration || pendingTime);
+    pendingTime = 0;
+  });
 
   function fmt(s) {
     if (!isFinite(s) || s < 0) s = 0;
@@ -30,22 +37,23 @@
   }
 
   function play(btn) {
-    var keepTime = 0;
+    var token = ++request;
+    var panel = btn.closest(".take-list");
+    if (panel && panel.querySelector("[role=status]")) panel.querySelector("[role=status]").remove();
     var sameRiff = current && current !== btn && !audio.paused &&
       current.getAttribute("data-riff") && current.getAttribute("data-riff") === btn.getAttribute("data-riff");
-    if (sameRiff) keepTime = audio.currentTime;
+
     if (current && current !== btn) reset(current);
-    if (current !== btn) {
+    if (current !== btn || audio.error) {
+      pendingTime = sameRiff ? pendingTime || audio.currentTime : 0;
       current = btn;
       audio.src = btn.getAttribute("data-src");
-      if (keepTime) {
-        var seek = function () { try { audio.currentTime = keepTime; } catch (e) {} audio.removeEventListener("loadedmetadata", seek); };
-        audio.addEventListener("loadedmetadata", seek);
-      }
     }
     setState(btn, "loading");
     var p = audio.play();
-    if (p && p.catch) p.catch(function () { reset(btn); });
+    if (p && p.catch) p.catch(function () {
+      if (token === request && !audio.error) reset(btn);
+    });
   }
 
   buttons.forEach(function (btn) {
@@ -54,7 +62,7 @@
     btn.setAttribute("data-label", (btn.querySelector(".lbl") || {}).textContent || "Hear it");
     reset(btn);
     btn.addEventListener("click", function () {
-      if (current === btn && !audio.paused) { audio.pause(); return; }
+      if (current === btn && !audio.paused && !audio.error) { audio.pause(); return; }
       play(btn);
     });
   });
@@ -82,5 +90,12 @@
     var lbl = current.querySelector(".lbl");
     setState(current, "idle");
     if (lbl) lbl.textContent = "Couldn't load";
+    var panel = current.closest(".take-list");
+    if (panel) {
+      var message = document.createElement("span");
+      message.setAttribute("role", "status");
+      message.textContent = "Couldn’t load this clip. Press play to retry.";
+      panel.appendChild(message);
+    }
   });
 })();

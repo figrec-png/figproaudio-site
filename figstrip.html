@@ -94,31 +94,6 @@
 @media (max-width: 900px) { .uc1-strip { grid-template-columns: minmax(0,1fr); gap: 22px; } }
 @media (max-width: 430px) { .uc1-keys { padding: 16px; } .uc1-keys ol { grid-template-columns: 1fr; gap: 8px; } .uc1-actions .btn { font-size: 14px; padding: 12px 16px; } }
 
-/* FigSTRIP lesson. The local poster keeps YouTube off the page until play. */
-#tutorial { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(305px, 1fr); align-items: center;
-  gap: clamp(22px, 3.5vw, 46px); margin: 40px 0 0; padding: 36px 0; text-align: left;
-  border-block: 1px solid var(--line); scroll-margin-top: 88px; }
-#tutorial h2 { font-size: clamp(29px, 3.2vw, 39px); margin: 10px 0; }
-#tutorial p { margin: 0 0 16px; color: var(--muted); }
-.lesson-screen { position: relative; aspect-ratio: 16 / 9; background: #080706; border-radius: var(--radius); }
-.lesson-screen img, .lesson-screen iframe, .lesson-screen a { display: block; width: 100%; height: 100%; border: 0; border-radius: inherit; }
-.lesson-screen a::after { content: ""; position: absolute; inset: 40% 0 0; border-radius: inherit; background: linear-gradient(transparent, #080604bc); }
-.lesson-play { position: absolute; left: 5%; bottom: 8%; z-index: 1; display: inline-flex; align-items: center;
-  gap: 10px; padding: 10px 18px; background: var(--gold-hi); color: #191006; border-radius: 99px; font-size: 15px; font-weight: 700; }
-.lesson-play::before { content: ""; border: 7px solid transparent; border-left: 11px solid; border-right: 0; }
-.lesson-screen a:hover .lesson-play { background: var(--text); }
-.lesson-links { display: grid; margin: 0 0 15px; list-style: none; padding: 0; }
-.lesson-links a { display: flex; align-items: center; gap: 14px; padding: 7px 0; border-top: 1px solid var(--line);
-  text-decoration: none; color: var(--text); font-size: 15px; }
-.lesson-links a:hover { color: var(--gold-hi); }
-.lesson-links span { color: var(--gold-hi); font: 600 14px var(--mono); }
-#tutorial a:focus-visible { outline: 3px solid var(--gold-hi); outline-offset: 4px; }
-.lesson-more { font-size: 14px; }
-@media (max-width: 870px) {
-  #tutorial { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 24px 0; margin-top: 24px; }
-  .lesson-links a { min-height: 44px; }
-  .lesson-play { font-size: 14px; padding: 7px 13px; }
-}
 </style>
 <script type="application/ld+json">
 {
@@ -146,7 +121,9 @@
   "email": "support@figproaudio.com"
  },
  "sameAs": [
-  "https://www.kvraudio.com/marketplace/fig-pro-audio"
+  "https://www.kvraudio.com/developer/fig-pro-audio",
+  "https://www.kvraudio.com/marketplace/fig-pro-audio",
+  "https://www.youtube.com/@FigProAudio"
  ]
 }
 </script>
@@ -161,9 +138,78 @@
   "uploadDate": "2026-12-19",
   "duration": "PT5M",
   "embedUrl": "https://www.youtube-nocookie.com/embed/qllyR8HzuSY",
-  "url": "https://www.youtube.com/watch?v=qllyR8HzuSY"
+  "url": "https://www.youtube.com/watch?v=qllyR8HzuSY",
+  "hasPart": [
+    {
+      "@type": "Clip",
+      "name": "Which drum pass would you keep?",
+      "startOffset": 0,
+      "endOffset": 23,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=0"
+    },
+    {
+      "@type": "Clip",
+      "name": "Ghost notes and parallel compression",
+      "startOffset": 23,
+      "endOffset": 83,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=23"
+    },
+    {
+      "@type": "Clip",
+      "name": "Filter the compressor sidechain",
+      "startOffset": 83,
+      "endOffset": 118,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=83"
+    },
+    {
+      "@type": "Clip",
+      "name": "Tape or compressor first?",
+      "startOffset": 118,
+      "endOffset": 163,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=118"
+    },
+    {
+      "@type": "Clip",
+      "name": "Check the guitar in mono",
+      "startOffset": 163,
+      "endOffset": 200,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=163"
+    },
+    {
+      "@type": "Clip",
+      "name": "Stereo playback and the SSL UC1 beta map",
+      "startOffset": 200,
+      "endOffset": 242,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=200"
+    },
+    {
+      "@type": "Clip",
+      "name": "Map folders and first check",
+      "startOffset": 242,
+      "endOffset": 274,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=242"
+    },
+    {
+      "@type": "Clip",
+      "name": "The two Mix controls",
+      "startOffset": 274,
+      "endOffset": 289,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=274"
+    },
+    {
+      "@type": "Clip",
+      "name": "Try the swap on your drums",
+      "startOffset": 289,
+      "endOffset": 300,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=289"
+    }
+  ],
+  "publisher": {
+    "@id": "https://figproaudio.com/#org"
+  }
 }
 </script>
+<link rel="stylesheet" href="/lessons.css?v=924d94f693">
 </head>
 <body data-fig="strip">
 <header class="top">
@@ -257,7 +303,7 @@
     </div>
     </div>
     <p class="strip-notes"><a href="#tutorial">Watch the 5-minute tutorial</a> · <a href="/guides/getting-started-with-figstrip/">First session guide</a> · <a href="#uc1">Free UC1 map</a> · <a href="#whats-new">New in 1.3.0</a> · <a href="#presets">Hear six guitar presets</a></p>
-    <section id="tutorial" aria-labelledby="lesson-heading">
+    <section id="tutorial" data-lesson-video="qllyR8HzuSY" aria-labelledby="lesson-heading">
       <div class="lesson-screen">
         <a href="https://www.youtube.com/watch?v=qllyR8HzuSY" aria-label="Play the five-minute FigSTRIP tutorial with Al on YouTube">
           <img src="/img/figstrip-lesson.webp" width="1280" height="720" loading="lazy" alt="">
@@ -269,7 +315,7 @@
         <h2 id="lesson-heading">Mix by ear with Al</h2>
         <p>Listen for the quiet snare hit just before the loud one. Follow Al on screen as he brings it forward and swaps the order of tape and compression.</p>
         <ul class="lesson-links" aria-label="Jump to a chapter">
-          <li><a href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=24"><span>0:24</span> Bring out ghost notes</a></li>
+          <li><a href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=23"><span>0:23</span> Bring out ghost notes</a></li>
           <li><a href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=83"><span>1:23</span> Filter the sidechain</a></li>
           <li><a href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=118"><span>1:58</span> Tape or compressor first?</a></li>
           <li><a href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=163"><span>2:43</span> Check a wide guitar in mono</a></li>
@@ -277,6 +323,62 @@
         </ul>
         <div class="lesson-more"><a href="https://www.youtube.com/watch?v=qllyR8HzuSY">Watch on YouTube</a> · <a href="#uc1">Get the free UC1 map</a></div>
       </div>
+<div class="lesson-extras">
+  <details class="lesson-notes" id="strip-settings">
+    <summary>Try the Tape Into Glue drum settings</summary>
+    <div class="lesson-recipe">
+      <p><strong>FigSTRIP 1.3.0 · Bus mode.</strong> Start with Tape Into Glue. These are the edits for the 80 BPM blind test. Choose 2× oversampling and leave the final LIMIT off.</p>
+      <p><strong>Tape.</strong> Set Input to +9 dB and Saturation to 80%. Keep Tape Clip on.</p>
+      <p><strong>Dynamics.</strong> Try a −11 dB threshold, 4:1 ratio, 10 ms attack, 0.1 s release and 100% Bus Mix.</p>
+      <p>Leave headroom. Start with Tape just before Dynamics, then drag it immediately after Dynamics. Match playback levels against bypass and listen for the quiet snare hits.</p>
+      <p><a href="/guides/tape-before-or-after-compression/">Take the drum test and check the settings</a></p>
+    </div>
+    <button class="copy-recipe" type="button" hidden>Copy settings and link</button>
+    <span class="copy-notice" role="status"></span>
+  </details>
+  <details class="lesson-notes" id="strip-transcript">
+    <summary>Read the transcript and jump to a chapter</summary>
+    <p>FigSTRIP 1.3.0 · 5:00 · English. The independent UC1 map is a beta. We have not verified the mapping on physical UC1 hardware. <a href="/downloads/lessons/strip.en.srt" download>Download English captions (.srt)</a></p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=0">0:00 · Which drum pass would you keep?</a></h3>
+    <p>Hey, it’s Al. Two passes. Same drum loop. Same knob settings. Listen for the little snare hit right before the big one. I’ve matched the levels. Pick A or B.</p>
+    <p class="cue">[Drums · A]</p>
+    <p class="cue">[Drums · B]</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=23">0:23 · Ghost notes and parallel compression</a></h3>
+    <p>I moved one thing in FigSTRIP. Hang on to your answer till we get to the fill. First, that little tap? That’s a ghost note. In Channel mode, open Presets, go to Drums, and double click Ghost Note Lift. Leave Mix under the meters at 100%. Come across to Dynamics. Turn Comp Mix down to zero. Listen to how far apart those hits are in volume.</p>
+    <p class="cue">[Drums · Comp Mix at 0%]</p>
+    <p>Now all the way up. Here’s the compressed signal.</p>
+    <p class="cue">[Drums · Comp Mix at 100%]</p>
+    <p>Hear it sneak up on the big one? I like that, but I miss some of the crack. Let’s go back to the preset’s 41%.</p>
+    <p class="cue">[Drums · Comp Mix at 41%]</p>
+    <p>Start at zero and ease it up until you can just follow the rhythm of those quiet notes. If the main hit gets soft, back it off a hair. Your EQ and tape stay right where you put ’em. Even the gate still works if it’s on. The other Mix knob blends the whole strip with the original track.</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=83">1:23 · Filter the compressor sidechain</a></h3>
+    <p>Now, what if the whole kit ducks every time the kick hits? I’m switching off HP IN up in Filters so the kick keeps its bottom. Down in Dynamics, hit Listen. Here’s one bar with the sidechain high pass off, and one at 120 Hz.</p>
+    <p class="cue">[Sidechain · High-pass off]</p>
+    <p class="cue">[Sidechain · High-pass at 120 Hz]</p>
+    <p>Turn Listen back off. You were hearing the signal that tells the compressor when to turn down. The compressor’s less sensitive to the bottom of the kick, and the low end is still there in the track.</p>
+    <p class="cue">[Full kit · Listen off]</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=118">1:58 · Tape or compressor first?</a></h3>
+    <p>Okay, A or B? A was tape first. B was the compressor first. Switch to Bus and load Tape Into Glue. Turn your monitors down a little. I pushed the tape input up +9 dB, with saturation at 80%, so the difference is easier to hear. I’m running the bus compressor at 4:1, 10 ms of attack, 100 ms of release. Grab the Tape header. Drag it across Dynamics, wait for the gold line, and let go. With tape first, you round off the peaks going into the compressor. Swap them, and the compressor gets first crack at the snare. I’ve matched the levels again. Here’s a different fill.</p>
+    <p class="cue">[Drums · A · Tape first]</p>
+    <p class="cue">[Drums · B · Compressor first]</p>
+    <p>That second pass has more bite up front.</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=163">2:43 · Check the guitar in mono</a></h3>
+    <p>Speaking of guitars, grab a stereo part with some chorus or delay. In Channel mode, load Shimmer Pedals. I’ll start with Width at 100%, then go to 127%. Follow the edges of that ringing chord.</p>
+    <p class="cue">[Guitar · Width at 100%]</p>
+    <p class="cue">[Guitar · Width at 127%]</p>
+    <p>Now hold Mono. Can you still hear the notes in the middle of that chord?</p>
+    <p class="cue">[Guitar · Mono check]</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=200">3:20 · Stereo playback and the SSL UC1 beta map</a></h3>
+    <p>Let go for stereo. If the part gets lost in mono, bring the width in a little and check again with the vocal up. Got an SSL UC1? Grab the free map on the FigSTRIP page at figproaudio.com. It’s our independent beta. We checked all 42 assignments against the Mac VST3. We still need to test Link import, Windows, and the physical controller. Install the FigSTRIP VST3, SSL 360°, and the channel version of 360° Link. Insert Link in a new session. If you’re on the trial, keep in mind that a plug-in scan can start the clock. Scan for plug-ins and load FigSTRIP inside Link. Save and quit your recording software.</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=242">4:02 · Map folders and first check</a></h3>
+    <p>Unzip the download. There’s a two-page guide in there. Pause here for the folder paths. Find the folder that already holds your Link maps. Back up any existing FigSTRIP.user file somewhere safe. Copy just the new one into that folder. Reopen the session. In Configure Link, look for User under Control Map. Set FigSTRIP to Channel with stereo linked. Stop playback. Give high frequency gain on the UC1 a tiny turn. Watch the top gain knob in the G EQ. Bring it back to zero.</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=274">4:34 · The two Mix controls</a></h3>
+    <p>Go back to Ghost Note Lift and try this on a drum loop. Quick Access 3 switches the compressor in and out. Comp Mix gives you the parallel blend we just did. On this map, Output Trim blends the whole strip. The fader controls volume.</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=289">4:49 · Try the swap on your drums</a></h3>
+    <p>Try that tape swap on your own drums with the whole song playing. Match the volume, close your eyes, and pick the one that makes you wanna play along. Thanks for hanging out with me.</p>
+    <p><a href="/guides/tape-before-or-after-compression/#settings">Copy the Tape Into Glue settings</a> · <a href="#uc1">Get the beta map</a></p>
+  </details>
+</div>
     </section>
     <div class="shots">
       <figure><img src="img/figstrip-channel-1.3.0.png" width="984" height="1260" alt="FigSTRIP 1.3 in Channel mode with parallel compression, a sidechain filter and a linked output limiter"><figcaption>Channel mode · Compressor and gate</figcaption></figure>
@@ -456,37 +558,11 @@
   <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigSTRIP isn't affiliated with or endorsed by any console, tape machine or equipment maker.</div>
 </footer>
 <script src="store.js?v=22acf5f926" defer></script>
-<script src="chat.js?v=a37255880c" defer></script>
+<script src="chat.js?v=361651f16f" defer></script>
 <script src="nav.js?v=72797b22a6" defer></script>
-<script src="audio-demos.js" defer></script>
+<script src="audio-demos.js?v=94025d257e" defer></script>
 <script src="chain.js?v=81322556e0" defer></script>
 <script src="/figstrip-listen.js?v=6fe063c0ea" defer></script>
-<script>
-(() => {
-  const lesson = document.getElementById('tutorial');
-  const screen = lesson.querySelector('.lesson-screen');
-  const poster = screen.firstElementChild;
-  lesson.addEventListener('click', event => {
-    const link = event.target.closest('.lesson-screen a, .lesson-links a');
-    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    const start = new URL(link.href).searchParams.get('t') || '0';
-    document.dispatchEvent(new CustomEvent('figaudio:play', { detail: { source: screen } }));
-    const player = document.createElement('iframe');
-    player.title = 'FigSTRIP in 5 Minutes with Al';
-    player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-    player.allowFullscreen = true;
-    player.referrerPolicy = 'strict-origin-when-cross-origin';
-    player.src = 'https://www.youtube-nocookie.com/embed/qllyR8HzuSY?autoplay=1&playsinline=1&start=' + start;
-    screen.replaceChildren(player);
-    if (link === poster) player.focus({ preventScroll: true });
-    const bounds = screen.getBoundingClientRect();
-    if (bounds.top < 80 || bounds.bottom > window.innerHeight) screen.scrollIntoView({ block: 'center' });
-  });
-  document.addEventListener('figaudio:play', event => {
-    if (event.detail?.source !== screen && !poster.isConnected) screen.replaceChildren(poster);
-  });
-})();
-</script>
+<script src="/lesson-video.js?v=2e6092de5b" defer></script>
 </body>
 </html>
