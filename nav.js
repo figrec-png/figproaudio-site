@@ -31,3 +31,13 @@
     });
   });
 })();
+
+// Open a linked support answer, including on arrival from a different page.
+(function () {
+  function showAnswer() {
+    var target = document.getElementById(location.hash.slice(1));
+    if (target && target.tagName === "DETAILS") target.open = true;
+  }
+  showAnswer();
+  window.addEventListener("hashchange", showAnswer);
+})();

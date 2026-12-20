@@ -425,9 +425,9 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 720px; font-s
 .rig-play .ico { position: relative; width: 34px; height: 34px; border-radius: 50%; background: #1a1408; }
 .rig-play .ico::before { content: ""; position: absolute; left: 13px; top: 10px; border-style: solid; border-width: 7px 0 7px 11px;
   border-color: transparent transparent transparent var(--gold); }
-.rig-board[data-playing] .rig-play .ico::before { left: 12px; top: 11px; width: 10px; height: 12px; border: 0;
+:is(.rig-board, .first-listen)[data-playing] .rig-play .ico::before { left: 12px; top: 11px; width: 10px; height: 12px; border: 0;
   border-left: 3px solid var(--gold); border-right: 3px solid var(--gold); }
-.rig-board[data-loading] .rig-play .ico::after { content: ""; position: absolute; inset: -3px; border-radius: 50%;
+:is(.rig-board, .first-listen)[data-loading] .rig-play .ico::after { content: ""; position: absolute; inset: -3px; border-radius: 50%;
   border: 2px solid transparent; border-top-color: #1a1408; animation: rig-spin 0.8s linear infinite; }
 @keyframes rig-spin { to { transform: rotate(360deg); } }
 .rig-meter { flex: 1; min-width: 0; }
@@ -475,7 +475,7 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 720px; font-s
   .rig-get-item > a:first-child { margin-right: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .rig-board[data-playing] .rig-cable, .rig-board[data-loading] .rig-play .ico::after { animation: none; }
+  .rig-board[data-playing] .rig-cable, :is(.rig-board, .first-listen)[data-loading] .rig-play .ico::after { animation: none; }
   .rig-unit { transition: none; }
 }
 
@@ -564,3 +564,12 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 720px; font-s
 @media (min-width: 561px) {
   .finder-grid .finder-synth { grid-column: 1 / -1; }
 }
+
+/* Installation and free activation */
+.install-note { margin: 10px auto; color: #d3c6b7; font-size: 14px; line-height: 1.55; text-align: center; }
+.install-note a { display: inline-block; }
+.install-note strong, .free-steps strong { color: var(--text); }
+.free-steps { max-width: 710px; margin: 0 auto 22px; padding: 14px 18px; border: 1px solid #59442c;
+  border-radius: 12px; background: #17120ee6; color: #ded1c3; font-size: 16px; line-height: 1.6; }
+#dry-riffs, #installer-warning, #free-activation, .first-listen { scroll-margin-top: 84px; }
+@media (min-width: 901px) { .strip-intro .install-note { text-align: left; } }

@@ -12,8 +12,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;600;700;800&family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=d4f4f21545">
+<link rel="stylesheet" href="style.css?v=3120022ecf">
 <link rel="stylesheet" href="chat.css">
+<link rel="stylesheet" href="first-listen.css?v=a40b99b78b">
 <meta property="og:title" content="Guitar Amp Simulator for Mac &amp; Windows | FigAMP">
 <meta property="og:description" content="Play guitar or bass through eight amps, A1 &amp; A2 .nam captures and 20 dual-blend cabinets. FigAMP 3.4.0 adds official A2 NAM support, a boutique tube .NAM head, Dual-Amp stereo and Practice Studio. Free 14-day trial.">
 <meta property="og:image" content="https://figproaudio.com/img/figamp-3.4.0.jpg">
@@ -160,32 +161,84 @@
   </div>
 </header>
 <main>
-<section class="hero quick">
+<section class="hero quick home-hero">
   <div class="wrap">
-
-    <img class="plugin-logo" src="img/logos/figamp-320.webp" srcset="img/logos/figamp-320.webp 1x, img/logos/figamp-640.webp 2x" width="132" height="132" alt="The FigAMP logo">
-    <h1>Classic amp tone,<br><span>without the hassle.</span></h1>
-    <p class="lead">FigAMP 3.4.0 gives you eight amps, official A1 &amp; A2 .nam capture playback and 100 level-matched presets for guitar and bass. Pick an amp, press Classic Tone and play.</p>
-    <div class="audition" role="group" aria-label="Dry guitar riffs" aria-describedby="dry-riff-note">
-      <div class="amp-take hero-take">
-        <span class="take-name">Clean dry</span>
-        <button type="button" class="listen" data-riff="clean" data-src="audio/figamp/DI.mp3?v=20261212c" aria-label="Hear it — Clean dry, before FigAMP"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span></button>
+    <div class="home-intro">
+      <div class="home-title">
+        <div class="home-brand">
+          <img src="img/logos/figamp-320.webp" width="60" height="60" alt="">
+          FigAMP 3.4.0 · Guitar &amp; bass
+        </div>
+        <h1>Classic amp tone,<br><span>without the hassle.</span></h1>
+        <p class="lead">Pick one of eight amps, load an A1 or A2 .nam capture, or start with one of 100 level-matched presets.</p>
       </div>
-      <div class="amp-take hero-take">
-        <span class="take-name">Heavy dry</span>
-        <button type="button" class="listen" data-riff="steel-50" data-src="audio/figamp/Steel50-Dry.mp3?v=e99c2daea8" aria-label="Hear it — Heavy dry, before FigAMP"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span></button>
-      </div>
-      <p class="demo-note" id="dry-riff-note" style="flex-basis:100%;margin:0">Before going into FigAMP</p>
-    </div>
-    <div class="ctas">
-      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figamp">Download 14-day free trial</a>
-      <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp">Buy FigAMP · <s class="was">$99</s> $49</a>
-    </div>
-    <p class="small"><a href="#nam">New A2 .NAM amp head</a> · <a href="#new34">What’s new in 3.4.0</a> · No sign-in for the trial · <a href="/guides/getting-started-with-figamp/">First session guide</a></p>
-    <a class="send-link" href="mailto:?subject=Fig%20Pro%20Audio%20%E2%80%93%20figamp%20download&amp;body=https://aldana-consulting-llc.moonbase.sh/download/figamp">Email myself the download link</a>
 
-    <p class="small">Mac (Apple silicon and Intel) · Windows x64 · VST3 and standalone · AU on Mac</p>
-    <p class="small"><a href="free-plugins.html">Free guitar EQ &amp; reverb</a> · <a href="#chain">Mix the five-plugin chain</a> · <a href="#finder" data-fb-intent="menu">Find your plugin</a></p>
+      <div class="first-listen" id="listen" role="group" aria-label="Compare 12 seconds of the same guitar take">
+        <img class="first-amp" src="img/heads/Steel50-3.0.jpg" alt="FigAMP Steel 50 amp head" width="960" height="540" fetchpriority="high">
+        <div class="first-panel">
+          <div class="first-title"><strong>Compare tones</strong> <span>One riff · matched levels</span></div>
+          <div data-comparison hidden>
+            <div class="first-options" role="group" aria-label="Switch sounds during playback">
+              <button type="button" data-fx="00000" aria-pressed="false">Dry guitar</button>
+              <button type="button" data-fx="01000" aria-pressed="true">Steel 50</button>
+              <button type="button" data-fx="01001" aria-pressed="false">Add FigVERB</button>
+            </div>
+            <div class="first-transport">
+              <button type="button" class="rig-play" aria-label="Play 12-second comparison"><span class="ico" aria-hidden="true"></span></button>
+              <div class="first-wave">
+                <svg viewBox="0 0 384 40" preserveAspectRatio="none" aria-hidden="true">
+                  <path></path>
+                  <clipPath id="elapsed"><rect height="40" width="0"></rect></clipPath>
+                  <path clip-path="url(#elapsed)"></path>
+                </svg>
+                <input type="range" min="0" max="12" value="0" step="0.1" aria-label="Seek in recording, seconds">
+              </div>
+              <span class="first-timer"><span>0:00</span> / 0:12</span>
+            </div>
+            <div class="first-setting" role="status">Steel 50 · Custom Modern Rhythm</div>
+            <button type="button" class="first-copy">Copy this sound for my computer</button>
+            <input class="rig-url" type="text" readonly hidden aria-label="Link to this sound">
+            <div class="first-status" role="status"></div>
+          </div>
+          <div class="first-fallback">
+            Listen to the full take
+            <a href="audio/figamp/heavy/di.mp3">Dry guitar</a> ·
+            <a href="audio/figamp/heavy/0000.mp3">Steel 50</a> ·
+            <a href="audio/figamp/heavy/0001.mp3">With FigVERB</a>
+          </div>
+          <div class="first-links">
+            <a href="/?riff=heavy&amp;fx=01001#chain" aria-label="Open the heavy rig with Steel 50 and Crunch Room">Steel 50 + Crunch Room</a>
+            <a href="/?riff=clean&amp;fx=01001#chain" aria-label="Open the clean rig with Singer and Clean Chamber">Singer + Clean Chamber</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="home-actions">
+        <div class="ctas">
+          <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figamp">Download 14-day free trial</a>
+          <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&amp;utm_medium=demo&amp;utm_campaign=figamp_rig&amp;utm_content=steel50_home">Buy FigAMP · <s class="was">$99</s> $49</a>
+        </div>
+        <p class="install-note">No sign-in. The 14-day trial starts when you open the editor or your host prepares FigAMP to play audio.</p>
+        <p class="install-note">macOS 11+ · AU, VST3, standalone<br>Windows 10/11 x64 · VST3, standalone · <a href="/support.html#installer-warning">Unsigned installer</a></p>
+        <a class="send-link" href="mailto:?subject=Fig%20Pro%20Audio%20%E2%80%93%20figamp%20download&amp;body=https://aldana-consulting-llc.moonbase.sh/download/figamp">Email myself the download link</a>
+        <div class="first-links">
+          <a href="#nam">A2 .NAM amp head</a>
+          <a href="#new34">New in 3.4.0</a>
+          <a href="/guides/getting-started-with-figamp/">First session guide</a>
+        </div>
+      </div>
+    </div>
+    <div class="home-choices" role="group" aria-label="Find a plugin for your project">
+      <a href="#finder" class="home-finder">Find your plugin</a>
+      <a href="figguteq.html" data-fb-intent="guitar">Record guitar</a>
+      <a href="figstrip.html" data-fb-intent="mixing">Mix a track</a>
+      <a href="figmeridian.html" data-fb-intent="synth">Play a synth</a>
+    </div>
+    <div class="first-links">
+      <a href="free-plugins.html">Free guitar EQ &amp; reverb</a>
+      <a href="#chain">Mix the five-plugin chain</a>
+      <a href="#dry-riffs">Full dry takes</a>
+    </div>
     <div class="shot"><img src="img/figamp-3.4.0.jpg" srcset="img/figamp-3.4.0.jpg 1440w, img/figamp-3.4.0@2x.jpg 2880w" sizes="(max-width: 1088px) 94vw, 1040px" width="1440" height="900" alt="FigAMP 3.4.0 with the Black Panel Swamp Pulse preset and tremolo at 4.6 Hz"></div>
   </div>
 </section>
@@ -241,8 +294,8 @@
       </a>
       <a class="finder-tile" href="figstrip.html" data-fb-intent="mixing">
         <strong>Mixing every track</strong>
-        <span class="chain"><b>FigSTRIP</b><i>›</i><b>FigTECH EQ</b></span>
-        <span class="what">A full channel strip on vocals, drums and keys, plus tube EQ colour.</span>
+        <span class="chain"><b>FigSTRIP</b><i>›</i><b>FigSplitEQ</b><i>›</i><b>FigTECH EQ</b></span>
+        <span class="what">Shape a track, balance attack and sustain, then add tube EQ colour.</span>
         <span class="go">Show me my chain</span>
       </a>
       <a class="finder-tile" href="figtecheq.html" data-fb-intent="master">
@@ -276,8 +329,8 @@
   <div class="wrap">
     <h2>Eight amps, one sweet spot each</h2>
     <p class="sub">Each amp is modelled from its circuit, from the gain stages to the tone stack and the power amp, and since 1.3 the tubes respond to how hard you play: dig in and they bloom and squish, roll your guitar volume back and they clean up. Every amp has a Classic Tone button that loads its sweet spot with a matched cabinet, and in 3.0 each one looks the part, with its own boutique tolex, faceplate, knobs and backdrop scene, and its real tube line-up glowing behind the panel.</p>
-    <p class="sub" style="margin-bottom:16px">Play Clean dry or Heavy dry at the top of the page to hear the guitar before it goes into FigAMP. Switch from Heavy dry to Steel 50 to hear the same riff through the amp. You can also switch between Hot 20 and Liquid 100 without losing your place. Compare the clean riff on Singer, Brit 45, Chime 30 and Black Panel. We matched the playback levels across all eight amps.</p>
-    <div class="dry-row"><div class="amp-take reference-take"><span class="take-name">Dry DI, clean riff</span><button type="button" class="listen listen-dry" data-src="audio/figamp/DI.mp3?v=20261212c" data-riff="clean" aria-label="Hear it — the dry clean riff, before the amp"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:42</span></button></div><div class="amp-take reference-take"><span class="take-name">Dry DI, heavy riff</span><button type="button" class="listen listen-dry" data-src="audio/figamp/Steel50-Dry.mp3?v=e99c2daea8" data-riff="steel-50" aria-label="Hear it — dry guitar before Steel 50"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:21</span></button></div></div>
+    <p class="sub" style="margin-bottom:16px">Play either dry take below to hear the guitar before the amp. Switch from the heavy take to Steel 50 to hear what the amp adds. You can also switch between Hot 20 and Liquid 100 without losing your place. Compare the clean riff on Singer, Brit 45, Chime 30 and Black Panel. We matched the playback levels across all eight amps.</p>
+    <div class="dry-row" id="dry-riffs"><div class="amp-take reference-take"><span class="take-name">Dry DI, clean riff</span><button type="button" class="listen listen-dry" data-src="audio/figamp/DI.mp3?v=20261212c" data-riff="clean" aria-label="Hear it — the dry clean riff, before the amp"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:42</span></button></div><div class="amp-take reference-take"><span class="take-name">Dry DI, heavy riff</span><button type="button" class="listen listen-dry" data-src="audio/figamp/Steel50-Dry.mp3?v=e99c2daea8" data-riff="steel-50" aria-label="Hear it — dry guitar before Steel 50"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:21</span></button></div></div>
     <div class="grid">
       <div class="card amp"><img class="head" src="img/heads/Singer-3.0.jpg" width="960" height="540" loading="lazy" alt="The Singer amp head in FigAMP 3.0: black tolex, a brushed silver panel and chrome knobs, in a dimly lit lounge"><div class="tag">Clean to smooth</div><h3>Singer</h3><p>Huge clean headroom that blooms into a smooth, vocal overdrive.</p><button type="button" class="listen" data-src="audio/figamp/Singer.mp3?v=20261212c" data-riff="clean" aria-label="Hear it — the Singer demo"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:43</span></button></div>
       <div class="card amp"><img class="head" src="img/heads/Brit45-3.0.jpg" width="960" height="540" loading="lazy" alt="The Brit 45 amp head in FigAMP 3.0: cream tolex with gold piping, a gold control panel and a brass badge"><div class="tag">British crunch</div><h3>Brit 45</h3><p>Warm, woolly crunch from the amp that started British rock. <span class="new">Rebuilt in 3.0</span></p><button type="button" class="listen" data-src="audio/figamp/Brit45.mp3?v=20261212c" data-riff="clean" aria-label="Hear it — the Brit 45 demo"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:43</span></button></div>
@@ -494,9 +547,11 @@
     <div class="price"><s class="was">MSRP $99</s> $49</div>
     <p style="color:var(--muted);margin:0">One-time purchase. Yours to keep.</p>
     <div class="ctas">
-      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp">Buy now</a>
+      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&amp;utm_medium=product&amp;utm_campaign=figamp_site&amp;utm_content=home_purchase">Buy now</a>
       <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/download/figamp">Download the free 14-day trial</a>
     </div>
+    <p class="install-note">No sign-in. The 14-day trial starts when you open the editor or your host prepares FigAMP to play audio.</p>
+    <p class="install-note">macOS 11+ · AU, VST3, standalone<br>Windows 10/11 x64 · VST3, standalone · <a href="/support.html#installer-warning">Unsigned installer</a></p>
     <div class="buy-also">
       <div class="buy-also-text">
         <strong>Add FigGutEQ</strong>, the guitar-only EQ built to sit next to FigAMP.
@@ -525,11 +580,10 @@
   </div>
   <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigAMP models classic amplifier styles and isn't affiliated with or endorsed by any amplifier or console maker.</div>
 </footer>
-<script src="split-launch.js?v=131" defer></script>
-<script src="meridian-launch.js?v=031" defer></script>
-<script src="chat.js?v=767da04936" defer></script>
-<script src="nav.js" defer></script>
+<script src="store.js?v=22acf5f926" defer></script>
+<script src="chat.js?v=a37255880c" defer></script>
+<script src="nav.js?v=72797b22a6" defer></script>
 <script src="audio-demos.js" defer></script>
-<script src="chain.js?v=823f063e34" defer></script>
+<script src="chain.js?v=81322556e0" defer></script>
 </body>
 </html>

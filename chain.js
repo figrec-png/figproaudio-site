@@ -7,7 +7,6 @@
   var AC = window.AudioContext || window.webkitAudioContext;
   if (!boards.length || !AC) return;
 
-  var BUY = "https://aldana-consulting-llc.moonbase.sh/buy/";
   var TRY = "https://aldana-consulting-llc.moonbase.sh/download/";
   var UNITS = [
     { id: "gut", name: "FigGutEQ", role: "Guitar EQ", page: "figguteq.html", slug: "figguteq", price: "Free", free: true, freeLabel: "Download free" },
@@ -71,6 +70,157 @@
     if (i > -1) order.splice(i, 1);
     order.unshift(url);
     while (order.length > 8) delete cache[order.pop()];
+  }
+
+  async function copySound(riff, switches, status, manual) {
+    var url = new URL("/", window.location.origin);
+    url.searchParams.set("riff", riff);
+    url.searchParams.set("fx", switches);
+    url.hash = "chain";
+    manual.hidden = true;
+    status.textContent = "Copying link…";
+    try {
+      await navigator.clipboard.writeText(url.href);
+      status.textContent = "Link copied. Open it on your computer to hear these settings.";
+    } catch (err) {
+      manual.value = url.href;
+      manual.hidden = false;
+      manual.focus();
+      manual.select();
+      status.textContent = "Copy the selected link to share your sound.";
+    }
+  }
+
+  function comparison(root) {
+    // The three stereo renders share the same start. Match K-weighted loudness
+    // over the first 12 seconds at -22 LUFS. Recheck gains if replacing audio.
+    var clips = [
+      { file: "di", level: 0.7029641, setting: "Direct guitar · No effects" },
+      { file: "0000", level: 0.63839923, setting: "Steel 50 · Custom Modern Rhythm" },
+      { file: "0001", level: 0.63714467, setting: "Steel 50 + FigVERB · Crunch Room" }
+    ];
+    var panel = root.querySelector("[data-comparison]");
+    var controls = panel.querySelectorAll("[data-fx]");
+    var play = panel.querySelector(".rig-play");
+    var seek = panel.querySelector("input[type=range]");
+    var time = panel.querySelector(".first-timer span");
+    var elapsed = panel.querySelector("#elapsed rect");
+    var status = panel.querySelector(".first-status");
+    var manual = panel.querySelector(".rig-url");
+    var fallback = root.querySelector(".first-fallback");
+    var duration = Number(seek.max), selected = 1, offset = 0;
+    var tracks = [], output, startTime, frame, request = 0, playing = false;
+
+    // Envelope of the excerpt, 125 ms per bar. No audio requests before Play.
+    var envelope = [0,13,17,11,15,10,6,7,14,12,14,18,7,7,8,9,8,10,10,16,14,16,15,15,
+      13,8,8,8,7,7,8,10,11,13,18,12,15,10,14,12,7,7,15,17,12,14,7,6,
+      8,10,8,9,10,15,14,12,12,12,16,10,10,8,9,7,9,9,9,10,9,10,14,13,
+      15,14,12,15,13,17,11,17,13,8,10,14,14,13,17,8,9,8,9,12,11,12,15,9];
+    var path = envelope.map(function (v, i) { return "M" + (4*i+2) + " " + (20-v) + "v" + (2*v); }).join("");
+    panel.querySelectorAll("path").forEach(function (p) { p.setAttribute("d", path); });
+
+    function draw(pos) {
+      seek.value = pos;
+      time.textContent = fmt(pos);
+      elapsed.setAttribute("width", 384 * pos / duration);
+    }
+    function position() {
+      return tracks.length ? Math.min(duration, Math.max(offset, ctx.currentTime - startTime)) : offset;
+    }
+    function pause() {
+      request++;
+      cancelAnimationFrame(frame);
+      offset = position();
+      playing = false;
+      root.removeAttribute("data-playing");
+      root.removeAttribute("data-loading");
+      play.setAttribute("aria-label", "Play 12-second comparison");
+      if (tracks.length) {
+        var now = ctx.currentTime;
+        output.gain.cancelScheduledValues(now);
+        output.gain.setTargetAtTime(0, now, 0.004);
+        tracks.forEach(function (t) { t.source.stop(now + 0.02); });
+        tracks = [];
+      }
+      draw(offset);
+    }
+    function tick() {
+      var pos = position();
+      if (pos >= duration) { pause(); return; }
+      draw(pos);
+      frame = requestAnimationFrame(tick);
+    }
+    async function start() {
+      var id = ++request;
+      if (offset >= duration) offset = 0;
+      document.dispatchEvent(new CustomEvent("figaudio:play", { detail: { source: root } }));
+      playing = true;
+      root.setAttribute("data-playing", "");
+      root.setAttribute("data-loading", "");
+      play.setAttribute("aria-label", "Pause comparison");
+      status.textContent = "";
+      try {
+        ensureCtx();
+        var buffers = await Promise.all(clips.map(function (clip) {
+          return load(RIFFS.heavy.dir + clip.file + ".mp3?v=" + RIFFS.heavy.version);
+        }));
+        if (id !== request) return;
+        fallback.hidden = true;
+        root.removeAttribute("data-loading");
+        var when = ctx.currentTime + 0.02;
+        startTime = when - offset;
+        output = ctx.createGain();
+        output.connect(master);
+        output.gain.setValueAtTime(0, when);
+        output.gain.linearRampToValueAtTime(1, when + 0.01);
+        output.gain.setValueAtTime(1, startTime + duration - 0.02);
+        output.gain.linearRampToValueAtTime(0, startTime + duration);
+        tracks = buffers.map(function (buffer, i) {
+          var source = ctx.createBufferSource(), mix = ctx.createGain();
+          source.buffer = buffer;
+          mix.gain.value = i === selected ? clips[i].level : 0;
+          source.connect(mix);
+          mix.connect(output);
+          source.start(when, offset, duration - offset);
+          return { source: source, gain: mix.gain };
+        });
+        tick();
+      } catch (err) {
+        if (id !== request) return;
+        pause();
+        fallback.hidden = false;
+        status.textContent = "Comparison unavailable. Retry or play a full take below.";
+      }
+    }
+    controls.forEach(function (button, index) {
+      button.addEventListener("click", function () {
+        selected = index;
+        controls.forEach(function (b, i) { b.setAttribute("aria-pressed", String(i === index)); });
+        panel.querySelector(".first-setting").textContent = clips[index].setting;
+        status.textContent = "";
+        manual.hidden = true;
+        tracks.forEach(function (t, i) {
+          t.gain.setTargetAtTime(i === index ? clips[i].level : 0, ctx.currentTime, 0.005);
+        });
+      });
+    });
+    play.addEventListener("click", function () { if (playing) pause(); else start(); });
+    seek.addEventListener("input", function () {
+      var pos = Number(seek.value), resume = playing;
+      if (playing) pause();
+      offset = pos;
+      draw(pos);
+      if (resume && pos < duration) start();
+    });
+    panel.querySelector(".first-copy").addEventListener("click", function () {
+      copySound("heavy", controls[selected].dataset.fx, status, manual);
+    });
+    document.addEventListener("figaudio:play", function (e) {
+      if (e.detail.source !== root && playing) pause();
+    });
+    window.addEventListener("pagehide", pause);
+    fallback.hidden = true;
+    panel.hidden = false;
   }
 
   function Board(root) {
@@ -178,21 +328,9 @@
     this.manual.readOnly = true;
     this.manual.hidden = true;
     this.manual.setAttribute("aria-label", "Link to this sound");
-    this.copy.addEventListener("click", async function () {
-      var url = new URL("/", window.location.origin);
-      url.searchParams.set("riff", self.riff);
-      url.searchParams.set("fx", UNITS.map(function (u) { return self.on[u.id] ? "1" : "0"; }).join(""));
-      url.hash = "chain";
-      try {
-        await navigator.clipboard.writeText(url.href);
-        self.copyStatus.textContent = "Link copied. It opens with your riff and plugin settings.";
-      } catch (err) {
-        self.manual.value = url.href;
-        self.manual.hidden = false;
-        self.manual.focus();
-        self.manual.select();
-        self.copyStatus.textContent = "Copy the selected link to share your sound.";
-      }
+    this.copy.addEventListener("click", function () {
+      var switches = UNITS.map(function (u) { return self.on[u.id] ? "1" : "0"; }).join("");
+      copySound(self.riff, switches, self.copyStatus, self.manual);
     });
     share.appendChild(this.copy);
     share.appendChild(this.copyStatus);
@@ -250,7 +388,7 @@
       item.appendChild(p);
       if (!u.free) {
         var buy = el("a", "rig-get-buy", "Buy");
-        buy.href = BUY + u.slug;
+        buy.href = window.FigStore.checkout(u.slug, "chain", "rig");
         item.appendChild(buy);
       }
       var a = el("a", "rig-get-try", u.free ? u.freeLabel : "Free trial");
@@ -374,6 +512,9 @@
   };
 
   var all = boards.map(function (b) { return new Board(b); });
+
+  var listen = document.querySelector(".first-listen");
+  if (listen) comparison(listen);
 
   // Another player on the page started: stop the chain, keeping its place in the riff.
   document.addEventListener("figaudio:play", function (e) {

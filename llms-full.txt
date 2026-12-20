@@ -4,14 +4,18 @@
 
 ## Products
 
-- [FigAMP](https://figproaudio.com/) is a guitar and bass amp simulator for Mac and Windows. Version 3.4.0 includes official A1 & A2 .nam Neural Amp Modeler v0.5.x–v0.7.0 capture playback (A2 Full & A2 Lite slimmable tiers via the A2 fast path, WaveNet, LSTM, ConvNet, Linear and Sequential) on a boutique alligator-tolex tube .NAM head with faceplate capture readout, True Stereo Dual-Amp mode with phase-coherent Clean DI blend, opt-in Circuit Pro stage-by-stage tube topologies (on Chime 30, Black Panel and Hot 20, plus full circuit modelling on Brit 45), Practice Studio (30-second pre-amp DI looper with Reamp mode, DAW-synced metronome and WAV/AIFF/MP3/FLAC backing-track player), Global Polyphonic Transpose (±12 semitones, zero extra latency at 0 st), MIDI Learn & Program Change, 3-mode Overdrive/Boost, Inductor Wah/Auto-Wah, Dual Cabinet & IR Blender with phase alignment and Low/High Cut filters, four reverbs (Legacy Hall, Studio Room, Vintage Spring, Studio Plate), Input Auto-Calibrate, global section locks, 100 level-matched presets, favourites, A/B comparison, undo and redo, a chromatic tuner with mute, and .figamp preset sharing with optional embedded cabinet IRs. The eight amps are Singer, Brit 45, Chime 30, Black Panel, Hot 20, Liquid 100, Cali V and Steel 50. Each has a Classic Tone button. Choose from 18 guitar cabinets, two bass cabinets or custom WAV/AIFF impulse responses. Bass Mode and DI Blend let you mix in the original bass. Other features include Black Panel tremolo, five mic positions on the matched Liquid 100 cabinet, four console preamps, Studio Comp with Opto 2A, Wall Fuzz, Phase 4-Stage, graphic EQ, FigChorus, Flanger, Stereo Shift and tempo-synced delay. AU on Mac, VST3 and standalone on both platforms. $49 (MSRP $99). [Buy FigAMP](https://aldana-consulting-llc.moonbase.sh/buy/figamp) or [download the 14-day trial](https://aldana-consulting-llc.moonbase.sh/download/figamp).
+- [FigAMP](https://figproaudio.com/) is a guitar and bass amp simulator for Mac and Windows. Version 3.4.0 includes official A1 & A2 .nam Neural Amp Modeler v0.5.x–v0.7.0 capture playback (A2 Full & A2 Lite slimmable tiers via the A2 fast path, WaveNet, LSTM, ConvNet, Linear and Sequential) on a boutique alligator-tolex tube .NAM head with faceplate capture readout, True Stereo Dual-Amp mode with phase-coherent Clean DI blend, opt-in Circuit Pro stage-by-stage tube topologies (on Chime 30, Black Panel and Hot 20, plus full circuit modelling on Brit 45), Practice Studio (30-second pre-amp DI looper with Reamp mode, DAW-synced metronome and WAV/AIFF/MP3/FLAC backing-track player), Global Polyphonic Transpose (±12 semitones, zero extra latency at 0 st), MIDI Learn & Program Change, 3-mode Overdrive/Boost, Inductor Wah/Auto-Wah, Dual Cabinet & IR Blender with phase alignment and Low/High Cut filters, four reverbs (Legacy Hall, Studio Room, Vintage Spring, Studio Plate), Input Auto-Calibrate, global section locks, 100 level-matched presets, favourites, A/B comparison, undo and redo, a chromatic tuner with mute, and .figamp preset sharing with optional embedded cabinet IRs. The eight amps are Singer, Brit 45, Chime 30, Black Panel, Hot 20, Liquid 100, Cali V and Steel 50. Each has a Classic Tone button. Choose from 18 guitar cabinets, two bass cabinets or custom WAV/AIFF impulse responses. Bass Mode and DI Blend let you mix in the original bass. Other features include Black Panel tremolo, five mic positions on the matched Liquid 100 cabinet, four console preamps, Studio Comp with Opto 2A, Wall Fuzz, Phase 4-Stage, graphic EQ, FigChorus, Flanger, Stereo Shift and tempo-synced delay. AU on Mac, VST3 and standalone on both platforms. $49 (MSRP $99). [Buy FigAMP](https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&utm_medium=reference&utm_campaign=figamp_site&utm_content=llms_full_catalog) or [download the 14-day trial](https://aldana-consulting-llc.moonbase.sh/download/figamp).
 - [FigGutEQ](https://figproaudio.com/figguteq.html): the guitar-only EQ, built to sit next to FigAMP. Eight bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut) with frequency and note readouts; Pick Attack (boost or cut only on the pick transient); Tuning Lock (marks open strings and moves the low end with the tuning, Standard E down to 8-string F#); resizable Precision editor with individual IN and OUT traces, spectrum Hold and note and level readouts; zero latency with optional 2x/4x oversampling; STEREO/MONO switch with L/R meters; 18 presets, each in a PRE AMP and a POST AMP version. Version 1.3.0. Price: free, activated once with a free account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figguteq.
-- [FigSTRIP](https://figproaudio.com/figstrip.html) 1.3.0 is a channel strip for tracks and buses. Drag the Preamp, Filters, Dynamics, Color EQ, G EQ and Tape into any order. Use parallel compression, an external sidechain, 25 ms release, a gate or expander, Width, linear-phase Bass Mono, Auto Gain, Mix and a linked final sample limiter. Choose 2× or 4× oversampling or Zero Latency for tracking. There are 100 searchable factory presets, including 48 additions. AU on Mac, VST3 and standalone on Mac and Windows. [Try every feature free for 14 days](https://aldana-consulting-llc.moonbase.sh/download/figstrip) without signing in. The trial starts on first load, including a DAW scan. [Buy FigSTRIP](https://aldana-consulting-llc.moonbase.sh/buy/figstrip) for $39 at launch (MSRP $79). [Take the blind test](https://figproaudio.com/figstrip.html#listen-chords) on three guitar performances and a drum loop. Each round shuffles two level-matched FigSTRIP versions and one bypass.
+- [FigSTRIP](https://figproaudio.com/figstrip.html) 1.3.0 is a channel strip for tracks and buses. Drag the Preamp, Filters, Dynamics, Color EQ, G EQ and Tape into any order. Use parallel compression, an external sidechain, 25 ms release, a gate or expander, Width, linear-phase Bass Mono, Auto Gain, Mix and a linked final sample limiter. Choose 2× or 4× oversampling or Zero Latency for tracking. There are 100 searchable factory presets, including 48 additions. AU on Mac, VST3 and standalone on Mac and Windows. [Try every feature free for 14 days](https://aldana-consulting-llc.moonbase.sh/download/figstrip) without signing in. The trial starts on first load, including a DAW scan. [Buy FigSTRIP](https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&utm_medium=reference&utm_campaign=figstrip_site&utm_content=llms_full_catalog) for $39 at launch (MSRP $79). [Take the blind test](https://figproaudio.com/figstrip.html#listen-chords) on three guitar performances and a drum loop. Each round shuffles two level-matched FigSTRIP versions and one bypass.
 - [Free SSL UC1 user map](https://figproaudio.com/figstrip.html#uc1) for FigSTRIP 1.3.0 in SSL 360° Link. The beta covers 42 controls in Channel mode with stereo linking. The Mac VST3 assignments were tested. Link import, Windows and UC1 hardware operation remain unverified.
-- [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modelled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Each unit has optional BODY, DIP and PRESENCE bands and high-pass and low-pass filters. The analog panel includes a response display, INPUT, compensated DRIVE, MIX, WIDTH, pair variance, optional hum and noise, and up to 8x oversampling with separate offline settings. MATCH measures three seconds of active audio and holds the trim. Hold MID or SIDE to monitor in stereo. There are 150 searchable presets in 13 categories, including 30 Quick Fixes, plus A/B, copy and paste. Audio Unit, VST3, CLAP and standalone on macOS 12 or later (Apple silicon or Intel). VST3, CLAP and standalone on Windows 10 or 11 x64. Version 1.3.0. Introductory price $49 (MSRP $99). Buy at https://aldana-consulting-llc.moonbase.sh/buy/figtecheq. Download the trial at https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
-- [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 360 factory presets, including 180 industrial sounds and the 100-preset Horizon expansion (50 dark industrial, 50 melodic), plus 64-step Undo/Redo, A/B compare, a 16-step sequencer and an arpeggiator. [Hear two Horizon presets](https://figproaudio.com/figmeridian.html#horizon) or [compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 0.4.0 runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. MSRP $99, first 30 days $49 or $39 for prior paid customers. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
-- [FigSplitEQ](https://figproaudio.com/figspliteq.html) separates attack and sustain for independent EQ and dynamics. Version 1.4.0 improves separation, Natural and Linear phase modes, Auto Gain and Band Solo. It includes 120 factory presets in 12 categories, a 14-day trial and a perpetual licence. MSRP $99. For the first 30 days the price is $49, or $39 for prior paid Fig Pro Audio customers. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figspliteq/).
+- [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modelled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Each unit has optional BODY, DIP and PRESENCE bands and high-pass and low-pass filters. The analog panel includes a response display, INPUT, compensated DRIVE, MIX, WIDTH, pair variance, optional hum and noise, and up to 8x oversampling with separate offline settings. MATCH measures three seconds of active audio and holds the trim. Hold MID or SIDE to monitor in stereo. There are 150 searchable presets in 13 categories, including 30 Quick Fixes, plus A/B, copy and paste. Audio Unit, VST3, CLAP and standalone on macOS 12 or later (Apple silicon or Intel). VST3, CLAP and standalone on Windows 10 or 11 x64. Version 1.3.0. Introductory price $49 (MSRP $99). Buy at https://aldana-consulting-llc.moonbase.sh/buy/figtecheq?utm_source=figproaudio&utm_medium=reference&utm_campaign=figtecheq_site&utm_content=llms_full_catalog. Download the trial at https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
+- [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 360 factory presets, including 180 industrial sounds and the 100-preset Horizon expansion (50 dark industrial, 50 melodic), plus 64-step Undo/Redo, A/B compare, a 16-step sequencer and an arpeggiator. [Hear two Horizon presets](https://figproaudio.com/figmeridian.html#horizon) or [compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 0.4.0 runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. A FigMeridian purchase includes version 1.0 and all 1.x updates at no extra charge. Launch price $49 until January 11, 2027 at 4:20 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
+- [FigSplitEQ](https://figproaudio.com/figspliteq.html) separates attack and sustain for independent EQ and dynamics. Version 1.4.0 improves separation, Natural and Linear phase modes, Auto Gain and Band Solo. It includes 120 factory presets in 12 categories, a 14-day trial and a perpetual licence. Launch price $49 until January 11, 2027 at 3:40 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figspliteq/).
 - [FigVERB](https://figproaudio.com/figverb.html) is a free guitar reverb for macOS 11 or later (Audio Unit and VST3, Apple silicon or Intel) and Windows (64-bit VST3). Version 1.2.0 has 48 presets including 20 new sounds in Hall, Plate, Room, Chamber and Ambience. Shape controls Stereo In, Width, Early, High Cut and ducking Release. The Tail graph adjusts Decay and Tone. Use Pre-Delay, Size, wet Low Cut, Mod, Duck, Mix, Output and Bypass. Mix Lock keeps your blend while browsing. Zero added latency, mono or stereo input, 44.1 to 192 kHz. Activate with a free account. [Hear all 48 presets](https://figproaudio.com/figverb.html#presets) or [download the plugin](https://aldana-consulting-llc.moonbase.sh/download/figverb).
+
+## Listen before downloading
+
+[Compare 12 seconds of guitar](https://figproaudio.com/#listen) at matched playback levels. Switch between dry guitar, Steel 50 (custom Modern Rhythm) and the same amp with FigVERB (Crunch Room). [Open the heavy rig](https://figproaudio.com/?riff=heavy&fx=01001#chain) or [open the clean Singer rig](https://figproaudio.com/?riff=clean&fx=01001#chain).
 
 ## Pages
 
@@ -24,7 +28,7 @@
 
 ## Licensing
 
-FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days with every feature. FigAMP 3.4.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. No sign-in or purchase is needed. When the trial ends, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your sessions and settings are kept. FigGutEQ and FigVERB are free with a free account and have no time limit. After purchase, activate with your Fig Pro Audio account in the plugin. [Trial help](https://figproaudio.com/support.html#trials).
+FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days with every feature. FigAMP 3.4.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. No sign-in or purchase is needed. When the trial ends, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your sessions and settings are kept. FigGutEQ and FigVERB require a free account and have no time limit. Choose ACTIVATE FREE in the plugin, then sign in or create an account. [Fix a missing free license](https://figproaudio.com/support.html#free-activation). After purchase, activate with your Fig Pro Audio account in the plugin. [Trial help](https://figproaudio.com/support.html#trials).
 
 ## Also on
 
@@ -45,9 +49,11 @@ without the hassle.
 
 FigAMP 3.4.0 gives you eight amps, official A1 & A2 .nam capture playback and 100 level-matched presets for guitar and bass. Pick an amp, press Classic Tone and play.
 
-Buy FigAMP · $99 $49 Try it free for 14 days
+[Compare the same 12 seconds](https://figproaudio.com/#listen) at matched levels. Hear the direct guitar, Steel 50 with a custom Modern Rhythm setting, then FigVERB with Crunch Room. Open the [heavy rig](https://figproaudio.com/?riff=heavy&fx=01001#chain) or [clean Singer rig](https://figproaudio.com/?riff=clean&fx=01001#chain).
 
-Mac (Apple silicon and Intel) · Windows x64 · VST3 and standalone · AU on Mac
+FigAMP costs $49 (MSRP $99). The 14-day trial begins when the editor opens or the host prepares the plugin to play audio.
+
+macOS 11+ (Apple silicon and Intel) · Windows 10/11 x64 (unsigned installer) · VST3 and standalone · AU on Mac
 
 Hear all five Fig plugins in one playable chain
 
@@ -77,7 +83,7 @@ One guitar riff, played by Fig Audio, running through five Fig plugins in signal
 
 Each amp is modelled from its circuit, from the gain stages to the tone stack and the power amp, and since 1.3 the tubes respond to how hard you play: dig in and they bloom and squish, roll your guitar volume back and they clean up. Every amp has a Classic Tone button that loads its sweet spot with a matched cabinet, and since 1.4 each one looks the part, with its own tolex, grille cloth, control panel and knobs.
 
- Play Clean dry or Heavy dry at the top of the page to hear the guitar before it goes into FigAMP. Switch from Heavy dry to Steel 50 to hear the same riff through the amp. You can also switch between Hot 20 and Liquid 100 without losing your place. Compare the clean riff on Singer, Brit 45, Chime 30 and Black Panel. We matched the playback levels across all eight amps.
+ Play the [full clean and heavy dry takes](https://figproaudio.com/#dry-riffs) before the amp. Switch from the heavy take to Steel 50 to hear the same riff through the amp. You can also switch between Hot 20 and Liquid 100 without losing your place. Compare the clean riff on Singer, Brit 45, Chime 30 and Black Panel. We matched the playback levels across all eight amps.
 
 Clean to smooth
 
@@ -220,7 +226,7 @@ FigTECH EQ pairs two vintage-style tube equalizers. Boost and cut the lows toget
 
 On sale
 
-MSRP $99 $49
+$49 (MSRP $99)
 
 One-time purchase. Yours to keep.
 
@@ -391,7 +397,7 @@ Free to keep. Download it, open it in your DAW and click ACTIVATE FREE. Sign in 
 
 Download FigGutEQ free
 
-Add FigAMP, the guitar amp simulator FigGutEQ was built to sit next to: eight classic amp voices, cabinets, pedals and more. MSRP $99 $49
+Add FigAMP, the guitar amp simulator FigGutEQ was built to sit next to: eight classic amp voices, cabinets, pedals and more. $49 (MSRP $99)
 
 Buy FigAMP Try it free for 14 days
 
@@ -419,7 +425,7 @@ Free. Activate on each of your computers with your free Fig Pro Audio account, t
 
 Start with one of 100 presets. Move the preamp, filters, dynamics, two EQs and tape into any order. Switch to Bus mode to bring a drum group or a whole mix together.
 
-[Download the free 14-day trial](https://aldana-consulting-llc.moonbase.sh/download/figstrip) [Buy FigSTRIP for $39 (MSRP $79)](https://aldana-consulting-llc.moonbase.sh/buy/figstrip)
+[Download the free 14-day trial](https://aldana-consulting-llc.moonbase.sh/download/figstrip) [Buy FigSTRIP for $39 (MSRP $79)](https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&utm_medium=reference&utm_campaign=figstrip_site&utm_content=llms_full_reveal)
 
 All features · No sign-in · Starts on first load, including a DAW scan · [First session guide](https://figproaudio.com/guides/getting-started-with-figstrip/)
 
@@ -526,7 +532,7 @@ $39 (MSRP $79)
 
 One-time purchase. Yours to keep.
 
-[Buy now](https://aldana-consulting-llc.moonbase.sh/buy/figstrip) [Download the free 14-day trial](https://aldana-consulting-llc.moonbase.sh/download/figstrip)
+[Buy now](https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&utm_medium=reference&utm_campaign=figstrip_site&utm_content=llms_full_purchase) [Download the free 14-day trial](https://aldana-consulting-llc.moonbase.sh/download/figstrip)
 
 #### Mac
 
@@ -550,7 +556,7 @@ racked as a pair.
 
 Give a kick more weight, bring a vocal forward or clear rumble from the sides of a mix. Shape the lows, mids and highs, then match levels to hear what changed.
 
-Download 14-day free trial · Buy FigTECH EQ · $99 $49
+Download 14-day free trial · Buy FigTECH EQ · $49 (MSRP $99)
 
 New in 1.3.0 · Mac (Apple Silicon and Intel) and Windows · AU, VST3, CLAP and standalone app
 
@@ -680,7 +686,7 @@ Smoother transitions. Changes to routing, oversampling and pair variance now fad
 
 Introductory price
 
-MSRP $99 $49
+$49 (MSRP $99)
 
 One-time purchase. Yours to keep.
 
@@ -867,7 +873,7 @@ Free to keep. Activate once with a free account.
 
 Download FigVERB free
 
-Add FigAMP, the guitar amp simulator: eight classic amp voices, cabinets, delay and more. MSRP $99 $49
+Add FigAMP, the guitar amp simulator: eight classic amp voices, cabinets, delay and more. $49 (MSRP $99)
 
 Buy FigAMP Try it free for 14 days
 
@@ -927,7 +933,7 @@ Not yet. There is no AAX version, so the plugins don't load in Pro Tools.
 
 #### How much do Fig plugins cost?
 
-FigAMP is $49 (MSRP $99). FigSTRIP is $39 (MSRP $79). FigTECH EQ is $49 (MSRP $99). FigSplitEQ and FigMeridian list for $99 each. During each plugin’s first 30 days, it costs $49, or $39 for customers who previously bought a paid Fig Pro Audio product. FigGutEQ and FigVERB are free. Each paid plugin is a one-time purchase in US dollars.
+FigAMP is $49 (MSRP $99). FigSTRIP is $39 (MSRP $79). FigTECH EQ is $49 (MSRP $99). FigSplitEQ and FigMeridian each cost $49 during launch, then $99. Both offers end January 11, 2027, at 3:40 PM Pacific for FigSplitEQ and 4:20 PM Pacific for FigMeridian. Until each deadline, previous paid customers can sign in at checkout with their purchase email for $39. Free downloads alone don’t qualify. FigGutEQ and FigVERB are free. Each paid plugin is a one-time purchase in US dollars.
 
 #### Is there a subscription, iLok or dongle?
 
@@ -935,11 +941,15 @@ No. You buy once and activate by signing in with your Fig Pro Audio account insi
 
 #### Is there a free trial?
 
-Yes. FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days with every feature. FigAMP 3.4.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. No sign-in or purchase is needed. When the trial ends, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your sessions and settings are kept. FigGutEQ and FigVERB are free with a free account and have no time limit.
+Yes. FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days with every feature. FigAMP 3.4.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. No sign-in or purchase is needed. When the trial ends, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your sessions and settings are kept. FigGutEQ and FigVERB require a free account and have no time limit. Choose ACTIVATE FREE in the plugin, then sign in or create an account. [Fix a missing free license](https://figproaudio.com/support.html#free-activation).
 
 #### How many computers can I use a licence on?
 
 Each licence is perpetual and allows 2 machine activations on your own computers, and you can move an activation between your machines at any time. You can use the plugins for any music you make, including commercial releases.
+
+#### Which updates are included with FigMeridian?
+
+A FigMeridian purchase includes version 1.0 and all 1.x updates at no extra charge.
 
 #### Do you give refunds?
 
@@ -1057,7 +1067,7 @@ FigAMP keeps things focused: it plays open-standard A1 and A2 .nam captures alon
 
 On sale
 
-MSRP $99 $49
+$49 (MSRP $99)
 
 Fully featured 14-day trial.
 
@@ -1089,7 +1099,7 @@ Using FigGutEQ or FigVERB? Click ACTIVATE FREE in the plugin and sign in or crea
 
 What if I see a security warning?
 
-The current Windows installers for FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian are unsigned, so Windows may show a warning. Aldana Consulting, LLC signs the Mac installers and Apple notarizes them. If your computer blocks the installer or you’re unsure about a warning, stop and email support@figproaudio.com with the filename and the exact message. Leave your security settings in place.
+All seven current Windows installers are unsigned, so Windows may show a warning. Aldana Consulting, LLC signs the Mac installers and Apple notarizes them. If your computer blocks the installer or you’re unsure about a warning, stop and email support@figproaudio.com with the filename and the exact message. Leave your security settings in place.
 
 Mac (FigAMP)
 
@@ -1755,7 +1765,7 @@ Run the new installer and restart your DAW. Updating keeps the original trial st
 
 ### Activate your licence
 
-After the free 14-day trial, unlicensed instances pass audio through unprocessed. To keep using the strip, [buy FigSTRIP](https://aldana-consulting-llc.moonbase.sh/buy/figstrip), open the gear menu, choose Activate licence… and sign in with your purchase account. You can keep the same installation.
+After the free 14-day trial, unlicensed instances pass audio through unprocessed. To keep using the strip, [buy FigSTRIP](https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&utm_medium=reference&utm_campaign=figstrip_site&utm_content=llms_full_lesson), open the gear menu, choose Activate licence… and sign in with your purchase account. You can keep the same installation.
 
 Related guides: [How to dial an amp sim for the mix, not for solo](https://figproaudio.com/guides/amp-sim-tone-for-the-mix/) · [How to record bass DI plus amp tone at home](https://figproaudio.com/guides/record-bass-di-and-amp-at-home/) · [How to get started with FigVERB](https://figproaudio.com/guides/getting-started-with-figverb/)
 
@@ -2004,9 +2014,9 @@ Related guides: How to record a clean DI guitar signal · How to dial an amp sim
 
 ## Terms
 
-Last updated 9 October 2026.
+Last updated 20 December 2026.
 
-### Who sells FigAMP, FigGutEQ and FigSTRIP
+### Who sells Fig Pro Audio plugins
 
 Fig Pro Audio is a brand of Aldana Consulting LLC, Mission Viejo, California. Orders are processed by our reseller and merchant of record, Moonbase, under its checkout terms. Your receipt, your licence and any billing questions come from Moonbase on our behalf.
 
@@ -2016,13 +2026,13 @@ Buying a Fig Pro Audio plugin gives you a perpetual, non-exclusive licence to in
 
 ### Trial and refunds
 
-Every Fig Pro Audio plugin has a fully featured free 14-day trial. The trial is the evaluation period, so all sales are final and we do not offer refunds. Please install the trial and run it on the computer and in the DAW you intend to use before you buy.
+Every paid Fig Pro Audio plugin has a fully featured free 14-day trial. FigGutEQ and FigVERB are free with a free account and have no time limit. The trial is the evaluation period, so all sales are final and we do not offer refunds. Please install the trial and run it on the computer and in the DAW you intend to use before you buy.
 
 If a plugin you bought will not install, activate or run on a system we list as supported, email support@figproaudio.com and we will work with you to get it running.
 
 ### Updates and support
 
-Updates within the version you bought (1.x) are included at no cost, and you download them with the same account. Support is by email at support@figproaudio.com.
+Updates within the major version you bought are included at no cost. A FigMeridian purchase includes version 1.0 and all 1.x updates at no extra charge. Download updates with the same account. Support is by email at support@figproaudio.com.
 
 ### Your account and privacy
 
@@ -2046,9 +2056,13 @@ We may update these terms. The version posted here at the time of your purchase 
 
 ## Page: https://figproaudio.com/figspliteq.html
 
+FigSplitEQ costs $49 until January 11, 2027 at 3:40 PM Pacific, then $99. Prior paid Fig Pro Audio customers can sign in with their purchase email for $39 until the same deadline. Free downloads alone do not qualify.
+
 FigSplitEQ 1.4.0 uses short analysis windows for high frequencies and longer ones for lows in Normal mode. A gate reduces pre-echo before hits. Listen to the clean guitar before and after applying the Electric Clean: Sparkle preset, or solo each part. Band Solo follows filter shape and pan. Spectral Dynamics responds independently on each channel. The graph and Auto Gain account for the selected phase mode. All 70 existing presets remain available alongside 50 new ones. Use the trial indicator or the settings menu to activate a purchased licence. After the 14 days an unactivated instance passes dry audio.
 
 ## Page: https://figproaudio.com/figmeridian.html
+
+FigMeridian costs $49 until January 11, 2027 at 4:20 PM Pacific, then $99. Prior paid Fig Pro Audio customers can sign in with their purchase email for $39 until the same deadline. Free downloads alone do not qualify.
 
 Hold a chord. Hear it move.
 
@@ -2056,7 +2070,7 @@ FigMeridian now has 360 factory presets. Half are industrial. The new Horizon co
 
 Trial starts on first load · No sign-in for the trial · First session guide
 
-0.4.0 · Standalone and VST3 on Mac and Windows · AU on Mac · Windows installer is unsigned
+0.4.0 · Standalone and VST3 on macOS 11+ and Windows x64 · AU on Mac · Windows installer is unsigned
 
 Hear Horizon
 
@@ -2126,7 +2140,7 @@ Open Browse and select Horizon for the 100 new presets. Turn on Seq / Arp under 
 
 Get FigMeridian
 
-One-time purchase. Yours to keep.
+One-time purchase. A FigMeridian purchase includes version 1.0 and all 1.x updates at no extra charge.
 
 Installer checksums and release notes
 

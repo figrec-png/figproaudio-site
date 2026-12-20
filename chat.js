@@ -26,7 +26,7 @@
       price: 0, mac: true, win: true,
       line: "Eight guitar bands, Pick Attack and Tuning Lock. The resizable Precision analyzer shows the input and output, with HOLD to freeze the spectrum. Free, no time limit.",
       install: { mac: "run the FigGutEQ Mac installer (.pkg). It's signed and notarized, asks for your Mac password and installs the Audio Unit, VST3 and standalone app.",
-        win: "run the FigGutEQ Windows setup. It installs FigGutEQ.vst3 into C:\\Program Files\\Common Files\\VST3 and the standalone app, with an uninstaller." },
+        win: "run the unsigned FigGutEQ Windows installer. It installs FigGutEQ.vst3 into C:\\Program Files\\Common Files\\VST3 and the standalone app, with an uninstaller." },
       activate: "click ACTIVATE FREE in FigGutEQ, then sign in with your Fig Pro Audio account or make one for free",
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
     },
@@ -50,8 +50,8 @@
     },
     figspliteq: {
       name: "FigSplitEQ", role: "Transient and tonal EQ", page: "figspliteq.html", img: "img/figspliteq-1.4.0.png",
-      get price() { return window.figSplitIntro && window.figSplitIntro() ? 49 : 99; },
-      msrp: 99, priceNote: "Launch price, $39 for existing paid customers", mac: true, win: true,
+      offer: "split", get price() { return window.FigStore.active(this.offer) ? 49 : 99; },
+      msrp: 99, mac: true, win: true,
       line: "FigSplitEQ 1.4.0 gives attack and sustain separate EQ curves, with eight bands, spectral dynamics and 120 factory presets.",
       install: { mac: "open the signed and notarized installer FigSplitEQ-1.4.0-Mac.pkg. Choose AU or VST3 under Customize.",
         win: "use the FigSplitEQ-1.4.0-Windows-Setup.exe x64 VST3 installer. It is unsigned and Windows may show a SmartScreen warning." },
@@ -60,8 +60,8 @@
     },
     figmeridian: {
       name: "FigMeridian", role: "Two-layer synthesizer", page: "figmeridian.html", img: "img/figmeridian-0.4.0.png",
-      get price() { return window.figMeridianIntro && window.figMeridianIntro() ? 49 : 99; },
-      msrp: 99, priceNote: "Launch price, $39 for existing paid customers", mac: true, win: true,
+      offer: "meridian", get price() { return window.FigStore.active(this.offer) ? 49 : 99; },
+      msrp: 99, mac: true, win: true,
       line: "FigMeridian 0.4.0 has two layers, a 16-step sequencer, an arpeggiator, 64-step Undo/Redo and A/B compare. Half of its 360 factory sounds are industrial. Open Browse and choose Horizon for 50 new dark industrial and 50 new melodic presets.",
       install: { mac: "open the signed and notarized FigMeridian-0.4.0-Mac.pkg installer. Choose AU, VST3 or standalone under Customize.",
         win: "use the FigMeridian-0.4.0-Windows-Setup.exe x64 VST3 and standalone installer. It is unsigned and Windows may show a SmartScreen warning." },
@@ -81,7 +81,6 @@
   var ORDER = ["figamp", "figguteq", "figstrip", "figtecheq", "figspliteq", "figmeridian", "figverb"];
   Object.keys(P).forEach(function (id) {
     P[id].id = id;
-    P[id].buy = STORE + "/buy/" + id;
     P[id].trial = STORE + "/download/" + id;
   });
 
@@ -117,6 +116,12 @@
   };
   var INTENT_ORDER = ["guitar", "synth", "bass", "recorded", "mixing", "master", "free"];
 
+  function trialInfo(p) {
+    return p.id === "figamp"
+      ? "The 14-day trial starts when you open the FigAMP editor or your host prepares it to play audio. No sign-in required."
+      : "The 14-day trial starts on first load, which can include a DAW scan. No sign-in required.";
+  }
+
   // ---------- Questions and answers ----------
   // answer(p, plat) gets the product in context and "mac", "win" or "" when unknown.
   var FAQ = [
@@ -127,13 +132,13 @@
         if (plat !== "win") s += "On a Mac, " + p.install.mac + "\n";
         if (plat !== "mac") s += "On Windows, " + p.install.win + "\n";
         return s + "Restart your DAW, rescan if needed and load " + p.name + " on a track. " +
-          (p.price ? "The 14-day trial starts automatically on first load. Look for TRIAL and the days left. No sign-in required." : "To get started, " + p.activate + ".");
+          (p.price ? trialInfo(p) : "To get started, " + p.activate + ".");
       }, also: ["activate", "daw"] },
     { id: "smartscreen", label: "Installer warning",
       keys: ["smartscreen", "protected your pc", "windows protected", "run anyway", "unknown publisher", "blocked", "warning", "unsigned", "cannot be opened", "can't be opened", "damaged", "unidentified developer", "gatekeeper", "apple could not verify", "malware"],
       answer: function (p, plat) {
         var mac = "Our Mac installers are signed and notarized. ";
-        var win = "The current Windows installers for FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian are unsigned. ";
+        var win = "All seven current Windows installers are unsigned. ";
         return (plat === "mac" ? mac : plat === "win" ? win : mac + win) +
           "If your computer blocks an installer or you’re unsure about a warning, stop and email " + mail + " with your operating system, the filename and the exact message. Leave your security settings in place.";
       } },
@@ -141,12 +146,15 @@
       keys: ["activate", "activation", "licence", "license", "serial", "key", "unlock", "register", "sign in", "login", "log in", "account"],
       answer: function (p) {
         if (!p.price) return "To get started, " + p.activate + ". There’s no purchase or time limit.";
-        return "To try " + p.name + ", just load it. The full 14-day trial starts automatically without signing in. After purchase, " + p.activate + ". Sign in with the account you used to buy. You can also activate offline with a machine file from your account page.";
+        return trialInfo(p) + " After purchase, " + p.activate + ". Sign in with the account you used to buy. You can also activate offline with a machine file from your account page.";
       } },
     { id: "trial", label: "Free trials",
       keys: ["trial", "demo", "try", "expire", "expired", "14 day", "days left", "trial ended", "evaluate"],
       answer: function () { return "FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each offer a full 14-day trial. FigAMP 3.4.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
       cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq", "figspliteq", "figmeridian"]; } },
+    { id: "meridian-updates", label: "FigMeridian updates",
+      keys: ["figmeridian update", "meridian upgrades", "meridian updates", "meridian 1.x"],
+      answer: function () { return "A FigMeridian purchase includes version 1.0 and all 1.x updates at no extra charge."; } },
     { id: "price", label: "Prices",
       keys: ["price", "cost", "how much", "buy", "purchase", "sale", "discount", "pay", "checkout", "cheap", "\\$"],
       answer: function () { return "Every paid plugin is a one-time purchase, not a subscription:\n" + ORDER.map(function (id) { var p = P[id]; return "• " + p.name + ": " + priceText(p); }).join("\n") + "\nMoonbase takes the payment as our reseller, and every paid plugin has a 14-day trial first."; } },
@@ -262,6 +270,8 @@
   function priceText(p) {
     if (!p.price) return "Free";
     if (p.price === p.msrp) return "$" + p.price;
+    if (p.offer) return "$" + p.price + " until " + window.FigStore.deadline(p.offer) +
+      ", then $" + p.msrp + ". Prior paid customers can sign in with their purchase email for $39 until then.";
     return "$" + p.price + " (MSRP $" + p.msrp + ", " + p.priceNote.toLowerCase() + ")";
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -318,13 +328,14 @@
   function save() {
     // keep the conversation as you move between pages (this browser tab only)
     while (log.children.length > 40) log.removeChild(log.firstChild);
-    store.set("fb-log", log.innerHTML, true);
+    store.set("fb-log-2", log.innerHTML, true);
   }
   function scroll() { log.scrollTop = log.scrollHeight; }
 
-  function add(html, who) {
+  function add(html, who, topic) {
     var d = document.createElement("div");
     d.className = "fb-msg " + (who === "user" ? "fb-user" : "fb-bot");
+    if (topic === "price") d.setAttribute("data-prices", "");
     if (who === "user") d.textContent = html; else d.innerHTML = html;
     log.appendChild(d); scroll(); save();
     return d;
@@ -343,25 +354,25 @@
   }
   function intentChips() { return INTENT_ORDER.map(function (k) { return ["intent:" + k, INTENTS[k].label, "fb-chip-strong"]; }); }
 
-  function card(id, why, step) {
+  function card(id, why, step, intent) {
     var p = P[id];
     var price = p.price ? '<span class="fb-price">$' + p.price + '</span>' + (p.price < p.msrp ? ' <s>$' + p.msrp + '</s>' : '') : '<span class="fb-price">Free</span>';
     var btns = p.price
-      ? '<a class="fb-btn fb-btn-try" href="' + p.trial + '">Try free 14 days</a><a class="fb-btn fb-btn-buy" href="' + p.buy + '">Buy $' + p.price + "</a>"
+      ? '<a class="fb-btn fb-btn-try" href="' + p.trial + '">Try free 14 days</a><a class="fb-btn fb-btn-buy" href="' + esc(window.FigStore.checkout(id, intent ? "finder" : "help", intent || "card")) + '">Buy $' + p.price + "</a>"
       : '<a class="fb-btn fb-btn-buy" href="' + p.trial + '">Download free</a>';
-    return '<div class="fb-card">' + (step ? '<div class="fb-step">' + step + "</div>" : "") +
+    return '<div class="fb-card" data-product="' + id + '">' + (step ? '<div class="fb-step">' + step + "</div>" : "") +
       '<a class="fb-thumb' + (p.tall ? " tall" : "") + '" href="' + url(p.page) + '"><img src="' + url(p.img) + '" alt="" loading="lazy"></a>' +
       '<div class="fb-card-body"><div class="fb-card-top"><a class="fb-name" href="' + url(p.page) + '">' + p.name + '</a><span class="fb-role">' + p.role + "</span></div>" +
       '<p>' + esc(why || p.line) + "</p>" +
       '<div class="fb-card-buy"><div class="fb-cost">' + price + '</div><div class="fb-btns">' + btns + "</div></div></div></div>";
   }
-  function cards(ids, whys, chain) {
+  function cards(ids, whys, intent) {
     if (!ids.length) return;
     var html = ids.map(function (id, i) {
-      return card(id, whys && whys[i], chain && ids.length > 1 ? i + 1 : 0);
-    }).join(chain ? '<div class="fb-arrow" aria-hidden="true">↓</div>' : "");
+      return card(id, whys && whys[i], intent && ids.length > 1 ? i + 1 : 0, intent);
+    }).join(intent ? '<div class="fb-arrow" aria-hidden="true">↓</div>' : "");
     var d = document.createElement("div");
-    d.className = "fb-cards" + (chain ? " fb-chain" : "");
+    d.className = "fb-cards" + (intent ? " fb-chain" : "");
     d.innerHTML = html;
     log.appendChild(d); scroll(); save();
   }
@@ -385,9 +396,12 @@
     }
     var intro = "<strong>" + it.title + ".</strong> " + (chain.length > 1 ? "Here they are in signal-chain order:" : "Here it is:");
     var introEl = add(intro, "bot");
-    cards(chain.map(function (c) { return c[0]; }), chain.map(function (c) { return c[1]; }), true);
+    cards(chain.map(function (c) { return c[0]; }), chain.map(function (c) { return c[1]; }), key);
     var after = [];
-    if (chain.some(function (c) { return P[c[0]].price; })) after.push("Each paid plugin starts a full 14-day trial on first load. No sign-in required.");
+    var paid = chain.filter(function (c) { return P[c[0]].price; });
+    if (paid.length) after.push(trialInfo(P[paid[0][0]]));
+    if (key === "bass") after.push("The FigSTRIP trial starts on first load, which can include a DAW scan.");
+    if (paid.length < chain.length) after.push('For the free plugins, choose ACTIVATE FREE and sign in with a free account. <a href="' + url("support.html#free-activation") + '">Missing a license?</a>');
     if (dropped) after.push("Only compatible plugins are shown.");
     if (it.guide) after.push('Guide: <a href="' + url(it.guide[0]) + '">' + it.guide[1] + "</a>.");
     if (after.length) add(after.join(" "), "bot");
@@ -403,7 +417,7 @@
       add("Which plugin is it for?", "bot");
       return chips(ORDER.map(function (id) { return ["prod:" + id, P[id].name]; }));
     }
-    add(f.answer(p, state.plat), "bot");
+    add(f.answer(p, state.plat), "bot", f.id);
     if (f.cards) cards(f.cards(p, state.plat));
     if (f.intents) return chips(intentChips());
     var next = (f.also || []).map(function (id) { var g = byId(id); return ["faq:" + id, g.label]; });
@@ -506,7 +520,10 @@
   });
 
   function isOpen() { return panel.classList.contains("open"); }
+  var returnFocus;
   function open(on, opts) {
+    if (on && !isOpen()) returnFocus = (opts && opts.trigger) || launch;
+    if (!on && returnFocus) returnFocus.focus({ preventScroll: true });
     panel.classList.toggle("open", on);
     launch.setAttribute("aria-expanded", on ? "true" : "false");
     hideNudge();
@@ -521,9 +538,9 @@
   }
 
   launch.addEventListener("click", function () { open(!isOpen()); });
-  panel.querySelector(".fb-close").addEventListener("click", function () { open(false); launch.focus(); });
+  panel.querySelector(".fb-close").addEventListener("click", function () { open(false); });
   panel.querySelector(".fb-restart").addEventListener("click", restart);
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && isOpen()) { open(false); launch.focus(); } });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && isOpen()) { open(false); } });
   panel.querySelector("form").addEventListener("submit", function (e) {
     e.preventDefault();
     var q = input.value.trim();
@@ -538,7 +555,8 @@
     if (!t) return;
     e.preventDefault();
     var k = t.getAttribute("data-fb-intent");
-    open(true, { quiet: true, noFocus: true });
+    open(true, { quiet: true, noFocus: true, trigger: t });
+    panel.querySelector(".fb-close").focus({ preventScroll: true });
     if (!INTENTS[k]) { if (log.children.length) act("menu"); else greet(); return; }
     act("intent:" + k);
   });
@@ -562,8 +580,22 @@
   }
 
   // ---------- Restore the conversation from the last page ----------
-  var saved = store.get("fb-log", true);
-  if (saved) { log.innerHTML = saved; }
+  var saved = store.get("fb-log-2", true);
+  // Conversation cards can survive a page change or an offer deadline.
+  function refreshPrices() {
+    log.querySelectorAll("[data-prices]").forEach(function (answer) {
+      answer.textContent = byId("price").answer();
+    });
+    log.querySelectorAll('.fb-card[data-product="figspliteq"], .fb-card[data-product="figmeridian"]').forEach(function (card) {
+      var p = P[card.dataset.product];
+      card.querySelector(".fb-price").textContent = "$" + p.price;
+      card.querySelector(".fb-btn-buy").textContent = "Buy $" + p.price;
+      var oldPrice = card.querySelector(".fb-cost s");
+      if (oldPrice) oldPrice.hidden = p.price === p.msrp;
+    });
+  }
+  document.addEventListener("fig:prices", refreshPrices);
+  if (saved) { log.innerHTML = saved; refreshPrices(); }
   if (state.plat === "") { var g = guessPlatform(); if (g) state.plat = g; }
   if (store.get("fb-open", true)) { store.set("fb-open", "", true); open(true, { quiet: true, noFocus: true }); scroll(); }
 
