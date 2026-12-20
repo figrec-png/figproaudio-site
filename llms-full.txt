@@ -9,7 +9,7 @@
 - [FigSTRIP](https://figproaudio.com/figstrip.html) 1.3.0 is a channel strip for tracks and buses. Drag the Preamp, Filters, Dynamics, Color EQ, G EQ and Tape into any order. Use parallel compression, an external sidechain, 25 ms release, a gate or expander, Width, linear-phase Bass Mono, Auto Gain, Mix and a linked final sample limiter. Choose 2× or 4× oversampling or Zero Latency for tracking. There are 100 searchable factory presets, including 48 additions. AU on Mac, VST3 and standalone on Mac and Windows. [Try every feature free for 14 days](https://aldana-consulting-llc.moonbase.sh/download/figstrip) without signing in. The trial starts on first load, including a DAW scan. [Buy FigSTRIP](https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&utm_medium=reference&utm_campaign=figstrip_site&utm_content=llms_full_catalog) for $39 at launch (MSRP $79). [Take the blind test](https://figproaudio.com/figstrip.html#listen-chords) on three guitar performances and a drum loop. Each round shuffles two level-matched FigSTRIP versions and one bypass.
 - [Free SSL UC1 user map](https://figproaudio.com/figstrip.html#uc1) for FigSTRIP 1.3.0 in SSL 360° Link. The beta covers 42 controls in Channel mode with stereo linking. The Mac VST3 assignments were tested. Link import, Windows and UC1 hardware operation remain unverified.
 - [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modelled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Each unit has optional BODY, DIP and PRESENCE bands and high-pass and low-pass filters. The analog panel includes a response display, INPUT, compensated DRIVE, MIX, WIDTH, pair variance, optional hum and noise, and up to 8x oversampling with separate offline settings. MATCH measures three seconds of active audio and holds the trim. Hold MID or SIDE to monitor in stereo. There are 150 searchable presets in 13 categories, including 30 Quick Fixes, plus A/B, copy and paste. Audio Unit, VST3, CLAP and standalone on macOS 12 or later (Apple silicon or Intel). VST3, CLAP and standalone on Windows 10 or 11 x64. Version 1.3.0. Introductory price $49 (MSRP $99). Buy at https://aldana-consulting-llc.moonbase.sh/buy/figtecheq?utm_source=figproaudio&utm_medium=reference&utm_campaign=figtecheq_site&utm_content=llms_full_catalog. Download the trial at https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
-- [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 360 factory presets, including 180 industrial sounds and the 100-preset Horizon expansion (50 dark industrial, 50 melodic), plus 64-step Undo/Redo, A/B compare, a 16-step sequencer and an arpeggiator. [Hear two Horizon presets](https://figproaudio.com/figmeridian.html#horizon) or [compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 0.4.0 runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. A FigMeridian purchase includes version 1.0 and all 1.x updates at no extra charge. Launch price $49 until January 11, 2027 at 4:20 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
+- [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 360 factory presets, including 180 industrial sounds and the 100-preset Horizon expansion (50 dark industrial, 50 melodic), plus a 16-step sequencer and an arpeggiator. [Switch between four views](https://figproaudio.com/figmeridian.html#views) to explore Heritage, Pulse Grid, Terra and Classic. [Hear two Horizon presets](https://figproaudio.com/figmeridian.html#horizon) or [compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 2.0.0 runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. After the trial, FigMeridian goes silent until activation. Existing FigMeridian licences work with 2.0.0. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge. Launch price $49 until January 11, 2027 at 4:20 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
 - [FigSplitEQ](https://figproaudio.com/figspliteq.html) separates attack and sustain for independent EQ and dynamics. Version 1.4.0 improves separation, Natural and Linear phase modes, Auto Gain and Band Solo. It includes 120 factory presets in 12 categories, a 14-day trial and a perpetual licence. Launch price $49 until January 11, 2027 at 3:40 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figspliteq/).
 - [FigVERB](https://figproaudio.com/figverb.html) is a free guitar reverb for macOS 11 or later (Audio Unit and VST3, Apple silicon or Intel) and Windows (64-bit VST3). Version 1.2.0 has 48 presets including 20 new sounds in Hall, Plate, Room, Chamber and Ambience. Shape controls Stereo In, Width, Early, High Cut and ducking Release. The Tail graph adjusts Decay and Tone. Use Pre-Delay, Size, wet Low Cut, Mod, Duck, Mix, Output and Bypass. Mix Lock keeps your blend while browsing. Zero added latency, mono or stereo input, 44.1 to 192 kHz. Activate with a free account. [Hear all 48 presets](https://figproaudio.com/figverb.html#presets) or [download the plugin](https://aldana-consulting-llc.moonbase.sh/download/figverb).
 
@@ -949,7 +949,7 @@ Each licence is perpetual and allows 2 machine activations on your own computers
 
 #### Which updates are included with FigMeridian?
 
-A FigMeridian purchase includes version 1.0 and all 1.x updates at no extra charge.
+Existing FigMeridian licences work with 2.0.0. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge.
 
 #### Do you give refunds?
 
@@ -2066,15 +2066,15 @@ FigMeridian costs $49 until January 11, 2027 at 4:20 PM Pacific, then $99. Prior
 
 Hold a chord. Hear it move.
 
-FigMeridian now has 360 factory presets. Half are industrial. The new Horizon collection adds 50 dark industrial sounds and 50 melodic ones. Hear the grinding bass, metal percussion and pulsing arpeggios in Night Shift. Every sound comes from the synth.
+FigMeridian 2.0.0 opens in Heritage. Shape a chord with the big filter dial, then take it to Pulse Grid or Terra. Hear the synth on every part of Night Shift.
 
 Trial starts on first load · No sign-in for the trial · First session guide
 
-0.4.0 · Standalone and VST3 on macOS 11+ and Windows x64 · AU on Mac · Windows installer is unsigned
+2.0.0 · Standalone and VST3 on macOS 11+ and Windows x64 · AU on Mac · Windows installer is unsigned
 
 Hear Horizon
 
-Play the same four chords with two new presets. Switch from the gritty pulse of Arp Copper Coil to the bell-like echoes of Arp Starlight.
+Hear the same four chords on two of the 360 factory presets. Switch from the gritty pulse of Arp Copper Coil to the bell-like echoes of Arp Starlight.
 
 Eight industrial arpeggios
 
@@ -2120,11 +2120,13 @@ Slow Aurora Pad
 
 Cloud Observatory Layered
 
-Play the pattern from the keys
+Pulse Grid · 16 pads
 
-Set the pitch and velocity of each step. Leave a few gaps, then play a different key to transpose the whole phrase in time with your session.
+Put the accent where you want it
 
-Layer two sounds or give each its own keyboard range
+Play Arp Copper Coil in Pulse Grid. Set Cycle to 3 and listen to the accent move against the beat. Try 4 for a steadier pulse. Turn on the sequencer and choose Edit pattern to work on individual steps in Classic.
+
+Transpose a 16-step sequence from the keys or split two layers across the keyboard
 
 Choose from analog-style waves and ten original wavetables
 
@@ -2132,15 +2134,19 @@ Shape each layer with six modulation slots
 
 Add grit with the wavefolder, then spread the sound with ensemble, tape delay and reverb
 
-Compare two versions of a patch with A/B and undo up to 64 edits
+Switch between Compare 1 and 2 and undo up to 64 edits
 
-Keep the groove. Change the sound.
+Terra · 360 presets · 180 industrial
 
-Open Browse and select Horizon for the 100 new presets. Turn on Seq / Arp under Sound Lock to keep your pattern while you try different sounds. All 260 original programs keep their numbers in your DAW.
+Try a new sound without losing your edits
+
+Search for Industrial Arp in Terra and select a sound. Choose Return to get your edits back or Keep to accept the new sound. Switching views also keeps the preview. Turn on Keep rhythm to hear the same pattern across presets. All 260 original programs keep their numbers in your DAW.
+
+Play your first chords
 
 Get FigMeridian
 
-One-time purchase. A FigMeridian purchase includes version 1.0 and all 1.x updates at no extra charge.
+One-time purchase. Your existing FigMeridian licence works with 2.0.0.
 
 Installer checksums and release notes
 
@@ -2160,19 +2166,25 @@ Try every feature for 14 days from first load, which can happen during a DAW sca
 
 Get started with FigMeridian
 
-Fig Pro Audio · Version 0.4.0
+Fig Pro Audio · Version 2.0.0
 
 Start with a four-note chord. FigMeridian can turn it into an arpeggio, a pad or a beat. You can hear eight heavy industrial arpeggios before you install.
 
 Install the instrument
 
-Download FigMeridian and quit your DAW. On macOS 11 or later, open the signed and notarized package. Choose Customize to pick the Audio Unit, VST3 or standalone app. On Windows x64, the setup file includes VST3 and the standalone app. The Windows installer is unsigned. SmartScreen may display a warning. If you’re unsure, contact support .
+Download FigMeridian and quit your DAW. On macOS 11 or later, open the signed and notarized package. Choose Customize to pick the Audio Unit, VST3 or standalone app. On Windows x64, the setup file includes VST3 and the standalone app. The Windows installer is unsigned. SmartScreen may display a warning. If you’re unsure, contact support.
 
 Open the standalone app or load FigMeridian on a software instrument track in your DAW. Turn down your monitors first. Play the on-screen keys to confirm you have sound, then play your MIDI keyboard.
 
+Start in Heritage
+
+Choose Browse / Save, then Horizon and Arp Copper Coil. Close the browser and hold a chord. Turn Cutoff down until the high notes soften. Layer A and Layer B select the part you edit. Selecting a layer leaves its on/off setting alone.
+
+To compare a change, start in Compare 1 and choose Copy 1 to 2. Select 2, turn Cutoff back up and switch between 1 and 2 while playing. Use Undo or Redo to step through edits.
+
 Try a minor seventh
 
-Open the sound browser. Set your session to 120 BPM. Search for Rivet Waltz in All Sounds.
+Set your session to 120 BPM. Choose Browse / Save and search for Rivet Waltz in All Sounds.
 
 Hold C, E-flat, G and B-flat together. The arpeggiator plays the notes in sequence. Try releasing one key and listen for the change.
 
@@ -2180,18 +2192,24 @@ Load Hydraulic Skip and play the same chord. Raise the mod wheel to open the fil
 
 Clear your search, then choose Horizon in the browser. Try the same chord with Arp Copper Coil and Arp Starlight. Listen for the overdrive on the first and the bell-like echoes on the second. You can also hear both presets here.
 
-To compare an edit, use the first pair of A and B buttons next to Redo. Copy A to B, select B and turn the filter cutoff down. Switch between A and B as you play. Use Undo and Redo to step through your changes.
-
 Select All Sounds to browse all 360 factory presets, or search for Afterhours to find the 40 sounds in that collection.
 
-Try a keyboard split
+Move the accents in Pulse Grid
 
-Open Layers and enable A and B. Give the lower notes to A and the higher notes to B using each layer’s key range. Play a bass note on the left and a chord on the right. Adjust the two levels until the bass sits just under the chord.
+With Arp Copper Coil playing, choose Pulse Grid. Try pads 1, 4, 8 and 11 in Play notes mode. Change Cycle from 3 to 4 and listen to the accent shift. If the sequencer is running, switch it off to hear the arpeggiator.
+
+Preview presets in Terra
+
+Open Terra and search for Industrial Arp. Choose Arp Static Ladder. Move across the landscape to change Tone or up to add Space. Choose Return or press Escape to restore the previous sound. Choose Keep or press Enter to accept the preview. Switching views also keeps it.
+
+Try a keyboard split in Classic
+
+Choose Classic, open Layers and enable A and B. Give the lower notes to A and the higher notes to B using each layer’s key range. Play a bass note on the left and a chord on the right. Adjust the two levels until the bass sits just under the chord. Use Views to return to Heritage, Pulse Grid or Terra.
 
 Keep your sounds
 
 The 14-day trial starts on first load, which can happen during a DAW scan. No sign-in is needed to try the synth. After the trial, your settings stay saved and sound stops until activation.
 
-After you buy a perpetual licence , click TRIAL or ACTIVATE at the top of FigMeridian and sign in with your Moonbase purchase account.
+After you buy a perpetual licence, click TRIAL or ACTIVATE at the top of FigMeridian and sign in with your Moonbase purchase account.
 
 FigMeridian · Installation help · All guides

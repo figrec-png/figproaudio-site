@@ -59,12 +59,12 @@
       formats: "AU and VST3 for macOS 12 or later on Apple silicon or Intel. VST3 on Windows x64."
     },
     figmeridian: {
-      name: "FigMeridian", role: "Two-layer synthesizer", page: "figmeridian.html", img: "img/figmeridian-0.4.0.png",
+      name: "FigMeridian", role: "Two-layer synthesizer", page: "figmeridian.html", img: "img/figmeridian-heritage-2.0.0.webp",
       offer: "meridian", get price() { return window.FigStore.active(this.offer) ? 49 : 99; },
       msrp: 99, mac: true, win: true,
-      line: "FigMeridian 0.4.0 has two layers, a 16-step sequencer, an arpeggiator, 64-step Undo/Redo and A/B compare. Half of its 360 factory sounds are industrial. Open Browse and choose Horizon for 50 new dark industrial and 50 new melodic presets.",
-      install: { mac: "open the signed and notarized FigMeridian-0.4.0-Mac.pkg installer. Choose AU, VST3 or standalone under Customize.",
-        win: "use the FigMeridian-0.4.0-Windows-Setup.exe x64 VST3 and standalone installer. It is unsigned and Windows may show a SmartScreen warning." },
+      line: "FigMeridian 2.0.0 opens in Heritage. Play the 16 pads in Pulse Grid, preview 360 sounds in Terra or open Classic to edit both layers. In Terra, choose Return to restore your edits or Keep to use the new sound. Switching views also keeps it.",
+      install: { mac: "open the signed and notarized FigMeridian-2.0.0-Mac.pkg installer. Choose AU, VST3 or standalone under Customize.",
+        win: "use the FigMeridian-2.0.0-Windows-Setup.exe x64 VST3 and standalone installer. It is unsigned and Windows may show a SmartScreen warning." },
       activate: "click TRIAL or ACTIVATE at the top of FigMeridian",
       formats: "AU, VST3 and standalone for macOS 11 or later on Apple silicon or Intel. VST3 and standalone on Windows x64."
     },
@@ -153,8 +153,8 @@
       answer: function () { return "FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each offer a full 14-day trial. FigAMP 3.4.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
       cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq", "figspliteq", "figmeridian"]; } },
     { id: "meridian-updates", label: "FigMeridian updates",
-      keys: ["figmeridian update", "meridian upgrades", "meridian updates", "meridian 1.x"],
-      answer: function () { return "A FigMeridian purchase includes version 1.0 and all 1.x updates at no extra charge."; } },
+      keys: ["figmeridian update", "meridian upgrades", "meridian updates", "meridian 1.x", "meridian 2.0", "meridian 2.x"],
+      answer: function () { return "Existing FigMeridian licences work with 2.0.0. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge."; } },
     { id: "price", label: "Prices",
       keys: ["price", "cost", "how much", "buy", "purchase", "sale", "discount", "pay", "checkout", "cheap", "\\$"],
       answer: function () { return "Every paid plugin is a one-time purchase, not a subscription:\n" + ORDER.map(function (id) { var p = P[id]; return "• " + p.name + ": " + priceText(p); }).join("\n") + "\nMoonbase takes the payment as our reseller, and every paid plugin has a 14-day trial first."; } },

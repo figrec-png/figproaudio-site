@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FigMeridian | Two-layer synthesizer for Mac &amp; Windows</title>
-<meta name="description" content="Hear FigMeridian’s new Horizon presets and compare eight industrial arpeggios. Try all 360 factory sounds free for 14 days on Mac and Windows.">
+<title>FigMeridian 2.0.0 | Two-layer synth for Mac &amp; Windows</title>
+<meta name="description" content="Explore Heritage, Pulse Grid, Terra and Classic in FigMeridian 2.0.0. Hear the synth and try all 360 presets free for 14 days on Mac or Windows.">
 <link rel="canonical" href="https://figproaudio.com/figmeridian.html">
 <link rel="icon" type="image/png" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,9 +12,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;600;700;800&family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=3120022ecf">
 <link rel="stylesheet" href="chat.css">
-<meta property="og:title" content="FigMeridian | Two-layer synthesizer for Mac &amp; Windows">
-<meta property="og:description" content="Hear FigMeridian’s new Horizon presets and compare eight industrial arpeggios. Try all 360 factory sounds free for 14 days on Mac and Windows.">
-<meta property="og:image" content="https://figproaudio.com/img/figmeridian-rivet-waltz-0.4.0.webp">
+<meta property="og:title" content="FigMeridian 2.0.0 | Two-layer synth for Mac &amp; Windows">
+<meta property="og:description" content="Explore Heritage, Pulse Grid, Terra and Classic in FigMeridian 2.0.0. Hear the synth and try all 360 presets free for 14 days on Mac or Windows.">
+<meta property="og:image" content="https://figproaudio.com/img/figmeridian-heritage-2.0.0.webp">
 <script id="meridian-software" type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -22,18 +22,26 @@
  "@id": "https://figproaudio.com/figmeridian.html#software",
  "name": "FigMeridian",
  "url": "https://figproaudio.com/figmeridian.html",
- "description": "Hear FigMeridian’s new Horizon presets and compare eight industrial arpeggios. Try all 360 factory sounds free for 14 days on Mac and Windows.",
+ "description": "Explore Heritage, Pulse Grid, Terra and Classic in FigMeridian 2.0.0. Hear the synth and try all 360 presets free for 14 days on Mac or Windows.",
  "applicationCategory": "MultimediaApplication",
  "applicationSubCategory": "Synthesizer (AU, VST3 and standalone)",
  "operatingSystem": "macOS 11 or later, Windows x64",
- "softwareVersion": "0.4.0",
- "image": "https://figproaudio.com/img/figmeridian-rivet-waltz-0.4.0.webp",
+ "softwareVersion": "2.0.0",
+ "image": "https://figproaudio.com/img/figmeridian-heritage-2.0.0.webp",
+ "screenshot": [
+  "https://figproaudio.com/img/figmeridian-heritage-2.0.0.webp",
+  "https://figproaudio.com/img/figmeridian-pulse-grid-2.0.0.webp",
+  "https://figproaudio.com/img/figmeridian-terra-2.0.0.webp",
+  "https://figproaudio.com/img/figmeridian-classic-2.0.0.webp"
+ ],
  "featureList": [
+  "Heritage, Pulse Grid, Terra and Classic views",
+  "Preset previews with Return and Keep, favourites and recent sounds",
   "Two synth layers with keyboard splits",
   "16-step sequencer and seven arpeggiator patterns",
   "360 factory presets including 180 industrial sounds and the 100-preset Horizon expansion",
   "Analog-style oscillators and ten wavetables",
-  "64-step Undo/Redo and A/B patch comparison"
+  "64-step Undo/Redo and two comparison slots"
  ],
  "downloadUrl": "https://aldana-consulting-llc.moonbase.sh/download/figmeridian",
  "offers": {
@@ -52,7 +60,27 @@
 }
 </script>
 <style>
-.hero .shot { max-width: 1100px; }
+.meridian-views { position: relative; scroll-margin-top: 88px; margin: 26px auto 0; max-width: 1092px; }
+.meridian-views h2 { font-size: clamp(26px, 3.2vw, 36px); margin-bottom: 20px; }
+.meridian-views input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+.meridian-views label { display: inline-block; width: min(21%, 142px); margin: 0 2px 8px; padding: 11px 0;
+  font-size: 15px; font-weight: 600; line-height: 1.4; color: var(--text); background: var(--panel);
+  border: 1px solid #775a35; border-radius: 8px; cursor: pointer; }
+.meridian-views label:hover { border-color: var(--gold-hi); }
+.meridian-views input:focus-visible + label { outline: 2px solid var(--gold-hi); outline-offset: 3px; }
+.meridian-views input:checked + label { background: var(--gold-hi); border-color: var(--gold-hi); color: var(--bg); box-shadow: inset 0 -3px #b6883e; }
+.meridian-views figure { display: none; margin: 0; }
+#view-heritage:checked ~ #shot-heritage, #view-pulse-grid:checked ~ #shot-pulse-grid,
+#view-terra:checked ~ #shot-terra, #view-classic:checked ~ #shot-classic { display: block; }
+.meridian-views .shot { margin-top: 16px; }
+.meridian-views .shot a { display: block; cursor: zoom-in; }
+.meridian-views .shot a:focus-visible { outline-offset: -4px; }
+.meridian-views figcaption { position: relative; margin: 20px auto 0; color: var(--text); font-size: 15px; }
+.meridian-views figcaption a { margin-left: 6px; white-space: nowrap; }
+@media (max-width: 500px) {
+  .meridian-views label { width: 45%; }
+  .meridian-views .shot { border-radius: 6px; }
+}
 .meridian-offer { margin: 14px auto 0; max-width: 650px; font-size: 15px; color: var(--muted); }
 .meridian-offer strong, .meridian-offer a { color: var(--gold-hi); }
 body[data-fig="meridian"] .hero::before { height: clamp(620px, 56.25vw, 1180px); background-position: center 45%; }
@@ -67,6 +95,18 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
   body[data-fig="meridian"] .hero::after { height: 56.25vw; }
   body[data-fig="meridian"] .hero::after { background: linear-gradient(180deg, rgba(13,10,8,.07) 25%,rgba(13,10,8,.35) 62%,var(--bg) 100%); }
   body[data-fig="meridian"] .buy::after { background: rgba(13,10,8,.78); }
+}
+.meridian-actions { margin-top: 30px; position: relative; }
+@media (min-width: 960px) {
+  .hero.quick > .wrap { display: grid; max-width: 1450px; grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); gap: 28px 4%; align-items: center; padding: 0 4%; }
+  .hero.quick h1 { font-size: clamp(46px, 4.5vw, 66px); }
+  .meridian-views { width: 100%; margin-top: 0; }
+  .meridian-views label { font-size: 14px; }
+  .meridian-views figcaption { min-height: 48px; }
+  .meridian-actions { grid-column: 1 / -1; margin-top: 0; }
+  .meridian-intro .meridian-players { display: grid; grid-template-columns: auto auto; gap: 14px 20px; margin-bottom: 0; }
+  .meridian-intro .listen-tour { grid-column: 1 / -1; justify-self: center; }
+  body[data-fig="meridian"] .hero::after { background: linear-gradient(180deg, rgba(13,10,8,.5), rgba(13,10,8,.8) 60%, var(--bg)), radial-gradient(ellipse at 25% 34%, rgba(13,10,8,.84), transparent 52%); }
 }
 #controls, #horizon, #listen, #buy { scroll-margin-top: 72px; }
 #horizon { padding: 44px 0 32px; }
@@ -126,7 +166,7 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
           <a href="figverb.html"><img src="img/logos/figverb-96.webp" width="34" height="34" alt=""><strong>FigVERB</strong><span>Free guitar reverb</span></a>
         </div>
       </div>
-      <a href="figmeridian.html#controls">Controls</a>
+      <a href="#views">Views</a>
       <a href="figmeridian.html#listen">Listen</a>
       <a href="/guides/">Guides</a>
       <a href="support.html">Support</a>
@@ -137,30 +177,56 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
 <main>
 <section class="hero quick">
   <div class="wrap">
-    <img class="plugin-logo" src="img/logos/figmeridian-256.png" srcset="img/logos/figmeridian-512.png 2x" width="132" height="132" alt="FigMeridian">
-    <h1>Hold a chord.<br><span>Hear it move.</span></h1>
-    <p class="lead"><strong>FigMeridian</strong> now has 360 factory presets. Half are industrial. The new <strong>Horizon</strong> collection adds 50 dark industrial sounds and 50 melodic ones. Hear the grinding bass, metal percussion and pulsing arpeggios in <em>Night Shift</em>. Every sound comes from the synth.</p>
-    <div class="meridian-players">
-      <button type="button" class="listen listen-tour" data-src="audio/figmeridian/industrial/night-shift.mp3" aria-label="Play Night Shift · Full mix"><span class="ico" aria-hidden="true"></span><span class="lbl">Night Shift · Full mix</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:34</span></button>
-      <a class="meridian-skip" href="#horizon">Hear Horizon ↓</a>
-      <a class="meridian-skip" href="#listen">Hear eight industrial arps ↓</a>
+    <div class="meridian-intro">
+      <img class="plugin-logo" src="img/logos/figmeridian-256.png" srcset="img/logos/figmeridian-512.png 2x" width="132" height="132" alt="FigMeridian">
+      <h1>Hold a chord.<br><span>Hear it move.</span></h1>
+      <p class="lead"><strong>FigMeridian 2.0.0</strong> opens in Heritage. Shape a chord with the big filter dial, then take it to Pulse Grid or Terra. Hear the synth on every part of <em>Night Shift</em>.</p>
+      <div class="meridian-players">
+        <button type="button" class="listen listen-tour" data-src="audio/figmeridian/industrial/night-shift.mp3" aria-label="Play Night Shift · Full mix"><span class="ico" aria-hidden="true"></span><span class="lbl">Night Shift · Full mix</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:34</span></button>
+        <a class="meridian-skip" href="#horizon">Hear Horizon ↓</a>
+        <a class="meridian-skip" href="#listen">Hear eight industrial arps ↓</a>
+      </div>
     </div>
-    <div class="ctas">
-      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figmeridian">Download 14-day free trial</a>
-      <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/buy/figmeridian?utm_source=figproaudio&amp;utm_medium=product&amp;utm_campaign=figmeridian_site&amp;utm_content=figmeridian_hero">Buy FigMeridian<span data-meridian-price> · <s class="was">$99</s> $49</span></a>
+    <div id="views" class="meridian-views" role="group" aria-labelledby="views-title">
+      <h2 id="views-title">One preset, four views</h2>
+      <input type="radio" name="meridian-view" id="view-heritage" aria-controls="shot-heritage" checked><label for="view-heritage">Heritage</label>
+      <input type="radio" name="meridian-view" id="view-pulse-grid" aria-controls="shot-pulse-grid"><label for="view-pulse-grid">Pulse Grid</label>
+      <input type="radio" name="meridian-view" id="view-terra" aria-controls="shot-terra"><label for="view-terra">Terra</label>
+      <input type="radio" name="meridian-view" id="view-classic" aria-controls="shot-classic"><label for="view-classic">Classic</label>
+      <figure id="shot-heritage">
+        <div class="shot"><a href="img/figmeridian-heritage-2.0.0.webp"><img src="img/figmeridian-heritage-2.0.0.webp" width="1360" height="864" alt="Heritage with Arp Copper Coil, Layer A, the large filter cutoff dial and illuminated meters"></a></div>
+        <figcaption>Hold a chord and turn Cutoff to bring out the bright edge of Arp Copper Coil. <a href="img/figmeridian-heritage-2.0.0.webp">Enlarge Heritage</a></figcaption>
+      </figure>
+      <figure id="shot-pulse-grid">
+        <div class="shot"><a href="img/figmeridian-pulse-grid-2.0.0.webp"><img src="img/figmeridian-pulse-grid-2.0.0.webp" width="1360" height="864" loading="lazy" alt="Pulse Grid with four pads lit and a repeating three-step accent on Arp Copper Coil"></a></div>
+        <figcaption>Play the 16 pads and turn Cycle to change how often the accent lands. <a href="img/figmeridian-pulse-grid-2.0.0.webp">Enlarge Pulse Grid</a></figcaption>
+      </figure>
+      <figure id="shot-terra">
+        <div class="shot"><a href="img/figmeridian-terra-2.0.0.webp"><img src="img/figmeridian-terra-2.0.0.webp" width="1360" height="864" loading="lazy" alt="Terra with the sound library beside the Tone and Space controls for Arp Copper Coil"></a></div>
+        <figcaption>Drag across the landscape to change Tone, then move up to add Space. <a href="img/figmeridian-terra-2.0.0.webp">Enlarge Terra</a></figcaption>
+      </figure>
+      <figure id="shot-classic">
+        <div class="shot"><a href="img/figmeridian-classic-2.0.0.webp"><img src="img/figmeridian-classic-2.0.0.webp" width="1360" height="864" loading="lazy" alt="Classic showing the oscillators, modulation controls and step sequencer for Arp Copper Coil"></a></div>
+        <figcaption>Edit individual steps or split the keyboard between two layers. Choose Views to return. <a href="img/figmeridian-classic-2.0.0.webp">Enlarge Classic</a></figcaption>
+      </figure>
     </div>
-    <p class="meridian-offer" data-meridian-offer><strong>$49</strong> until <time datetime="2027-01-11T16:20:00-08:00">January 11, 2027 at 4:20 PM Pacific</time>, then $99. Already bought a paid Fig Pro Audio plugin? Sign in at checkout with your purchase email for <strong>$39</strong> until the same deadline. Free downloads alone don’t qualify.</p>
-    <p class="install-note">No sign-in. The 14-day trial starts on first load, which can include a DAW scan.</p>
-    <p class="install-note">macOS 11+ · AU, VST3, standalone<br>Windows x64 · VST3, standalone · <a href="/support.html#installer-warning">Unsigned installer</a></p>
-    <p class="small"><a href="/guides/getting-started-with-figmeridian/">First session guide</a> · <a href="#requirements">0.4.0 requirements</a></p>
-    <div class="shot"><a href="img/figmeridian-rivet-waltz-0.4.0.webp"><img src="img/figmeridian-rivet-waltz-0.4.0.webp" width="1360" height="864" alt="FigMeridian with the arpeggiator open on the Rivet Waltz preset"></a></div>
+    <div class="meridian-actions">
+      <div class="ctas">
+        <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figmeridian">Download 14-day free trial</a>
+        <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/buy/figmeridian?utm_source=figproaudio&amp;utm_medium=product&amp;utm_campaign=figmeridian_site&amp;utm_content=figmeridian_hero">Buy FigMeridian<span data-meridian-price> · <s class="was">$99</s> $49</span></a>
+      </div>
+      <p class="meridian-offer" data-meridian-offer><strong>$49</strong> until <time datetime="2027-01-11T16:20:00-08:00">January 11, 2027 at 4:20 PM Pacific</time>, then $99. Already bought a paid Fig Pro Audio plugin? Sign in at checkout with your purchase email for <strong>$39</strong> until the same deadline. Free downloads alone don’t qualify.</p>
+      <p class="install-note">No sign-in. The 14-day trial starts on first load, which can include a DAW scan.</p>
+      <p class="install-note">macOS 11+ · AU, VST3, standalone<br>Windows x64 · VST3, standalone · <a href="/support.html#installer-warning">Unsigned installer</a></p>
+      <p class="small"><a href="/guides/getting-started-with-figmeridian/">First session guide</a> · <a href="#requirements">2.0.0 requirements</a></p>
+    </div>
   </div>
 </section>
 <section id="horizon" aria-labelledby="horizon-title">
   <div class="wrap">
-    <div class="tag">New in 0.4.0 · 100 presets</div>
+    <div class="tag">100 Horizon presets · 50 industrial and 50 melodic</div>
     <h2 id="horizon-title">Hear Horizon</h2>
-    <p class="sub">Play the same four chords with two new presets. Switch from the gritty pulse of <strong>Arp Copper Coil</strong> to the bell-like echoes of <strong>Arp Starlight</strong>.</p>
+    <p class="sub">Hear the same four chords on two of the 360 factory presets. Switch from the gritty pulse of <strong>Arp Copper Coil</strong> to the bell-like echoes of <strong>Arp Starlight</strong>.</p>
     <div class="meridian-patches" role="group" aria-label="Horizon preset comparison">
       <button type="button" class="listen wave-arp-copper-coil" data-src="audio/figmeridian/horizon/arp-copper-coil.mp3" data-riff="meridian-horizon-chords" aria-label="Play Arp Copper Coil">
         <span class="ico" aria-hidden="true"></span>
@@ -288,27 +354,27 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
 <section id="controls">
   <div class="wrap split">
     <div>
-      <div class="tag">16-step sequencer</div>
-      <h2>Play the pattern from the keys</h2>
-      <p class="sub">Set the pitch and velocity of each step. Leave a few gaps, then play a different key to transpose the whole phrase in time with your session.</p>
+      <div class="tag">Pulse Grid · 16 pads</div>
+      <h2>Put the accent where you want it</h2>
+      <p class="sub">Play <strong>Arp Copper Coil</strong> in Pulse Grid. Set Cycle to 3 and listen to the accent move against the beat. Try 4 for a steadier pulse. Turn on the sequencer and choose <strong>Edit pattern</strong> to work on individual steps in Classic.</p>
       <ul class="ticks">
-        <li>Layer two sounds or give each its own keyboard range</li>
+        <li>Transpose a 16-step sequence from the keys or split two layers across the keyboard</li>
         <li>Choose from analog-style waves and ten original wavetables</li>
         <li>Shape each layer with six modulation slots</li>
         <li>Add grit with the wavefolder, then spread the sound with ensemble, tape delay and reverb</li>
-        <li>Compare two versions of a patch with A/B and undo up to 64 edits</li>
+        <li>Switch between Compare 1 and 2 and undo up to 64 edits</li>
       </ul>
     </div>
-    <a href="img/figmeridian-black-conveyor-0.4.0.webp"><img src="img/figmeridian-black-conveyor-0.4.0.webp" width="1360" height="864" loading="lazy" alt="Black Conveyor in the FigMeridian step sequencer"></a>
+    <a href="img/figmeridian-pulse-grid-2.0.0.webp"><img src="img/figmeridian-pulse-grid-2.0.0.webp" width="1360" height="864" loading="lazy" alt="Pulse Grid with four pads lit and a repeating three-step accent on Arp Copper Coil"></a>
   </div>
 </section>
 <section id="sounds">
   <div class="wrap split">
-    <a href="img/figmeridian-browser-0.4.0.png"><img src="img/figmeridian-browser-0.4.0.png" width="1360" height="864" loading="lazy" alt="Arp Copper Coil selected in the FigMeridian browser with the 100 Horizon presets in view"></a>
+    <a href="img/figmeridian-terra-preview-2.0.0.webp"><img src="img/figmeridian-terra-preview-2.0.0.webp" width="1360" height="864" loading="lazy" alt="Terra previewing Arp Static Ladder with Return and Keep available beside the Tone and Space pad"></a>
     <div>
-      <div class="tag">360 factory presets · 100 new Horizon sounds</div>
-      <h2>Keep the groove. Change the sound.</h2>
-      <p class="sub">Open <strong>Browse</strong> and select <strong>Horizon</strong> for the 100 new presets. Turn on <strong>Seq / Arp</strong> under Sound Lock to keep your pattern while you try different sounds. All 260 original programs keep their numbers in your DAW.</p>
+      <div class="tag">Terra · 360 presets · 180 industrial</div>
+      <h2>Try a new sound without losing your edits</h2>
+      <p class="sub">Search for <strong>Industrial Arp</strong> in Terra and select a sound. Choose <strong>Return</strong> to get your edits back or <strong>Keep</strong> to accept the new sound. Switching views also keeps the preview. Turn on <strong>Keep rhythm</strong> to hear the same pattern across presets. All 260 original programs keep their numbers in your DAW.</p>
       <a class="btn btn-ghost" href="/guides/getting-started-with-figmeridian/">Play your first chords</a>
     </div>
   </div>
@@ -318,7 +384,7 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
     <h2>Get FigMeridian</h2>
     <div class="sale" data-meridian-sale>Launch price</div>
     <div class="price" data-meridian-total><s class="was">MSRP $99</s> $49</div>
-    <p style="color:var(--muted);margin:0">One-time purchase. Includes version 1.0 and all 1.x updates at no extra charge. <a href="/terms.html#updates">Update terms</a></p>
+    <p style="color:var(--muted);margin:0">One-time purchase. Your existing FigMeridian licence works with 2.0.0. <a href="/terms.html#updates">Update terms</a></p>
     <p class="meridian-offer" data-meridian-offer><strong>$49</strong> until <time datetime="2027-01-11T16:20:00-08:00">January 11, 2027 at 4:20 PM Pacific</time>, then $99. Already bought a paid Fig Pro Audio plugin? Sign in at checkout with your purchase email for <strong>$39</strong> until the same deadline. Free downloads alone don’t qualify.</p>
     <div class="ctas">
       <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figmeridian?utm_source=figproaudio&amp;utm_medium=product&amp;utm_campaign=figmeridian_site&amp;utm_content=figmeridian_purchase">Buy now</a>
@@ -326,7 +392,7 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
     </div>
     <p class="install-note">No sign-in. The 14-day trial starts on first load, which can include a DAW scan.</p>
     <p class="install-note">macOS 11+ · AU, VST3, standalone<br>Windows x64 · VST3, standalone · <a href="/support.html#installer-warning">Unsigned installer</a></p>
-    <p class="small"><a href="https://github.com/figrec-png/FigMeridian-Releases/releases/tag/v0.4.0">Installer checksums and release notes</a></p>
+    <p class="small"><a href="https://github.com/figrec-png/FigMeridian-Releases/releases/tag/v2.0.0">Installer checksums and release notes</a></p>
   </div>
 </section>
 <section id="requirements">
@@ -339,12 +405,12 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
 </main>
 <footer>
   <div class="wrap">
-    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigMeridian 0.4.0</div>
+    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigMeridian 2.0.0</div>
     <div><a href="/">FigAMP</a> · <a href="figguteq.html">FigGutEQ</a> · <a href="figstrip.html">FigSTRIP</a> · <a href="figtecheq.html">FigTECH EQ</a> · <a href="figspliteq.html">FigSplitEQ</a> · <a href="figmeridian.html">FigMeridian</a> · <a href="figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="support.html">Support</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
   </div>
 </footer>
 <script src="store.js?v=22acf5f926" defer></script>
-<script src="chat.js?v=a37255880c" defer></script>
+<script src="chat.js?v=0c44a16345" defer></script>
 <script src="nav.js?v=72797b22a6" defer></script>
 <script src="meridian-arps.js?v=1" defer></script>
 <script src="audio-demos.js" defer></script>
