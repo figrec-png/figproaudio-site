@@ -59,12 +59,12 @@
       formats: "AU and VST3 for macOS 12 or later on Apple silicon or Intel. VST3 on Windows x64."
     },
     figmeridian: {
-      name: "FigMeridian", role: "Two-layer synthesizer", page: "figmeridian.html", img: "img/figmeridian-0.3.1.png",
+      name: "FigMeridian", role: "Two-layer synthesizer", page: "figmeridian.html", img: "img/figmeridian-0.4.0.png",
       get price() { return window.figMeridianIntro && window.figMeridianIntro() ? 49 : 99; },
       msrp: 99, priceNote: "Launch price, $39 for existing paid customers", mac: true, win: true,
-      line: "Play two layers, 260 factory sounds, a 16-step sequencer and an arpeggiator.",
-      install: { mac: "open the signed and notarized FigMeridian package. Choose AU, VST3 or standalone under Customize.",
-        win: "use the FigMeridian x64 VST3 and standalone installer. It is unsigned and Windows may show a SmartScreen warning." },
+      line: "FigMeridian 0.4.0 gives you two layers, 360 factory sounds (180 industrial, including 100 new Horizon presets), 64-step Undo/Redo, A/B compare, a 16-step sequencer and an arpeggiator.",
+      install: { mac: "open the signed and notarized FigMeridian-0.4.0-Mac.pkg installer. Choose AU, VST3 or standalone under Customize.",
+        win: "use the FigMeridian-0.4.0-Windows-Setup.exe x64 VST3 and standalone installer. It is unsigned and Windows may show a SmartScreen warning." },
       activate: "click TRIAL or ACTIVATE at the top of FigMeridian",
       formats: "AU, VST3 and standalone for macOS 11 or later on Apple silicon or Intel. VST3 and standalone on Windows x64."
     },
@@ -227,7 +227,7 @@
       cards: function () { return ["figstrip"]; } },
     { id: "compare", label: "How do the plugins differ?",
       keys: ["difference", "differ", "compare", "versus", " vs ", "which eq", "both eq", "guteq or", "tech eq or", "which one"],
-      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigSplitEQ shapes attack and sustain with separate EQ curves.\n• FigMeridian is a two-layer synthesizer with 260 presets.\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
+      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigSplitEQ shapes attack and sustain with separate EQ curves.\n• FigMeridian is a two-layer synthesizer with 360 presets (including 180 industrial sounds and the 100-preset Horizon expansion).\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
       intents: true },
     { id: "human", label: "Talk to a person",
       keys: ["human", "person", "contact", "email", "support", "help me", "agent", "talk", "someone"],
