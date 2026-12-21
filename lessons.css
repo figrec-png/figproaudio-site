@@ -1,0 +1,91 @@
+/* Public lessons. The local poster keeps YouTube off the page until play. */
+[data-lesson-video] { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(305px, 1fr); align-items: center;
+  gap: clamp(22px, 3.5vw, 46px); margin: 40px 0 0; padding: 36px 0; text-align: left;
+  border-block: 1px solid var(--line); scroll-margin-top: 88px; }
+[data-lesson-video] h2 { font-size: clamp(29px, 3.2vw, 39px); margin: 10px 0; }
+[data-lesson-video] p { margin: 0 0 16px; color: var(--muted); }
+.lesson-screen { position: relative; aspect-ratio: 16 / 9; background: #080706; border-radius: var(--radius); }
+.lesson-screen img, .lesson-screen iframe, .lesson-screen a { display: block; width: 100%; height: 100%; border: 0; border-radius: inherit; }
+.lesson-screen a::after { content: ""; position: absolute; inset: 40% 0 0; border-radius: inherit; background: linear-gradient(transparent, #080604bc); }
+.lesson-play { position: absolute; left: 5%; bottom: 8%; z-index: 1; display: inline-flex; align-items: center;
+  gap: 10px; padding: 10px 18px; background: var(--gold-hi); color: #191006; border-radius: 99px; font-size: 15px; font-weight: 700; }
+.lesson-play::before { content: ""; border: 7px solid transparent; border-left: 11px solid; border-right: 0; }
+.lesson-screen a:hover .lesson-play { background: var(--text); }
+.lesson-links { display: grid; margin: 0 0 15px; list-style: none; padding: 0; }
+.lesson-links a { display: flex; align-items: center; gap: 14px; padding: 7px 0; border-top: 1px solid var(--line);
+  text-decoration: none; color: var(--text); font-size: 15px; }
+.lesson-links a:hover { color: var(--gold-hi); }
+.lesson-links span { color: var(--gold-hi); font: 600 14px var(--mono); }
+[data-lesson-video] a:focus-visible { outline: 3px solid var(--gold-hi); outline-offset: 4px; }
+.lesson-more { font-size: 14px; }
+@media (max-width: 870px) {
+  [data-lesson-video] { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 24px 0; margin-top: 24px; }
+  .lesson-links a { min-height: 44px; }
+  .lesson-play { font-size: 14px; padding: 7px 13px; }
+}
+
+/* Keep the transcript in the reading order, below both video columns. */
+.lesson-notes { grid-column: 1 / -1; width: min(100%, 76ch); scroll-margin-top: 100px; }
+.lesson-notes summary, .listen-panel summary { cursor: pointer; padding: 10px 0; color: var(--gold-hi); font-weight: 600; }
+.lesson-notes h3 { margin: 24px 0 8px; font: 600 1rem/1.45 var(--mono); }
+.lesson-notes .chapter-time { color: var(--text); text-underline-offset: 4px; }
+.lesson-notes .chapter-time:hover { color: var(--gold-hi); }
+.lesson-notes[open] p { line-height: 1.7; color: var(--text); }
+.lesson-notes[open] summary + p { color: var(--muted); }
+.listen-panel, .eq-compare { margin: 28px 0; padding: clamp(16px, 3vw, 30px);
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); text-align: left; }
+.listen-panel, #compare-eqs, .listen-credit { scroll-margin-top: 96px; }
+.listen-panel { max-width: 780px; margin-inline: auto; }
+.listen-panel h2, .page .listen-panel h2, .page .eq-compare h2 { margin: 0 0 14px; font-size: clamp(23px, 3vw, 30px); }
+.listen-panel p { line-height: 1.65; margin: 12px 0; }
+.take-list { display: grid; gap: 8px; margin: 20px 0; }
+.take-list .listen { margin: 0; color: var(--text); text-align: left; }
+.take-list .listen:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 2px; }
+.take-list .listen .bar { min-width: 24px; }
+.listen-panel details { border-block: 1px solid var(--line); }
+.listen-panel details p, .listen-panel .listen-foot, .guide-jump { color: var(--muted); font-size: 15px; }
+.listen-links { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 22px; margin: 18px 0; font-size: 15px; }
+.listen-panel .listen-links { margin-bottom: 0; }
+.listen-links .btn-primary { color: var(--bg); text-decoration: none; white-space: normal; text-align: center; }
+.listen-credit, .page .listen-credit { color: var(--muted); font-size: 14px; line-height: 1.6; margin: 16px 0; }
+.guide-jump { margin: 14px 0; }
+.eq-compare table { width: 100%; text-align: left; border-collapse: collapse; line-height: 1.5; }
+.eq-compare th, .eq-compare td { padding: 14px 0; border-top: 1px solid var(--line); vertical-align: top; }
+.eq-compare th { width: 27%; padding-right: 14px; }
+.eq-compare td { color: var(--muted); }
+.eq-compare td a, .eq-compare th span { display: block; margin-top: 4px; }
+.eq-compare th span { color: var(--muted); font-size: 14px; font-weight: 400; }
+@media (max-width: 520px) {
+  .listen-links .btn-primary { width: 100%; }
+  .take-list .listen { font-size: 14px; gap: 6px; padding: 6px 10px 6px 6px; }
+  .eq-compare table, .eq-compare tbody, .eq-compare tr, .eq-compare th, .eq-compare td { display: block; width: 100%; }
+  .eq-compare th { padding: 14px 0 0; }
+  .eq-compare th span { margin: 0 0 0 10px; display: inline; }
+  .eq-compare td { border: none; padding: 4px 0 14px; }
+}
+@media (scripting: none) { .take-list { display: none; } }
+.lesson-extras { grid-column: 1 / -1; }
+.lesson-extras .lesson-notes { width: 100%; }
+.lesson-extras .lesson-notes + .lesson-notes { margin-top: 8px; }
+.lesson-extras .lesson-notes :is(p, h3) { max-width: 76ch; }
+.lesson-extras .lesson-notes summary { min-height: 44px; }
+.lesson-extras .copy-recipe { background: var(--panel-2); color: var(--gold-hi); font: inherit;
+  font-weight: 600; padding: 10px 16px; min-height: 44px; border: 1px solid var(--gold);
+  border-radius: 24px; margin: 0 12px 8px 0; cursor: pointer; }
+.lesson-extras .copy-recipe:hover { background: var(--gold-hi); color: var(--bg); }
+.lesson-extras .copy-recipe:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 3px; }
+.lesson-extras .copy-notice { color: var(--muted); font-size: 14px; }
+.lesson-extras textarea { display: block; width: 100%; margin: 12px 0; background: var(--panel);
+  border: 1px solid var(--line); color: var(--text); padding: 10px; font: inherit; }
+
+/* Exact factory names can be pasted into the plugin's preset search. */
+.preset-tools { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
+li .preset-tools { margin: 6px 0 14px; }
+.preset-tools .copy-notice { color: var(--muted); font-size: 14px; }
+.preset-name { color: var(--text); font-weight: 600; user-select: all; }
+.copy-preset { padding: 9px 10px; min-height: 42px; border: 1px solid var(--line);
+  border-radius: 8px; font: 600 14px/1.4 var(--sans, sans-serif); color: var(--gold-hi);
+  background: var(--panel); cursor: pointer; }
+.copy-preset:hover { border-color: var(--gold); }
+.copy-preset:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 2px; }
+#settings, #trial-ended, #free-activation, #installer-warning { scroll-margin-top: 100px; }

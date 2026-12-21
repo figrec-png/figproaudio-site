@@ -12,6 +12,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;600;700;800&family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=3120022ecf">
 <link rel="stylesheet" href="chat.css">
+<meta property="og:url" content="https://figproaudio.com/figmeridian.html">
+<meta property="og:type" content="website">
 <meta property="og:title" content="FigMeridian 2.0.0 | Two-layer synth for Mac &amp; Windows">
 <meta property="og:description" content="Explore Heritage, Pulse Grid, Terra and Classic in FigMeridian 2.0.0. Hear the synth and try all 360 presets free for 14 days on Mac or Windows.">
 <meta property="og:image" content="https://figproaudio.com/img/figmeridian-heritage-2.0.0.webp">
@@ -143,10 +145,13 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
   "email": "support@figproaudio.com"
  },
  "sameAs": [
-  "https://www.kvraudio.com/marketplace/fig-pro-audio"
+  "https://www.kvraudio.com/developer/fig-pro-audio",
+  "https://www.kvraudio.com/marketplace/fig-pro-audio",
+  "https://www.youtube.com/@FigProAudio"
  ]
 }
 </script>
+<link rel="stylesheet" href="/lessons.css?v=268cd89f81">
 </head>
 <body data-fig="meridian">
 <header class="top">
@@ -225,8 +230,8 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
 <section id="horizon" aria-labelledby="horizon-title">
   <div class="wrap">
     <div class="tag">100 Horizon presets · 50 industrial and 50 melodic</div>
-    <h2 id="horizon-title">Hear Horizon</h2>
-    <p class="sub">Hear the same four chords on two of the 360 factory presets. Switch from the gritty pulse of <strong>Arp Copper Coil</strong> to the bell-like echoes of <strong>Arp Starlight</strong>.</p>
+    <h2 id="horizon-title">Can the same chords sound industrial and melodic?</h2>
+    <p class="sub">Yes. Switch between <strong>Arp Copper Coil</strong> and <strong>Arp Starlight</strong> on the same four chords. Listen for the rough pulse on the first sound and the bell-like repeats on the second. Both the patch and the effects change.</p>
     <div class="meridian-patches" role="group" aria-label="Horizon preset comparison">
       <button type="button" class="listen wave-arp-copper-coil" data-src="audio/figmeridian/horizon/arp-copper-coil.mp3" data-riff="meridian-horizon-chords" aria-label="Play Arp Copper Coil">
         <span class="ico" aria-hidden="true"></span>
@@ -239,6 +244,10 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
         <span class="bar" aria-hidden="true"><i></i></span><span class="t">0:09</span>
       </button>
     </div>
+    <div class="listen-links"><a download="Horizon-Chords.mid" href="/downloads/lessons/Horizon-Chords.mid">Download four chords · MIDI, 120 BPM</a><a href="/guides/getting-started-with-figmeridian/#horizon-chords">Find both presets in FigMeridian</a></div>
+    <p class="sub">Put the MIDI on a FigMeridian track in your DAW. In Heritage view, choose <strong>Browse / Save → Horizon</strong> to find all 100 Horizon sounds. Your DAW’s program list may show only the original 260.</p>
+    <p class="listen-credit">Fig Pro Audio · Recorded with FigMeridian 0.4.0 · Checked <time datetime="2026-12-20">20 December 2026</time></p>
+    <div class="listen-links"><a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figmeridian">Try FigMeridian for 14 days</a><a href="/guides/getting-started-with-figmeridian/">Play your first chord</a></div>
   </div>
 </section>
 <section id="listen" aria-labelledby="industrial-title">
@@ -410,9 +419,9 @@ body[data-fig="meridian"] .buy::after { background: radial-gradient(ellipse 53% 
   </div>
 </footer>
 <script src="store.js?v=22acf5f926" defer></script>
-<script src="chat.js?v=0c44a16345" defer></script>
+<script src="chat.js?v=98bdb46934" defer></script>
 <script src="nav.js?v=72797b22a6" defer></script>
 <script src="meridian-arps.js?v=1" defer></script>
-<script src="audio-demos.js" defer></script>
+<script src="audio-demos.js?v=94025d257e" defer></script>
 </body>
 </html>

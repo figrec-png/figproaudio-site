@@ -12,6 +12,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;600;700;800&family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=3120022ecf">
 <link rel="stylesheet" href="chat.css">
+<meta property="og:url" content="https://figproaudio.com/figtecheq.html">
+<meta property="og:type" content="website">
 <meta property="og:title" content="Stereo Tube EQ Plugin for Mac &amp; Windows | FigTECH EQ">
 <meta property="og:description" content="Shape lows, mids and highs with a pair of tube EQs. Try 150 presets, solo the mid or sides and match levels before you compare. Free for 14 days.">
 <meta property="og:image" content="https://figproaudio.com/img/figtecheq-1.3.0.png">
@@ -107,10 +109,13 @@ ul.ticks.cols li { break-inside: avoid; }
   "email": "support@figproaudio.com"
  },
  "sameAs": [
-  "https://www.kvraudio.com/marketplace/fig-pro-audio"
+  "https://www.kvraudio.com/developer/fig-pro-audio",
+  "https://www.kvraudio.com/marketplace/fig-pro-audio",
+  "https://www.youtube.com/@FigProAudio"
  ]
 }
 </script>
+<link rel="stylesheet" href="/lessons.css?v=268cd89f81">
 </head>
 <body data-fig="tech">
 <header class="top">
@@ -153,7 +158,7 @@ ul.ticks.cols li { break-inside: avoid; }
     <p class="install-note">macOS 12+ · AU, VST3, CLAP, standalone<br>Windows 10/11 x64 · VST3, CLAP, standalone · <a href="/support.html#installer-warning">Unsigned installer</a></p>
     <a class="send-link" href="mailto:?subject=Fig%20Pro%20Audio%20%E2%80%93%20figtecheq%20download&amp;body=https://aldana-consulting-llc.moonbase.sh/download/figtecheq">Email myself the download link</a>
 
-    <p class="small"><a href="/guides/getting-started-with-figtecheq/">First session guide</a> · <a href="#whats-new">New in 1.3.0</a> · <a href="#analog-panel">See the new controls</a></p>
+    <p class="small"><a href="/guides/getting-started-with-figtecheq/">First session guide</a> · <a href="#side-rumble">Hear Side Rumble on drums</a> · <a href="#whats-new">New in 1.3.0</a> · <a href="#analog-panel">See the new controls</a></p>
     <div class="shot"><img src="img/figtecheq-1.3.0.png" width="1680" height="519" alt="The FigTECH EQ plugin window: a black rack faceplate with the gold fig logo on the brand plate, the LOW FREQUENCY section on the left, two glowing makeup tubes behind smoked glass in the centre over EQ in/out and OUTPUT, the HIGH FREQUENCY section with BANDWIDTH, KCS, ATTEN SEL and POWER on the right, and VU meters down the right edge"></div>
   </div>
 </section>
@@ -202,6 +207,25 @@ ul.ticks.cols li { break-inside: avoid; }
 
 <section id="stereo" style="padding-top:0">
   <div class="wrap">
+
+<div class="listen-panel online" id="side-rumble" role="region" aria-labelledby="side-rumble-heading">
+  <h2 id="side-rumble-heading">How do I cut rumble at the sides and keep the kick centered?</h2>
+  <p>Load <strong>Side Rumble</strong> from Quick Fixes. In Mid-Side mode, it switches on a <strong>120 Hz high-pass filter</strong> on Unit B, the sides. The center on Unit A keeps its low end. Start with the full drum loop, then compare the sides alone.</p>
+  <div class="take-list" role="group" aria-label="Compare the drum mix and the isolated side signal">
+    <button class="listen" type="button" data-src="/audio/figstrip-order-1.3.0/beat.mp3" data-riff="tech-drum" aria-label="Full drums"><span class="ico" aria-hidden="true"></span><span>Full drums</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
+    <button class="listen" type="button" data-src="/audio/lessons/side-rumble.mp3" data-riff="tech-drum" aria-label="Side Rumble"><span class="ico" aria-hidden="true"></span><span>Side Rumble</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
+    <button class="listen" type="button" data-src="/audio/lessons/solo-side-before.mp3" data-riff="tech-drum" aria-label="Sides before"><span class="ico" aria-hidden="true"></span><span>Sides before</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
+    <button class="listen" type="button" data-src="/audio/lessons/solo-side-after.mp3" data-riff="tech-drum" aria-label="Sides after"><span class="ico" aria-hidden="true"></span><span>Sides after</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
+  </div>
+  <noscript><p><a href="/audio/figstrip-order-1.3.0/beat.mp3">Full drums</a> · <a href="/audio/lessons/side-rumble.mp3">Side Rumble</a> · <a href="/audio/lessons/solo-side-before.mp3">Sides before</a> · <a href="/audio/lessons/solo-side-after.mp3">Sides after</a></p></noscript>
+  <p>On these drums the <strong>20–100 Hz level fell 11.6 dB at the sides</strong>. The center changed by less than 0.1 dB in the same range. If the rumble is centered, filtering the sides alone won’t remove it.</p>
+  <p class="listen-credit">Fig Pro Audio · FigTECH EQ 1.3.0 · Checked <time datetime="2026-12-20">20 December 2026</time></p>
+  <details><summary>Repeat the test and check the levels</summary>
+    <p>Hold SIDE during playback and release it to hear the full mix. Click MATCH and let three seconds of active audio play before comparing POWER on and off.</p>
+    <p>We ran the unprocessed 80 BPM loop from our <a href="/guides/tape-before-or-after-compression/">tape lesson</a> through Side Rumble at 48 kHz and aligned the result. The full mixes are within 0.03 dB in average K-weighted level. We measured energy from 20 Hz up to 100 Hz on the sum and difference channels of the decoded files. Both side solos play the difference signal in mono with the same 12 dB lift.</p>
+  </details>
+  <div class="listen-links"><a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figtecheq">Try FigTECH EQ for 14 days</a><a href="/guides/getting-started-with-figtecheq/#mid-side">Set up Mid-Side</a><a href="/guides/#compare-eqs">Compare EQs</a></div>
+</div>
     <h2>Link, Dual or Mid-Side</h2>
     <p class="sub">Each unit has its own EQ settings. Choose how the pair processes your track with the three keys on the left.</p>
     <div class="grid">
@@ -287,9 +311,9 @@ ul.ticks.cols li { break-inside: avoid; }
   <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigTECH EQ is inspired by classic 1960s passive tube program EQs and isn't affiliated with or endorsed by any maker of EQ hardware.</div>
 </footer>
 <script src="store.js?v=22acf5f926" defer></script>
-<script src="chat.js?v=a37255880c" defer></script>
+<script src="chat.js?v=98bdb46934" defer></script>
 <script src="nav.js?v=72797b22a6" defer></script>
-<script src="audio-demos.js" defer></script>
+<script src="audio-demos.js?v=94025d257e" defer></script>
 <script src="chain.js?v=81322556e0" defer></script>
 </body>
 </html>

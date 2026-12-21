@@ -12,6 +12,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=Inter:wght@400;600;700;800&amp;family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css?v=3120022ecf">
 <link rel="stylesheet" href="/chat.css">
+<meta property="og:url" content="https://figproaudio.com/guides/getting-started-with-figmeridian/">
+<meta property="og:type" content="article">
+<meta property="og:description" content="Install FigMeridian, play the industrial arpeggios and activate your licence on Mac or Windows.">
 <meta property="og:title" content="Get Started with FigMeridian">
 <meta property="og:image" content="https://figproaudio.com/img/figmeridian-heritage-2.0.0.webp">
 <style>
@@ -25,6 +28,83 @@
 .fpa-guides-list .card h2 a { color: var(--text); text-decoration: none; }
 .fpa-guides-list .card h2 a:hover { color: var(--gold); }
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://figproaudio.com/guides/getting-started-with-figmeridian/#article",
+   "headline": "Get started with FigMeridian",
+   "url": "https://figproaudio.com/guides/getting-started-with-figmeridian/",
+   "mainEntityOfPage": "https://figproaudio.com/guides/getting-started-with-figmeridian/",
+   "image": "https://figproaudio.com/img/figmeridian-heritage-2.0.0.webp",
+   "datePublished": "2026-12-12",
+   "dateModified": "2026-12-20",
+   "author": {
+    "@id": "https://figproaudio.com/#org"
+   },
+   "publisher": {
+    "@id": "https://figproaudio.com/#org"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Fig Pro Audio",
+     "item": "https://figproaudio.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://figproaudio.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Get started with FigMeridian",
+     "item": "https://figproaudio.com/guides/getting-started-with-figmeridian/"
+    }
+   ]
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://figproaudio.com/#org",
+   "name": "Fig Pro Audio",
+   "alternateName": [
+    "Fig Audio",
+    "FigProAudio"
+   ],
+   "legalName": "Aldana Consulting LLC",
+   "url": "https://figproaudio.com/",
+   "logo": "https://figproaudio.com/img/logo.png",
+   "email": "support@figproaudio.com",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Mission Viejo",
+    "addressRegion": "CA",
+    "addressCountry": "US"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "support@figproaudio.com"
+   },
+   "sameAs": [
+    "https://www.kvraudio.com/developer/fig-pro-audio",
+    "https://www.kvraudio.com/marketplace/fig-pro-audio",
+    "https://www.youtube.com/@FigProAudio"
+   ]
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="/lessons.css?v=268cd89f81">
 </head>
 <body data-fig="meridian">
 <header class="top">
@@ -69,9 +149,21 @@
 <li>Set your session to 120 BPM. Choose <strong>Browse / Save</strong> and search for <strong>Rivet Waltz</strong> in All Sounds.</li>
 <li>Hold C, E-flat, G and B-flat together. The arpeggiator plays the notes in sequence. Try releasing one key and listen for the change.</li>
 <li>Load <strong>Hydraulic Skip</strong> and play the same chord. Raise the mod wheel to open the filter. Switch to <strong>Arp Cell Block</strong> to hear the pulse change from swung sixteenths to triplets.</li>
-<li>Clear your search, then choose <strong>Horizon</strong> in the browser. Try the same chord with <strong>Arp Copper Coil</strong> and <strong>Arp Starlight</strong>. Listen for the overdrive on the first and the bell-like echoes on the second. You can also <a href="/figmeridian.html#horizon">hear both presets here</a>.</li>
+<li>Clear your search, then choose <strong>Horizon</strong> in the browser. Try the same chord with <strong>Arp Copper Coil</strong> and <strong>Arp Starlight</strong>. Listen for the overdrive on the first and the bell-like echoes on the second. <a href="#horizon-chords">Try the four-bar MIDI example</a>.</li>
 <li>Select <strong>All Sounds</strong> to browse all 360 factory presets, or search for <strong>Afterhours</strong> to find the 40 sounds in that collection.</li>
 </ol>
+<div class="listen-panel" id="horizon-chords" role="region" aria-labelledby="horizon-chords-title">
+  <h2 id="horizon-chords-title">Where are the two Horizon arpeggios?</h2>
+  <p>In Heritage view, open <strong>Browse / Save</strong>, clear the search and select <strong>Horizon</strong>. The synth shows 360 factory sounds even if your DAW lists only 260 programs.</p>
+  <ol>
+    <li>Set your DAW to 120 BPM and drag the <a download="Horizon-Chords.mid" href="/downloads/lessons/Horizon-Chords.mid">four-bar MIDI file</a> onto a FigMeridian instrument track. It plays Cm7, A♭maj7, B♭add9 and Gm for one bar each.</li>
+    <li>Turn off Sound Lock so each preset loads its own pattern and effects. Search for the first sound and play from bar one. Listen for the rough edge of the bass.
+      <span class="preset-tools"><span class="preset-name">Arp Copper Coil</span></span></li>
+    <li>Clear the search and load the second sound. Listen for the bell-like repeats after you stop.
+      <span class="preset-tools"><span class="preset-name">Arp Starlight</span></span></li>
+  </ol>
+  <p class="listen-foot">This companion file contains notes, with no sound or preset changes. In standalone mode, play the chords on your keyboard. <a href="/figmeridian.html#horizon">Hear the two recordings</a>.</p>
+</div>
 <h2>Move the accents in Pulse Grid</h2>
 <p>With <strong>Arp Copper Coil</strong> playing, choose <strong>Pulse Grid</strong>. Try pads 1, 4, 8 and 11 in Play notes mode. Change Cycle from 3 to 4 and listen to the accent shift. If the sequencer is running, switch it off to hear the arpeggiator.</p>
 <h2>Preview presets in Terra</h2>
@@ -92,7 +184,8 @@
 </div>
 </footer>
 <script src="/store.js?v=22acf5f926" defer></script>
-<script src="/chat.js?v=0c44a16345" defer></script>
+<script src="/chat.js?v=98bdb46934" defer></script>
 <script src="/nav.js?v=72797b22a6" defer></script>
+<script src="/preset-copy.js?v=b5a8b04c99" defer></script>
 </body>
 </html>

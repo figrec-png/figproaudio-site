@@ -12,6 +12,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;600;700;800&family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=3120022ecf">
 <link rel="stylesheet" href="chat.css">
+<meta property="og:url" content="https://figproaudio.com/faq.html">
+<meta property="og:type" content="website">
 <meta property="og:title" content="Questions about Fig Pro Audio plugins">
 <meta property="og:description" content="Answers to the questions buyers ask about Fig Pro Audio (Fig Audio) plugins: formats, Mac and Windows support, DAWs, Pro Tools, prices, free trials, licences and which plugin fits which job.">
 <meta property="og:image" content="https://figproaudio.com/img/figamp-3.4.0.jpg">
@@ -28,6 +30,94 @@
     "@id": "https://figproaudio.com/#org"
    },
    "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Which Fig EQ should I use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use FigGutEQ to shape guitar tone, FigSplitEQ to separate the attack from the sustain, or FigTECH EQ to work on the center and sides of a stereo mix. Compare the three EQs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where do I cut muddy palm mutes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Try a small Bottom cut near 100 Hz in FigGutEQ before the amp. If the guitar loses weight, ease off. Hear what the Tight Low End preset changes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I keep reverb clear between fast notes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Try a 20 ms pre-delay, then raise Duck if the tail masks the next pick. The Clean Chamber preset starts at 18 ms. Compare three settings in FigVERB."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use A1 and A2 .nam captures with cabinets in FigAMP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Turn CAB on for an amp-only capture. Leave it off when the capture already includes the cabinet. FigAMP plays captures and does not train new ones. Choose the right CAB setting."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should tape go before or after compression on drums?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Try both orders at the same average level. On our drum loop, tape first peaked about 3.9 dB higher. Leave headroom and compare both with bypass. Take the FigSTRIP blind test."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I brighten the pick without brightening the chord?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. In FigSplitEQ, start flat and boost the transient band at 3 kHz. The full Sparkle preset also adds treble to the sustain. Hear the separate moves and the full preset."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I clear low rumble on the sides and keep the kick centered?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In FigTECH EQ, try Side Rumble. It high-passes the sides at 120 Hz and leaves the center filter off. Hear the full drum loop and isolated sides."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the same chords sound industrial and melodic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. In FigMeridian, open Browse / Save in Heritage view and select Horizon. Try Arp Copper Coil for a rough pulse and Arp Starlight for bell-like repeats. Hear the same four chords on both presets."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I import the Steel 50 Short Stops preset into FigAMP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Download Short Stops and the dry guitar. In FigAMP 3.4.0, click the preset name, choose Import and open Short-Stops.figamp. The preset uses a built-in cabinet. Add free FigVERB after FigAMP and load Crunch Room for the take with reverb."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where can I find Tape Into Glue in FigSTRIP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open PRESETS, select ALL MODES and search for Tape Into Glue. Press Return to load this Bus preset. For the blind test we also changed the tape drive and compressor settings. Get the dry 80 BPM drum loop and the edits."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What chords are in the FigMeridian Horizon demo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Play Cm7, A♭maj7, B♭add9 and Gm for one bar each at 120 BPM. In FigMeridian, open Browse, select Horizon and try Arp Copper Coil and Arp Starlight. Download the companion MIDI and find the presets."
+     }
+    },
     {
      "@type": "Question",
      "name": "What is Fig Pro Audio?",
@@ -86,6 +176,22 @@
     },
     {
      "@type": "Question",
+     "name": "Do I need an account for the free plugins?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. In FigGutEQ or FigVERB, choose ACTIVATE FREE and sign in with a free account. There is no purchase or time limit. Find a missing free license."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a DAW scan start my trial?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, a scan can load a paid plugin. FigAMP 3.4.0 starts when its editor opens or the host prepares it for audio. Check what starts each trial."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "How much do Fig plugins cost?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -106,6 +212,14 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Yes. FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days with every feature. FigAMP 3.4.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. No sign-in or purchase is needed. When the trial ends, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your sessions and settings are kept. FigGutEQ and FigVERB are free with a free account and have no time limit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if my trial ended but I already paid?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Choose Activate inside the plugin and sign in with the email you used at checkout. Your settings are kept. Find the activation control for each plugin. If your purchase is missing, contact support before paying again."
      }
     },
     {
@@ -214,7 +328,9 @@
     "email": "support@figproaudio.com"
    },
    "sameAs": [
-    "https://www.kvraudio.com/marketplace/fig-pro-audio"
+    "https://www.kvraudio.com/developer/fig-pro-audio",
+    "https://www.kvraudio.com/marketplace/fig-pro-audio",
+    "https://www.youtube.com/@FigProAudio"
    ]
   }
  ]
@@ -249,7 +365,32 @@
 </header>
 <main class="wrap page faq">
 <h1>Questions about Fig Pro Audio plugins</h1>
-<p>Short answers to what people ask before they buy. For installing and activating, see <a href="support.html">Support</a>; for anything else, email <a href="mailto:support@figproaudio.com">support@figproaudio.com</a>.</p>
+<p>For help with <a href="support.html">installation and activation</a>, see Support or email <a href="mailto:support@figproaudio.com">support@figproaudio.com</a>.</p>
+<h2 id="listening">Choose a sound by ear</h2>
+<h3>Which Fig EQ should I use?</h3>
+<p>Use FigGutEQ to shape guitar tone, FigSplitEQ to separate the attack from the sustain, or FigTECH EQ to work on the center and sides of a stereo mix. <a href="/guides/#compare-eqs">Compare the three EQs</a>.</p>
+<h3>Where do I cut muddy palm mutes?</h3>
+<p>Try a small Bottom cut near 100 Hz in FigGutEQ before the amp. If the guitar loses weight, ease off. <a href="/guides/guitar-eq-frequency-chart/#palm-mutes">Hear what the Tight Low End preset changes</a>.</p>
+<h3>How do I keep reverb clear between fast notes?</h3>
+<p>Try a 20 ms pre-delay, then raise Duck if the tail masks the next pick. The Clean Chamber preset starts at 18 ms. <a href="/guides/guitar-reverb-without-mud/#pre-delay">Compare three settings in FigVERB</a>.</p>
+<h3>Can I use A1 and A2 .nam captures with cabinets in FigAMP?</h3>
+<p>Yes. Turn CAB on for an amp-only capture. Leave it off when the capture already includes the cabinet. FigAMP plays captures and does not train new ones. <a href="/guides/getting-started-with-figamp/#nam-routing">Choose the right CAB setting</a>.</p>
+<h3>Should tape go before or after compression on drums?</h3>
+<p>Try both orders at the same average level. On our drum loop, tape first peaked about 3.9 dB higher. Leave headroom and compare both with bypass. <a href="/guides/tape-before-or-after-compression/">Take the FigSTRIP blind test</a>.</p>
+<h3>Can I brighten the pick without brightening the chord?</h3>
+<p>Yes. In FigSplitEQ, start flat and boost the transient band at 3 kHz. The full Sparkle preset also adds treble to the sustain. <a href="/figspliteq.html#listen">Hear the separate moves and the full preset</a>.</p>
+<h3>How do I clear low rumble on the sides and keep the kick centered?</h3>
+<p>In FigTECH EQ, try Side Rumble. It high-passes the sides at 120 Hz and leaves the center filter off. <a href="/figtecheq.html#side-rumble">Hear the full drum loop and isolated sides</a>.</p>
+<h3>Can the same chords sound industrial and melodic?</h3>
+<p>Yes. In FigMeridian, open Browse / Save in Heritage view and select Horizon. Try Arp Copper Coil for a rough pulse and Arp Starlight for bell-like repeats. <a href="/figmeridian.html#horizon">Hear the same four chords on both presets</a>.</p>
+
+<h2 id="demo-files">Try the demos in your DAW</h2>
+<h3>How do I import the Steel 50 Short Stops preset into FigAMP?</h3>
+<p>Download <a href="/guides/getting-started-with-figamp/#short-stops">Short Stops and the dry guitar</a>. In FigAMP 3.4.0, click the preset name, choose Import and open Short-Stops.figamp. The preset uses a built-in cabinet. Add free FigVERB after FigAMP and load Crunch Room for the take with reverb.</p>
+<h3>Where can I find Tape Into Glue in FigSTRIP?</h3>
+<p>Open PRESETS, select ALL MODES and search for Tape Into Glue. Press Return to load this Bus preset. For the blind test we also changed the tape drive and compressor settings. <a href="/guides/tape-before-or-after-compression/#settings">Get the dry 80 BPM drum loop and the edits</a>.</p>
+<h3>What chords are in the FigMeridian Horizon demo?</h3>
+<p>Play Cm7, A♭maj7, B♭add9 and Gm for one bar each at 120 BPM. In FigMeridian, open Browse, select Horizon and try Arp Copper Coil and Arp Starlight. <a href="/guides/getting-started-with-figmeridian/#horizon-chords">Download the companion MIDI and find the presets</a>.</p>
 <h2>About Fig Pro Audio</h2>
 <h3>What is Fig Pro Audio?</h3>
 <p>Fig Pro Audio, also called Fig Audio, is a small audio plugin maker in Mission Viejo, California, and a brand of Aldana Consulting LLC. It makes seven plugins for Mac and Windows, including FigAMP (guitar amp simulator), FigGutEQ (EQ made only for guitar), FigSTRIP (channel strip), FigTECH EQ (stereo tube program EQ), FigSplitEQ (transient and tonal EQ), FigMeridian (a two-layer synthesizer) and FigVERB (free reverb made for guitar on Mac and Windows).</p>
@@ -266,13 +407,19 @@
 <p>Any DAW that loads Audio Unit or VST3 plugins, including LUNA, Logic Pro, Ableton Live, Reaper, Cubase, Studio One and FL Studio. On a Mac, LUNA and Logic use the Audio Unit version; most other DAWs use VST3.</p>
 <h3>Do Fig plugins work in Pro Tools?</h3>
 <p>Not yet. There is no AAX version, so the plugins don't load in Pro Tools.</p>
-<h2>Prices, trials and licences</h2>
+<h2 id="prices">Prices, trials and licences</h2>
+<h3>Do I need an account for the free plugins?</h3>
+<p>Yes. In FigGutEQ or FigVERB, choose ACTIVATE FREE and sign in with a free account. There is no purchase or time limit. <a href="/support.html#free-activation">Find a missing free license</a>.</p>
+<h3>Can a DAW scan start my trial?</h3>
+<p>Yes, a scan can load a paid plugin. FigAMP 3.4.0 starts when its editor opens or the host prepares it for audio. <a href="/support.html#trials">Check what starts each trial</a>.</p>
 <h3>How much do Fig plugins cost?</h3>
 <p>FigAMP is $49 (MSRP $99). FigSTRIP is $39 (MSRP $79). FigTECH EQ is $49 (MSRP $99). FigSplitEQ and FigMeridian each cost $49 during launch, then $99. Both offers end January 11, 2027, at 3:40 PM Pacific for FigSplitEQ and 4:20 PM Pacific for FigMeridian. Until each deadline, previous paid customers can sign in at checkout with their purchase email for $39. Free downloads alone don’t qualify. FigGutEQ and FigVERB are free. Each paid plugin is a one-time purchase in US dollars.</p>
 <h3>Is there a subscription, iLok or dongle?</h3>
 <p>No. You buy once and activate by signing in with your Fig Pro Audio account inside the plugin. There's no subscription and no dongle. Offline activation with a machine file is available too.</p>
 <h3>Is there a free trial?</h3>
 <p>Yes. FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days with every feature. FigAMP 3.4.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. No sign-in or purchase is needed. When the trial ends, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your sessions and settings are kept. FigGutEQ and FigVERB are free with a free account and have no time limit.</p>
+<h3>What if my trial ended but I already paid?</h3>
+<p>Choose Activate inside the plugin and sign in with the email you used at checkout. Your settings are kept. <a href="support.html#trial-ended">Find the activation control for each plugin</a>. If your purchase is missing, contact support before paying again.</p>
 <h3>How many computers can I use a licence on?</h3>
 <p>Each licence is perpetual and allows 2 machine activations on your own computers, and you can move an activation between your machines at any time. You can use the plugins for any music you make, including commercial releases.</p>
 <h3>Which updates are included with FigMeridian?</h3>
@@ -303,7 +450,7 @@
 <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigAMP models classic amplifier styles and isn't affiliated with or endorsed by any amplifier or console maker.</div>
 </footer>
 <script src="store.js?v=22acf5f926" defer></script>
-<script src="chat.js?v=0c44a16345" defer></script>
+<script src="chat.js?v=98bdb46934" defer></script>
 <script src="nav.js?v=72797b22a6" defer></script>
 </body>
 </html>

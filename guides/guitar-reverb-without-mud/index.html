@@ -16,7 +16,7 @@
 <meta property="og:title" content="How to keep guitar reverb clear | Fig Pro Audio">
 <meta property="og:description" content="Use pre-delay, low cut and ducking to keep fast notes clear while the reverb rings between phrases.">
 <meta property="og:url" content="https://figproaudio.com/guides/guitar-reverb-without-mud/">
-<meta property="og:image" content="https://figproaudio.com/img/figamp-3.0.4.jpg">
+<meta property="og:image" content="https://figproaudio.com/img/figverb-1.2.0.png">
 <style>
 /* Guide-page extras, prefixed .fpa- so nothing else on the site shifts. */
 .fpa-guide .fpa-byline { margin: 0 0 28px; }
@@ -28,7 +28,83 @@
 .fpa-guides-list .card h2 a { color: var(--text); text-decoration: none; }
 .fpa-guides-list .card h2 a:hover { color: var(--gold); }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "url": "https://figproaudio.com/guides/guitar-reverb-without-mud/", "headline": "How to keep guitar reverb clear", "description": "Use pre-delay, low cut and ducking to keep fast notes clear while the reverb rings between phrases.", "author": {"@type": "Organization", "name": "Fig Pro Audio"}, "datePublished": "2026-12-12"}</script>
+<link rel="stylesheet" href="/lessons.css?v=268cd89f81">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://figproaudio.com/guides/guitar-reverb-without-mud/#article",
+   "headline": "How to keep guitar reverb clear",
+   "url": "https://figproaudio.com/guides/guitar-reverb-without-mud/",
+   "mainEntityOfPage": "https://figproaudio.com/guides/guitar-reverb-without-mud/",
+   "image": "https://figproaudio.com/img/figverb-1.2.0.png",
+   "datePublished": "2026-12-12",
+   "dateModified": "2026-12-20",
+   "author": {
+    "@id": "https://figproaudio.com/#org"
+   },
+   "publisher": {
+    "@id": "https://figproaudio.com/#org"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Fig Pro Audio",
+     "item": "https://figproaudio.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://figproaudio.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to keep guitar reverb clear",
+     "item": "https://figproaudio.com/guides/guitar-reverb-without-mud/"
+    }
+   ]
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://figproaudio.com/#org",
+   "name": "Fig Pro Audio",
+   "alternateName": [
+    "Fig Audio",
+    "FigProAudio"
+   ],
+   "legalName": "Aldana Consulting LLC",
+   "url": "https://figproaudio.com/",
+   "logo": "https://figproaudio.com/img/logo.png",
+   "email": "support@figproaudio.com",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Mission Viejo",
+    "addressRegion": "CA",
+    "addressCountry": "US"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "support@figproaudio.com"
+   },
+   "sameAs": [
+    "https://www.kvraudio.com/developer/fig-pro-audio",
+    "https://www.kvraudio.com/marketplace/fig-pro-audio",
+    "https://www.youtube.com/@FigProAudio"
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top">
@@ -57,11 +133,28 @@
 </nav>
 </div>
 </header>
-<main class="wrap page fpa-guide"><p class="online"><a href="/guides/">Recording guides</a></p><h1>How to keep guitar reverb clear</h1><h2>Build a two-bar test</h2><p>Play a quick run in the first bar, hold a note at the start of the second, then mute the strings. That silence tells you how much room is left before the next phrase.</p>
+<main class="wrap page fpa-guide"><p class="online"><a href="/guides/">Recording guides</a></p><h1>How to keep guitar reverb clear</h1>
+<div class="listen-panel online" id="pre-delay" role="region" aria-labelledby="pre-delay-heading">
+  <h2 id="pre-delay-heading">How do I keep reverb clear between fast notes?</h2>
+  <p>Give the pick a head start. Try <strong>20 ms of Pre-Delay</strong> in Chamber, then compare with zero. If the next note still disappears, increase <strong>Duck</strong> so the reverb dips as you play. Back it off if the tail swells too much in the gaps.</p>
+  <div class="take-list" role="group" aria-label="Three FigVERB settings on the same Singer guitar">
+    <button class="listen" type="button" data-src="/audio/lessons/chamber-0.mp3" data-riff="chamber-delay" aria-label="0 ms"><span class="ico" aria-hidden="true"></span><span>0 ms</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
+    <button class="listen" type="button" data-src="/audio/lessons/chamber-20.mp3" data-riff="chamber-delay" aria-label="20 ms"><span class="ico" aria-hidden="true"></span><span>20 ms</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
+    <button class="listen" type="button" data-src="/audio/lessons/chamber-20-duck.mp3" data-riff="chamber-delay" aria-label="20 ms + 55% Duck"><span class="ico" aria-hidden="true"></span><span>20 ms + 55% Duck</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
+  </div>
+  <noscript><p><a href="/audio/lessons/chamber-0.mp3">0 ms</a> · <a href="/audio/lessons/chamber-20.mp3">20 ms</a> · <a href="/audio/lessons/chamber-20-duck.mp3">20 ms + 55% Duck</a></p></noscript>
+  <p>Listen for the pick, then the space after the guitar stops at nine seconds. These are three edits of <strong>Clean Chamber</strong> on the same Singer take, with 1.74 s Decay, 25% Mix and a 120 Hz Low Cut. The first two have Duck off. The factory preset starts at 18 ms.</p>
+  <p class="listen-credit">Fig Pro Audio · FigVERB 1.2.0 · Checked <time datetime="2026-12-20">20 December 2026</time></p>
+  <details><summary>How we made the comparison</summary><p>We ran seconds 4–13 of the <a href="/audio/figamp/chain/0000.mp3">Singer recording</a> through the FigVERB engine at 48 kHz and left three seconds for the tail. We adjusted the playback gain after processing. Average K-weighted levels of the three decoded files agree within 0.01 dB.</p></details>
+  <p class="listen-foot">To use FigVERB, choose <strong>ACTIVATE FREE</strong> in the plugin and sign in with a free account. <a href="/support.html#free-activation">Missing a license?</a></p>
+  <div class="listen-links"><a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figverb">Download FigVERB free</a><a href="/?riff=clean&amp;fx=01001#chain">Hear the stock Clean Chamber rig</a></div>
+</div>
+<h2>Build a two-bar test</h2><p>Play a quick run in the first bar, hold a note at the start of the second, then mute the strings. That silence tells you how much room is left before the next phrase.</p>
 <h2>Separate the pick from the room</h2><p>Put FigVERB after the amp. Turn off the amp’s room effect for this comparison. Choose Chamber and set the mix high enough to hear the tail. Try 20 ms of Pre-Delay, then compare it with zero. Keep the shortest delay that lets the first note speak clearly.</p>
 <h2>Clear the low strings</h2><p>Play a low chord and raise Low Cut until the reverb stops competing with the bass. This control filters the reverb, leaving the direct guitar intact. Check a high note to make sure the space still feels natural.</p>
-<h2>Let the tail rise in the gaps</h2><p>Raise Duck while repeating the run. Stop if you hear the room surge after each note. If the next bar still sounds crowded, shorten Decay before reducing the whole mix. Save separate versions for rhythm and lead.</p><div class="online"><h2>Hear it on guitar</h2><p>Clean Chamber after Singer.</p><div class="audition"><button class="listen" type="button" data-src="/audio/chain/clean/0000.mp3" data-riff="clean"><span class="ico" aria-hidden="true"></span>Amp alone</button><button class="listen" type="button" data-src="/audio/chain/clean/0001.mp3" data-riff="clean"><span class="ico" aria-hidden="true"></span>With FigVERB</button></div><p><a href="/?riff=clean&amp;fx=01001#chain">Open this sound in the interactive demo</a></p><p><a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figverb">Download FigVERB free</a></p><p><a href="/figverb.html">Explore FigVERB</a> · <a href="/guides/getting-started-with-figverb/">Installation and first session</a></p></div></main>
-<script src="/audio-demos.js" defer></script>
+<h2>Let the tail rise in the gaps</h2><p>Raise Duck while repeating the run. Stop if you hear the room surge after each note. If the next bar still sounds crowded, shorten Decay before reducing the whole mix. Save separate versions for rhythm and lead.</p><p><a href="/figverb.html#presets">Hear all 48 presets</a> · <a href="/guides/getting-started-with-figverb/">First session with FigVERB</a></p>
+</main>
+<script src="/audio-demos.js?v=94025d257e" defer></script>
 <footer>
 <div class="wrap">
 <div>© 2026 Fig Pro Audio · Aldana Consulting LLC</div>
@@ -70,7 +163,7 @@
 <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigAMP models classic amplifier styles and isn't affiliated with or endorsed by any amplifier or console maker.</div>
 </footer>
 <script src="/store.js?v=22acf5f926" defer></script>
-<script src="/chat.js?v=a37255880c" defer></script>
+<script src="/chat.js?v=98bdb46934" defer></script>
 <script src="/nav.js?v=72797b22a6" defer></script>
 </body>
 </html>

@@ -1,0 +1,517 @@
+1
+00:00:00,000 --> 00:00:01,190
+Hey, it’s Al.
+
+2
+00:00:01,350 --> 00:00:02,290
+Two passes.
+
+3
+00:00:02,650 --> 00:00:05,030
+Same drum loop. Same knob settings.
+
+4
+00:00:05,350 --> 00:00:08,430
+Listen for the little snare hit
+right before the big one.
+
+5
+00:00:08,700 --> 00:00:09,920
+I’ve matched the levels.
+
+6
+00:00:10,200 --> 00:00:11,560
+Pick A or B.
+
+7
+00:00:11,667 --> 00:00:17,647
+[Drums · A]
+
+8
+00:00:17,667 --> 00:00:23,647
+[Drums · B]
+
+9
+00:00:23,667 --> 00:00:25,617
+I moved one thing in FigSTRIP.
+
+10
+00:00:25,937 --> 00:00:27,957
+Hang on to your answer till we get
+to the fill.
+
+11
+00:00:28,397 --> 00:00:29,957
+First, that little tap?
+
+12
+00:00:30,077 --> 00:00:31,350
+That’s a ghost note.
+
+13
+00:00:31,375 --> 00:00:32,545
+In Channel mode,
+
+14
+00:00:32,585 --> 00:00:33,785
+open Presets,
+
+15
+00:00:33,885 --> 00:00:36,905
+go to Drums, and double click Ghost
+Note Lift.
+
+16
+00:00:37,285 --> 00:00:39,765
+Leave Mix under the meters at 100%.
+
+17
+00:00:39,785 --> 00:00:41,565
+Come across to Dynamics.
+
+18
+00:00:42,065 --> 00:00:44,005
+Turn Comp Mix down to zero.
+
+19
+00:00:44,325 --> 00:00:46,925
+Listen to how far apart those hits
+are in volume.
+
+20
+00:00:47,042 --> 00:00:50,022
+[Drums · Comp Mix at 0%]
+
+21
+00:00:50,082 --> 00:00:51,502
+Now all the way up.
+
+22
+00:00:51,702 --> 00:00:53,162
+Here’s the compressed signal.
+
+23
+00:00:53,208 --> 00:00:56,188
+[Drums · Comp Mix at 100%]
+
+24
+00:00:56,208 --> 00:00:57,848
+Hear it sneak up on the big one?
+
+25
+00:00:58,008 --> 00:01:00,188
+I like that, but I miss some of the
+crack.
+
+26
+00:01:00,208 --> 00:01:03,350
+Let’s go back to the preset’s 41%.
+
+27
+00:01:03,375 --> 00:01:06,355
+[Drums · Comp Mix at 41%]
+
+28
+00:01:06,565 --> 00:01:09,785
+Start at zero and ease it up until
+you can just follow the
+
+29
+00:01:09,805 --> 00:01:11,465
+rhythm of those quiet notes.
+
+30
+00:01:11,665 --> 00:01:13,365
+If the main hit gets soft,
+
+31
+00:01:13,385 --> 00:01:14,525
+back it off a hair.
+
+32
+00:01:14,725 --> 00:01:17,305
+Your EQ and tape stay right where
+you put ’em.
+
+33
+00:01:17,405 --> 00:01:19,385
+Even the gate still works if it’s on.
+
+34
+00:01:19,585 --> 00:01:22,285
+The other Mix knob blends the whole
+strip with the original
+
+35
+00:01:22,305 --> 00:01:23,142
+track.
+
+36
+00:01:23,227 --> 00:01:26,887
+Now, what if the whole kit ducks
+every time the kick hits?
+
+37
+00:01:27,037 --> 00:01:30,797
+I’m switching off HP IN up in
+Filters so the kick keeps its
+
+38
+00:01:30,817 --> 00:01:32,717
+bottom. Down in Dynamics,
+
+39
+00:01:32,897 --> 00:01:36,037
+hit Listen. Here’s one bar with the
+sidechain high pass
+
+40
+00:01:36,057 --> 00:01:38,757
+off, and one at 120 Hz.
+
+41
+00:01:39,000 --> 00:01:41,980
+[Sidechain · High-pass off]
+
+42
+00:01:42,000 --> 00:01:44,980
+[Sidechain · High-pass at 120 Hz]
+
+43
+00:01:45,000 --> 00:01:46,470
+Turn Listen back off.
+
+44
+00:01:46,630 --> 00:01:49,030
+You were hearing the signal that
+tells the compressor when
+
+45
+00:01:49,050 --> 00:01:50,090
+to turn down.
+
+46
+00:01:50,310 --> 00:01:52,790
+The compressor’s less sensitive to
+the bottom of the kick,
+
+47
+00:01:52,810 --> 00:01:55,310
+and the low end is still there in
+the track.
+
+48
+00:01:55,417 --> 00:01:58,397
+[Full kit · Listen off]
+
+49
+00:01:58,417 --> 00:02:00,427
+Okay, A or B?
+
+50
+00:02:00,907 --> 00:02:02,247
+A was tape first.
+
+51
+00:02:02,507 --> 00:02:04,227
+B was the compressor first.
+
+52
+00:02:04,457 --> 00:02:06,957
+Switch to Bus and load Tape Into Glue.
+
+53
+00:02:07,217 --> 00:02:08,637
+Turn your monitors down a little.
+
+54
+00:02:08,837 --> 00:02:10,797
+I pushed the tape input up +9 dB,
+
+55
+00:02:10,817 --> 00:02:12,937
+with saturation at 80%,
+
+56
+00:02:12,957 --> 00:02:15,097
+so the difference is easier to hear.
+
+57
+00:02:15,297 --> 00:02:17,657
+I’m running the bus compressor at 4:1,
+
+58
+00:02:17,697 --> 00:02:19,297
+10 ms of attack,
+
+59
+00:02:19,357 --> 00:02:21,077
+100 ms of release.
+
+60
+00:02:21,250 --> 00:02:22,620
+Grab the Tape header.
+
+61
+00:02:22,740 --> 00:02:24,240
+Drag it across Dynamics,
+
+62
+00:02:24,360 --> 00:02:25,600
+wait for the gold line,
+
+63
+00:02:25,620 --> 00:02:27,820
+and let go. With tape first,
+
+64
+00:02:27,840 --> 00:02:30,480
+you round off the peaks going into
+the compressor.
+
+65
+00:02:30,920 --> 00:02:33,500
+Swap them, and the compressor gets
+first crack at the
+
+66
+00:02:33,520 --> 00:02:35,560
+snare. I’ve matched the levels again.
+
+67
+00:02:35,740 --> 00:02:36,860
+Here’s a different fill.
+
+68
+00:02:36,958 --> 00:02:39,938
+[Drums · A · Tape first]
+
+69
+00:02:39,958 --> 00:02:42,938
+[Drums · B · Compressor first]
+
+70
+00:02:42,958 --> 00:02:45,448
+That second pass has more bite up front.
+
+71
+00:02:45,788 --> 00:02:46,828
+Speaking of guitars,
+
+72
+00:02:47,088 --> 00:02:49,708
+grab a stereo part with some chorus
+or delay.
+
+73
+00:02:49,888 --> 00:02:52,508
+In Channel mode, load Shimmer Pedals.
+
+74
+00:02:52,748 --> 00:02:54,728
+I’ll start with Width at 100%,
+
+75
+00:02:54,748 --> 00:02:57,068
+then go to 127%.
+
+76
+00:02:57,088 --> 00:02:59,808
+Follow the edges of that ringing chord.
+
+77
+00:02:59,875 --> 00:03:05,855
+[Guitar · Width at 100%]
+
+78
+00:03:05,875 --> 00:03:11,855
+[Guitar · Width at 127%]
+
+79
+00:03:11,955 --> 00:03:13,135
+Now hold Mono.
+
+80
+00:03:13,515 --> 00:03:15,915
+Can you still hear the notes in the
+middle of that chord?
+
+81
+00:03:16,083 --> 00:03:20,563
+[Guitar · Mono check]
+
+82
+00:03:20,663 --> 00:03:21,963
+Let go for stereo.
+
+83
+00:03:22,163 --> 00:03:23,983
+If the part gets lost in mono,
+
+84
+00:03:24,123 --> 00:03:26,543
+bring the width in a little and
+check again with the vocal
+
+85
+00:03:26,563 --> 00:03:29,143
+up. Got an SSL UC1?
+
+86
+00:03:29,303 --> 00:03:33,443
+Grab the free map on the FigSTRIP
+page at figproaudio.com.
+
+87
+00:03:33,583 --> 00:03:35,003
+It’s our independent beta.
+
+88
+00:03:35,323 --> 00:03:39,083
+We checked all 42 assignments
+against the Mac VST3.
+
+89
+00:03:39,183 --> 00:03:41,243
+We still need to test Link import,
+
+90
+00:03:41,283 --> 00:03:43,303
+Windows, and the physical controller.
+
+91
+00:03:43,798 --> 00:03:45,958
+Install the FigSTRIP VST3,
+
+92
+00:03:46,098 --> 00:03:47,278
+SSL 360°,
+
+93
+00:03:47,598 --> 00:03:50,018
+and the channel version of 360° Link.
+
+94
+00:03:50,238 --> 00:03:52,058
+Insert Link in a new session.
+
+95
+00:03:52,258 --> 00:03:54,918
+If you’re on the trial, keep in
+mind that a plug-in scan
+
+96
+00:03:54,938 --> 00:03:58,638
+can start the clock. Scan for
+plug-ins and load FigSTRIP
+
+97
+00:03:58,658 --> 00:03:59,938
+inside Link.
+
+98
+00:04:00,078 --> 00:04:02,118
+Save and quit your recording software.
+
+99
+00:04:02,402 --> 00:04:03,622
+Unzip the download.
+
+100
+00:04:03,822 --> 00:04:05,662
+There’s a two-page guide in there.
+
+101
+00:04:05,782 --> 00:04:07,522
+Pause here for the folder paths.
+
+102
+00:04:07,822 --> 00:04:10,342
+Find the folder that already holds
+your Link maps.
+
+103
+00:04:10,662 --> 00:04:14,622
+Back up any existing FigSTRIP.user
+file somewhere safe.
+
+104
+00:04:14,802 --> 00:04:17,102
+Copy just the new one into that folder.
+
+105
+00:04:17,810 --> 00:04:18,910
+Reopen the session.
+
+106
+00:04:19,110 --> 00:04:22,250
+In Configure Link, look for User
+under Control Map.
+
+107
+00:04:22,270 --> 00:04:25,850
+Set FigSTRIP to Channel with stereo
+linked.
+
+108
+00:04:25,930 --> 00:04:29,590
+Stop playback. Give high frequency
+gain on the UC1 a tiny
+
+109
+00:04:29,610 --> 00:04:32,990
+turn. Watch the top gain knob in
+the G EQ.
+
+110
+00:04:33,190 --> 00:04:34,350
+Bring it back to zero.
+
+111
+00:04:34,583 --> 00:04:37,483
+Go back to Ghost Note Lift and try
+this on a drum loop.
+
+112
+00:04:37,703 --> 00:04:40,763
+Quick Access 3 switches the
+compressor in and out.
+
+113
+00:04:41,083 --> 00:04:43,623
+Comp Mix gives you the parallel
+blend we just did.
+
+114
+00:04:43,643 --> 00:04:45,003
+On this map,
+
+115
+00:04:45,303 --> 00:04:47,223
+Output Trim blends the whole strip.
+
+116
+00:04:47,423 --> 00:04:49,023
+The fader controls volume.
+
+117
+00:04:49,267 --> 00:04:52,007
+Try that tape swap on your own
+drums with the whole song
+
+118
+00:04:52,027 --> 00:04:53,867
+playing. Match the volume,
+
+119
+00:04:53,887 --> 00:04:56,527
+close your eyes, and pick the one
+that makes you wanna play
+
+120
+00:04:56,547 --> 00:04:57,427
+along.
+
+121
+00:04:57,537 --> 00:04:58,937
+Thanks for hanging out with me.

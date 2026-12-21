@@ -1,0 +1,90 @@
+1
+00:00:00,000 --> 00:00:01,940
+Same riff, same amp.
+
+2
+00:00:02,140 --> 00:00:04,090
+Can you hear which one has reverb?
+
+3
+00:00:04,130 --> 00:00:05,620
+A or B?
+
+4
+00:00:05,852 --> 00:00:09,542
+[A · Steel 50 guitar riff]
+
+5
+00:00:11,102 --> 00:00:14,792
+[B · Same riff through Steel 50]
+
+6
+00:00:16,392 --> 00:00:19,512
+It’s B. I used Crunch Room in FigVERB.
+
+7
+00:00:19,692 --> 00:00:22,572
+I subtracted A from B
+and turned up the difference.
+
+8
+00:00:22,602 --> 00:00:23,532
+Listen.
+
+9
+00:00:23,603 --> 00:00:27,533
+[Difference between B and A, up 16 dB]
+
+10
+00:00:28,853 --> 00:00:32,783
+[Steel 50 with Crunch Room]
+
+11
+00:00:34,183 --> 00:00:36,303
+Here’s FigChorus on Black Panel.
+
+12
+00:00:36,383 --> 00:00:38,863
+Listen to how wide the clean guitar gets.
+
+13
+00:00:39,058 --> 00:00:42,538
+[Clean guitar with stereo chorus]
+
+14
+00:00:56,748 --> 00:00:59,188
+Here’s Wall Fuzz into Liquid 100.
+
+15
+00:00:59,278 --> 00:01:01,208
+Listen to how the riff opens up.
+
+16
+00:01:01,360 --> 00:01:05,050
+[Fuzz guitar with sustained notes]
+
+17
+00:01:20,090 --> 00:01:21,870
+Here’s a quick dry reference.
+
+18
+00:01:21,950 --> 00:01:24,560
+Then let’s hear the full riff
+through Steel 50.
+
+19
+00:01:24,665 --> 00:01:28,575
+[Unamplified guitar signal]
+
+20
+00:01:29,915 --> 00:01:34,075
+[“Fault Line” through the full chain]
+
+21
+00:01:50,705 --> 00:01:53,615
+Try it yourself at FigProAudio.com.
+
+22
+00:01:53,735 --> 00:01:57,105
+Play the heavy riff and switch
+the plugins off one at a time.

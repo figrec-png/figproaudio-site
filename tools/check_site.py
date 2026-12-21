@@ -1,0 +1,381 @@
+"""Run with Python 3.10+ and beautifulsoup4. Use --write to refresh derived files.
+
+Edit releases.json from verified shipping builds, then update the public copy.
+The generator never changes the declared prices, versions or offer windows.
+"""
+import argparse
+import hashlib
+import json
+import re
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import parse_qs, unquote, urljoin, urlsplit
+from xml.etree import ElementTree
+
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = 'https://figproaudio.com/'
+STORE = 'https://aldana-consulting-llc.moonbase.sh/'
+RELEASES = json.loads((ROOT / 'tools/releases.json').read_text())
+ASSETS = ['style.css', 'first-listen.css', 'store.js', 'chat.js', 'chain.js', 'nav.js',
+          'lessons.css', 'lesson-video.js', 'audio-demos.js', 'preset-copy.js']
+PROFILES = {'https://www.kvraudio.com/developer/fig-pro-audio',
+            'https://www.kvraudio.com/marketplace/fig-pro-audio',
+            'https://www.youtube.com/@FigProAudio'}
+errors = []
+
+
+def check(condition, where, problem):
+    if not condition:
+        errors.append(f'{where}: {problem}')
+
+
+def path_for(url):
+    path = unquote(urlsplit(url).path).lstrip('/')
+    return ROOT / (path + 'index.html' if not path or path.endswith('/') else path)
+
+
+def clean(text):
+    return ' '.join(text.split())
+
+
+def visible(element):
+    return clean(element.get_text(' ', strip=True))
+
+
+def nodes(doc):
+    for script in doc.select('script[type="application/ld+json"]'):
+        data = json.loads(script.string)
+        yield from data.get('@graph', [data])
+
+
+def sync_faq(raw):
+    doc = BeautifulSoup(raw, 'html.parser')
+    script = next(s for s in doc.select('script[type="application/ld+json"]') if 'FAQPage' in s.string)
+    data = json.loads(script.string)
+    faq = next(n for n in data['@graph'] if n['@type'] == 'FAQPage')
+    entries = []
+    for question in doc.select('main h3'):
+        answer = question.find_next_sibling()
+        if answer.name != 'p':
+            raise ValueError(f'Expected a paragraph after {question.text}')
+        entries.append({'@type': 'Question', 'name': clean(question.text),
+                        'acceptedAnswer': {'@type': 'Answer', 'text': clean(answer.text)}})
+    faq['mainEntity'] = entries
+    return raw.replace(script.string, '\n' + json.dumps(data, ensure_ascii=False, indent=1) + '\n')
+
+
+def reader_text(url, doc):
+    """Extract main content, including closed disclosures and chapter headings."""
+    main = BeautifulSoup(str(doc.main), 'html.parser')
+    for clip in main.select('.take-list .listen[data-src]'):
+        clip.replace_with(f"\n- [{clip['aria-label']}]({urljoin(url, clip['data-src'])})\n")
+    for el in main.select('script, style, noscript, template, [hidden], [aria-hidden=true], svg, input, button, iframe, .first-fallback, .first-links, .lesson-links, a.send-link'):
+        el.decompose()
+    for row in main.select('tr'):
+        row.replace_with('\n' + ' | '.join(visible(c) for c in row.select('th,td')) + '\n')
+    for el in main.select('br'):
+        el.replace_with(' ')
+    for anchor in main.select('a[href]'):
+        href = urljoin(url, anchor['href'])
+        if anchor.get('data-src') or not visible(anchor):
+            anchor.decompose()
+        elif 'chapter-time' in anchor.get('class', []) or anchor.has_attr('download'):
+            anchor.replace_with(f'[{visible(anchor)}]({href})')
+    for el in main.select('p, h1, h2, h3, h4, h5, h6, li, summary, div, article, section, details, figure, figcaption'):
+        prefix = {'li': '- ', 'summary': '#### '}.get(el.name, '')
+        if re.fullmatch('h[1-6]', el.name):
+            prefix = '#' * min(6, int(el.name[1]) + 1) + ' '
+        el.insert_before('\n' + prefix)
+        el.insert_after('\n')
+    # Strike-through pricing is ambiguous as plain text. Label both amounts.
+    text = re.sub(r'(?:MSRP )?(\$\d+) (\$\d+)', r'\2 (MSRP \1)', main.get_text())
+    lines = (clean(line) for line in text.splitlines())
+    return '\n\n'.join(line for line in lines if line.strip('-#· '))
+
+
+def refresh(file, original, updated, write):
+    if original != updated:
+        if write:
+            file.write_text(updated)
+        else:
+            check(False, file.relative_to(ROOT), 'generated content stale, run with --write')
+
+
+def load_pages(write):
+    assets = {name: hashlib.sha256((ROOT / name).read_bytes()).hexdigest()[:10] for name in ASSETS}
+    sitemap = ElementTree.parse(ROOT / 'sitemap.xml')
+    docs = {}
+    for loc in sitemap.findall('.//{*}loc'):
+        url = loc.text
+        check(url not in docs and url.startswith(SITE), url, 'duplicate or off-site sitemap entry')
+        file = path_for(url)
+        original = raw = file.read_text()
+        for name, digest in assets.items():
+            raw = re.sub(r'((?:href|src)="/?' + re.escape(name) + r')(?:\?v=\w+)?"',
+                         r'\1?v=' + digest + '"', raw)
+        if url == SITE + 'faq.html':
+            raw = sync_faq(raw)
+        refresh(file, original, raw, write)
+        docs[url] = BeautifulSoup(raw if write else original, 'html.parser')
+    return docs
+
+
+def check_links(docs):
+    seen = set()
+    for url, doc in docs.items():
+        ids = [e['id'] for e in doc.select('[id]')]
+        check(len(set(ids)) == len(ids), url, 'duplicate id')
+        for tag in doc.select('a[href],link[href],[src],[data-src],meta[property="og:image"]'):
+            raw = next(tag[k] for k in ('data-src', 'src', 'href', 'content') if tag.has_attr(k))
+            target = urljoin(url, raw)
+            parsed = urlsplit(target)
+            if target.startswith(SITE):
+                check(path_for(target).is_file(), url, 'missing ' + raw)
+                page = target.split('#')[0].split('?')[0]
+                if parsed.fragment and page in docs:
+                    check(docs[page].find(id=unquote(parsed.fragment)), url, 'broken anchor ' + raw)
+            if not target.startswith(STORE):
+                continue
+            slug = parsed.path.split('/')[-1]
+            check(slug in RELEASES, url, 'unknown store product ' + raw)
+            if parsed.path.startswith('/buy/') and RELEASES.get(slug, {}).get('priceUSD'):
+                params = parse_qs(parsed.query, keep_blank_values=True)
+                valid = set(params) == {'utm_' + k for k in ('source', 'medium', 'campaign', 'content')}
+                valid &= all(len(v) == 1 and re.fullmatch('[a-z0-9_]+', v[0]) for v in params.values())
+                check(valid, url, 'checkout tags ' + raw)
+                key = (slug, params.get('utm_content', [''])[0])
+                check(key not in seen, url, 'duplicate placement ' + str(key))
+                seen.add(key)
+    return len(seen)
+
+
+def check_metadata(url, doc):
+    check(doc.find('link', rel='canonical')['href'] == url, url, 'canonical')
+    for field in ['title', 'description', 'image', 'url', 'type']:
+        values = doc.find_all(property='og:' + field)
+        check(len(values) == 1 and values[0].get('content'), url, 'share preview ' + field)
+    check(doc.find(property='og:url')['content'] == url, url, 'share URL')
+    schema = list(nodes(doc))
+    org = [d for d in schema if d['@type'] == 'Organization']
+    check(len(org) == 1 and org[0]['@id'] == SITE + '#org' and set(org[0]['sameAs']) == PROFILES,
+          url, 'organization identity')
+    if url.startswith(SITE + 'guides/') and url != SITE + 'guides/':
+        article = next((n for n in schema if n['@type'] == 'TechArticle'), {})
+        check(article.get('url') == url and article.get('author') and
+              article.get('image') == doc.find(property='og:image')['content'] and
+              article.get('datePublished', 'x') <= article.get('dateModified', ''), url, 'article')
+        crumbs = next((n for n in schema if n['@type'] == 'BreadcrumbList'), {})
+        check([part.get('item') for part in crumbs.get('itemListElement', [])] ==
+              [SITE, SITE + 'guides/', url], url, 'breadcrumb')
+    for lesson in doc.select('[data-lesson-video]'):
+        video = next(n for n in schema if n['@type'] == 'VideoObject')
+        chapters = lesson.select('.chapter-time')
+        check([a['href'] for a in chapters] == [clip['url'] for clip in video['hasPart']],
+              url, 'chapter URLs')
+        check({a['href'] for a in lesson.select('.lesson-links a')} <= {a['href'] for a in chapters},
+              url, 'chapter shortcut differs from transcript')
+        subtitles = path_for(urljoin(url, lesson.select_one('a[download]')['href'])).read_text()
+        spoken = ' '.join(line for line in subtitles.splitlines() if '-->' not in line and not line.isdigit())
+        transcript = ' '.join(p.text for p in lesson.select('.lesson-notes p'))
+        check(clean(spoken) in clean(transcript), url, 'transcript differs from captions')
+
+
+# Reference files checked against the plugin renders. Recheck the audio before
+# replacing a digest, even if the new file has the same format and filename.
+DEMO_FILES = {
+    '/downloads/lessons/Short-Stops.figamp': '835d5cd01ae5aecdc24260cf01924fd3113eb6a0cc7edcfc06bebc581c426d14',
+    '/downloads/lessons/Short-Stops-DI.wav': '9ad736d187974f5501fcc87f75398987d6667ccf5c55176b7ba9c75595be7027',
+    '/downloads/lessons/Tape-Into-Glue-80BPM.wav': '255ab7a3a41ad17e67a0f23129fcd8c9a3c77571ac21377b2c4bdf56e6de010e',
+    '/downloads/lessons/Horizon-Chords.mid': '1ff76ec197e419ff1ddd4bd9d52a22ac6b8cc63264a0c4a48c8e7d186c690584',
+    '/audio/lessons/short-stops-amp.mp3': 'bcf8246a00e1129aa7a242fed99907758b47354d008a4e75b9f0331e31e07374',
+    '/audio/lessons/short-stops-room.mp3': 'bb944e29b2d3c71aecacca1965bc55e1296f367b4b627abc753eb0f21ba6f30c',
+}
+
+
+def check_demos(docs, short, chat):
+    guides = SITE + 'guides/'
+    examples = [
+        ('getting-started-with-figamp/', 'short-stops', ['Short-Stops.figamp', 'Short-Stops-DI.wav'], []),
+        ('tape-before-or-after-compression/', 'settings', ['Tape-Into-Glue-80BPM.wav'], ['Tape Into Glue']),
+        ('getting-started-with-figmeridian/', 'horizon-chords', ['Horizon-Chords.mid'],
+         ['Arp Copper Coil', 'Arp Starlight']),
+    ]
+    for path, digest in DEMO_FILES.items():
+        asset = path_for(path)
+        check(asset.is_file() and hashlib.sha256(asset.read_bytes()).hexdigest() == digest,
+              path, 'missing or changed since audio verification')
+    faq = docs[SITE + 'faq.html']
+    for route, target, files, names in examples:
+        url = guides + route
+        doc = docs[url]
+        href = '/guides/' + route + '#' + target
+        check(doc.find(id=target) and faq.find('a', href=href) and SITE.rstrip('/') + href in short
+              and 'url("' + href + '")' in chat, url, 'demo missing from a help channel')
+        for name in files:
+            path = '/downloads/lessons/' + name
+            check(path in DEMO_FILES and doc.select_one(f'a[download="{name}"][href="{path}"]'), url, 'missing ' + name)
+        if names:
+            check([n.text for n in doc.select('.preset-name')] == names and
+                  doc.select_one('script[src^="/preset-copy.js"]'), url, 'preset search')
+    amp = docs[guides + examples[0][0]]
+    # The display shows the mode-scaled decay, not the raw knob value.
+    verb = docs[guides + 'getting-started-with-figverb/']
+    for name, decay, examples in (
+        ('Crunch Room', '608 ms', [docs[SITE].select_one('#steel-settings'), amp.select_one('#short-stops')]),
+        ('Clean Chamber', '1.74 s', [docs[guides + 'guitar-reverb-without-mud/'].select_one('#pre-delay')]),
+    ):
+        preset = next((el for el in verb.select('p') if name in el.text and el.find('small')), None)
+        check(preset and decay in preset.text and all(el and name in el.text and decay in el.text for el in examples),
+              name, 'match the mode-specific decay shown in FigVERB')
+    clips = [x['data-src'] for x in amp.select('#short-stops .listen[data-riff="short-stops"]')]
+    expected = [path for path in DEMO_FILES if path.endswith('.mp3')]
+    check(clips == expected == [x['href'] for x in amp.select('#short-stops noscript a')]
+          and amp.select_one('script[src^="/audio-demos.js"]'), 'Short Stops', 'A/B playback or fallback')
+    check(docs[SITE + 'figmeridian.html'].select_one('#horizon a[download][href="/downloads/lessons/Horizon-Chords.mid"]'),
+          'FigMeridian', 'missing companion MIDI')
+
+
+def check_trial_help(docs, chat):
+    support = docs[SITE + 'support.html']
+    for target in ('free-activation', 'installer-warning', 'trial-ended'):
+        check(support.find(id=target) and support.find('a', href='#' + target), target, 'missing help shortcut')
+    for slug, release in RELEASES.items():
+        if not release['priceUSD']:
+            check(support.select_one(f'#free-activation a[href="{STORE}buy/{slug}"]'), slug, 'free licence')
+            continue
+        link = support.select_one(f'#trial-purchase a[href^="{STORE}buy/{slug}?"]')
+        tags = parse_qs(urlsplit(link['href']).query) if link else {}
+        check(link and release['name'] in visible(link) and tags.get('utm_medium') == ['support']
+              and tags.get('utm_content') == ['support_trial_end_' + slug], slug, 'trial checkout')
+    check('support.html#trial-ended' in chat and 'support.html#free-activation' in chat,
+          'assistant', 'activation shortcuts')
+
+
+def check_release(slug, record, docs, summary, chat, store):
+    name = record['name']
+    version = record['version']
+    count = record['presets']
+    price = record['priceUSD']
+    msrp = record['msrpUSD']
+    launch = record['launch']
+    doc = docs[record['source']]
+    guide = docs[SITE + 'guides/getting-started-with-' + slug + '/']
+    data = next(n for n in nodes(doc) if n['@type'] == 'SoftwareApplication')
+    offer = data['offers']
+    hero = visible(doc.select_one('.hero'))
+    faq = docs[SITE + 'faq.html'].main
+    price_faq = faq.find('h3', string='How much do Fig plugins cost?').find_next_sibling().text
+    description = next(line for line in summary.splitlines() if line.startswith('- [' + name + ']'))
+    card = chat.split('    ' + slug + ': {', 1)[1].split('\n    }', 1)[0]
+    expected = f'MSRP ${msrp} ${price}' if price else '$0'
+    check(visible(doc.select_one('.buy .price')) == expected, name, 'visible price')
+    check(data['name'] == name and data['softwareVersion'] == version, name, 'software version')
+    check(data['url'] == record['source'] and data['downloadUrl'] == record['distribution'],
+          name, 'software URL')
+    check(offer['priceCurrency'] == 'USD' and float(offer['price']) == price and
+          offer['url'] in (record['source'], STORE + 'buy/' + slug), name, 'structured offer')
+    for placement in doc.select('.hero a[href*="/buy/"], .buy a[href*="/buy/"]'):
+        if price and placement.get('href').split('?')[0] == STORE + 'buy/' + slug:
+            amounts = re.findall(r'\$(\d+)', visible(placement))
+            check(not amounts or int(amounts[-1]) == price, name, 'checkout amount')
+    check(version in data['image'] and version in hero and version in description, name, 'release copy')
+    check(version in visible(guide.select_one('.fpa-byline')), name, 'guide version')
+    for page in (doc, guide):
+        check(version in page.find(property='og:image')['content'], name, 'preview version')
+        check(page.select_one(f'a[href="{record["distribution"]}"]'), name, 'missing download')
+        for preview in page.select('meta[property^="og:"],meta[name=description]'):
+            for v in re.findall(r'\b\d+\.\d+\.\d+\b', preview['content']):
+                check(v == version, name, 'preview mentions ' + v)
+    check(f'macOS {record["macOS"]} · {record["formats"]}' in hero and
+          f'Windows {record["windows"]} · {record["formats"].removeprefix("AU, ")}' in hero,
+          name, 'platforms or formats in hero')
+    check(f'macOS {record["macOS"].rstrip("+")}' in str(data['operatingSystem']) and
+          'Windows' in str(data['operatingSystem']), name, 'structured operating systems')
+    for fmt in ['AU', 'VST3', 'standalone', 'CLAP']:
+        check((fmt in record['formats']) == (fmt in data['applicationSubCategory']), name, 'format ' + fmt)
+    for content, label in [(' '.join(data['featureList']), 'features'), (card, 'assistant'),
+                           (description, 'summary'), (visible(doc.main), 'product')]:
+        check(re.search(rf'\b{count} (?:[\w-]+ ){{0,3}}(?:presets|sounds)\b', content, re.I),
+              name, label + ' preset count')
+    for label, text in [('FAQ', faq.text), ('assistant', chat), ('support', docs[record['support']].main.text),
+                        ('guide', guide.main.text), ('summary', description)]:
+        for v in re.findall(re.escape(name) + r'[- ](?:[vV](?:ersion )?)?(\d+\.\d+\.\d+)', text):
+            check(v == version, name, f'{label} mentions {v}')
+    check(version in card and f'macOS {record["macOS"].rstrip("+")}' in card, name, 'assistant version/platform')
+    check(record['macInstaller'] in card.lower() and record['windowsInstaller'] in card.lower()
+          and record['windowsInstaller'] + ' installer' in hero.lower(), name, 'installer status')
+    access = record['access']
+    if price:
+        endings = {'bypass': 'pass audio through unprocessed', 'silence': 'goes silent until activation',
+                   'two seconds of silence every 45 seconds': 'drops out for two seconds every 45 seconds'}
+        for copy in (faq.text, chat, summary):
+            check(endings[access['ends']] in copy, name, 'trial ending')
+        check(f'{access["trialDays"]}-day' in hero and
+              ('prepares' if 'editor' in access['starts'] else 'first load') in hero, name, 'trial start')
+        check(f'${price}' in hero and f'${price}' in description and f'${msrp}' in description,
+              name, 'buyer price')
+        check(f'msrp: {msrp},' in card, name, 'assistant list price')
+        if not launch:
+            check(f'{name} is ${price} (MSRP ${msrp})' in price_faq, name, 'FAQ price')
+    else:
+        check(access['activation'] in hero and 'free account' in hero.lower() and
+              access['activation'] in card and 'free' in description.lower(), name, 'free activation')
+    if launch:
+        key, start, end = launch['key'], launch['from'], launch['until']
+        expired = datetime.now(timezone.utc) >= datetime.fromisoformat(end)
+        check(not expired, name, 'offer has expired, refresh static prices before publishing')
+        check(offer.get('validFrom') == start and offer.get('validThrough') == end and
+              f'{key}: {{ start: "{start}", end: "{end}" }}' in store, name, 'offer window')
+        check(f'each cost ${price} during launch, then ${msrp}' in price_faq and
+              f'data.offers.price = promo ? "{price}" : "{msrp}"' in store, name, 'launch pricing')
+        check(f'active(this.offer) ? {price} : {msrp}' in card, name, 'assistant launch price')
+        clock = datetime.fromisoformat(end).strftime('%I:%M %p').lstrip('0') + ' Pacific'
+        for copy in (description, price_faq, hero):
+            check(clock in copy and f'${launch["previousBuyerUSD"]}' in copy and
+                  'purchase email' in copy and 'Free downloads alone' in copy, name, 'offer terms')
+        check(len(doc.select(f'time[datetime="{end}"]')) == 2, name, 'offer timestamps')
+    else:
+        check(f'price: {price},' in card and 'validThrough' not in offer, name, 'assistant or offer price')
+    if 'includedUpdates' in record:
+        for copy in [faq.text, chat, description, docs[SITE + 'terms.html'].main.text]:
+            check(record['includedUpdates'] in copy, name, 'update coverage')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--write', action='store_true', help='refresh FAQ schema, cache keys and llms-full.txt')
+    write = parser.parse_args().write
+    docs = load_pages(write)
+    short = (ROOT / 'llms.txt').read_text()
+    chat = (ROOT / 'chat.js').read_text()
+    store = (ROOT / 'store.js').read_text()
+    full = ROOT / 'llms-full.txt'
+    parts = [short.strip()]
+    for url, doc in docs.items():
+        check_metadata(url, doc)
+        parts.append(f'## Page: {url}\n\n{reader_text(url, doc)}')
+    refresh(full, full.read_text(), '\n\n'.join(parts) + '\n', write)
+    # Each listening question should lead to the same destination in chat and in the FAQ.
+    for link in docs[SITE + 'faq.html'].select('#listening ~ p a[href]'):
+        if link.find_previous('h2').get('id') == 'listening':
+            check('url("' + link['href'] + '")' in chat, link['href'], 'missing assistant lesson')
+    for link in re.findall(r'\]\((https://figproaudio\.com/[^)]+)\)', short):
+        page = link.split('#')[0].split('?')[0]
+        fragment = urlsplit(link).fragment
+        check(path_for(page).is_file() and
+              (not fragment or page in docs and docs[page].find(id=fragment)), link, 'summary link')
+    placements = check_links(docs)
+    check_demos(docs, short, chat)
+    check_trial_help(docs, chat)
+    for slug, record in RELEASES.items():
+        check_release(slug, record, docs, short, chat, store)
+    print(f'{len(docs)} pages, {len(RELEASES)} releases, {placements} tagged checkout links.')
+    if errors:
+        raise SystemExit('\n'.join(errors))
+    print('All checks passed.')
+
+
+if __name__ == '__main__':
+    main()
