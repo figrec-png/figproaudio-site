@@ -244,6 +244,16 @@ Try it yourself at FigProAudio.com. Play the heavy riff and switch the plugins o
 
 Open all five plugins · Try the chorus take · Hear Wall Fuzz
 
+### Free Fig Pro Audio Listening Kit
+
+How long does the room ring after the guitar stops? Can you hear when tape comes before compression on drums? How different can the same four chords sound?
+
+Switch between seven recordings in an offline player. You can listen without plugins or use the two WAV files, FigAMP preset and MIDI chords in your DAW.
+
+[Download the Listening Kit](https://figproaudio.com/downloads/Fig-Pro-Audio-Listening-Kit.zip)ZIP · 6.8 MB
+
+Extract the whole ZIP, then open Listen.html in your browser. Keep the three plugin folders beside it.
+
 ### Eight amps, one sweet spot each
 
 Each amp is modelled from its circuit, from the gain stages to the tone stack and the power amp, and since 1.3 the tubes respond to how hard you play: dig in and they bloom and squish, roll your guitar volume back and they clean up. Every amp has a Classic Tone button that loads its sweet spot with a matched cabinet, and in 3.0 each one looks the part, with its own boutique tolex, faceplate, knobs and backdrop scene, and its real tube line-up glowing behind the panel.
@@ -1624,6 +1634,8 @@ Yes. Switch between Arp Copper Coil and Arp Starlight on the same four chords. L
 
 [Download four chords · MIDI, 120 BPM](https://figproaudio.com/downloads/lessons/Horizon-Chords.mid)Find both presets in FigMeridian
 
+Get the free Listening Kit
+
 Put the MIDI on a FigMeridian track in your DAW. In Heritage view, choose Browse / Save → Horizon to find all 100 Horizon sounds. Your DAW’s program list may show only the original 260.
 
 Fig Pro Audio · Recorded with FigMeridian 0.4.0 · Checked 20 December 2026
@@ -2250,6 +2262,16 @@ We may update these terms. The version posted here at the time of your purchase 
 
 ## Guitar recording and mixing guides
 
+### Free Fig Pro Audio Listening Kit
+
+How long does the room ring after the guitar stops? Can you hear when tape comes before compression on drums? How different can the same four chords sound?
+
+Switch between seven recordings in an offline player. You can listen without plugins or use the two WAV files, FigAMP preset and MIDI chords in your DAW.
+
+[Download the Listening Kit](https://figproaudio.com/downloads/Fig-Pro-Audio-Listening-Kit.zip)ZIP · 6.8 MB
+
+Extract the whole ZIP, then open Listen.html in your browser. Keep the three plugin folders beside it.
+
 ### Which Fig EQ should I use?
 
 FigGutEQ Free | For boomy palm mutes, shape the guitar before it hits the amp. Start with a small Bottom cut near 100 Hz. Hear Tight Low End on Steel 50
@@ -2675,6 +2697,8 @@ Switch between the two takes. At 3, 7 and 11 seconds the guitar cuts out. Listen
 [Get the .figamp preset](https://figproaudio.com/downloads/lessons/Short-Stops.figamp)
 
 [Dry guitar · WAV, 1.7 MB](https://figproaudio.com/downloads/lessons/Short-Stops-DI.wav)
+
+Get the free Listening Kit
 
 Click the preset name in FigAMP, choose Import and open Short-Stops.figamp. Find it again under Mine → Steel 50 - Short Stops. It uses a built-in cabinet. This is a new setting for this comparison, separate from Al’s video sound.
 
@@ -3191,6 +3215,8 @@ With tape first, the compressor hears the peaks that get through the tape stage.
 Drag the dry stereo loop into a 48 kHz session at 80 BPM. Leave clip gain at 0 dB and time stretching off. Repeat the four bars twice and compare the second pass so the compressor is already working.
 
 [Dry drums · WAV, 3.5 MB](https://figproaudio.com/downloads/lessons/Tape-Into-Glue-80BPM.wav)
+
+Get the free Listening Kit
 
 Tape Into Glue
 
