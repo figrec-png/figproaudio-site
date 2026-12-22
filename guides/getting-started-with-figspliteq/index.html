@@ -10,13 +10,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=Inter:wght@400;600;700;800&amp;family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=3120022ecf">
+<link rel="stylesheet" href="/style.css?v=ad04fca3c4">
 <link rel="stylesheet" href="/chat.css">
 <meta property="og:url" content="https://figproaudio.com/guides/getting-started-with-figspliteq/">
 <meta property="og:type" content="article">
 <meta property="og:description" content="Listen to the pick and the ringing chord separately, shape one EQ curve at a time and activate FigSplitEQ after the 14-day trial.">
 <meta property="og:title" content="Get Started with FigSplitEQ">
-<meta property="og:image" content="https://figproaudio.com/img/figspliteq-1.4.0.png">
+<meta property="og:image" content="https://figproaudio.com/img/figspliteq-1.4.1.jpg">
 <style>
 /* Guide-page extras, prefixed .fpa- so nothing else on the site shifts. */
 .fpa-guide .fpa-byline { margin: 0 0 28px; }
@@ -38,9 +38,9 @@
    "headline": "Get started with FigSplitEQ",
    "url": "https://figproaudio.com/guides/getting-started-with-figspliteq/",
    "mainEntityOfPage": "https://figproaudio.com/guides/getting-started-with-figspliteq/",
-   "image": "https://figproaudio.com/img/figspliteq-1.4.0.png",
+   "image": "https://figproaudio.com/img/figspliteq-1.4.1.jpg",
    "datePublished": "2026-12-12",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-22",
    "author": {
     "@id": "https://figproaudio.com/#org"
    },
@@ -134,7 +134,7 @@
 <main class="wrap page">
 <article class="fpa-guide">
 <h1>Get started with FigSplitEQ</h1>
-<p class="fpa-byline"><em>Fig Pro Audio · Version 1.4.0</em></p>
+<p class="fpa-byline"><em>Fig Pro Audio · Version 1.4.1</em></p>
 <p>Loop a few bars of clean guitar. Listen for the first click of the pick and then the sound of the strings ringing. FigSplitEQ lets you change those two sounds independently.</p>
 <h2>Install and load the plugin</h2>
 <p>Quit your DAW and <a href="https://aldana-consulting-llc.moonbase.sh/download/figspliteq">download FigSplitEQ</a>. On a Mac, run the signed package and choose AU for Logic or VST3 for a VST3 host. On Windows x64, run the VST3 installer. <strong>The Windows installer is unsigned</strong> and may trigger SmartScreen. See <a href="/support.html">installation help</a> if you’re unsure.</p>
@@ -145,6 +145,9 @@
 <p>Choose <strong>Electric Clean: Sparkle</strong> in the Guitar presets. The gold curve lifts the attack around 3 kHz. The blue curve makes a small cut at 300 Hz to clear the low mids of the ringing chord. The preset also cuts below 90 Hz and boosts the highs at 9 kHz on both parts. For a change to the pick alone, start flat and add just the 3 kHz transient band. <a href="/figspliteq.html#listen">Hear this preset on our guitar loop</a>.</p>
 <img src="/img/figspliteq-1.4.0.png" width="1925" height="1190" loading="lazy" alt="The same gold and blue curves shown on a drum bus">
 <p>Hold Option on Mac or Alt on Windows and drag one gold node to adjust only the attack. Scroll over it to change the width. Try a small move first, then compare with Bypass EQ. Master AUTO helps keep the level steady as you adjust.</p>
+<h2 id="rust-in-the-machine">Try the Rust in the Machine EQ settings</h2>
+<p>Click the preset name and open <strong>Factory → Rust in the Machine</strong>. These five track settings are part of the 125 factory presets, with Init available separately. Under <strong>EQ only</strong>, try <strong>Pulse Kick</strong> and <strong>Bass</strong> on their respective tracks. Put <strong>Rust Piston</strong> after FigMeridian’s Rust Machine Bass to hear the cut around 268 Hz. Try <strong>Wire Rhythm</strong> on the guitar and <strong>Main Output</strong> on the mix bus.</p>
+<p>EQ only keeps the output trim at 0 dB. Lower your monitors before using <strong>Match song levels</strong>. The original trims include +9.75 dB for Pulse Kick and +4.86 dB for Wire Rhythm. <a href="/figspliteq.html#rust-in-the-machine">See the five EQ settings</a>.</p>
 <h2>Save a setting and activate</h2>
 <p>For an acoustic take with noisy chord changes, try <strong>Acoustic: Spectral Finger Squeak</strong> under Guitar. Loop a chord change and use <strong>SOLO T</strong> to hear the slide. Switch the solo off and listen for the pick and the ringing strings together.</p>
 <p>Save your setting in the preset menu. For a lower delay while playing, turn on LIVE. Switch it off again for mixing.</p>
@@ -159,7 +162,7 @@
 </div>
 </footer>
 <script src="/store.js?v=22acf5f926" defer></script>
-<script src="/chat.js?v=7faf09facf" defer></script>
+<script src="/chat.js?v=11e87bc676" defer></script>
 <script src="/nav.js?v=72797b22a6" defer></script>
 </body>
 </html>

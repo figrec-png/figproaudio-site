@@ -13,11 +13,11 @@
   // ---------- Products ----------
   var P = {
     figamp: {
-      name: "FigAMP", role: "Guitar amp", page: "./", img: "img/figamp-3.5.0.jpg",
+      name: "FigAMP", role: "Guitar amp", page: "./", img: "img/figamp-3.5.1.jpg",
       price: 49, msrp: 99, priceNote: "On sale", mac: true, win: true,
-      line: "FigAMP 3.5.0 adds Black Panel spring reverb, adjustable tremolo and an FET boost. It has eight amps, official A1 & A2 .nam capture playback (with A2 Full/Lite switching on a boutique tube .NAM head), Dual-Amp stereo, 20 dual-blend cabinets, 100 presets, Overdrive, Wah, four reverbs, Practice Studio, Transpose and MIDI Learn.",
-      install: { mac: "run the installer, FigAMP-3.5.0-Mac.pkg. It's signed and notarized, asks for your Mac password and puts the Audio Unit, VST3 and standalone app in the right places.",
-        win: "run FigAMP-3.5.0-Windows-Setup.exe. The Windows installer is unsigned, so SmartScreen may show a warning. It installs the VST3 into C:\\Program Files\\Common Files\\VST3 and the standalone app into Program Files, with a Start menu entry and an uninstaller. No extra Microsoft runtime is needed." },
+      line: "FigAMP 3.5.1 adds three Rust in the Machine guitar tones. Black Panel includes spring reverb, adjustable tremolo and an FET boost. It has eight amps, official A1 & A2 .nam capture playback (with A2 Full/Lite switching on a boutique tube .NAM head), Dual-Amp stereo, 20 dual-blend cabinets, 103 presets, Overdrive, Wah, four reverbs, Practice Studio, Transpose and MIDI Learn.",
+      install: { mac: "run the installer, FigAMP-3.5.1-Mac.pkg. It's signed and notarized, asks for your Mac password and puts the Audio Unit, VST3 and standalone app in the right places.",
+        win: "run FigAMP-3.5.1-Windows-Setup.exe. The Windows installer is unsigned, so SmartScreen may show a warning. It installs the VST3 into C:\\Program Files\\Common Files\\VST3 and the standalone app into Program Files, with a Start menu entry and an uninstaller. No extra Microsoft runtime is needed." },
       activate: "click Buy / Activate at the bottom of FigAMP",
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
     },
@@ -49,22 +49,22 @@
       formats: "Mac: macOS 12 or later, Apple Silicon or Intel, Audio Unit, VST3, CLAP and standalone. Windows: 10 or 11, 64-bit, VST3, CLAP and standalone."
     },
     figspliteq: {
-      name: "FigSplitEQ", role: "Transient and tonal EQ", page: "figspliteq.html", img: "img/figspliteq-1.4.0.png",
+      name: "FigSplitEQ", role: "Transient and tonal EQ", page: "figspliteq.html", img: "img/figspliteq-1.4.1.jpg",
       offer: "split", get price() { return window.FigStore.active(this.offer) ? 49 : 99; },
       msrp: 99, mac: true, win: true,
-      line: "FigSplitEQ 1.4.0 gives attack and sustain separate EQ curves, with eight bands, spectral dynamics and 120 factory presets.",
-      install: { mac: "open the signed and notarized installer FigSplitEQ-1.4.0-Mac.pkg. Choose AU or VST3 under Customize.",
-        win: "use the FigSplitEQ-1.4.0-Windows-Setup.exe x64 VST3 installer. It is unsigned and Windows may show a SmartScreen warning." },
+      line: "FigSplitEQ 1.4.1 gives attack and sustain separate EQ curves, with eight bands, spectral dynamics and 125 factory presets plus Init. Five track settings come from Rust in the Machine.",
+      install: { mac: "open the signed and notarized installer FigSplitEQ-1.4.1-Mac.pkg. Choose AU or VST3 under Customize.",
+        win: "use the FigSplitEQ-1.4.1-Windows-Setup.exe x64 VST3 installer. It is unsigned and Windows may show a SmartScreen warning." },
       activate: "click TRIAL or choose Activate license in FigSplitEQ settings",
       formats: "AU and VST3 for macOS 12 or later on Apple silicon or Intel. VST3 on Windows x64."
     },
     figmeridian: {
-      name: "FigMeridian", role: "Two-layer synthesizer", page: "figmeridian.html", img: "img/figmeridian-heritage-2.0.0.webp",
+      name: "FigMeridian", role: "Two-layer synthesizer", page: "figmeridian.html", img: "img/figmeridian-terra-2.0.1.jpg",
       offer: "meridian", get price() { return window.FigStore.active(this.offer) ? 49 : 99; },
       msrp: 99, mac: true, win: true,
-      line: "FigMeridian 2.0.0 opens in Heritage. Play the 16 pads in Pulse Grid, preview 360 sounds in Terra or open Classic to edit both layers. In Terra, choose Return to restore your edits or Keep to use the new sound. Switching views also keeps it.",
-      install: { mac: "open the signed and notarized FigMeridian-2.0.0-Mac.pkg installer. Choose AU, VST3 or standalone under Customize.",
-        win: "use the FigMeridian-2.0.0-Windows-Setup.exe x64 VST3 and standalone installer. It is unsigned and Windows may show a SmartScreen warning." },
+      line: "FigMeridian 2.0.1 opens in Heritage. Search for Rust in the Machine in Terra to find four new sounds. Play the 16 pads in Pulse Grid, preview 364 sounds in Terra or open Classic to edit both layers. In Terra, choose Return to restore your edits or Keep to use the new sound. Switching views also keeps it.",
+      install: { mac: "open the signed and notarized FigMeridian-2.0.1-Mac.pkg installer. Choose AU, VST3 or standalone under Customize.",
+        win: "use the FigMeridian-2.0.1-Windows-Setup.exe x64 VST3 and standalone installer. It is unsigned and Windows may show a SmartScreen warning." },
       activate: "click TRIAL or ACTIVATE at the top of FigMeridian",
       formats: "AU, VST3 and standalone for macOS 11 or later on Apple silicon or Intel. VST3 and standalone on Windows x64."
     },
@@ -156,17 +156,17 @@
       } },
     { id: "scan-trial", label: "Can a DAW scan start a trial?",
       keys: ["scan start", "start the trial", "start my trial", "trial start", "scan trigger", "trial during a scan"],
-      answer: function () { return "A DAW scan can start the 14-day trial by loading FigSTRIP, FigTECH EQ, FigSplitEQ or FigMeridian. FigAMP 3.5.0 starts when you open its editor or the host prepares it for audio. <a href=\"" + url("support.html#trials") + "\">Check your trial</a>."; } },
+      answer: function () { return "A DAW scan can start the 14-day trial by loading FigSTRIP, FigTECH EQ, FigSplitEQ or FigMeridian. FigAMP 3.5.1 starts when you open its editor or the host prepares it for audio. <a href=\"" + url("support.html#trials") + "\">Check your trial</a>."; } },
     { id: "trial-ended", label: "My trial ended or I already paid",
       keys: ["trial ended", "trial expired", "trial ends", "trial expires", "after the trial", "already paid", "already bought", "paid but", "every 45 seconds", "goes silent", "stopped processing"],
       answer: function () { return "Already paid? Choose Activate inside the plugin and sign in with the email used at checkout. You keep your settings. FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed after the trial. FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. <a href=\"" + url("support.html#trial-ended") + "\">Find your activation button</a>. FigGutEQ and FigVERB have <a href=\"" + url("support.html#free-activation") + "\">free activation</a> and never expire."; } },
     { id: "trial", label: "Free trials",
       keys: ["trial", "demo", "try", "14 day", "days left", "evaluate"],
-      answer: function () { return "FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each offer a full 14-day trial. FigAMP 3.5.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
+      answer: function () { return "FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each offer a full 14-day trial. FigAMP 3.5.1 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
       cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq", "figspliteq", "figmeridian"]; } },
     { id: "meridian-updates", label: "FigMeridian updates",
       keys: ["figmeridian update", "meridian upgrades", "meridian updates", "meridian 1 x", "meridian 2 0", "meridian 2 x", "meridian purchase include", "include version 1 0", "meridian 0 4 purchase"],
-      answer: function () { return "Existing FigMeridian licences work with 2.0.0. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge."; } },
+      answer: function () { return "Existing FigMeridian licences work with 2.0.1. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge."; } },
     { id: "price", label: "Prices",
       keys: ["price", "cost", "how much", "buy", "purchase", "sale", "discount", "pay", "checkout", "cheap", "\\$"],
       answer: function () { return "Every paid plugin is a one-time purchase, not a subscription:\n" + ORDER.map(function (id) { var p = P[id]; return "• " + p.name + ": " + priceText(p); }).join("\n") + "\nMoonbase takes the payment as our reseller, and every paid plugin has a 14-day trial first."; } },
@@ -189,6 +189,11 @@
     { id: "refund", label: "Refunds",
       keys: ["refund", "money back", "return", "cancel"],
       answer: function () { return "Purchases are final, because every paid plugin has a fully featured 14-day trial as the evaluation period. Please run the trial on the computer and DAW you plan to use before you buy. If something you bought won't install, activate or run on a supported system, email " + mail + " and we'll work with you to get it running. Details are in our <a href=\"" + url("terms.html") + "\">terms</a>."; } },
+    { id: "rust-in-the-machine", label: "Find the Rust in the Machine presets",
+      keys: ["rust in the machine", "rust machine", "song presets", "rust presets", "full bore", "wire rhythm", "pulse kick", "rust piston"],
+      answer: function () {
+        return 'All 12 Rust in the Machine presets are built in.<br><a href="' + url("/#rust-in-the-machine") + '">FigAMP 3.5.1</a> · Choose the song in the drawer for Rust Machine Rhythm, Bends and Original.<br><a href="' + url("/figmeridian.html#rust-in-the-machine") + '">FigMeridian 2.0.1</a> · Search for the song in Terra for Rust Machine Bass, Brass, Stack and Kiln.<br><a href="' + url("/figspliteq.html#rust-in-the-machine") + '">FigSplitEQ 1.4.1</a> · Open Factory → Rust in the Machine for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Lower your monitors before using Match song levels.';
+      } },
     { id: "short-stops", label: "Get the Steel 50 Short Stops preset",
       keys: ["short stops", "short-stops", "steel 50 preset", "steel 50 settings", "download the steel 50", "import the steel 50", "dry guitar file"],
       answer: function () { return "In FigAMP, click the preset name, choose Import and open Short-Stops.figamp. This preset is for the 12-second comparison. Add FigVERB on Crunch Room for the second take. <a href=\"" + url("/guides/getting-started-with-figamp/#short-stops") + "\">Hear it and get the preset and dry guitar</a>."; } },
@@ -201,17 +206,18 @@
     { id: "presets", label: "Save my own presets",
       keys: ["preset", "presets", "save", "my presets", "delete preset", "presets folder", "favorite", "favourite", "my sound"],
       answer: function (p) {
-        if (p.id === "figamp") return "Click the preset name in FigAMP to browse 100 factory presets. Star a sound to add it to Favs. Choose Save to name your own sound and find it under Mine. Use Export and Import to share .figamp files. Presets live in Library › Audio › Presets › Fig Audio › FigAMP on a Mac and %APPDATA%\\Fig Audio\\FigAMP\\Presets on Windows.";
+        if (p.id === "figamp") return "Click the preset name in FigAMP to browse 103 factory presets. Select Rust in the Machine for Rhythm, Bends and Original. Star a sound to add it to Favs. Choose Save to name your own sound and find it under Mine. Use Export and Import to share .figamp files. Presets live in Library › Audio › Presets › Fig Audio › FigAMP on a Mac and %APPDATA%\\Fig Audio\\FigAMP\\Presets on Windows.";
         if (p.id === "figtecheq") return "Open PRESETS to search 150 sounds in 13 categories. Quick Fixes includes 30 starting points like Vocal Mud and Guitar Cab Fizz. Click to audition, press Enter to load and close, then use SAVE for your own settings. FOLDER shows your saved presets on disk.";
-        if (p.id === "figspliteq") return "Click the preset name to browse 120 factory presets in 12 categories, plus Init. Click SAVE to name your own setting. Find saved presets in ~/Library/Audio/Presets/Fig Audio/FigSplitEQ on Mac or %APPDATA%\\Fig Audio\\FigSplitEQ\\Presets on Windows.";
+        if (p.id === "figmeridian") return "In Terra, search all 364 presets for Rust in the Machine. Choose Keep to use one of the four sounds or Return to restore your edits. In Heritage, open Browse / Save to save your own settings.";
+        if (p.id === "figspliteq") return "Click the preset name to browse 125 factory presets in 13 categories, plus Init. Choose Factory → Rust in the Machine for the five song presets. Click SAVE to name your own setting. Find saved presets in ~/Library/Audio/Presets/Fig Audio/FigSplitEQ on Mac or %APPDATA%\\Fig Audio\\FigSplitEQ\\Presets on Windows.";
         if (p.id === "figverb") return "Open PRESETS to browse 48 sounds. Choose NEW 20 for the latest additions or search by sound or technique. MIX LOCK holds your blend as you browse. Click SAVE to name your own sound or FOLDER to find it on disk.";
-        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 100 factory presets, FigGutEQ 18, FigSTRIP 100, FigTECH EQ 150, FigSplitEQ 120 and FigVERB 48."; } },
+        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 103 factory presets, FigGutEQ 18, FigSTRIP 100, FigTECH EQ 150, FigSplitEQ 125 plus Init, FigMeridian 364 and FigVERB 48."; } },
     { id: "latency", label: "Latency for tracking",
       keys: ["latency", "delay when", "lag", "tracking", "real time", "realtime", "zero latency"],
       answer: function () { return "FigVERB adds no latency, and neither does FigGutEQ at 1x (its optional 2x and 4x oversampling adds under a tenth of a millisecond). For FigSTRIP tracking, choose Zero Latency in the gear menu. At 2x or 4x, active stereo Bass Mono adds about 14 ms and LIMIT adds a short lookahead. Check the total in the gear menu. FigTECH EQ lets you turn oversampling off while you play and keep it on for offline bounces. FigSplitEQ has a lower-latency Live mode for tracking."; } },
     { id: "figamp-tuner", label: "Tune my guitar or bass",
       keys: ["tuner", "tune silently", "tune my guitar", "tune my bass"],
-      answer: function () { return "In FigAMP 3.5.0, open Tuner and play one string at a time. Mute lets you tune silently. Close the tuner to hear the amp again."; } },
+      answer: function () { return "In FigAMP 3.5.1, open Tuner and play one string at a time. Mute lets you tune silently. Close the tuner to hear the amp again."; } },
     { id: "figamp-compare", label: "Compare two FigAMP sounds",
       keys: ["a/b", "compare tones", "compare sounds", "compare presets"],
       answer: function () { return "In FigAMP, start on A. Click A→B to copy the sound, select B and try a change. Switch between A and B to compare. The arrow overwrites the other slot."; } },
@@ -228,7 +234,7 @@
       cards: function () { return ["figverb"]; } },
     { id: "figamp-nam", label: "Can I use A1 and A2 .nam captures with cabinets in FigAMP?",
       keys: ["nam", ".nam", "a2", "a2 nam", "slimmable", "neural", "capture", "wavenet", "lstm", "convnet"],
-      answer: function () { return "In FigAMP 3.5.0, click .NAM and choose Load .NAM… to play A1 or A2 captures. Turn CAB on for an amp-only capture. Leave it off when the capture already includes the cabinet. FigAMP plays captures and does not train new ones. <a href=\"" + url("/guides/getting-started-with-figamp/#nam-routing") + "\">Choose the right CAB setting</a>."; },
+      answer: function () { return "In FigAMP 3.5.1, click .NAM and choose Load .NAM… to play A1 or A2 captures. Turn CAB on for an amp-only capture. Leave it off when the capture already includes the cabinet. FigAMP plays captures and does not train new ones. <a href=\"" + url("/guides/getting-started-with-figamp/#nam-routing") + "\">Choose the right CAB setting</a>."; },
       cards: function () { return ["figamp"]; } },
     { id: "tape-order", label: "Should tape go before or after compression on drums?",
       keys: ["tape go before", "tape go after", "tape before", "tape or compression", "tape after", "tape first", "compression first", "compressor first", "tape order"],
@@ -248,7 +254,7 @@
       cards: function () { return ["figmeridian"]; } },
     { id: "figamp-practice", label: "Practice Studio, Looper & Transpose",
       keys: ["looper", "metronome", "backing track", "practice", "transpose", "drop tune", "pitch shift", "midi", "midi learn", "dual amp", "circuit pro"],
-      answer: function () { return "FigAMP 3.5.0 includes Practice Studio (30-second pre-amp DI looper with Reamp mode, DAW-synced metronome and WAV/AIFF/MP3/FLAC backing-track player), Global Polyphonic Transpose (±12 semitones, zero extra latency at 0 st), MIDI Learn & Program Change, True Stereo Dual-Amp mode and opt-in Circuit Pro topologies."; },
+      answer: function () { return "FigAMP 3.5.1 includes Practice Studio (30-second pre-amp DI looper with Reamp mode, DAW-synced metronome and WAV/AIFF/MP3/FLAC backing-track player), Global Polyphonic Transpose (±12 semitones, zero extra latency at 0 st), MIDI Learn & Program Change, True Stereo Dual-Amp mode and opt-in Circuit Pro topologies."; },
       cards: function () { return ["figamp"]; } },
     { id: "tremolo", label: "Black Panel Vibroverb and FET",
       keys: ["tremolo", "tremolo rate", "black panel tremolo", "vibroverb", "black panel reverb", "fet", "fet boost"],
@@ -268,7 +274,7 @@
       cards: function () { return ["figamp"]; } },
     { id: "fx", label: "Wah, Overdrive, Fuzz, Phaser, Chorus, Flanger & Reverbs",
       keys: ["fuzz", "overdrive", "boost", "wah", "auto-wah", "spring", "plate", "reverb", "chorus", "figchorus", "flanger", "flange", "phaser", "light phase", "modulation", "wall of sound"],
-      answer: function () { return "FigAMP 3.5.0 has a six-pedal board on PRE: Studio Comp (with Opto 2A), Inductor Wah (Expression, Envelope and LFO), Wall Fuzz, 3-mode Overdrive/Boost (Green 808, Gold Drive, Studio Boost + Tight), Phase 4-Stage (with Light Phase) and Console Pre (Brit 73, NY 312, Brit 4K, London A). After the amp and Dual Cab/IR Blender there's a 7-band graphic EQ with live spectrum, plus FigChorus, Flanger, Stereo Shift doubler, Delay and four reverbs (Legacy Hall, Studio Room, Vintage Spring and Studio Plate)."; },
+      answer: function () { return "FigAMP 3.5.1 has a six-pedal board on PRE: Studio Comp (with Opto 2A), Inductor Wah (Expression, Envelope and LFO), Wall Fuzz, 3-mode Overdrive/Boost (Green 808, Gold Drive, Studio Boost + Tight), Phase 4-Stage (with Light Phase) and Console Pre (Brit 73, NY 312, Brit 4K, London A). After the amp and Dual Cab/IR Blender there's a 7-band graphic EQ with live spectrum, plus FigChorus, Flanger, Stereo Shift doubler, Delay and four reverbs (Legacy Hall, Studio Room, Vintage Spring and Studio Plate)."; },
       cards: function () { return ["figamp"]; } },
     { id: "resize", label: "Resize the FigAMP window",
       keys: ["resize", "window size", "bigger", "smaller", "too big", "too small", "scale", "zoom", "size button"],
@@ -283,7 +289,7 @@
       cards: function () { return ["figstrip"]; } },
     { id: "compare", label: "How do the plugins differ?",
       keys: ["difference", "differ", "compare", "versus", " vs ", "which eq", "both eq", "guteq or", "tech eq or", "which one"],
-      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigSplitEQ shapes attack and sustain with separate EQ curves.\n• FigMeridian is a two-layer synthesizer with 360 presets (including 180 industrial sounds and the 100-preset Horizon expansion).\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
+      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigSplitEQ shapes attack and sustain with separate EQ curves.\n• FigMeridian is a two-layer synthesizer with 364 presets (including 182 industrial sounds and the 100-preset Horizon expansion).\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
       intents: true },
     { id: "human", label: "Talk to a person",
       keys: ["human", "person", "contact", "email", "support", "help me", "agent", "talk", "someone"],
@@ -512,7 +518,7 @@
       return reply(function () { answerFaq(byId("trial-ended"), prod); });
     // A specific sound takes precedence over generic words such as "presets".
     if (best && (best.id === "presets" || best.id === "amps" || best.id === "figamp-practice")) {
-      var sound = ["short-stops", "tape-preset", "horizon-midi", "horizon-chords"].find(function (id) {
+      var sound = ["rust-in-the-machine", "short-stops", "tape-preset", "horizon-midi", "horizon-chords"].find(function (id) {
         return score(t, byId(id).keys);
       });
       if (sound) return reply(function () { answerFaq(byId(sound), prod); });

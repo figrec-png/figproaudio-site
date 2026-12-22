@@ -4,13 +4,13 @@
 
 ## Products
 
-- [FigAMP](https://figproaudio.com/) is a guitar and bass amp simulator for Mac and Windows. Version 3.5.0 adds [Black Panel Vibroverb](https://figproaudio.com/#new35) with an independent spring tank, adjustable tremolo speed and intensity, and a switchable FET input. It includes official A1 & A2 .nam Neural Amp Modeler v0.5.x–v0.7.0 capture playback (A2 Full & A2 Lite slimmable tiers via the A2 fast path, WaveNet, LSTM, ConvNet, Linear and Sequential) on a boutique alligator-tolex tube .NAM head with faceplate capture readout, True Stereo Dual-Amp mode with phase-coherent Clean DI blend, opt-in Circuit Pro stage-by-stage tube topologies (on Chime 30, Black Panel and Hot 20, plus full circuit modelling on Brit 45), Practice Studio (30-second pre-amp DI looper with Reamp mode, DAW-synced metronome and WAV/AIFF/MP3/FLAC backing-track player), Global Polyphonic Transpose (±12 semitones, zero extra latency at 0 st), MIDI Learn & Program Change, 3-mode Overdrive/Boost, Inductor Wah/Auto-Wah, Dual Cabinet & IR Blender with phase alignment and Low/High Cut filters, four reverbs (Legacy Hall, Studio Room, Vintage Spring, Studio Plate), Input Auto-Calibrate, global section locks, 100 level-matched presets, favourites, A/B comparison, undo and redo, a chromatic tuner with mute, and .figamp preset sharing with optional embedded cabinet IRs. The eight amps are Singer, Brit 45, Chime 30, Black Panel, Hot 20, Liquid 100, Cali V and Steel 50. Each has a Classic Tone button. Choose from 18 guitar cabinets, two bass cabinets or custom WAV/AIFF impulse responses. Bass Mode and DI Blend let you mix in the original bass. Other features include Black Panel tremolo, five mic positions on the matched Liquid 100 cabinet, four console preamps, Studio Comp with Opto 2A, Wall Fuzz, Phase 4-Stage, graphic EQ, FigChorus, Flanger, Stereo Shift and tempo-synced delay. AU on Mac, VST3 and standalone on both platforms. $49 (MSRP $99). [Buy FigAMP](https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&utm_medium=reference&utm_campaign=figamp_site&utm_content=llms_catalog) or [download the 14-day trial](https://aldana-consulting-llc.moonbase.sh/download/figamp).
+- [FigAMP](https://figproaudio.com/) is a guitar and bass amp simulator for Mac and Windows. Version 3.5.1 adds [three Rust in the Machine tones](https://figproaudio.com/#rust-in-the-machine) including Rust Machine Rhythm, Rust Machine Bends and Rust Machine Original. FigAMP also includes [Black Panel Vibroverb](https://figproaudio.com/#new35) with an independent spring tank, adjustable tremolo speed and intensity, and a switchable FET input. It includes official A1 & A2 .nam Neural Amp Modeler v0.5.x–v0.7.0 capture playback (A2 Full & A2 Lite slimmable tiers via the A2 fast path, WaveNet, LSTM, ConvNet, Linear and Sequential) on a boutique alligator-tolex tube .NAM head with faceplate capture readout, True Stereo Dual-Amp mode with phase-coherent Clean DI blend, opt-in Circuit Pro stage-by-stage tube topologies (on Chime 30, Black Panel and Hot 20, plus full circuit modelling on Brit 45), Practice Studio (30-second pre-amp DI looper with Reamp mode, DAW-synced metronome and WAV/AIFF/MP3/FLAC backing-track player), Global Polyphonic Transpose (±12 semitones, zero extra latency at 0 st), MIDI Learn & Program Change, 3-mode Overdrive/Boost, Inductor Wah/Auto-Wah, Dual Cabinet & IR Blender with phase alignment and Low/High Cut filters, four reverbs (Legacy Hall, Studio Room, Vintage Spring, Studio Plate), Input Auto-Calibrate, global section locks, 103 factory presets, favourites, A/B comparison, undo and redo, a chromatic tuner with mute, and .figamp preset sharing with optional embedded cabinet IRs. The eight amps are Singer, Brit 45, Chime 30, Black Panel, Hot 20, Liquid 100, Cali V and Steel 50. Each has a Classic Tone button. Choose from 18 guitar cabinets, two bass cabinets or custom WAV/AIFF impulse responses. Bass Mode and DI Blend let you mix in the original bass. Other features include Black Panel tremolo, five mic positions on the matched Liquid 100 cabinet, four console preamps, Studio Comp with Opto 2A, Wall Fuzz, Phase 4-Stage, graphic EQ, FigChorus, Flanger, Stereo Shift and tempo-synced delay. AU on Mac, VST3 and standalone on both platforms. $49 (MSRP $99). [Buy FigAMP](https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&utm_medium=reference&utm_campaign=figamp_site&utm_content=llms_catalog) or [download the 14-day trial](https://aldana-consulting-llc.moonbase.sh/download/figamp).
 - [FigGutEQ](https://figproaudio.com/figguteq.html): the guitar-only EQ, built to sit next to FigAMP. Eight bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut) with frequency and note readouts; Pick Attack (boost or cut only on the pick transient); Tuning Lock (marks open strings and moves the low end with the tuning, Standard E down to 8-string F#); resizable Precision editor with individual IN and OUT traces, spectrum Hold and note and level readouts; zero latency with optional 2x/4x oversampling; STEREO/MONO switch with L/R meters; 18 presets, each in a PRE AMP and a POST AMP version. Version 1.3.0. Price: free, activated once with a free account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figguteq.
 - [FigSTRIP](https://figproaudio.com/figstrip.html) 1.3.0 is a channel strip for tracks and buses. Drag the Preamp, Filters, Dynamics, Color EQ, G EQ and Tape into any order. Use parallel compression, an external sidechain, 25 ms release, a gate or expander, Width, linear-phase Bass Mono, Auto Gain, Mix and a linked final sample limiter. Choose 2× or 4× oversampling or Zero Latency for tracking. There are 100 searchable factory presets, including 48 additions. AU on Mac, VST3 and standalone on Mac and Windows. [Try every feature free for 14 days](https://aldana-consulting-llc.moonbase.sh/download/figstrip) without signing in. The trial starts on first load, including a DAW scan. [Buy FigSTRIP](https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&utm_medium=reference&utm_campaign=figstrip_site&utm_content=llms_catalog) for $39 at launch (MSRP $79). [Take the blind test](https://figproaudio.com/figstrip.html#listen-chords) on three guitar performances and a drum loop. Each round shuffles two level-matched FigSTRIP versions and one bypass.
 - [Free SSL UC1 user map](https://figproaudio.com/figstrip.html#uc1) for FigSTRIP 1.3.0 in SSL 360° Link. The beta covers 42 controls in Channel mode with stereo linking. The Mac VST3 assignments were tested. Link import, Windows and UC1 hardware operation remain unverified.
 - [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modelled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Each unit has optional BODY, DIP and PRESENCE bands and high-pass and low-pass filters. The analog panel includes a response display, INPUT, compensated DRIVE, MIX, WIDTH, pair variance, optional hum and noise, and up to 8x oversampling with separate offline settings. MATCH measures three seconds of active audio and holds the trim. Hold MID or SIDE to monitor in stereo. There are 150 searchable presets in 13 categories, including 30 Quick Fixes, plus A/B, copy and paste. Audio Unit, VST3, CLAP and standalone on macOS 12 or later (Apple silicon or Intel). VST3, CLAP and standalone on Windows 10 or 11 x64. Version 1.3.0. Introductory price $49 (MSRP $99). Buy at https://aldana-consulting-llc.moonbase.sh/buy/figtecheq?utm_source=figproaudio&utm_medium=reference&utm_campaign=figtecheq_site&utm_content=llms_catalog. Download the trial at https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
-- [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 360 factory presets, including 180 industrial sounds and the 100-preset Horizon expansion (50 dark industrial, 50 melodic), plus a 16-step sequencer and an arpeggiator. [Switch between four views](https://figproaudio.com/figmeridian.html#views) to explore Heritage, Pulse Grid, Terra and Classic. [Hear two Horizon presets](https://figproaudio.com/figmeridian.html#horizon) or [compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 2.0.0 runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. After the trial, FigMeridian goes silent until activation. Existing FigMeridian licences work with 2.0.0. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge. Launch price $49 until January 11, 2027 at 4:20 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
-- [FigSplitEQ](https://figproaudio.com/figspliteq.html) separates attack and sustain for independent EQ and dynamics. Version 1.4.0 improves separation, Natural and Linear phase modes, Auto Gain and Band Solo. It includes 120 factory presets in 12 categories, a 14-day trial and a perpetual licence. Launch price $49 until January 11, 2027 at 3:40 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figspliteq/).
+- [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 364 factory presets, including 182 industrial sounds and the 100-preset Horizon expansion (50 dark industrial, 50 melodic), plus a 16-step sequencer and an arpeggiator. [Switch between four views](https://figproaudio.com/figmeridian.html#views) to explore Heritage, Pulse Grid, Terra and Classic. [Hear two Horizon presets](https://figproaudio.com/figmeridian.html#horizon) or [compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 2.0.1 adds [four Rust in the Machine sounds](https://figproaudio.com/figmeridian.html#rust-in-the-machine) in Terra. Search for Rust Machine Bass, Rust Machine Brass, Rust Machine Stack or Rust Machine Kiln. [Download FigMeridian](https://aldana-consulting-llc.moonbase.sh/download/figmeridian). It runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. After the trial, FigMeridian goes silent until activation. Existing FigMeridian licences work with 2.0.1. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge. Launch price $49 until January 11, 2027 at 4:20 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
+- [FigSplitEQ](https://figproaudio.com/figspliteq.html) separates attack and sustain for independent EQ and dynamics. Version 1.4.1 adds [Rust in the Machine EQ presets](https://figproaudio.com/figspliteq.html#rust-in-the-machine) for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Choose EQ only for 0 dB output trim or Match song levels for the original trims. [Download FigSplitEQ](https://aldana-consulting-llc.moonbase.sh/download/figspliteq) for 125 factory presets in 13 categories plus Init, Natural and Linear phase modes, Auto Gain and Band Solo. Includes a 14-day trial and a perpetual licence with purchase. Launch price $49 until January 11, 2027 at 3:40 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figspliteq/).
 - [FigVERB](https://figproaudio.com/figverb.html) is a free guitar reverb for macOS 11 or later (Audio Unit and VST3, Apple silicon or Intel) and Windows (64-bit VST3). Version 1.2.0 has 48 presets including 20 new sounds in Hall, Plate, Room, Chamber and Ambience. Shape controls Stereo In, Width, Early, High Cut and ducking Release. The Tail graph adjusts Decay and Tone. Use Pre-Delay, Size, wet Low Cut, Mod, Duck, Mix, Output and Bypass. Mix Lock keeps your blend while browsing. Zero added latency, mono or stereo input, 44.1 to 192 kHz. Activate with a free account. [Hear all 48 presets](https://figproaudio.com/figverb.html#presets) or [download the plugin](https://aldana-consulting-llc.moonbase.sh/download/figverb).
 
 ## Listen before downloading
@@ -48,7 +48,7 @@
 
 [Trial ended or already paid?](https://figproaudio.com/support.html#trial-ended) Activate with the email used at checkout. Settings are kept. [Free activation help](https://figproaudio.com/support.html#free-activation) is for FigGutEQ and FigVERB, with no time limit.
 
-FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days with every feature. FigAMP 3.5.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. No sign-in or purchase is needed. When the trial ends, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your sessions and settings are kept. FigGutEQ and FigVERB require a free account and have no time limit. Choose ACTIVATE FREE in the plugin, then sign in or create an account. [Fix a missing free license](https://figproaudio.com/support.html#free-activation). After purchase, activate with your Fig Pro Audio account in the plugin. [Trial help](https://figproaudio.com/support.html#trials).
+FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days with every feature. FigAMP 3.5.1 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. No sign-in or purchase is needed. When the trial ends, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your sessions and settings are kept. FigGutEQ and FigVERB require a free account and have no time limit. Choose ACTIVATE FREE in the plugin, then sign in or create an account. [Fix a missing free license](https://figproaudio.com/support.html#free-activation). After purchase, activate with your Fig Pro Audio account in the plugin. [Trial help](https://figproaudio.com/support.html#trials).
 
 ## Also on
 
@@ -80,11 +80,11 @@ Watch Full Bore
 
 Full music video
 
-FigAMP 3.5.0 · Guitar & bass
+FigAMP 3.5.1 · Guitar & bass
 
 ## Classic amp tone, without the hassle.
 
-Pick one of eight amps, load a .nam capture or try 100 level-matched presets. Black Panel now has spring reverb, adjustable tremolo and an FET boost.
+Choose from eight amps and 103 factory presets, or load your own .nam capture. Try the Rust in the Machine guitars on Liquid 100 and Black Panel.
 
 Compare tones One riff · matched levels
 
@@ -125,6 +125,26 @@ Transient and tonal EQ
 Two-layer synthesizer
 
 Free guitar reverb
+
+FigAMP 3.5.1 · 3 guitar presets
+
+### Rust in the Machine
+
+Click the preset name and choose Rust in the Machine. Try the same riff through both Liquid 100 settings, then switch to Black Panel for the lead.
+
+- Rust Machine Rhythm pairs Liquid 100 with a Brit 73 preamp and a British 60W 4×12 cabinet.
+
+- Rust Machine Bends adds overdrive, a slow phaser and stereo shift to Black Panel.
+
+- Rust Machine Original pairs Liquid 100 with the single-mic cabinet capture from the recording. The capture comes with FigAMP.
+
+See the three guitar presets
+
+Browsing keeps your input and output levels. To recall the session gain, lower your monitors, unlock the sections and check Match song levels before each selection. Bends adds 7.1 dB of input gain.
+
+Download FigAMP 3.5.1
+
+More from the song · FigMeridian · FigSplitEQ
 
 Seven plugins · two free · five with free trials
 
@@ -344,7 +364,7 @@ Phaser on Brit 45
 
 We ran the same dry guitar take through Hot 20 and Liquid 100 with the FET input on. Hot 20 uses the NY 312 preamp, a 4×12 Hot Rod 20W cabinet and a touch of delay. Liquid 100, Cali V and Steel 50 use the Brit 73 preamp and British 4×12 cabinets. On Liquid 100, the stereo Doubler widens the single guitar. The Black Panel demos use Classic Clean with the NY 312 console preamp, Drive at 3 and Level at 0 dB. For the Tremolo demo, we set Rate to 3.2 Hz, Room Size to 7.1 and Mix to 37.5%. For FigChorus on Black Panel, we set Rate to 0.77 Hz and Mix to 85%, with light compression, a 16% Doubler mix and a 324 ms delay. The Flanger and Phaser demos use the clean riff on Brit 45. For Wall Fuzz on Liquid 100, we switched off the FET input and set Sustain to 8.1, amp Gain to 2.5 and the stereo Doubler mix to 30%.
 
-New in FigAMP 3.5.0
+Black Panel · Spring reverb and tremolo
 
 ### Black Panel Vibroverb
 
@@ -382,7 +402,7 @@ Load an A1 or A2 capture on the left. Turn on Dual Amp and choose Black Panel on
 
 - Select Black Panel on both sides and unlink the cabinets. Try a 1×12 on the left and a 4×10 on the right. Each amp has its own spring tank and both follow the same tremolo pulse.
 
-- The FET input feeds both amps. Older Black Panel sessions open with FET off, Reverb at zero and the original tremolo intensity of 6.5. Your existing FigAMP license works with 3.5.0.
+- The FET input feeds both amps. Older Black Panel sessions open with FET off, Reverb at zero and the original tremolo intensity of 6.5. Your existing FigAMP license works with 3.5.1.
 
 #### Play A1 & A2 .nam captures
 
@@ -446,11 +466,11 @@ Record a 30-second pre-amp DI loop to audition amps and .NAM captures hands-free
 
 - An amp head for every amp. Each amp has its own boutique tolex, faceplate, knobs and backdrop scene, so you always know which one you're playing, with its tubes lit behind the panel. New in 3.0
 
-- 100 factory presets. Browse by amp, style and gain, or choose Bass to see sounds for all eight amps.
+- 103 factory presets. Browse by amp, style and gain, or choose Bass to see sounds for all eight amps.
 
 - Save your own presets. Click the preset name and choose Save. Select Mine to see your sounds in the plugin or standalone app.
 
-- Level-matched amps and presets, so switching never jumps in volume. Every guitar preset is now level-matched on real guitar, so cleans and driven sounds sit close together in loudness, without changing how they play. New in 1.5.3
+- Compare tones at similar levels. For the song presets, leave Match song levels off to keep your own input and output settings.
 
 - Smooth, open high gain with no fizz. 8x oversampling at 44.1 and 48 kHz keeps high lead notes clean, and the high-gain amps keep more of their top end. New in 1.5
 
@@ -502,17 +522,17 @@ Hear all 48 presets
 
 New · Transient and tonal EQ
 
-### FigSplitEQ 1.4.0
+### FigSplitEQ 1.4.1
 
-Bring out the pick without brightening the chord. Take the ring out of a snare and keep the crack. Shape attack and sustain separately in eight bands, with 50 new presets to try.
+Bring out the pick without brightening the chord. Take the ring out of a snare and keep the crack. Try 125 factory presets plus Init, including five EQ settings from Rust in the Machine.
 
 Hear FigSplitEQ
 
-Version 2.0.0 · Two-layer synthesizer
+Version 2.0.1 · Two-layer synthesizer
 
-### Meet FigMeridian 2.0
+### Meet FigMeridian
 
-Shape a chord in Heritage, play the pads in Pulse Grid or explore 360 presets in Terra. Classic keeps the full editor close at hand. Every part of Night Shift, from the kick to the last metallic hit, comes from FigMeridian.
+Shape a chord in Heritage, play the pads in Pulse Grid or explore 364 presets in Terra, including four sounds from Rust in the Machine. Classic keeps the full editor close at hand. Every part of Night Shift, from the kick to the last metallic hit, comes from FigMeridian.
 
 See the four views
 
@@ -541,6 +561,8 @@ Download the free 14-day trial
 No sign-in. The 14-day trial starts when you open the editor or your host prepares FigAMP to play audio.
 
 macOS 11+ · AU, VST3, standalone Windows 10/11 x64 · VST3, standalone · Unsigned installer
+
+Installer checksums and release notes
 
 Add FigGutEQ, the guitar-only EQ built to sit next to FigAMP.
 
@@ -1462,7 +1484,7 @@ Try every feature for 14 days without signing in. After purchase, activate with 
 
 ## Shape the attack. Keep the body.
 
-FigSplitEQ gives the pick and the ringing chord their own EQ curves. Bring the pick forward without making the whole guitar brighter.
+FigSplitEQ 1.4.1 gives the pick and the ringing chord their own EQ curves. Bring out the pick without brightening the chord, or start with one of 125 factory presets.
 
 Download 14-day free trial
 
@@ -1474,7 +1496,31 @@ No sign-in. The 14-day trial starts on first load, which can include a DAW scan.
 
 macOS 12+ · AU, VST3 Windows x64 · VST3 · Unsigned installer
 
-First session guide · Compare five EQ settings · New in 1.4.0 · Requirements
+First session guide · Compare five EQ settings · Rust in the Machine presets · How the split works · Requirements
+
+FigSplitEQ 1.4.1 · 5 track presets
+
+### Rust in the Machine
+
+Open Factory → Rust in the Machine. Start with EQ only to try the curves with the output trim at 0 dB.
+
+- Pulse Kick adds punch at 89 Hz and definition at 800 Hz.
+
+- Bass cuts the low mids and brings out the attack at 850 Hz.
+
+- Rust Piston makes room for the bass by cutting the synth around 268 Hz.
+
+- Wire Rhythm uses dynamic EQ at 110 Hz and 4.4 kHz to smooth sustained guitar chords.
+
+- Main Output lifts the lows and highs and softens sustained mids across the mix.
+
+See the Rust Piston curves
+
+Lower your monitors before using Match song levels. It recalls the session trims, including +9.75 dB for Pulse Kick and +4.86 dB for Wire Rhythm.
+
+Download FigSplitEQ 1.4.1
+
+More from the song · FigAMP · FigMeridian
 
 Listen to the split
 
@@ -1494,7 +1540,7 @@ Yes. Start flat and lift the transient curve 3 dB at 3 kHz. Leave the tonal curv
 
 Now cut 2 dB at 300 Hz on the tonal curve. Listen for less weight as the strings ring. Compare both moves together with Electric Clean: Sparkle. The full preset also rolls off lows below 90 Hz and adds treble to both parts.
 
-Fig Pro Audio · FigSplitEQ 1.4.0 · Checked 20 December 2026
+Fig Pro Audio · Recorded with version 1.4.0 of FigSplitEQ · Checked 20 December 2026
 
 #### Recreate the five passes
 
@@ -1544,13 +1590,13 @@ Use a reference to shape the attack and sustain separately. Try matching the sna
 
 - Live mode for lower latency while tracking
 
-- 120 factory presets, A/B comparison and Auto Gain
+- 125 factory presets plus Init, A/B comparison and Auto Gain
 
-New in 1.4.0
+Inside FigSplitEQ
 
 ### Hear where the pick ends and the note begins
 
-The new split follows quick attacks and low notes at different speeds. Normal mode keeps the same latency as before. Your licence and all 70 original presets still work.
+The split follows quick attacks and low notes at different speeds. Normal mode keeps the same latency as before. Your licence and all 120 previous presets still work.
 
 Separation
 
@@ -1572,9 +1618,9 @@ Band Solo follows the filter shape and pan position. Stereo placement changes fa
 
 Presets
 
-#### 50 new starting points
+#### Start with a track
 
-Try Acoustic: Spectral Finger Squeak on a close guitar mic or Lead Vocal: Spectral De-Ess on a bright vocal. The library now has 120 presets in 12 categories, plus Init.
+Try Acoustic: Spectral Finger Squeak on a close guitar mic or Lead Vocal: Spectral De-Ess on a bright vocal. The library now has 125 presets in 13 categories, plus Init.
 
 ### Get FigSplitEQ
 
@@ -1612,7 +1658,7 @@ Try every feature for 14 days from first load, which can happen during a DAW sca
 
 ## Hold a chord. Hear it move.
 
-FigMeridian 2.0.0 opens in Heritage. Shape a chord with the big filter dial, then take it to Pulse Grid or Terra. Hear the synth on every part of Night Shift.
+FigMeridian 2.0.1 opens in Heritage. Explore 364 presets in Terra, including four sounds from Rust in the Machine. Hear the synth on every part of Night Shift.
 
 Hear Horizon ↓
 
@@ -1646,7 +1692,29 @@ No sign-in. The 14-day trial starts on first load, which can include a DAW scan.
 
 macOS 11+ · AU, VST3, standalone Windows x64 · VST3, standalone · Unsigned installer
 
-First session guide · 2.0.0 requirements
+First session guide · 2.0.1 requirements
+
+FigMeridian 2.0.1 · 4 synth presets
+
+### Rust in the Machine
+
+Open Terra and search for Rust in the Machine. Hold a note while you switch sounds, then choose Keep to load your favourite.
+
+- Rust Machine Bass plays the Rust Piston synth part before the track EQ and compression.
+
+- Rust Machine Brass brings in low brass with a soft filter swell.
+
+- Rust Machine Stack layers the synth parts on one keyboard.
+
+- Rust Machine Kiln turns the pulse into a sequence you can play.
+
+See the four sounds in Terra
+
+Choose Return to restore your edits. If your DAW lists only 260 programs, use the browser inside FigMeridian to find all 364 sounds.
+
+Download FigMeridian 2.0.1
+
+More from the song · FigAMP · FigSplitEQ
 
 100 Horizon presets · 50 industrial and 50 melodic
 
@@ -1690,7 +1758,7 @@ Play Arp Copper Coil in Pulse Grid. Set Cycle to 3 and listen to the accent move
 
 - Switch between Compare 1 and 2 and undo up to 64 edits
 
-Terra · 360 presets · 180 industrial
+Terra · 364 presets · 182 industrial
 
 ### Try a new sound without losing your edits
 
@@ -1704,7 +1772,7 @@ Launch price
 
 $49 (MSRP $99)
 
-One-time purchase. Your existing FigMeridian licence works with 2.0.0. Update terms
+One-time purchase. Your existing FigMeridian licence works with 2.0.1. Update terms
 
 $49 until January 11, 2027 at 4:20 PM Pacific, then $99. Already bought a paid Fig Pro Audio plugin? Sign in at checkout with your purchase email for $39 until the same deadline. Free downloads alone don’t qualify.
 
@@ -1772,9 +1840,13 @@ Yes. In FigMeridian, open Browse / Save in Heritage view and select Horizon. Try
 
 ### Try the demos in your DAW
 
+#### How do I load the Rust in the Machine presets?
+
+All 12 presets come with the plugins. In FigAMP 3.5.1, choose Rust in the Machine in the preset drawer for three guitar tones. In FigMeridian 2.0.1, search for the song in Terra to find four synth sounds. In FigSplitEQ 1.4.1, open Factory → Rust in the Machine for five track settings. Lower your monitors before choosing Match song levels in FigAMP or FigSplitEQ.
+
 #### How do I import the Steel 50 Short Stops preset into FigAMP?
 
-Download Short Stops and the dry guitar. In FigAMP 3.5.0, click the preset name, choose Import and open Short-Stops.figamp. The preset uses a built-in cabinet. Add free FigVERB after FigAMP and load Crunch Room for the take with reverb.
+Download Short Stops and the dry guitar. In FigAMP 3.5.1, click the preset name, choose Import and open Short-Stops.figamp. The preset uses a built-in cabinet. Add free FigVERB after FigAMP and load Crunch Room for the take with reverb.
 
 #### Where can I find Tape Into Glue in FigSTRIP?
 
@@ -1824,7 +1896,7 @@ Yes. In FigGutEQ or FigVERB, choose ACTIVATE FREE and sign in with a free accoun
 
 #### Can a DAW scan start my trial?
 
-Yes, a scan can load a paid plugin. FigAMP 3.5.0 starts when its editor opens or the host prepares it for audio. Check what starts each trial.
+Yes, a scan can load a paid plugin. FigAMP 3.5.1 starts when its editor opens or the host prepares it for audio. Check what starts each trial.
 
 #### How much do Fig plugins cost?
 
@@ -1836,7 +1908,7 @@ No. You buy once and activate by signing in with your Fig Pro Audio account insi
 
 #### Is there a free trial?
 
-Yes. FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days with every feature. FigAMP 3.5.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. No sign-in or purchase is needed. When the trial ends, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your sessions and settings are kept. FigGutEQ and FigVERB are free with a free account and have no time limit.
+Yes. FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days with every feature. FigAMP 3.5.1 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. No sign-in or purchase is needed. When the trial ends, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your sessions and settings are kept. FigGutEQ and FigVERB are free with a free account and have no time limit.
 
 #### What if my trial ended but I already paid?
 
@@ -1848,7 +1920,7 @@ Each licence is perpetual and allows 2 machine activations on your own computers
 
 #### Which updates are included with FigMeridian?
 
-Existing FigMeridian licences work with 2.0.0. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge.
+Existing FigMeridian licences work with 2.0.1. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge.
 
 #### Do you give refunds?
 
@@ -1994,7 +2066,7 @@ FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days w
 
 #### Why did my trial start early or show as expired?
 
-FigAMP 3.5.0 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Downloading the installer alone doesn’t start the clock. If the remaining time looks wrong, check that your computer can save files in your user account. Email support@figproaudio.com with the plugin name and version, your operating system, your DAW and the message you see.
+FigAMP 3.5.1 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Downloading the installer alone doesn’t start the clock. If the remaining time looks wrong, check that your computer can save files in your user account. Email support@figproaudio.com with the plugin name and version, your operating system, your DAW and the message you see.
 
 Using FigGutEQ or FigVERB? Click ACTIVATE FREE in the plugin and sign in or create a free account. There’s no time limit.
 
@@ -2002,17 +2074,21 @@ Ready to listen? Import a Steel 50 preset · Find Tape Into Glue · Play the Hor
 
 ### Installing
 
+Get the installers with the Rust in the Machine presets.
+
+FigAMP 3.5.1 · FigMeridian 2.0.1 · FigSplitEQ 1.4.1
+
 #### What if I see a security warning?
 
 All seven current Windows installers are unsigned, so Windows may show a warning. Aldana Consulting, LLC signs the Mac installers and Apple notarizes them. If your computer blocks the installer or you’re unsure about a warning, stop and email support@figproaudio.com with the filename and the exact message. Leave your security settings in place.
 
 #### Mac (FigAMP)
 
-Run the downloaded installer, FigAMP-3.5.0-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. It asks for your Mac password and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.
+Run the downloaded installer, FigAMP-3.5.1-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. It asks for your Mac password and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.
 
 #### Windows (FigAMP)
 
-Run the downloaded installer, FigAMP-3.5.0-Windows-Setup.exe. It installs FigAMP.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigAMP, with a Start menu entry and an uninstaller. No separate Microsoft runtime download is needed. Restart your DAW and rescan plugins if it asks.
+Run the downloaded installer, FigAMP-3.5.1-Windows-Setup.exe. It installs FigAMP.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigAMP, with a Start menu entry and an uninstaller. No separate Microsoft runtime download is needed. Restart your DAW and rescan plugins if it asks.
 
 #### Mac (FigGutEQ)
 
@@ -2036,11 +2112,11 @@ Get the free beta map and printable guide. Use the FigSTRIP VST3 in SSL 360° Li
 
 #### Mac (FigSplitEQ)
 
-Quit your DAW and open FigSplitEQ-1.4.0-Mac.pkg. The signed and notarized package installs AU and VST3 on Apple silicon or Intel Macs running macOS 12 or later. Choose Customize to select formats.
+Quit your DAW and open FigSplitEQ-1.4.1-Mac.pkg. The signed and notarized package installs AU and VST3 on Apple silicon or Intel Macs running macOS 12 or later. Choose Customize to select formats.
 
 #### Windows (FigSplitEQ)
 
-FigSplitEQ-1.4.0-Windows-Setup.exe is unsigned. Windows may display a SmartScreen warning. The installer includes VST3 for x64 hosts. If you’re unsure about a warning, contact support before continuing.
+FigSplitEQ-1.4.1-Windows-Setup.exe is unsigned. Windows may display a SmartScreen warning. The installer includes VST3 for x64 hosts. If you’re unsure about a warning, contact support before continuing.
 
 #### How does FigSplitEQ launch pricing work?
 
@@ -2048,11 +2124,11 @@ $49 until January 11, 2027 at 3:40 PM Pacific, then $99. Already bought a paid F
 
 #### Mac (FigMeridian)
 
-Quit your DAW and open FigMeridian-2.0.0-Mac.pkg. The signed and notarized package installs AU, VST3 and the standalone instrument on Apple silicon or Intel Macs running macOS 11 or later. Choose Customize to select formats.
+Quit your DAW and open FigMeridian-2.0.1-Mac.pkg. The signed and notarized package installs AU, VST3 and the standalone instrument on Apple silicon or Intel Macs running macOS 11 or later. Choose Customize to select formats.
 
 #### Windows (FigMeridian)
 
-FigMeridian-2.0.0-Windows-Setup.exe is unsigned. Windows may display a SmartScreen warning. The installer includes VST3 and the standalone synth for Windows x64. If you’re unsure about a warning, contact support before continuing.
+FigMeridian-2.0.1-Windows-Setup.exe is unsigned. Windows may display a SmartScreen warning. The installer includes VST3 and the standalone synth for Windows x64. If you’re unsure about a warning, contact support before continuing.
 
 #### How does FigMeridian launch pricing work?
 
@@ -2682,7 +2758,7 @@ Related guides: How to record a clean DI guitar signal · How to dial an amp sim
 
 ## How to get started with FigAMP
 
-By Al, developer of FigAMP · Version 3.5.0
+By Al, developer of FigAMP · Version 3.5.1
 
 Hear and download a Steel 50 preset · Already have a .nam file? Choose the right cabinet setting.
 
@@ -2692,7 +2768,7 @@ FigAMP is built so you can pick an amp, press one button and play. This guide wa
 
 Download the free 14-day trial. Run the installer, then restart your DAW and let it rescan plugins if it asks. On a Mac, LUNA and Logic use the Audio Unit version and most other DAWs use VST3; on Windows it's VST3. The Support page has the details for each system.
 
-Load FigAMP on a track and look for TRIAL with the days remaining. You can use every feature without signing in. FigAMP 3.5.0 starts the trial when you first open its editor or your host prepares it to play audio. Trouble starting the trial?
+Load FigAMP on a track and look for TRIAL with the days remaining. You can use every feature without signing in. FigAMP 3.5.1 starts the trial when you first open its editor or your host prepares it to play audio. Trouble starting the trial?
 
 Put FigAMP on a mono audio track with your guitar's DI signal coming in. If you just want to play without a DAW, open the standalone app, choose your audio interface and the input your guitar is plugged into in its audio settings, and on a Mac allow microphone access in System Settings › Privacy & Security › Microphone.
 
@@ -2762,7 +2838,13 @@ FigAMP has eight amps, each with its own faceplate and knobs so you always know 
 
 Choose the one closest to the style of the song, then press its Classic Tone button. That loads the amp's sweet spot with a matched cabinet. It's the fastest way to hear what each amp is about, and because the amps are level-matched, flicking between them won't fool you with a volume jump. Want to try an open-standard A1 or A2 neural capture or run two amps in stereo? Click .NAM on the amp bar or DUAL AMP above the amp head. On Chime 30, Black Panel and Hot 20 you can also try opt-in CIRCUIT PRO.
 
-Click the preset name to browse 100 factory sounds by amp, style and gain. Search for Swamp Pulse to try Black Panel tremolo. Click the star to put it in Favs, or choose Bass to see bass presets for all eight amps.
+Click the preset name to browse 103 factory sounds by amp, style and gain. Search for Swamp Pulse to try Black Panel tremolo. Click the star to put it in Favs, or choose Bass to see bass presets for all eight amps.
+
+### Play the Rust in the Machine guitars
+
+Click the preset name and select Rust in the Machine. Play a low chord with Rust Machine Rhythm, then switch to Rust Machine Original to hear the earlier Liquid 100 voicing and the single-mic cabinet capture. FigAMP includes the capture. For the lead, try a sustained note with Rust Machine Bends and listen for the slow phaser.
+
+Leave Match song levels off to keep your input and output settings. To use the recorded levels, turn your monitors down, unlock the sections and check the box before each selection. Bends adds 7.1 dB of input gain. See the FigAMP preset drawer.
 
 ### Get the Black Panel Vibroverb sound
 
@@ -2792,7 +2874,7 @@ Try FigAMP for 14 daysSee the .NAM amp head
 
 #### Capture controls
 
-FigAMP 3.5.0 supports Neural Amp Modeler v0.5.x through v0.7.0 files, including A2 Full and A2 Lite slimmable captures.
+FigAMP 3.5.1 supports Neural Amp Modeler v0.5.x through v0.7.0 files, including A2 Full and A2 Lite slimmable captures.
 
 - Switch A2 tiers live: for slimmable A2 captures, click A2 FULL or A2 LITE (or pick from the tier menu) right on the amp head without reloading. Your tier choice saves with your session, user presets, A/B compare and Undo/Redo.
 
@@ -3370,7 +3452,7 @@ Related guides: How to get started with FigSTRIP · How to get started with FigG
 
 ## Get started with FigSplitEQ
 
-Fig Pro Audio · Version 1.4.0
+Fig Pro Audio · Version 1.4.1
 
 Loop a few bars of clean guitar. Listen for the first click of the pick and then the sound of the strings ringing. FigSplitEQ lets you change those two sounds independently.
 
@@ -3390,6 +3472,12 @@ Choose Electric Clean: Sparkle in the Guitar presets. The gold curve lifts the a
 
 Hold Option on Mac or Alt on Windows and drag one gold node to adjust only the attack. Scroll over it to change the width. Try a small move first, then compare with Bypass EQ. Master AUTO helps keep the level steady as you adjust.
 
+### Try the Rust in the Machine EQ settings
+
+Click the preset name and open Factory → Rust in the Machine. These five track settings are part of the 125 factory presets, with Init available separately. Under EQ only, try Pulse Kick and Bass on their respective tracks. Put Rust Piston after FigMeridian’s Rust Machine Bass to hear the cut around 268 Hz. Try Wire Rhythm on the guitar and Main Output on the mix bus.
+
+EQ only keeps the output trim at 0 dB. Lower your monitors before using Match song levels. The original trims include +9.75 dB for Pulse Kick and +4.86 dB for Wire Rhythm. See the five EQ settings.
+
 ### Save a setting and activate
 
 For an acoustic take with noisy chord changes, try Acoustic: Spectral Finger Squeak under Guitar. Loop a chord change and use SOLO T to hear the slide. Switch the solo off and listen for the pick and the ringing strings together.
@@ -3404,7 +3492,7 @@ FigSplitEQ · FigMeridian · Guitar EQ frequency chart · All guides
 
 ## Get started with FigMeridian
 
-Fig Pro Audio · Version 2.0.0
+Fig Pro Audio · Version 2.0.1
 
 Start with a four-note chord. FigMeridian can turn it into an arpeggio, a pad or a beat. You can hear eight heavy industrial arpeggios before you install.
 
@@ -3430,11 +3518,11 @@ To compare a change, start in Compare 1 and choose Copy 1 to 2. Select 2, turn C
 
 - Clear your search, then choose Horizon in the browser. Try the same chord with Arp Copper Coil and Arp Starlight. Listen for the overdrive on the first and the bell-like echoes on the second. Try the four-bar MIDI example.
 
-- Select All Sounds to browse all 360 factory presets, or search for Afterhours to find the 40 sounds in that collection.
+- Select All Sounds to browse all 364 factory presets, or search for Afterhours to find the 40 sounds in that collection.
 
 ### Where are the two Horizon arpeggios?
 
-In Heritage view, open Browse / Save, clear the search and select Horizon. The synth shows 360 factory sounds even if your DAW lists only 260 programs.
+In Heritage view, open Browse / Save, clear the search and select Horizon. The synth shows 364 factory sounds even if your DAW lists only 260 programs.
 
 - Set your DAW to 120 BPM and drag the [four-bar MIDI file](https://figproaudio.com/downloads/lessons/Horizon-Chords.mid) onto a FigMeridian instrument track. It plays Cm7, A♭maj7, B♭add9 and Gm for one bar each.
 
@@ -3451,6 +3539,12 @@ This companion file contains notes, with no sound or preset changes. In standalo
 ### Move the accents in Pulse Grid
 
 With Arp Copper Coil playing, choose Pulse Grid. Try pads 1, 4, 8 and 11 in Play notes mode. Change Cycle from 3 to 4 and listen to the accent shift. If the sequencer is running, switch it off to hear the arpeggiator.
+
+### Play the Rust in the Machine synth parts
+
+Open Terra, select Library and search for Rust in the Machine. Start with Rust Machine Bass for the low pulse. Hold a note on Rust Machine Brass to hear the filter open, or try Rust Machine Stack for the layered parts. Hold a key on Rust Machine Kiln to start the sequence.
+
+Choose Keep to load the sound or Return to restore your edits. See all four results in Terra.
 
 ### Preview presets in Terra
 

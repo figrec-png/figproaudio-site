@@ -573,3 +573,21 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 720px; font-s
   border-radius: 12px; background: #17120ee6; color: #ded1c3; font-size: 16px; line-height: 1.6; }
 #dry-riffs, #installer-warning, #free-activation, .first-listen { scroll-margin-top: 84px; }
 @media (min-width: 901px) { .strip-intro .install-note { text-align: left; } }
+
+/* Song presets share the product page's colours and split layout. */
+.song-presets {
+  scroll-margin-top: 84px;
+  padding: clamp(40px, 6vw, 76px) 0;
+  background: linear-gradient(120deg, var(--panel-2), var(--bg) 76%);
+  border-block: 1px solid var(--line);
+}
+.song-presets .split > div { min-width: 0; }
+.song-presets p { margin: 0 0 14px; }
+.song-presets .ticks { font-size: 16px; }
+.song-shot { display: block; text-decoration: none; }
+.song-shot img { width: 100%; }
+.song-shot > span { display: block; margin-top: 10px; font-size: 14px; text-decoration: underline; }
+.song-presets .song-note { color: var(--muted); margin: 18px 0; font-size: 15px; }
+.song-presets .song-note strong { color: var(--text); }
+.song-presets .song-more { margin: 16px 0 0; font-size: 14px; color: var(--muted); }
+.song-presets .btn { white-space: normal; text-align: center; }
