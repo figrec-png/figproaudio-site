@@ -62,6 +62,24 @@ FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each give you 14 days w
 
 ## Page: https://figproaudio.com/
 
+New song presets
+
+### From my session to yours.
+
+All my presets from “Rust in the Machine” are now available in FigAMP, FigSplitEQ and FigMeridian.
+
+Explore the plug-ins
+
+FigAMP Guitar amp
+
+FigSplitEQ Transient & tonal EQ
+
+FigMeridian Two-layer synth
+
+Watch Full Bore
+
+Full music video
+
 FigAMP 3.5.0 · Guitar & bass
 
 ## Classic amp tone, without the hassle.
