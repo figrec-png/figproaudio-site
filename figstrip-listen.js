@@ -110,7 +110,7 @@
     if (!running && !loading) return;
     const cancelled = loading;
     halt();
-    status.textContent = cancelled ? 'Loading cancelled.' : 'Paused. Press play to resume.';
+    status.textContent = cancelled ? 'Loading canceled.' : 'Paused. Press play to resume.';
   }
 
   // Start all copies on one audio clock. Switching never seeks or reloads a file.
@@ -221,7 +221,7 @@
     for (const tab of tabs) tab.setAttribute('aria-pressed', String(tab.dataset.take === round));
     find('[data-cue]').textContent = round === 'drums'
       ? 'One drum loop. Two signal orders and one bypass, matched for level. Listen to the snare.'
-      : 'One guitar take. Two presets and one bypass, matched for level. Pick your favourite by ear.';
+      : 'One guitar take. Two presets and one bypass, matched for level. Pick your favorite by ear.';
     status.textContent = 'Choose A, B or C to start.';
     drawEnvelope(takes[round].shape);
     showTime();

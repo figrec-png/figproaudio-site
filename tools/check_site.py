@@ -19,7 +19,7 @@ SITE = 'https://figproaudio.com/'
 STORE = 'https://aldana-consulting-llc.moonbase.sh/'
 RELEASES = json.loads((ROOT / 'tools/releases.json').read_text())
 ASSETS = ['style.css', 'first-listen.css', 'store.js', 'chat.js', 'chain.js', 'nav.js',
-          'lessons.css', 'lesson-video.js', 'audio-demos.js', 'preset-copy.js']
+          'lessons.css', 'lesson-video.js', 'audio-demos.js', 'preset-copy.js', 'figstrip-listen.js']
 PROFILES = {'https://www.kvraudio.com/developer/fig-pro-audio',
             'https://www.kvraudio.com/marketplace/fig-pro-audio',
             'https://www.youtube.com/@FigProAudio'}
@@ -243,7 +243,7 @@ def check_trial_help(docs, chat):
         check(support.find(id=target) and support.find('a', href='#' + target), target, 'missing help shortcut')
     for slug, release in RELEASES.items():
         if not release['priceUSD']:
-            check(support.select_one(f'#free-activation a[href="{STORE}buy/{slug}"]'), slug, 'free licence')
+            check(support.select_one(f'#free-activation a[href="{STORE}buy/{slug}"]'), slug, 'free license')
             continue
         link = support.select_one(f'#trial-purchase a[href^="{STORE}buy/{slug}?"]')
         tags = parse_qs(urlsplit(link['href']).query) if link else {}
@@ -261,8 +261,33 @@ def check_release(slug, record, docs, summary, chat, store):
     msrp = record['msrpUSD']
     launch = record['launch']
     doc = docs[record['source']]
-    guide = docs[SITE + 'guides/getting-started-with-' + slug + '/']
+    guide = docs[SITE + 'guides/getting-started-with-' + record.get('pageSlug', slug) + '/']
     data = next(n for n in nodes(doc) if n['@type'] == 'SoftwareApplication')
+    if record.get('previousName'):
+        # The old store key remains the licensed product. The new slug is for public pages.
+        page_slug = record['pageSlug']
+        check(data.get('alternateName') == record['previousName'], name, 'missing former name')
+        check(record['previousName'] in visible(doc.main), name, 'missing transition note')
+        check(record['distribution'] == STORE + 'download/' + slug, name, 'download identity')
+        for old, new in [(slug + '.html', page_slug + '.html'),
+                         ('guides/getting-started-with-' + slug + '/', 'guides/getting-started-with-' + page_slug + '/')]:
+            check(SITE + old not in docs and SITE + new in docs, name, 'redirect in sitemap')
+            stub = BeautifulSoup(path_for(SITE + old).read_text(), 'html.parser')
+            check(stub.select_one(f'link[rel=canonical][href="{SITE + new}"]')
+                  and stub.select_one(f'a[href="/{new}"]')
+                  and stub.select_one(f'meta[http-equiv=refresh][content="0; url=/{new}"]')
+                  and f'location.replace("/{new}" + location.search + location.hash)' in str(stub),
+                  name, 'legacy link ' + old)
+        for url, page in docs.items():
+            check(not page.select_one(f'a[href*="{slug}.html"], a[href*="with-{slug}/"], img[src*="img/{slug}-"], img[src*="logos/{slug}-"]'),
+                  url, 'stale internal product link or image')
+            check(page.select_one(f'a[href$="{page_slug}.html"] img[src$="logos/{page_slug}-96.png"]'),
+                  url, 'missing navigation logo')
+        for size in (96, 256, 512):
+            check((ROOT / 'img' / 'logos' / f'{page_slug}-{size}.png').is_file(), name, 'missing badge ' + str(size))
+        check(record.get('verified') and not record.get('releaseStatus'), name, 'release has not been verified')
+        check(doc.select_one('a[href="https://github.com/figrec-png/FigOnsetEQ-Releases/releases/tag/v' + version + '"]'),
+              name, 'missing release checksums')
     offer = data['offers']
     hero = visible(doc.select_one('.hero'))
     faq = docs[SITE + 'faq.html'].main
@@ -348,6 +373,10 @@ def main():
     parser.add_argument('--write', action='store_true', help='refresh FAQ schema, cache keys and llms-full.txt')
     write = parser.parse_args().write
     docs = load_pages(write)
+    # US English in public terms. Quoted button names in support instructions can differ.
+    terms = docs[SITE + 'terms.html']
+    check(not re.search(r'\blicences?\b', str(terms), re.I), 'terms.html',
+          'use US spelling for license in the terms and metadata')
     short = (ROOT / 'llms.txt').read_text()
     chat = (ROOT / 'chat.js').read_text()
     store = (ROOT / 'store.js').read_text()

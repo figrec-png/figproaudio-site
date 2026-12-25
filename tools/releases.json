@@ -110,8 +110,10 @@
     "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figtecheq"
   },
   "figspliteq": {
-    "name": "FigSplitEQ",
-    "version": "1.4.1",
+    "name": "FigOnset EQ",
+    "pageSlug": "figonseteq",
+    "previousName": "FigSplitEQ",
+    "version": "1.4.2",
     "presets": 125,
     "macOS": "12+",
     "windows": "x64",
@@ -132,8 +134,8 @@
       "previousBuyerUSD": 39,
       "eligibility": "Previous paid purchase. Sign in with the purchase email. Free downloads alone do not qualify."
     },
-    "verified": "2026-12-22",
-    "source": "https://figproaudio.com/figspliteq.html",
+    "verified": "2026-12-24",
+    "source": "https://figproaudio.com/figonseteq.html",
     "support": "https://figproaudio.com/support.html",
     "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figspliteq"
   },

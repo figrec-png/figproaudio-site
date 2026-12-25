@@ -49,13 +49,13 @@
       formats: "Mac: macOS 12 or later, Apple Silicon or Intel, Audio Unit, VST3, CLAP and standalone. Windows: 10 or 11, 64-bit, VST3, CLAP and standalone."
     },
     figspliteq: {
-      name: "FigSplitEQ", role: "Transient and tonal EQ", page: "figspliteq.html", img: "img/figspliteq-1.4.1.jpg",
+      name: "FigOnset EQ", role: "Transient and tonal EQ", page: "figonseteq.html", img: "img/figonseteq-rust-piston-1.4.2.png",
       offer: "split", get price() { return window.FigStore.active(this.offer) ? 49 : 99; },
       msrp: 99, mac: true, win: true,
-      line: "FigSplitEQ 1.4.1 gives attack and sustain separate EQ curves, with eight bands, spectral dynamics and 125 factory presets plus Init. Five track settings come from Rust in the Machine.",
-      install: { mac: "open the signed and notarized installer FigSplitEQ-1.4.1-Mac.pkg. Choose AU or VST3 under Customize.",
-        win: "use the FigSplitEQ-1.4.1-Windows-Setup.exe x64 VST3 installer. It is unsigned and Windows may show a SmartScreen warning." },
-      activate: "click TRIAL or choose Activate license in FigSplitEQ settings",
+      line: "FigOnset EQ 1.4.2 gives attack and sustain separate EQ curves, with eight bands, spectral dynamics and 125 factory presets plus Init. Five track settings come from Rust in the Machine.",
+      install: { mac: "open the signed and notarized installer FigOnsetEQ-1.4.2-Mac.pkg. Choose AU or VST3 under Customize.",
+        win: "use the FigOnsetEQ-1.4.2-Windows-Setup.exe x64 VST3 installer. It is unsigned and Windows may show a SmartScreen warning." },
+      activate: "click TRIAL or choose Activate license in FigOnset EQ settings",
       formats: "AU and VST3 for macOS 12 or later on Apple silicon or Intel. VST3 on Windows x64."
     },
     figmeridian: {
@@ -109,7 +109,7 @@
       guide: ["guides/getting-started-with-figstrip/", "Getting started with FigSTRIP"] },
     master: { label: "Mix bus and mastering", title: "Glue and polish on the mix bus",
       chain: [["figstrip", "Flip to Bus mode for a glue compressor built for mix buses, drum buses and stems, with Mix for parallel compression."],
-              ["figtecheq", "Mid-Side mode: add weight to the centre and air to the edges, then decode back to left and right."]],
+              ["figtecheq", "Mid-Side mode: add weight to the center and air to the edges, then decode back to left and right."]],
       guide: ["guides/getting-started-with-figtecheq/", "Getting started with FigTECH EQ"] },
     free: { label: "Something free", title: "Free, with no time limit",
       chain: [["figguteq", "Free guitar EQ for Mac and Windows."], ["figverb", "A big studio reverb made for guitar. No trial and no time limit, activated with a free account."]] }
@@ -147,8 +147,8 @@
       answer: function () { return "Yes. In FigGutEQ or FigVERB, choose ACTIVATE FREE and sign in with a free account. There’s no purchase or time limit. <a href=\"" + url("support.html#free-activation") + "\">Find a missing free license</a>."; } },
     { id: "missing-license", label: "No available licenses",
       keys: ["no available license", "no available licence", "missing license", "missing licence", "purchase for a free plugin", "purchase for figverb", "purchase for figguteq"],
-      answer: function () { return "For FigVERB or FigGutEQ, <a href=\"" + url("support.html#free-activation") + "\">claim the free licence</a> with the same email, check the total is $0 and click ACTIVATE FREE again. For a paid plugin, <a href=\"" + url("support.html#trial-ended") + "\">sign in with your purchase email</a> and contact support before paying again."; } },
-    { id: "activate", label: "Activate my licence", perProduct: true,
+      answer: function () { return "For FigVERB or FigGutEQ, <a href=\"" + url("support.html#free-activation") + "\">claim the free license</a> with the same email, check the total is $0 and click ACTIVATE FREE again. For a paid plugin, <a href=\"" + url("support.html#trial-ended") + "\">sign in with your purchase email</a> and contact support before paying again."; } },
+    { id: "activate", label: "Activate my license", perProduct: true,
       keys: ["activate", "activation", "licence", "license", "serial", "key", "unlock", "register", "sign in", "login", "log in", "account"],
       answer: function (p) {
         if (!p.price) return "To get started, " + p.activate + ". There’s no purchase or time limit.";
@@ -156,17 +156,17 @@
       } },
     { id: "scan-trial", label: "Can a DAW scan start a trial?",
       keys: ["scan start", "start the trial", "start my trial", "trial start", "scan trigger", "trial during a scan"],
-      answer: function () { return "A DAW scan can start the 14-day trial by loading FigSTRIP, FigTECH EQ, FigSplitEQ or FigMeridian. FigAMP 3.5.1 starts when you open its editor or the host prepares it for audio. <a href=\"" + url("support.html#trials") + "\">Check your trial</a>."; } },
+      answer: function () { return "A DAW scan can start the 14-day trial by loading FigSTRIP, FigTECH EQ, FigOnset EQ or FigMeridian. FigAMP 3.5.1 starts when you open its editor or the host prepares it for audio. <a href=\"" + url("support.html#trials") + "\">Check your trial</a>."; } },
     { id: "trial-ended", label: "My trial ended or I already paid",
       keys: ["trial ended", "trial expired", "trial ends", "trial expires", "after the trial", "already paid", "already bought", "paid but", "every 45 seconds", "goes silent", "stopped processing"],
-      answer: function () { return "Already paid? Choose Activate inside the plugin and sign in with the email used at checkout. You keep your settings. FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed after the trial. FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. <a href=\"" + url("support.html#trial-ended") + "\">Find your activation button</a>. FigGutEQ and FigVERB have <a href=\"" + url("support.html#free-activation") + "\">free activation</a> and never expire."; } },
+      answer: function () { return "Already paid? Choose Activate inside the plugin and sign in with the email used at checkout. You keep your settings. FigAMP, FigSTRIP and FigOnset EQ pass audio through unprocessed after the trial. FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. <a href=\"" + url("support.html#trial-ended") + "\">Find your activation button</a>. FigGutEQ and FigVERB have <a href=\"" + url("support.html#free-activation") + "\">free activation</a> and never expire."; } },
     { id: "trial", label: "Free trials",
       keys: ["trial", "demo", "try", "14 day", "days left", "evaluate"],
-      answer: function () { return "FigAMP, FigSTRIP, FigTECH EQ, FigSplitEQ and FigMeridian each offer a full 14-day trial. FigAMP 3.5.1 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP, FigSTRIP and FigSplitEQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
+      answer: function () { return "FigAMP, FigSTRIP, FigTECH EQ, FigOnset EQ and FigMeridian each offer a full 14-day trial. FigAMP 3.5.1 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP, FigSTRIP and FigOnset EQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
       cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq", "figspliteq", "figmeridian"]; } },
     { id: "meridian-updates", label: "FigMeridian updates",
       keys: ["figmeridian update", "meridian upgrades", "meridian updates", "meridian 1 x", "meridian 2 0", "meridian 2 x", "meridian purchase include", "include version 1 0", "meridian 0 4 purchase"],
-      answer: function () { return "Existing FigMeridian licences work with 2.0.1. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge."; } },
+      answer: function () { return "Existing FigMeridian licenses work with 2.0.1. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge."; } },
     { id: "price", label: "Prices",
       keys: ["price", "cost", "how much", "buy", "purchase", "sale", "discount", "pay", "checkout", "cheap", "\\$"],
       answer: function () { return "Every paid plugin is a one-time purchase, not a subscription:\n" + ORDER.map(function (id) { var p = P[id]; return "• " + p.name + ": " + priceText(p); }).join("\n") + "\nMoonbase takes the payment as our reseller, and every paid plugin has a 14-day trial first."; } },
@@ -185,14 +185,14 @@
       answer: function (p) { return p.name + ". " + p.formats + "\nThere's no Linux, iPad or AAX version of any Fig Pro Audio plugin yet."; } },
     { id: "computers", label: "How many computers?",
       keys: ["how many computers", "two computers", "second computer", "laptop", "another computer", "new computer", "move", "transfer", "deactivate", "mac and windows", "both"],
-      answer: function () { return "Your licence is for your own computers, Mac and Windows alike. Activate each one by signing in from inside the plugin. Moving to a new computer and run out of activations? Email " + mail + " and we'll sort it out."; } },
+      answer: function () { return "Your license is for your own computers, Mac and Windows alike. Activate each one by signing in from inside the plugin. Moving to a new computer and run out of activations? Email " + mail + " and we'll sort it out."; } },
     { id: "refund", label: "Refunds",
       keys: ["refund", "money back", "return", "cancel"],
       answer: function () { return "Purchases are final, because every paid plugin has a fully featured 14-day trial as the evaluation period. Please run the trial on the computer and DAW you plan to use before you buy. If something you bought won't install, activate or run on a supported system, email " + mail + " and we'll work with you to get it running. Details are in our <a href=\"" + url("terms.html") + "\">terms</a>."; } },
     { id: "rust-in-the-machine", label: "Find the Rust in the Machine presets",
       keys: ["rust in the machine", "rust machine", "song presets", "rust presets", "full bore", "wire rhythm", "pulse kick", "rust piston"],
       answer: function () {
-        return 'All 12 Rust in the Machine presets are built in.<br><a href="' + url("/#rust-in-the-machine") + '">FigAMP 3.5.1</a> · Choose the song in the drawer for Rust Machine Rhythm, Bends and Original.<br><a href="' + url("/figmeridian.html#rust-in-the-machine") + '">FigMeridian 2.0.1</a> · Search for the song in Terra for Rust Machine Bass, Brass, Stack and Kiln.<br><a href="' + url("/figspliteq.html#rust-in-the-machine") + '">FigSplitEQ 1.4.1</a> · Open Factory → Rust in the Machine for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Lower your monitors before using Match song levels.';
+        return 'All 12 Rust in the Machine presets are built in.<br><a href="' + url("/#rust-in-the-machine") + '">FigAMP 3.5.1</a> · Choose the song in the drawer for Rust Machine Rhythm, Bends and Original.<br><a href="' + url("/figmeridian.html#rust-in-the-machine") + '">FigMeridian 2.0.1</a> · Search for the song in Terra for Rust Machine Bass, Brass, Stack and Kiln.<br><a href="' + url("/figonseteq.html#rust-in-the-machine") + '">FigOnset EQ 1.4.2</a> · Open Factory → Rust in the Machine for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Lower your monitors before using Match song levels.';
       } },
     { id: "short-stops", label: "Get the Steel 50 Short Stops preset",
       keys: ["short stops", "short-stops", "steel 50 preset", "steel 50 settings", "download the steel 50", "import the steel 50", "dry guitar file"],
@@ -209,12 +209,12 @@
         if (p.id === "figamp") return "Click the preset name in FigAMP to browse 103 factory presets. Select Rust in the Machine for Rhythm, Bends and Original. Star a sound to add it to Favs. Choose Save to name your own sound and find it under Mine. Use Export and Import to share .figamp files. Presets live in Library › Audio › Presets › Fig Audio › FigAMP on a Mac and %APPDATA%\\Fig Audio\\FigAMP\\Presets on Windows.";
         if (p.id === "figtecheq") return "Open PRESETS to search 150 sounds in 13 categories. Quick Fixes includes 30 starting points like Vocal Mud and Guitar Cab Fizz. Click to audition, press Enter to load and close, then use SAVE for your own settings. FOLDER shows your saved presets on disk.";
         if (p.id === "figmeridian") return "In Terra, search all 364 presets for Rust in the Machine. Choose Keep to use one of the four sounds or Return to restore your edits. In Heritage, open Browse / Save to save your own settings.";
-        if (p.id === "figspliteq") return "Click the preset name to browse 125 factory presets in 13 categories, plus Init. Choose Factory → Rust in the Machine for the five song presets. Click SAVE to name your own setting. Find saved presets in ~/Library/Audio/Presets/Fig Audio/FigSplitEQ on Mac or %APPDATA%\\Fig Audio\\FigSplitEQ\\Presets on Windows.";
+        if (p.id === "figspliteq") return "Click the preset name to browse 125 factory presets in 13 categories, plus Init. Choose Factory → Rust in the Machine for the five song presets. Click SAVE to name your own setting. The original folder name stays the same. Find saved presets in ~/Library/Audio/Presets/Fig Audio/FigSplitEQ on Mac or %APPDATA%\\Fig Audio\\FigSplitEQ\\Presets on Windows.";
         if (p.id === "figverb") return "Open PRESETS to browse 48 sounds. Choose NEW 20 for the latest additions or search by sound or technique. MIX LOCK holds your blend as you browse. Click SAVE to name your own sound or FOLDER to find it on disk.";
-        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 103 factory presets, FigGutEQ 18, FigSTRIP 100, FigTECH EQ 150, FigSplitEQ 125 plus Init, FigMeridian 364 and FigVERB 48."; } },
+        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 103 factory presets, FigGutEQ 18, FigSTRIP 100, FigTECH EQ 150, FigOnset EQ 125 plus Init, FigMeridian 364 and FigVERB 48."; } },
     { id: "latency", label: "Latency for tracking",
       keys: ["latency", "delay when", "lag", "tracking", "real time", "realtime", "zero latency"],
-      answer: function () { return "FigVERB adds no latency, and neither does FigGutEQ at 1x (its optional 2x and 4x oversampling adds under a tenth of a millisecond). For FigSTRIP tracking, choose Zero Latency in the gear menu. At 2x or 4x, active stereo Bass Mono adds about 14 ms and LIMIT adds a short lookahead. Check the total in the gear menu. FigTECH EQ lets you turn oversampling off while you play and keep it on for offline bounces. FigSplitEQ has a lower-latency Live mode for tracking."; } },
+      answer: function () { return "FigVERB adds no latency, and neither does FigGutEQ at 1x (its optional 2x and 4x oversampling adds under a tenth of a millisecond). For FigSTRIP tracking, choose Zero Latency in the gear menu. At 2x or 4x, active stereo Bass Mono adds about 14 ms and LIMIT adds a short lookahead. Check the total in the gear menu. FigTECH EQ lets you turn oversampling off while you play and keep it on for offline bounces. FigOnset EQ has a lower-latency Live mode for tracking."; } },
     { id: "figamp-tuner", label: "Tune my guitar or bass",
       keys: ["tuner", "tune silently", "tune my guitar", "tune my bass"],
       answer: function () { return "In FigAMP 3.5.1, open Tuner and play one string at a time. Mute lets you tune silently. Close the tuner to hear the amp again."; } },
@@ -223,7 +223,7 @@
       answer: function () { return "In FigAMP, start on A. Click A→B to copy the sound, select B and try a change. Switch between A and B to compare. The arrow overwrites the other slot."; } },
     { id: "eq-compare", label: "Which Fig EQ should I use?",
       keys: ["which eq", "which fig eq", "compare eq", "compare the eq", "compare fig eq"],
-      answer: function () { return "Use FigGutEQ to shape guitar tone, FigSplitEQ to separate the attack from the sustain, or FigTECH EQ to work on the center and sides of a stereo mix. <a href=\"" + url("/guides/#compare-eqs") + "\">Compare the three EQs</a>."; } },
+      answer: function () { return "Use FigGutEQ to shape guitar tone, FigOnset EQ to separate the attack from the sustain, or FigTECH EQ to work on the center and sides of a stereo mix. <a href=\"" + url("/guides/#compare-eqs") + "\">Compare the three EQs</a>."; } },
     { id: "palm-mutes", label: "Where do I cut muddy palm mutes?",
       keys: ["palm mute", "palm-mute", "palm muting", "muddy guitar"],
       answer: function () { return "Try a small Bottom cut near 100 Hz in FigGutEQ before the amp. If the guitar loses weight, ease off. <a href=\"" + url("/guides/guitar-eq-frequency-chart/#palm-mutes") + "\">Hear what the Tight Low End preset changes</a>."; },
@@ -242,7 +242,7 @@
       cards: function () { return ["figstrip"]; } },
     { id: "bright-pick", label: "Can I brighten the pick without brightening the chord?",
       keys: ["brighten the pick", "pick attack alone", "brightening the chord", "pick without", "electric clean: sparkle"],
-      answer: function () { return "Yes. In FigSplitEQ, start flat and boost the transient band at 3 kHz. The full Sparkle preset also adds treble to the sustain. <a href=\"" + url("/figspliteq.html#listen") + "\">Hear the separate moves and the full preset</a>."; },
+      answer: function () { return "Yes. In FigOnset EQ, start flat and boost the transient band at 3 kHz. The full Sparkle preset also adds treble to the sustain. <a href=\"" + url("/figonseteq.html#listen") + "\">Hear the separate moves and the full preset</a>."; },
       cards: function () { return ["figspliteq"]; } },
     { id: "side-rumble", label: "How do I clear low rumble on the sides and keep the kick centered?",
       keys: ["side rumble", "low rumble", "rumble on the sides", "kick centered", "kick centred", "stereo rumble"],
@@ -289,7 +289,7 @@
       cards: function () { return ["figstrip"]; } },
     { id: "compare", label: "How do the plugins differ?",
       keys: ["difference", "differ", "compare", "versus", " vs ", "which eq", "both eq", "guteq or", "tech eq or", "which one"],
-      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigSplitEQ shapes attack and sustain with separate EQ curves.\n• FigMeridian is a two-layer synthesizer with 364 presets (including 182 industrial sounds and the 100-preset Horizon expansion).\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
+      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigOnset EQ shapes attack and sustain with separate EQ curves.\n• FigMeridian is a two-layer synthesizer with 364 presets (including 182 industrial sounds and the 100-preset Horizon expansion).\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
       intents: true },
     { id: "human", label: "Talk to a person",
       keys: ["human", "person", "contact", "email", "support", "help me", "agent", "talk", "someone"],
@@ -301,6 +301,7 @@
   var path = location.pathname.toLowerCase();
   var pageProduct = null;
   ORDER.forEach(function (id) { if (path.indexOf(id) >= 0) pageProduct = id; });
+  if (!pageProduct && /figonseteq/.test(path)) pageProduct = "figspliteq";
   if (!pageProduct && /figtech-eq/.test(path)) pageProduct = "figtecheq";
   var isHome = /\/(index\.html)?$/.test(path) && path.split("/").filter(Boolean).length <= 1 && path.indexOf("guides") < 0;
   if (!pageProduct && (isHome || /why\.html$/.test(path))) pageProduct = "figamp";
@@ -485,7 +486,7 @@
   function mentionedProduct(t) {
     var al = { figamp: ["figamp", "fig amp"], figguteq: ["figguteq", "gut eq", "guteq", "guitar eq"], figstrip: ["figstrip", "fig strip", "channel strip"],
       figmeridian: ["figmeridian", "fig meridian", "meridian", "synth", "arpeggiator", "fig meridium"],
-      figspliteq: ["figspliteq", "figsplit", "fig split", "split eq", "transient eq", "tonal eq"],
+      figspliteq: ["figonset eq", "figonseteq", "fig onset eq", "fig onset", "onset eq", "figonset", "figspliteq", "figsplit eq", "figsplit", "fig split", "split eq", "transient eq", "tonal eq"],
       figtecheq: ["figtech", "fig tech", "tech eq", "tube eq", "program eq", "pultec"], figverb: ["figverb", "fig verb", "reverb"] };
     for (var id in al) for (var i = 0; i < al[id].length; i++) if (t.indexOf(al[id][i]) >= 0) return id;
     return null;
@@ -505,6 +506,11 @@
     var t = norm(text);
     var prod = mentionedProduct(t);
     if (prod) state.product = prod;
+    if (prod === "figspliteq" && (/\b(formerly|renamed|rename|rebranded|happened|changed name|new name|same plugin|old name|what is the difference)\b/.test(t) || /^fig ?split ?eq$/.test(t.trim()))) {
+      return reply(function () {
+        add('FigSplitEQ is now FigOnset EQ. The sound, presets and license carry over. <a href="' + url("/support.html#onset-update") + '">How to update</a>', "bot");
+      });
+    }
     if (/\bwindows\b|\bpc\b/.test(t)) setPlat("win");
     else if (/\bmac\b|macbook|imac|macos/.test(t)) setPlat("mac");
     var best = null, bestScore = 0;
@@ -547,7 +553,7 @@
   function greet() {
     if (onSupport) {
       add("Hi! Ask a question about installing, activating or trials, or pick one below. A person also reads " + mail + ".", "bot");
-      return chips([["faq:install", "Install"], ["faq:activate", "Activate my licence"], ["faq:trial", "Free trials"], ["faq:daw", "My DAW doesn't show it"], ["faq:smartscreen", "Installer warning"], ["faq:human", "Talk to a person"]]);
+      return chips([["faq:install", "Install"], ["faq:activate", "Activate my license"], ["faq:trial", "Free trials"], ["faq:daw", "My DAW doesn't show it"], ["faq:smartscreen", "Installer warning"], ["faq:human", "Talk to a person"]]);
     }
     if (pageProduct && !isHome) {
       var p = P[pageProduct];
