@@ -490,15 +490,15 @@ New · Companion plugin
 
 FigGutEQ 1.3.0 brings a wide, resizable analyzer to eight guitar EQ bands. Freeze a pick attack, find the frequency and hear the change as you play. Includes Tuning Lock and 18 presets voiced for use before or after FigAMP.
 
-Meet FigGutEQ
+FigGutEQ
 
 Updated · Channel strip
 
-### Meet FigSTRIP
+### FigSTRIP
 
 FigSTRIP 1.3.0 brings 48 new presets to the channel strip, for 100 in all. Dial in faster compression, center the low end with linear-phase Bass Mono and catch peaks with the final limiter. Try every feature free for 14 days.
 
-Meet FigSTRIP
+FigSTRIP
 
 Take the blind test
 
@@ -522,7 +522,7 @@ Hear FigOnset EQ
 
 Version 2.0.1 · Two-layer synthesizer
 
-### Meet FigMeridian
+### FigMeridian
 
 Shape a chord in Heritage, play the pads in Pulse Grid or explore 364 presets in Terra, including four sounds from Rust in the Machine. Classic keeps the full editor close at hand. Every part of Night Shift, from the kick to the last metallic hit, comes from FigMeridian.
 
@@ -530,11 +530,11 @@ See the four views
 
 Tube program EQ
 
-### Meet FigTECH EQ
+### FigTECH EQ
 
 FigTECH EQ pairs two vintage-style tube equalizers. Boost and cut the lows together, shape the mids or add air to the sides of your mix. Start with one of 150 presets, then use MATCH to compare at a similar volume.
 
-Meet FigTECH EQ
+FigTECH EQ
 
 How to remove amp sim fizz →
 
