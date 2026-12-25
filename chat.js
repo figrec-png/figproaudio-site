@@ -36,7 +36,7 @@
       line: "FigSTRIP 1.3.0 combines six sections in any order with a Bus compressor, 100 presets, linear-phase Bass Mono and a final limiter. Try every feature free for 14 days.",
       install: { mac: "run the FigSTRIP Mac installer (.pkg). It's signed and notarized, asks for your Mac password and installs the Audio Unit, VST3 and standalone app.",
         win: "run the unsigned FigSTRIP Windows setup. It installs FigSTRIP.vst3 into C:\\Program Files\\Common Files\\VST3 and the standalone app, with an uninstaller." },
-      activate: "open the FigSTRIP gear menu and choose Activate licence…",
+      activate: "open the FigSTRIP gear menu to activate your license",
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
     },
     figtecheq: {
@@ -146,10 +146,10 @@
       keys: ["account for the free", "account to activate the free", "activate the free", "free plugin account", "account for figguteq", "account for figverb"],
       answer: function () { return "Yes. In FigGutEQ or FigVERB, choose ACTIVATE FREE and sign in with a free account. There’s no purchase or time limit. <a href=\"" + url("support.html#free-activation") + "\">Find a missing free license</a>."; } },
     { id: "missing-license", label: "No available licenses",
-      keys: ["no available license", "no available licence", "missing license", "missing licence", "purchase for a free plugin", "purchase for figverb", "purchase for figguteq"],
+      keys: ["no available license", "missing license", "purchase for a free plugin", "purchase for figverb", "purchase for figguteq"],
       answer: function () { return "For FigVERB or FigGutEQ, <a href=\"" + url("support.html#free-activation") + "\">claim the free license</a> with the same email, check the total is $0 and click ACTIVATE FREE again. For a paid plugin, <a href=\"" + url("support.html#trial-ended") + "\">sign in with your purchase email</a> and contact support before paying again."; } },
     { id: "activate", label: "Activate my license", perProduct: true,
-      keys: ["activate", "activation", "licence", "license", "serial", "key", "unlock", "register", "sign in", "login", "log in", "account"],
+      keys: ["activate", "activation", "license", "serial", "key", "unlock", "register", "sign in", "login", "log in", "account"],
       answer: function (p) {
         if (!p.price) return "To get started, " + p.activate + ". There’s no purchase or time limit.";
         return trialInfo(p) + " After purchase, " + p.activate + ". Sign in with the account you used to buy. You can also activate offline with a machine file from your account page.";
@@ -482,7 +482,11 @@
   }
   function byId(id) { return FAQ.filter(function (x) { return x.id === id; })[0]; }
 
-  function norm(s) { return " " + s.toLowerCase().replace(/[’']/g, "'").replace(/[?!.,]/g, " ").replace(/\s+/g, " ") + " "; }
+  function norm(s) {
+    // Match either regional spelling in customer questions.
+    return " " + s.toLowerCase().replace(/\blicen[cs]e(s?)\b/g, "license$1")
+      .replace(/[’']/g, "'").replace(/[?!.,]/g, " ").replace(/\s+/g, " ") + " ";
+  }
   function mentionedProduct(t) {
     var al = { figamp: ["figamp", "fig amp"], figguteq: ["figguteq", "gut eq", "guteq", "guitar eq"], figstrip: ["figstrip", "fig strip", "channel strip"],
       figmeridian: ["figmeridian", "fig meridian", "meridian", "synth", "arpeggiator", "fig meridium"],

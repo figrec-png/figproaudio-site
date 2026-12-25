@@ -31,6 +31,11 @@ def check(condition, where, problem):
         errors.append(f'{where}: {problem}')
 
 
+def check_spelling(where, text):
+    check(not re.search(r'\blicences?\b', text, re.I), where,
+          'use US spelling for license in public copy and metadata')
+
+
 def path_for(url):
     path = unquote(urlsplit(url).path).lstrip('/')
     return ROOT / (path + 'index.html' if not path or path.endswith('/') else path)
@@ -373,16 +378,15 @@ def main():
     parser.add_argument('--write', action='store_true', help='refresh FAQ schema, cache keys and llms-full.txt')
     write = parser.parse_args().write
     docs = load_pages(write)
-    # US English in public terms. Quoted button names in support instructions can differ.
-    terms = docs[SITE + 'terms.html']
-    check(not re.search(r'\blicences?\b', str(terms), re.I), 'terms.html',
-          'use US spelling for license in the terms and metadata')
     short = (ROOT / 'llms.txt').read_text()
     chat = (ROOT / 'chat.js').read_text()
     store = (ROOT / 'store.js').read_text()
     full = ROOT / 'llms-full.txt'
+    check_spelling('llms.txt', short)
+    check_spelling('chat.js', chat)
     parts = [short.strip()]
     for url, doc in docs.items():
+        check_spelling(url, str(doc))
         check_metadata(url, doc)
         parts.append(f'## Page: {url}\n\n{reader_text(url, doc)}')
     refresh(full, full.read_text(), '\n\n'.join(parts) + '\n', write)

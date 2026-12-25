@@ -1320,7 +1320,7 @@ Windows 10 or 11, 64-bit. VST3 and standalone app. The installer is unsigned, so
 
 #### License
 
-Try every feature free for 14 days without signing in. The clock starts on first load, including a DAW scan. After purchase, choose Activate licence in the gear menu. One license covers Mac and Windows.
+Try every feature free for 14 days without signing in. The clock starts on first load, including a DAW scan. After purchase, open the gear menu to activate your license. One license covers Mac and Windows.
 
 ## Page: https://figproaudio.com/figtecheq.html
 
@@ -2208,7 +2208,7 @@ Close your DAW and run FigVERB-1.2.0-Windows-Setup.exe. The installer is unsigne
 
 #### How do I activate a purchased license?
 
-Click Buy / Activate at the bottom of FigAMP. In FigSTRIP, open the gear menu and choose Activate licence…. In FigTECH EQ or FigOnset EQ, click TRIAL in the top bar, or use the gear menu. In FigMeridian, click TRIAL or ACTIVATE at the top. Sign in with the account you used to buy, and the plugin activates on that computer. One account covers every Fig Pro Audio plugin. You can also activate offline with a machine file from your account page.
+Click Buy / Activate at the bottom of FigAMP. In FigSTRIP, open the gear menu to activate your license. In FigTECH EQ or FigOnset EQ, click TRIAL in the top bar, or use the gear menu. In FigMeridian, click TRIAL or ACTIVATE at the top. Sign in with the account you used to buy, and the plugin activates on that computer. One account covers every Fig Pro Audio plugin. You can also activate offline with a machine file from your account page.
 
 #### Are FigGutEQ and FigVERB really free?
 
@@ -2222,11 +2222,11 @@ Claim your free FigVERB or FigGutEQ license using the same email you used to sig
 
 After 14 days your settings and sessions are kept. Already bought it? Activate with the same email you used at checkout. You don’t need to buy it again.
 
-- FigAMP · Guitar sounds dry. Choose Activate licence on the trial screen.
+- FigAMP · Guitar sounds dry. Activate your license on the trial screen.
 
-- FigSTRIP · Audio passes through unchanged. Choose Activate Licence on the trial screen or in the gear menu.
+- FigSTRIP · Audio passes through unchanged. Activate your license on the trial screen or in the gear menu.
 
-- FigTECH EQ · Audio cuts out for two seconds every 45 seconds. Click TRIAL ENDED, then ACTIVATE LICENCE.
+- FigTECH EQ · Audio cuts out for two seconds every 45 seconds. Click TRIAL ENDED, then activate your license.
 
 - FigOnset EQ · Audio passes through unchanged. Open the gear menu and choose Activate license….
 
@@ -3352,7 +3352,7 @@ Run the new installer and restart your DAW. Updating keeps the original trial st
 
 ### Activate your license
 
-After the free 14-day trial, unlicensed instances pass audio through unprocessed. To keep using the strip, buy FigSTRIP, open the gear menu, choose Activate licence… and sign in with your purchase account. You can keep the same installation.
+After the free 14-day trial, unlicensed instances pass audio through unprocessed. To keep using the strip, buy FigSTRIP, open the gear menu and activate your license. Sign in with the account you used to buy FigSTRIP. You can keep the same installation.
 
 Related guides: How to dial an amp sim for the mix, not for solo · How to record bass DI plus amp tone at home · How to get started with FigVERB
 
