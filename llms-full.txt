@@ -444,6 +444,14 @@ Record a 30-second pre-amp DI loop to audition amps and .NAM captures hands-free
 
 ### Made to be easy
 
+- Smooth switching. FigAMP crossfades when you change cabinets or switch the gate, Studio Comp, Doubler, delay or room on or off. New in 3.0.3
+
+- Echoes that ring out. FigAMP tells your DAW how long the delay and room tails last so the final repeats ring out. Ping-pong delay plays both sides on a mono track. New in 3.0.3
+
+- Your own IR, recalled reliably. Reopen a session or load a preset to recall your impulse response. If the file has moved, FigAMP alerts you and uses a 1x12 cabinet until you restore it. New in 3.0.3
+
+- Gold logo in the window. Look for the gold twin-fig badge next to the FigAMP name in the upper left. New in 3.0.4
+
 - A window that fits your screen. Press SIZE to pick anything from 60% to 150%, or drag the bottom-right corner. FigAMP remembers the size for next time. New in 2.0
 
 - Laid out in signal order. Five pages along the top follow the sound: PRE (gate and pedals), AMP, CAB, EQ and POST FX (FigChorus, Flanger, Doubler, delay and room). New in 3.0
@@ -2010,43 +2018,81 @@ FigSTRIP 1.3.0 puts Preamp, Filters, Dynamics, Color EQ, G EQ and Tape in any or
 
 ## Why FigAMP?
 
-Most amp plugins make you choose: a giant toolkit that takes an evening to learn, a signature pack built for one style, or a free capture you have to build a rig around. FigAMP is a complete, great-sounding guitar rig you can learn in five minutes, for less than half the usual price.
+Pick an amp and press Classic Tone to hear it with a matched cabinet. Bring your own .nam capture, blend in a second amp or switch to bass. The whole rig costs $49 and runs in your DAW or on its own.
 
 01 · Fast
 
 #### Great tone in one click
 
-Every amp has a Classic Tone button that loads its sweet spot with the right cabinet. No signal chains to build, no menus to dig through. Plug in, pick an amp, play.
+Every amp has a Classic Tone button that loads its sweet spot with a matched cabinet. Or choose from 103 factory presets to set the pedals, EQ and effects too.
 
 02 · Range
 
 #### Eight amps, every style
 
-Sparkling American cleans, chiming class-A, British crunch, hot-rodded rock, liquid high-gain lead and tight modern metal, all in one plugin, each with its own amp-head look. Not a single-genre pack.
+Go from sparkling American cleans to British crunch, singing leads and tight modern metal. Each amp has its own faceplate and glowing tubes. You can even run two amps in stereo.
 
-03 · Studio chain
+03 · Pedals
 
-#### Console preamps built in
+#### A pedalboard up front
 
-Four studio console preamp flavours sit in front of the amp: Brit 73, NY 312, Brit 4K and London A. That's the "recorded through a great desk" sound most amp plugins leave to separate, expensive plugins.
+Shape your attack with Studio Comp, Inductor Wah, Wall Fuzz, Overdrive and Phase 4-Stage. On the Console Pre pedal, choose Brit 73, NY 312, Brit 4K or London A.
 
-04 · Width
+04 · Studio chain
 
-#### Stereo Shift doubler
+#### Everything after the amp
 
-A stereo pitch-shift doubler for huge, wide rhythm parts without double-tracking, alongside a compressor pedal, tempo-synced delay and a room reverb.
+Blend two cabinets or impulse responses, then shape the sound with a 7-band EQ. Add FigChorus, Flanger, tempo-synced delay or reverb. The Stereo Shift doubler widens rhythm parts.
 
 05 · Feel
 
 #### Modeled from the circuit
 
-FigAMP models each amp's gain stages, tone stack and power amp, so every knob reacts the way the real amp does, and the tubes respond to your picking: dig in and they bloom and squish, back off and they clean up. Captures are fixed snapshots; FigAMP stays fully tweakable.
+FigAMP models each amp's gain stages, tone stack and power amp. Dig in to push the tubes harder, then roll back your guitar volume to clean up the sound.
 
-06 · Fair
+06 · Bass
+
+#### Bass guitar too
+
+The BASS switch lets notes down to a low B through every amp and cabinet. Use DI Blend to keep your clean low end under the amp. Try the two bass cabinets and a bass preset for each amp.
+
+07 · Easy
+
+#### Five pages, in signal order
+
+PRE, AMP, CAB, EQ and POST FX follow the sound from left to right. Hover over any control to see what it does, and size the window anywhere from 60% to 150% to fit your screen.
+
+08 · Recording
+
+#### Built for the session
+
+Switch cabinets with a crossfade, let delay and room tails ring out, and recall your own IR files with the session. Lock the output level while you compare presets.
+
+09 · Fair
 
 #### $49, yours to keep
 
 A one-time purchase. No subscription, no USB dongle, no bundle to buy into. Try every feature free for 14 days first.
+
+### The whole rig in one window
+
+Follow the signal from the pedals through the amp and cabinet, then finish with EQ and effects. The EQ and POST FX screenshots show earlier versions.
+
+#### PRE
+
+Set the noise gate and six pedals before the amp.
+
+#### CAB
+
+Blend two of the 20 cabinets or load your own impulse responses.
+
+#### EQ
+
+Adjust seven bands after the cabinet while you watch the live spectrum.
+
+#### POST FX
+
+Add modulation, widen a part or set the delay and reverb.
 
 ### How FigAMP compares
 
@@ -2062,11 +2108,15 @@ Clean to high gain in one plugin | ✓ | ✓ | Usually one style | One capture a
 
 Knobs behave like the real amp | ✓ | ✓ | ✓ | Fixed snapshot
 
+Pedals and a graphic EQ included | ✓ Six pedals, 7-band EQ | ✓ | Usually | Varies by player
+
 Studio console preamps built in | ✓ Four | Rarely | — | —
 
 Stereo doubler built in | ✓ | Sometimes | Sometimes | —
 
-Cabinets, delay and room included | ✓ | ✓ | ✓ | Separate plugins needed
+Cabinets, delay and room included | ✓ Twenty cabinets | ✓ | ✓ | Separate plugins needed
+
+Bass mode with a clean DI blend | ✓ | Sometimes | Rarely | Rarely
 
 Standalone app included | ✓ | Usually | Usually | Varies
 
@@ -2080,11 +2130,13 @@ No subscription or dongle | ✓ | Varies | Varies | ✓
 
 - Players who love vintage and boutique amp tone, from glassy cleans to smooth, singing overdrive.
 
+- Bass players who want amp growl on top and a solid, clean DI underneath.
+
 - Anyone tired of subscriptions and add-on packs.
 
 #### Honest fine print
 
-FigAMP keeps things focused: it plays open-standard A1 and A2 .nam captures alongside its eight modeled amps, though it doesn't train new profiles itself, and there's no AAX version for Pro Tools yet. If you want hundreds of blocks to wire from scratch, a big suite may suit you better. If you want great tone fast, try FigAMP free for 14 days and hear the difference.
+FigAMP includes six pedals and five post effects. It plays open-standard A1 and A2 .nam captures alongside its eight modeled amps. It doesn't train new profiles, and there's no AAX version for Pro Tools yet. Try the full rig free for 14 days.
 
 ### Hear it for yourself
 
