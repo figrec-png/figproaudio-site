@@ -19,8 +19,7 @@ SITE = 'https://figproaudio.com/'
 STORE = 'https://aldana-consulting-llc.moonbase.sh/'
 RELEASES = json.loads((ROOT / 'tools/releases.json').read_text())
 ASSETS = ['style.css', 'first-listen.css', 'store.js', 'chat.js', 'chain.js', 'nav.js',
-          'lessons.css', 'lesson-video.js', 'audio-demos.js', 'preset-copy.js',
-          'full-bore.css', 'full-bore.js', 'video/full-bore-presets.mp4']
+          'lessons.css', 'lesson-video.js', 'audio-demos.js', 'preset-copy.js']
 PROFILES = {'https://www.kvraudio.com/developer/fig-pro-audio',
             'https://www.kvraudio.com/marketplace/fig-pro-audio',
             'https://www.youtube.com/@FigProAudio'}
