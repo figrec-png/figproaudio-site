@@ -204,7 +204,7 @@ Steel 50 · Fault Line
 
 ### Can you hear the reverb?
 
-Listen to the stops in this high-gain riff. One take adds FigVERB. Pick A or B before Al plays the difference.
+Listen to the stops in this high-gain riff. One take adds FigVERB. Pick A or B before the reveal.
 
 Watch on YouTube · Try Steel 50 with Crunch Room New riff test · Download the Short Stops preset
 
@@ -578,7 +578,7 @@ Try every feature for 14 days without signing in. After purchase, activate with 
 
 ## Page: https://figproaudio.com/play-my-real-amps/
 
-Six free NAM captures by Al
+Six free NAM captures by Fig Pro Audio
 
 ## Play My Real Amps
 
@@ -1048,9 +1048,9 @@ Play tutorial · 5:00
 
 FigSTRIP tutorial
 
-### Mix by ear with Al
+### Mix by ear in five minutes
 
-Listen for the quiet snare hit just before the loud one. Follow Al on screen as he brings it forward and swaps the order of tape and compression.
+Listen for the quiet snare hit just before the loud one. Follow along as we bring it forward and swap the order of tape and compression.
 
 Watch on YouTube · Get the free UC1 map
 
@@ -1072,7 +1072,7 @@ FigSTRIP 1.3.0 · 5:00 · English. The independent UC1 map is a beta. We have no
 
 #### [0:00 · Which drum pass would you keep?](https://www.youtube.com/watch?v=qllyR8HzuSY&t=0)
 
-Hey, it’s Al. Two passes. Same drum loop. Same knob settings. Listen for the little snare hit right before the big one. I’ve matched the levels. Pick A or B.
+Hey. Two passes. Same drum loop. Same knob settings. Listen for the little snare hit right before the big one. I’ve matched the levels. Pick A or B.
 
 [Drums · A]
 
@@ -2512,7 +2512,7 @@ Guitar · Audio example
 
 Record two rhythm takes, compare them in mono and hear what a channel strip adds to a high-gain guitar.
 
-How-to guides for recording guitar and bass at home, including plugin setup guides by Al, developer of FigAMP.
+How-to guides for recording guitar and bass at home, including plugin setup guides from Fig Pro Audio.
 
 ### Plugin guides
 
@@ -2590,7 +2590,7 @@ Record a clean bass DI and an amp or amp-sim track together, line them up in tim
 
 ## How to record a clean DI guitar signal (no noise, no clipping)
 
-By Al, developer of FigAMP
+By Fig Pro Audio
 
 Every amp sim, including the one I make, starts with the same thing: the raw signal from your guitar, recorded straight into your interface. Engineers call that the DI (direct input). If the DI is noisy or clipped, no plugin can fix it later, because the amp sim's job is to amplify what it's given, flaws included. One amp-sim maker puts it plainly in its support guide: the digital amp models "do not generate noise by themselves. They simply amplify the noise at the input" (the maker's support page).
 
@@ -2688,7 +2688,7 @@ Related guides: How to dial an amp sim for the mix, not for solo · How to recor
 
 ## How to dial an amp sim for the mix, not for solo
 
-By Al, developer of FigAMP
+By Fig Pro Audio
 
 You know the moment. You spend half an hour on a guitar tone that sounds enormous on its own: deep lows, endless sustain, sparkly top. Then you unmute the drums, bass and vocal, and the guitar turns into a fizzy blanket that either buries everything or disappears.
 
@@ -2768,7 +2768,7 @@ Related guides: How to record a clean DI guitar signal · How to record bass DI 
 
 ## How to record bass DI plus amp tone at home
 
-By Al, developer of FigAMP
+By Fig Pro Audio
 
 I play bass as well as guitar, and bass is the instrument where recording direct makes the most sense at home. A clean DI gives you a solid, even low end that's easy to mix. An amp, real or simulated, gives you the growl, grit and midrange that let the bass be heard on small speakers. Most bass tones you love on records are some blend of the two.
 
@@ -2864,7 +2864,7 @@ Related guides: How to record a clean DI guitar signal · How to dial an amp sim
 
 ## How to get started with FigAMP
 
-By Al, developer of FigAMP · Version 3.5.1
+By Fig Pro Audio · Version 3.5.1
 
 Hear and download a Steel 50 preset · Already have a .nam file? Choose the right cabinet setting.
 
@@ -2908,7 +2908,7 @@ Switch between the two takes. At 3, 7 and 11 seconds the guitar cuts out. Listen
 
 Get the free Listening Kit
 
-Click the preset name in FigAMP, choose Import and open Short-Stops.figamp. Find it again under Mine → Steel 50 - Short Stops. It uses a built-in cabinet. This is a new setting for this comparison, separate from Al’s video sound.
+Click the preset name in FigAMP, choose Import and open Short-Stops.figamp. Find it again under Mine → Steel 50 - Short Stops. It uses a built-in cabinet. This is a new setting for this comparison, separate from the video sound.
 
 #### Match the recording and add free FigVERB
 
@@ -3036,7 +3036,7 @@ Related guides: How to record a clean DI guitar signal · How to dial an amp sim
 
 ## How to get started with FigGutEQ
 
-By Al, developer of FigAMP and FigGutEQ · Version 1.3.0
+By Fig Pro Audio · Version 1.3.0
 
 Most EQs make you hunt for frequencies. FigGutEQ is an eight-band EQ made only for guitar, and each band is named for the part of a guitar sound it shapes, so "take out some mud" is one knob. This guide covers where to put it, how to start from a preset, and how to use the two features no general-purpose EQ has: Pick Attack and Tuning Lock.
 
@@ -3118,7 +3118,7 @@ Related guides: How to dial an amp sim for the mix, not for solo · How to get s
 
 ## How to use FigSTRIP on tracks and buses
 
-By Al, developer of FigSTRIP · Version 1.3.0
+By Fig Pro Audio · Version 1.3.0
 
 Start with a track you know well. Use one of the 100 presets to get close, then listen in the mix as you adjust the filters, compression, EQ and tape. Try the blind guitar listening test to find a starting sound, or compare six named guitar presets.
 
@@ -3456,7 +3456,7 @@ Tape Into Glue
 
 - Match the playback levels. Bounce both passes and use clip gain in your DAW to match their loudness. Listen again in the mix, with the original drums as a third choice.
 
-Follow Al’s five-minute lesson · Hear this loop with a Side-only low cut
+Follow the five-minute lesson · Hear this loop with a Side-only low cut
 
 ### How we matched the three versions
 
@@ -3472,7 +3472,7 @@ Explore FigSTRIP for Mac and Windows · Free 14-day trial All features are inclu
 
 ## How to get started with FigTECH EQ
 
-By Al, developer of FigAMP and FigTECH EQ · Version 1.3.0
+By Fig Pro Audio · Version 1.3.0
 
 FigTECH EQ puts two tube program equalizers in one window. Start with a preset, adjust the lows and highs on the faceplate, then open the analog panel to work on the mids and compare at a similar level.
 
@@ -3672,7 +3672,7 @@ FigMeridian · Installation help · All guides
 
 ## How to get started with FigVERB
 
-By Al, developer of FigVERB · Version 1.2.0
+By Fig Pro Audio · Version 1.2.0
 
 FigVERB 1.2.0 is a free guitar reverb with five modes and 48 presets. Start with a sound you like, lock the blend and use the Shape tab to fit it around your guitar. You can also jump to the 20 new sounds.
 

@@ -20,7 +20,8 @@ SITE = 'https://figproaudio.com/'
 STORE = 'https://aldana-consulting-llc.moonbase.sh/'
 RELEASES = json.loads((ROOT / 'tools/releases.json').read_text())
 ASSETS = ['style.css', 'first-listen.css', 'store.js', 'chat.js', 'chain.js', 'nav.js',
-          'lessons.css', 'lesson-video.js', 'audio-demos.js', 'preset-copy.js', 'figstrip-listen.js']
+          'lessons.css', 'lesson-video.js', 'audio-demos.js', 'preset-copy.js', 'figstrip-listen.js',
+          'chat.css', 'figstrip-listen.css', 'meridian-demos.css', 'play-my-real-amps/amps.css']
 PROFILES = {'https://www.kvraudio.com/developer/fig-pro-audio',
             'https://www.kvraudio.com/marketplace/fig-pro-audio',
             'https://www.youtube.com/@FigProAudio'}
@@ -36,9 +37,8 @@ def check_public_copy(where, text):
     check(not re.search(r'\blicences?\b', text, re.I), where,
           'use US spelling for license in public copy and metadata')
     # Check the source too, so a byline in JSON-LD or alt text cannot slip through.
-    # Keep the private name out of the test and its public error messages.
-    check(not re.search(r'\bAl[^\S\n]+[A-Z][a-z]{2,}\b', unescape(text)), where,
-          'use Al or Fig Pro Audio for public credits')
+    # Credits name the brand, never a person.
+    check(not re.search(r'\bAl\b', unescape(text)), where, 'credit Fig Pro Audio, not a person')
 
 
 def path_for(url):
