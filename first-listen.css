@@ -31,7 +31,7 @@
 .first-title { margin-bottom: 12px; color: var(--muted); font-size: 14px; }
 .first-title strong { color: var(--text); font: 600 24px/1.2 var(--display); }
 .first-options { gap: 4px; }
-.first-options button, .first-copy, .home-choices [data-fb-intent] {
+.first-options button {
   border: 1px solid #74583a;
   border-radius: 9px;
   background: #17120e;
@@ -44,7 +44,7 @@
   padding: 6px 10px;
 }
 .first-options button { flex: 1; }
-.first-options button:hover, .home-choices [data-fb-intent]:hover, .first-copy:hover { border-color: var(--gold-hi); color: var(--gold-hi); }
+.first-options button:hover { border-color: var(--gold-hi); color: var(--gold-hi); }
 .first-options [aria-pressed="true"], .first-options [aria-pressed="true"]:hover {
   color: #231606;
   border-color: var(--gold-hi);
@@ -61,14 +61,8 @@
 .first-setting, .first-status { font-size: 14px; color: var(--gold-hi); }
 .first-setting { margin-top: 6px; }
 .first-status:not(:empty) { margin-top: 8px; color: var(--text); }
-.first-copy { margin-top: 12px; width: 100%; color: var(--gold-hi); }
-.first-links, .home-choices { display: flex; gap: 8px 18px; flex-wrap: wrap; align-items: center; margin-top: 13px; justify-content: center; font-size: 14px; }
-.first-listen .first-links { border-top: 1px solid #493729; padding-top: 12px; font-size: 14px; }
-.home-actions .first-links { justify-content: start; }
-.home-choices { margin-top: 28px; gap: 10px; }
-.home-choices a { display: inline-flex; align-items: center; }
-.home-choices [data-fb-intent] { text-decoration: none; border-radius: 24px; padding: 6px 20px; }
-.home-finder { font: 600 24px/1.2 var(--display); color: var(--text); margin-right: 8px; }
+.home-finder { margin: 32px 0 0; color: #d6cabb; }
+.home-finder a { white-space: nowrap; }
 .home-hero :focus-visible, .first-wave:focus-within { outline: 2px solid var(--gold-hi); outline-offset: 3px; }
 @media (max-width: 1000px) {
   .home-actions .btn { flex-grow: 1; text-align: center; padding: 10px; }
@@ -76,25 +70,18 @@
 @media (max-width: 840px) {
   .home-intro { grid-template-columns: minmax(0, 1fr); max-width: 525px; margin: auto; gap: 18px; text-align: center; }
   .first-listen { grid-area: auto; }
-  .home-brand, .home-actions .first-links, .home-actions .ctas { justify-content: center; }
+  .home-brand, .home-actions .ctas { justify-content: center; }
   .home-title p.lead { margin: auto; }
   .home-brand { font-size: 14px; margin-bottom: 6px; }
   .home-brand img { width: 40px; height: 40px; }
   .home-title h1 { margin-bottom: 10px; }
-  .home-finder { width: 100%; justify-content: center; margin: 0; }
-  .first-copy { color: #21180a; background: var(--gold-hi); }
-  .first-copy:hover { background: var(--gold); color: #21180a; }
 }
 @media (max-width: 520px) {
   .home-hero .wrap { padding: 0 14px; }
   .first-panel { padding: 10px 10px 14px; }
   .first-title { margin-bottom: 8px; }
-  .first-options button, .home-choices [data-fb-intent] { padding: 6px 3px; }
+  .first-options button { padding: 6px 3px; }
   .first-options button:last-child { flex: 1.25; }
-  .first-links { gap: 7px 12px; }
-  .first-listen .first-links { font-size: 14px; margin-top: 10px; padding-top: 9px; }
-  .home-choices { gap: 6px; }
-  .home-choices [data-fb-intent] { flex: 1; justify-content: center; }
 }
 @media (max-width: 360px) {
   .first-title { gap: 4px; }

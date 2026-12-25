@@ -106,7 +106,6 @@
     var time = panel.querySelector(".first-timer span");
     var elapsed = panel.querySelector("#elapsed rect");
     var status = panel.querySelector(".first-status");
-    var manual = panel.querySelector(".rig-url");
     var fallback = root.querySelector(".first-fallback");
     var duration = Number(seek.max), selected = 1, offset = 0;
     var tracks = [], output, startTime, frame, request = 0, playing = false;
@@ -198,7 +197,6 @@
         controls.forEach(function (b, i) { b.setAttribute("aria-pressed", String(i === index)); });
         panel.querySelector(".first-setting").textContent = clips[index].setting;
         status.textContent = "";
-        manual.hidden = true;
         tracks.forEach(function (t, i) {
           t.gain.setTargetAtTime(i === index ? clips[i].level : 0, ctx.currentTime, 0.005);
         });
@@ -211,9 +209,6 @@
       offset = pos;
       draw(pos);
       if (resume && pos < duration) start();
-    });
-    panel.querySelector(".first-copy").addEventListener("click", function () {
-      copySound("heavy", controls[selected].dataset.fx, status, manual);
     });
     document.addEventListener("figaudio:play", function (e) {
       if (e.detail.source !== root && playing) pause();

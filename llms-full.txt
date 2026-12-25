@@ -66,7 +66,7 @@ FigAMP 3.5.1 · Guitar & bass
 
 ## Classic amp tone, without the hassle.
 
-Choose from eight amps and 103 factory presets, or load your own .nam capture. Try the Rust in the Machine guitars on Liquid 100 and Black Panel.
+Choose from eight amps and 103 factory presets, or load your own .nam capture.
 
 Compare tones One riff · matched levels
 
@@ -78,19 +78,9 @@ No sign-in. The 14-day trial starts when you open the editor or your host prepar
 
 macOS 11+ · AU, VST3, standalone Windows 10/11 x64 · VST3, standalone · Unsigned installer
 
-Find your plugin
-
-Record guitar
-
-Mix a track
-
-Play a synth
+Mixing a track or playing a synth? Find your plugin
 
 The Fig Pro Audio line-up
-
-Hear FigOnset EQ split a guitar into attack and sustain →
-
-New · Hear eight industrial arpeggios from FigMeridian →
 
 ### Seven plugins, each with its own fig
 
@@ -528,6 +518,8 @@ Shape a chord in Heritage, play the pads in Pulse Grid or explore 364 presets in
 
 See the four views
 
+Hear eight industrial arpeggios
+
 Tube program EQ
 
 ### FigTECH EQ
@@ -554,7 +546,7 @@ No sign-in. The 14-day trial starts when you open the editor or your host prepar
 
 macOS 11+ · AU, VST3, standalone Windows 10/11 x64 · VST3, standalone · Unsigned installer
 
-Installer checksums and release notes
+First session guide · Installer checksums and release notes
 
 Add FigGutEQ, the guitar-only EQ built to sit next to FigAMP.
 

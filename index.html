@@ -14,7 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Source+Sans+3:wght@400..700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=3a50a63448">
 <link rel="stylesheet" href="chat.css?v=9599133eb2">
-<link rel="stylesheet" href="first-listen.css?v=e0ff98c727">
+<link rel="stylesheet" href="first-listen.css?v=11e64f1389">
 <meta property="og:url" content="https://figproaudio.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Guitar Amp Simulator for Mac &amp; Windows | FigAMP">
@@ -236,7 +236,7 @@
           FigAMP 3.5.1 · Guitar &amp; bass
         </div>
         <h1>Classic amp tone,<br><span>without the hassle.</span></h1>
-        <p class="lead">Choose from eight amps and 103 factory presets, or load your own .nam capture. Try the <a href="#rust-in-the-machine">Rust in the Machine</a> guitars on Liquid 100 and Black Panel.</p>
+        <p class="lead">Choose from eight amps and 103 factory presets, or load your own .nam capture.</p>
       </div>
 
       <div class="first-listen" id="listen" role="group" aria-label="Compare 12 seconds of the same guitar take">
@@ -262,8 +262,6 @@
               <span class="first-timer"><span>0:00</span> / 0:12</span>
             </div>
             <div class="first-setting" role="status">Steel 50 · Custom Modern Rhythm</div>
-            <button type="button" class="first-copy">Copy this sound for my computer</button>
-            <input class="rig-url" type="text" readonly hidden aria-label="Link to this sound">
             <div class="first-status" role="status"></div>
           </div>
           <div class="first-fallback">
@@ -271,10 +269,6 @@
             <a href="audio/figamp/heavy/di.mp3">Dry guitar</a> ·
             <a href="audio/figamp/heavy/0000.mp3">Steel 50</a> ·
             <a href="audio/figamp/heavy/0001.mp3">With FigVERB</a>
-          </div>
-          <div class="first-links">
-            <a href="/?riff=heavy&amp;fx=01001#chain" aria-label="Open the heavy rig with Steel 50 and Crunch Room">Steel 50 + Crunch Room</a>
-            <a href="/?riff=clean&amp;fx=01001#chain" aria-label="Open the clean rig with Singer and Clean Chamber">Singer + Clean Chamber</a>
           </div>
         </div>
       </div>
@@ -287,26 +281,9 @@
         <p class="install-note">No sign-in. The 14-day trial starts when you open the editor or your host prepares FigAMP to play audio.</p>
         <p class="install-note">macOS 11+ · AU, VST3, standalone<br>Windows 10/11 x64 · VST3, standalone · <a href="/support.html#installer-warning">Unsigned installer</a></p>
         <a class="send-link" href="mailto:?subject=Fig%20Pro%20Audio%20%E2%80%93%20figamp%20download&amp;body=https://aldana-consulting-llc.moonbase.sh/download/figamp">Email myself the download link</a>
-        <div class="first-links">
-          <a href="#nam">A2 .NAM amp head</a>
-          <a href="#new35">Hear Black Panel Vibroverb</a>
-          <a href="/guides/getting-started-with-figamp/">First session guide</a>
-        </div>
       </div>
     </div>
-    <div class="home-choices" role="group" aria-label="Find a plugin for your project">
-      <a href="#finder" class="home-finder">Find your plugin</a>
-      <a href="figguteq.html" data-fb-intent="guitar">Record guitar</a>
-      <a href="figstrip.html" data-fb-intent="mixing">Mix a track</a>
-      <a href="figmeridian.html" data-fb-intent="synth">Play a synth</a>
-    </div>
-    <div class="first-links">
-      <a href="free-plugins.html">Free guitar EQ &amp; reverb</a>
-      <a href="#chain">Mix the five-plugin chain</a>
-      <a href="#dry-riffs">Full dry takes</a>
-      <a href="#listening-kit">Free Listening Kit</a>
-      <a href="#steel-lesson">Steel 50 blind test</a>
-    </div>
+    <p class="home-finder">Mixing a track or playing a synth? <a href="#finder">Find your plugin</a></p>
     <div class="shot"><a href="img/figamp-3.5.0@2x.jpg" aria-label="Enlarge the Black Panel controls"><img src="img/figamp-3.5.0.jpg" srcset="img/figamp-3.5.0.jpg 1440w, img/figamp-3.5.0@2x.jpg 2880w" sizes="(max-width: 1088px) 94vw, 1040px" width="1440" height="900" alt="FigAMP with Black Panel Classic Clean, FET on and the Vibroverb controls set to Reverb 4.3, Speed 4.2 Hz and Intensity 6.5"></a></div>
   </div>
 </section>
@@ -314,8 +291,6 @@
 <section class="lineup" aria-labelledby="lineup-title">
   <div class="wrap">
     <div class="tag">The Fig Pro Audio line-up</div>
-    <p class="small"><a href="figonseteq.html">Hear FigOnset EQ split a guitar into attack and sustain →</a></p>
-    <p class="small"><a href="figmeridian.html#listen">New · Hear eight industrial arpeggios from FigMeridian →</a></p>
     <h2 id="lineup-title">Seven plugins, each with its own fig</h2>
     <div class="lineup-row">
       <a href="#amps"><img src="img/logos/figamp-320.webp" srcset="img/logos/figamp-320.webp 1x, img/logos/figamp-640.webp 2x" width="150" height="150" loading="lazy" alt="FigAMP"><span>Guitar amp</span></a>
@@ -700,6 +675,7 @@
       <p class="sub" style="margin-bottom:20px">Shape a chord in Heritage, play the pads in Pulse Grid or explore 364 presets in Terra, including <a href="figmeridian.html#rust-in-the-machine">four sounds from Rust in the Machine</a>. Classic keeps the full editor close at hand. Every part of <em>Night Shift</em>, from the kick to the last metallic hit, comes from FigMeridian.</p>
       <button type="button" class="listen listen-tour" style="margin:0 0 18px;max-width:370px" data-src="audio/figmeridian/industrial/night-shift.mp3" aria-label="Play Night Shift · Full mix"><span class="ico" aria-hidden="true"></span><span class="lbl">Night Shift · Full mix</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:34</span></button>
       <a class="btn btn-ghost" href="figmeridian.html#views">See the four views<span data-meridian-price></span></a>
+      <p><a href="figmeridian.html#listen">Hear eight industrial arpeggios</a></p>
     </div>
     <a href="figmeridian.html"><img src="img/figmeridian-heritage-2.0.0.webp" width="1360" height="864" loading="lazy" alt="FigMeridian in Heritage with the filter dial, envelope sliders and keyboard"></a>
   </div>
@@ -731,7 +707,7 @@
     </div>
     <p class="install-note">No sign-in. The 14-day trial starts when you open the editor or your host prepares FigAMP to play audio.</p>
     <p class="install-note">macOS 11+ · AU, VST3, standalone<br>Windows 10/11 x64 · VST3, standalone · <a href="/support.html#installer-warning">Unsigned installer</a></p>
-    <p class="small"><a href="https://github.com/figrec-png/FigAMP-Releases/releases/tag/v3.5.1">Installer checksums and release notes</a></p>
+    <p class="small"><a href="/guides/getting-started-with-figamp/">First session guide</a> · <a href="https://github.com/figrec-png/FigAMP-Releases/releases/tag/v3.5.1">Installer checksums and release notes</a></p>
     <div class="buy-also">
       <div class="buy-also-text">
         <strong>Add FigGutEQ</strong>, the guitar-only EQ built to sit next to FigAMP.
@@ -764,7 +740,7 @@
 <script src="chat.js?v=c9fee423b5" defer></script>
 <script src="nav.js?v=72797b22a6" defer></script>
 <script src="audio-demos.js?v=94025d257e" defer></script>
-<script src="chain.js?v=81322556e0" defer></script>
+<script src="chain.js?v=5854a0d4ca" defer></script>
 <script src="/lesson-video.js?v=2e6092de5b" defer></script>
 </body>
 </html>
