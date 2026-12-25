@@ -8,6 +8,7 @@ import hashlib
 import json
 import re
 from datetime import datetime, timezone
+from html import unescape
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urljoin, urlsplit
 from xml.etree import ElementTree
@@ -31,9 +32,13 @@ def check(condition, where, problem):
         errors.append(f'{where}: {problem}')
 
 
-def check_spelling(where, text):
+def check_public_copy(where, text):
     check(not re.search(r'\blicences?\b', text, re.I), where,
           'use US spelling for license in public copy and metadata')
+    # Check the source too, so a byline in JSON-LD or alt text cannot slip through.
+    # Keep the private name out of the test and its public error messages.
+    check(not re.search(r'\bAl[^\S\n]+[A-Z][a-z]{2,}\b', unescape(text)), where,
+          'use Al or Fig Pro Audio for public credits')
 
 
 def path_for(url):
@@ -382,11 +387,11 @@ def main():
     chat = (ROOT / 'chat.js').read_text()
     store = (ROOT / 'store.js').read_text()
     full = ROOT / 'llms-full.txt'
-    check_spelling('llms.txt', short)
-    check_spelling('chat.js', chat)
+    check_public_copy('llms.txt', short)
+    check_public_copy('chat.js', chat)
     parts = [short.strip()]
     for url, doc in docs.items():
-        check_spelling(url, str(doc))
+        check_public_copy(url, str(doc))
         check_metadata(url, doc)
         parts.append(f'## Page: {url}\n\n{reader_text(url, doc)}')
     refresh(full, full.read_text(), '\n\n'.join(parts) + '\n', write)
