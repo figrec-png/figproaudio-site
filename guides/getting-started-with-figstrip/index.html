@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Get Started with FigSTRIP: A Channel Strip Workflow</title>
-<meta name="description" content="How to use FigSTRIP: Channel or Bus mode, presets, the six sections and an order to work in, plus Auto Gain, Mix and Zero Latency for tracking.">
+<title>How to Use FigSTRIP on Tracks and Buses | Fig Pro Audio</title>
+<meta name="description" content="Set up FigSTRIP on a track or bus. Find a preset, set compressor release, center the bass and control output peaks. Hear the settings on guitar and drums.">
 <link rel="canonical" href="https://figproaudio.com/guides/getting-started-with-figstrip/">
 <link rel="icon" type="image/png" href="/img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=Inter:wght@400;600;700;800&amp;family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=ad04fca3c4">
 <link rel="stylesheet" href="/chat.css">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Get Started with FigSTRIP: A Channel Strip Workflow">
-<meta property="og:description" content="How to use FigSTRIP: Channel or Bus mode, presets, the six sections and an order to work in, plus Auto Gain, Mix and Zero Latency for tracking.">
+<meta property="og:title" content="How to Use FigSTRIP on Tracks and Buses | Fig Pro Audio">
+<meta property="og:description" content="Set up FigSTRIP on a track or bus. Find a preset, set compressor release, center the bass and control output peaks. Hear the settings on guitar and drums.">
 <meta property="og:url" content="https://figproaudio.com/guides/getting-started-with-figstrip/">
-<meta property="og:image" content="https://figproaudio.com/img/figstrip-channel-1.0.5.png">
+<meta property="og:image" content="https://figproaudio.com/img/figstrip-channel-1.3.0.png">
 <style>
 /* Guide-page extras, prefixed .fpa- so nothing else on the site shifts. */
 .fpa-guide .fpa-byline { margin: 0 0 28px; }
@@ -35,13 +35,13 @@
   {
    "@type": "TechArticle",
    "@id": "https://figproaudio.com/guides/getting-started-with-figstrip/#article",
-   "headline": "How to get started with FigSTRIP",
-   "description": "How to use FigSTRIP: Channel or Bus mode, presets, the six sections and an order to work in, plus Auto Gain, Mix and Zero Latency for tracking.",
+   "headline": "How to use FigSTRIP on tracks and buses",
+   "description": "Set up FigSTRIP on a track or bus. Find a preset, set compressor release, center the bass and control output peaks. Hear the settings on guitar and drums.",
    "url": "https://figproaudio.com/guides/getting-started-with-figstrip/",
    "mainEntityOfPage": "https://figproaudio.com/guides/getting-started-with-figstrip/",
-   "image": "https://figproaudio.com/img/figstrip-channel-1.0.5.png",
+   "image": "https://figproaudio.com/img/figstrip-channel-1.3.0.png",
    "datePublished": "2026-10-27",
-   "dateModified": "2026-10-27",
+   "dateModified": "2026-12-24",
    "author": {
     "@type": "Person",
     "name": "Al",
@@ -72,7 +72,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "How to get started with FigSTRIP",
+     "name": "How to use FigSTRIP on tracks and buses",
      "item": "https://figproaudio.com/guides/getting-started-with-figstrip/"
     }
    ]
@@ -101,7 +101,9 @@
     "email": "support@figproaudio.com"
    },
    "sameAs": [
-    "https://www.kvraudio.com/marketplace/fig-pro-audio"
+    "https://www.kvraudio.com/developer/fig-pro-audio",
+    "https://www.kvraudio.com/marketplace/fig-pro-audio",
+    "https://www.youtube.com/@FigProAudio"
    ]
   }
  ]
@@ -123,68 +125,238 @@
     <a href="/figguteq.html"><img src="/img/logos/figguteq-96.webp" width="34" height="34" alt=""><strong>FigGutEQ</strong><span>Free guitar EQ</span></a>
     <a href="/figstrip.html"><img src="/img/logos/figstrip-96.webp" width="34" height="34" alt=""><strong>FigSTRIP</strong><span>Channel strip</span></a>
     <a href="/figtecheq.html"><img src="/img/logos/figtecheq-96.webp" width="34" height="34" alt=""><strong>FigTECH EQ</strong><span>Tube program EQ</span></a>
+    <a href="/figonseteq.html"><img src="/img/logos/figonseteq-96.png" width="34" height="34" alt=""><strong>FigOnset EQ</strong><span>Transient and tonal EQ</span></a>
+    <a href="/figmeridian.html"><img src="/img/logos/figmeridian-256.png" width="34" height="34" alt=""><strong>FigMeridian</strong><span>Two-layer synthesizer</span></a>
     <a href="/figverb.html"><img src="/img/logos/figverb-96.webp" width="34" height="34" alt=""><strong>FigVERB</strong><span>Free guitar reverb</span></a>
   </div>
 </div>
 <a href="/guides/">Guides</a>
 <a href="/support.html">Support</a>
-<a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp">Buy FigAMP</a>
+<a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figstrip">Free 14-day trial</a>
 </nav>
 </div>
 </header>
 <main class="wrap page">
 <article class="fpa-guide">
-<h1>How to get started with FigSTRIP</h1>
-<p class="fpa-byline"><em>By Al, developer of FigSTRIP</em></p>
-<p>FigSTRIP puts a whole recording chain on one track: a preamp, filters, a compressor and gate, two EQs and a tape stage. That's a lot of controls in one window, so this guide gives you an order to work in. Start from a preset, set the filters, control the dynamics, shape the tone, then add colour and set the level.</p>
+<h1>How to use FigSTRIP on tracks and buses</h1>
+<p class="fpa-byline"><em>By Al, developer of FigSTRIP · Version 1.3.0</em></p>
+<p>Start with a track you know well. Use one of the 100 presets to get close, then listen in the mix as you adjust the filters, compression, EQ and tape. Try the <a href="/figstrip.html#listen-chords">blind guitar listening test</a> to find a starting sound, or <a href="/figstrip.html#presets">compare six named guitar presets</a>.</p>
 <h2>Install it and pick Channel or Bus</h2>
-<p>Download the <a href="https://aldana-consulting-llc.moonbase.sh/download/figstrip">free 14-day trial</a>, which has every feature working, run the installer and restart your DAW. One licence covers Mac and Windows.</p>
-<p>FigSTRIP has two modes, switched with one control:</p>
+<p>Download the <a href="https://aldana-consulting-llc.moonbase.sh/download/figstrip">free 14-day trial</a>. Run the installer and restart your DAW.</p>
+<p>Load FigSTRIP on a track and look for <strong>TRIAL</strong> with the days remaining. You can use every feature without signing in. The 14 days start when FigSTRIP first loads, which can happen during a DAW scan. <a href="/support.html#trials">Trouble starting the trial?</a></p>
+<p>Choose a mode for the job.</p>
 <ul>
-<li><strong>Channel</strong> is the full strip for a single track: vocal, guitar, kick, snare and so on.</li>
+<li><strong>Channel</strong> is the full strip for a single track such as a lead vocal, guitar, kick or snare.</li>
 <li><strong>Bus</strong> swaps in a glue compressor built for mix buses, drum buses, stems and groups.</li>
 </ul>
 <p>Switching to Bus links the stereo channels and sets the rest of the strip up for a bus, but only on sections you haven't touched. It's one undo step, and it crossfades, so you can switch while the song plays.</p>
+<p>Using a controller? <a href="#uc1">Download the free SSL UC1 map and follow the setup steps.</a></p>
 <h2>Start from a preset</h2>
-<p>There are 32 factory presets for vocals, drums, bass, guitar, keys and buses. Pick the one closest to your track, then adjust. You can save your own presets into folders, and <strong>A/B</strong> plus <strong>undo and redo</strong> mean you can always try an idea and get back to where you were.</p>
+<p>Open <strong>PRESETS</strong> and choose <strong>ALL MODES</strong> to see all 100 sounds. Search for an instrument or a problem such as “snare bleed”. Click to audition. Double-click or press Return to keep the sound and close the browser.</p>
+<p>Following the drum lesson? <a href="/guides/tape-before-or-after-compression/#settings">Find Tape Into Glue and download the drum loop</a>. The lesson changes the tape and bus compressor settings after loading the preset.</p>
+<p>A preset can change the whole strip, including the section order. Save your current settings in A/B first or use Undo to go back. To check your mix in mono without changing your settings, hold <strong>MONO</strong>.</p>
+<h3 id="new-presets" style="scroll-margin-top:88px">48 new presets by instrument and task</h3>
+<p>Choose <strong>NEW 48</strong> to see the additions across both modes. The first 52 factory sounds keep their places. Adjust the threshold on your own material.</p>
+<details>
+<summary style="cursor:pointer;padding:8px 0"><strong>Vocal · Channel mode</strong> (7)</summary>
+<ul>
+<li><strong>Sibilance Tamer.</strong> Wideband de-esser. Tune the key near 6.5 kHz with LISTEN.</li>
+<li><strong>Chesty Mic Rescue.</strong> Cut proximity boom before compression on a close vocal.</li>
+<li><strong>Soul Parallel.</strong> Blend a driven, compressed vocal under the original phrasing.</li>
+<li><strong>Podcast Room Trim.</strong> Reduce room noise in speech gaps. Set gate threshold by ear.</li>
+<li><strong>Air Without Bite.</strong> Lift breath detail on dull singers and dip the 4 kHz edge.</li>
+<li><strong>Ad Lib Radio.</strong> Band-limit ad libs for a narrow telephone vocal effect.</li>
+<li><strong>Vocal Double Spread.</strong> Widen stereo doubles and leave the center clear for the lead.</li>
+</ul>
+</details>
+<details>
+<summary style="cursor:pointer;padding:8px 0"><strong>Drums · Channel mode</strong> (7)</summary>
+<ul>
+<li><strong>Kick Tail Trim.</strong> Shorten a boomy kick. Match gate hold to the groove.</li>
+<li><strong>Snare Trigger Clean.</strong> Feed a clean snare to EXT SC to gate bleed on a second mic.</li>
+<li><strong>Ghost Note Lift.</strong> Raise quiet snare strokes with parallel peak compression.</li>
+<li><strong>Hi Hat Edge.</strong> Soften brittle hi-hats without losing stick articulation.</li>
+<li><strong>Floor Tom Bloom.</strong> Let a low tom ring past the hit and fade the spill gently.</li>
+<li><strong>Overhead Centre.</strong> Anchor the kick in stereo overheads while opening the cymbals.</li>
+<li><strong>Breakbeat Dust.</strong> Run a loop through tape before compression for a rough edge.</li>
+</ul>
+</details>
+<details>
+<summary style="cursor:pointer;padding:8px 0"><strong>Bass · Channel mode</strong> (5)</summary>
+<ul>
+<li><strong>Kick Pocket Duck.</strong> Send kick to EXT SC, then set threshold for 2 to 4 dB dips.</li>
+<li><strong>Small Speaker Bass.</strong> Add mid harmonics so a deep bass reads on a phone speaker.</li>
+<li><strong>Slap Peak Catch.</strong> Catch loud pops and keep the thumb attack with Comp Mix.</li>
+<li><strong>808 Long Notes.</strong> Keep sustained sub notes centered and soften the upper click.</li>
+<li><strong>Fretless Voice.</strong> Emphasize the singing mids and even out long slides.</li>
+</ul>
+</details>
+<details>
+<summary style="cursor:pointer;padding:8px 0"><strong>Guitar · Channel mode</strong> (6)</summary>
+<ul>
+<li><strong>Nashville Snap.</strong> Parallel squash for clean country picking and quick runs.</li>
+<li><strong>Palm Mute Tight.</strong> Clean up stops in high-gain metal riffs. Set gate to the rests.</li>
+<li><strong>Acoustic Strum Lift.</strong> Shape boomy acoustic chords before smoothing the strums.</li>
+<li><strong>Jazz Box.</strong> Warm a hollow body and soften hard pick noise.</li>
+<li><strong>Fuzz Fizz Control.</strong> Tame abrasive fuzz above the notes and keep the mid growl.</li>
+<li><strong>Shimmer Pedals.</strong> Spread stereo delay and chorus above a stable low end.</li>
+</ul>
+</details>
+<details>
+<summary style="cursor:pointer;padding:8px 0"><strong>Keys · Channel mode</strong> (5)</summary>
+<ul>
+<li><strong>Grand Piano Anchor.</strong> Center the low octaves of a wide grand and retain hammer detail.</li>
+<li><strong>Organ Grind.</strong> Drive the rotary speaker mids and round the top with tape.</li>
+<li><strong>Synth Pluck Softener.</strong> Round sharp synth transients while keeping the tail clear.</li>
+<li><strong>Pad Under Voice.</strong> Key from the lead vocal to tuck stereo pads under each line.</li>
+<li><strong>Clav Pocket.</strong> Cut excess lows and bring out the syncopated clav attack.</li>
+</ul>
+</details>
+<details>
+<summary style="cursor:pointer;padding:8px 0"><strong>Utility · Channel mode</strong> (6)</summary>
+<ul>
+<li><strong>Mono Fold Down.</strong> Clean mono strip. Hold MONO to check your current mix instead.</li>
+<li><strong>Narrow Bass 100.</strong> Reduce stereo sub-bass below 100 Hz without narrowing the highs.</li>
+<li><strong>Wide Return.</strong> Open a stereo reverb return and roll off low-end wash.</li>
+<li><strong>Room Tone Expander.</strong> Lower background noise between phrases with gentle expansion.</li>
+<li><strong>Levelled Preamp.</strong> Start with driven preamp color. Let Auto Gain settle.</li>
+<li><strong>Surgical Harshness.</strong> Sweep the upper mids to find a narrow resonance near 3 kHz.</li>
+</ul>
+</details>
+<details>
+<summary style="cursor:pointer;padding:8px 0"><strong>Bus mode</strong> (12)</summary>
+<ul>
+<li><strong>Low End Free.</strong> Filter the key at 145 Hz so kick hits drive less compression.</li>
+<li><strong>Master Side Tidy.</strong> Center sub-bass and catch louder sections of a stereo master.</li>
+<li><strong>Kick Snare Bond.</strong> Glue the main drum pair and let the first strike through.</li>
+<li><strong>Parallel Room Lift.</strong> Bring up room decay under the kit with short, firm compression.</li>
+<li><strong>Backing Stack.</strong> Spread layered backing vocals and leave room for the lead.</li>
+<li><strong>Strings In Motion.</strong> Smooth orchestral swells and preserve the bow attack.</li>
+<li><strong>Horn Section Round.</strong> Ease brass glare before gentle peak control on a horn stem.</li>
+<li><strong>Acoustic Band.</strong> Keep bass centered while gluing mandolin and acoustic guitar.</li>
+<li><strong>Dance Mix Punch.</strong> Hold the stereo bass steady and recover quickly between kicks.</li>
+<li><strong>Dialogue Bed Duck.</strong> Send dialogue to EXT SC to dip a music bed under speech.</li>
+<li><strong>Tape Into Glue.</strong> Round hot peaks with tape before the stereo compressor. <a href="/guides/tape-before-or-after-compression/#settings">Get the dry loop and try both orders.</a></li>
+<li><strong>Spacious Master.</strong> Try a subtle stereo lift above centered lows on a narrow mix.</li>
+</ul>
+</details>
+<h3>Connect an external sidechain</h3>
+<p>Four presets use a second track as a trigger. Send a clean snare to <strong>Snare Trigger Clean</strong>, the kick to <strong>Kick Pocket Duck</strong>, a vocal to <strong>Pad Under Voice</strong> or dialogue to <strong>Dialogue Bed Duck</strong>. In your DAW, route that track to FigSTRIP’s sidechain. Use <strong>LISTEN</strong> to check what the detector hears.</p>
+<p>A green <strong>EXT SC</strong> light means signal is arriving. <strong>QUIET</strong> means the bus is connected but has received no recent signal. With <strong>NO BUS</strong>, the detector uses the track itself.</p>
+<details>
+<summary style="cursor:pointer;padding:8px 0"><strong>More starting points from the earlier bank</strong> (20)</summary>
+<details>
+<summary style="cursor:pointer;padding:8px 0"><strong>Vocal · Channel mode</strong> (3)</summary>
+<ul>
+<li><strong>Intimate Lead.</strong> Close vocals with less chest buildup and a little air.</li>
+<li><strong>Harmony Air.</strong> Open up backing parts and leave space below the lead.</li>
+<li><strong>Close Dialogue.</strong> Control proximity bass and keep consonants clear on spoken word.</li>
+</ul>
+</details>
+<details>
+<summary style="cursor:pointer;padding:8px 0"><strong>Drums · Channel mode</strong> (4)</summary>
+<ul>
+<li><strong>Kick Beater.</strong> Bring out the beater while clearing boxy low mids.</li>
+<li><strong>Snare Body.</strong> Add low-mid weight and round the top of a thin snare.</li>
+<li><strong>Smooth Cymbals.</strong> Soften splashy cymbals and roll off low-frequency spill.</li>
+<li><strong>Room Crush.</strong> Fast peak compression and tape blended with the original room mics.</li>
+</ul>
+</details>
+<details>
+<summary style="cursor:pointer;padding:8px 0"><strong>Bass · Channel mode</strong> (3)</summary>
+<ul>
+<li><strong>Upright Focus.</strong> Keep the wooden attack while reducing body resonance.</li>
+<li><strong>Pick Definition.</strong> A firm midrange edge for picked electric bass.</li>
+<li><strong>Sub Control.</strong> Steady the lowest octave and contain extra highs on synth bass.</li>
+</ul>
+</details>
+<details>
+<summary style="cursor:pointer;padding:8px 0"><strong>Guitar · Channel mode</strong> (3)</summary>
+<ul>
+<li><strong>Fingerstyle.</strong> Balance plucked notes and reduce acoustic body boom.</li>
+<li><strong>Rhythm Doubles.</strong> Make room for bass and take the edge off layered electric guitars.</li>
+<li><strong>Singing Lead.</strong> Push the vocal mids and smooth a sustained electric solo.</li>
+</ul>
+</details>
+<details>
+<summary style="cursor:pointer;padding:8px 0"><strong>Keys · Channel mode</strong> (2)</summary>
+<ul>
+<li><strong>Felt Piano.</strong> Round the hammers and keep the soft midrange of a close piano.</li>
+<li><strong>Electric Tines.</strong> Bring out the bell attack with light transformer color.</li>
+</ul>
+</details>
+<details>
+<summary style="cursor:pointer;padding:8px 0"><strong>Bus mode</strong> (5)</summary>
+<ul>
+<li><strong>Acoustic Ensemble.</strong> Slow, gentle compression that keeps the first attack clear.</li>
+<li><strong>Drum Parallel.</strong> Blend a fast, dense drum return under the original hits.</li>
+<li><strong>Choir Blend.</strong> Even out stacked voices without pushing sibilance forward.</li>
+<li><strong>Guitar Wall.</strong> Hold a wide guitar group together while trimming low-mid buildup.</li>
+<li><strong>Low End Glue.</strong> Link kick and bass with a slower attack and a measured release.</li>
+</ul>
+</details>
+</details>
 <h2>Understand the six sections</h2>
 <p>Every section has its own <strong>IN</strong> switch, and you can drag them into any order. If you only want to change one thing, flip Dynamics before or after the EQ with a single switch.</p>
 <ul>
-<li><strong>Preamp:</strong> Gain in 5 dB steps or continuous, and Drive for rich, mostly even harmonics, with a transformer that saturates the low end first. Drive is level matched, so more character never just means louder.</li>
-<li><strong>Filters:</strong> an 18 dB per octave high-pass and a 12 dB per octave low-pass. They can also feed the compressor's sidechain.</li>
-<li><strong>Dynamics:</strong> a compressor with soft knee, RMS or peak detection, fast attack, auto release and auto make-up, plus a gate that turns into a gentle expander.</li>
-<li><strong>Color EQ:</strong> broad, forgiving bands on hand-picked frequency steps. A Fine mode frees every frequency.</li>
-<li><strong>G EQ:</strong> four fully parametric bands for precise work.</li>
-<li><strong>Tape:</strong> drive, saturation, a Warmth control that smooths only the top end, an output transformer and a clip that never lets a peak past -0.3 dBFS.</li>
+<li><strong>Preamp</strong> gives you stepped or continuous gain. Turn up Drive for thicker harmonics and a transformer that saturates the low end first.</li>
+<li><strong>Filters</strong> roll off the lows at 18 dB per octave and the highs at 12 dB per octave. You can also send them to the compressor’s sidechain.</li>
+<li><strong>Dynamics</strong> combines a compressor with a gate that can work as an expander. The compressor has RMS and peak detection, fast attack, auto release and auto make-up.</li>
+<li><strong>Color EQ</strong> offers broad bands on selected frequency steps. Fine mode gives you continuous control.</li>
+<li><strong>G EQ</strong> has four fully parametric bands for precise work.</li>
+<li><strong>Tape</strong> adds saturation and an output transformer. Use Warmth to smooth the top end. Clip catches peaks at the Tape stage. The rest of the chain can raise them again.</li>
 </ul>
 <h2>Work in this order</h2>
 <ol>
 <li><strong>Clean up with the Filters.</strong> Raise the high-pass until the track stops sounding muddy with the rest of the song playing, but before it sounds thin. Bring the low-pass down only if the top is harsh or noisy.</li>
 <li><strong>Control the level with Dynamics.</strong> Set the compressor so the gain-reduction needle moves on the loud parts and rests on the quiet ones. The transfer curve shows where your signal sits against the threshold. Use the gate or expander only if there's bleed or noise between phrases.</li>
-<li><strong>Shape broadly with Color EQ.</strong> Its wide bands are made for quick, musical moves: a little more body, a little more top.</li>
+<li><strong>Shape broadly with Color EQ.</strong> Try a broad boost for a little more body or air.</li>
 <li><strong>Fix precisely with G EQ.</strong> Use a narrow band for one resonance or a clash with another instrument. Small cuts usually beat big boosts.</li>
-<li><strong>Add colour with Preamp and Tape.</strong> Drive in the Preamp thickens, Tape glues and rounds off transients. Switch each one in and out to check it's actually helping.</li>
+<li><strong>Add color with Preamp and Tape.</strong> Drive in the Preamp thickens, Tape glues and rounds off transients. Switch each one in and out to check it's actually helping.</li>
 </ol>
-<p>This is a starting order, not a rule. If you want the compressor to react to the EQ'd sound, or the tape to sit before the EQ, drag the sections around.</p>
+<p>Drag the sections to change the order. Try EQ before Dynamics to change what the compressor reacts to, or put Tape before EQ to shape the harmonics it adds.</p>
+<h2>Set the compressor release</h2>
+<p>In Channel mode, switch off <strong>AUTO REL</strong> to set a release between 25 ms and 4 seconds. Try a short release on a snare so the compressor recovers between hits. Start around 100 ms or longer on bass and listen for distortion on sustained low notes. In Bus mode, the two fastest choices are 25 and 50 ms.</p>
+<p>If the kick makes the whole mix dip, raise <strong>SC HPF</strong> and use LISTEN to check the detector. <strong>COMP MIX</strong> blends compression with the gated signal, so the gate still works as you turn compression down.</p>
 <h2>Set the output and check the level</h2>
-<p>The Output section has a fader, pan, polarity, and <strong>Mix</strong> for parallel processing. Turn on <strong>Auto Gain</strong> while you work: it keeps the processed sound at the level you started with, so you hear the tone, not the loudness. Watch the peak meters, and the correlation meter on stereo tracks.</p>
+<p>Turn on <strong>Auto Gain</strong> for a fairer comparison with bypass. Adjust Width and Bass Mono on the processed signal, then use the output <strong>Mix</strong> to blend the whole strip with your original. Watch the correlation meter and hold MONO to check the center.</p>
+<p>Turn on <strong>LIMIT</strong> for linked peak control after Mix and the fader. The ceiling starts at −1 dBFS and ranges from −12 to 0 dBFS. The GR readout shows gain reduction. Leave extra headroom if delivery requires a true-peak limit. Reconstructed peaks can exceed the sample ceiling, and bypass passes the original audio through.</p>
+<p>The limiter starts off. Its switch and ceiling stay where you put them as you change presets, switch A/B or load Init. Both are saved in the session.</p>
 <h2>Using Bus mode</h2>
+<p>On a drum bus, try moving Tape across Dynamics. <a href="/guides/tape-before-or-after-compression/">Hear both orders on the same beat</a> and copy the settings for the sound you prefer.</p>
 <p>On a drum bus, a group or the mix bus, switch to Bus. The glue compressor has threshold, stepped attack and release with a two-stage Auto release, 2, 4 and 10 to 1 ratios, make-up, a sidechain high-pass and Mix for parallel compression. For gentle glue, a low ratio and only a little gain reduction on the loudest parts is a sensible start. The big meter switches to gain reduction in this mode so you can see it.</p>
-<h2>Tracking and CPU</h2>
-<p>FigSTRIP runs 2x or 4x oversampling for the cleanest Preamp and Tape, or a <strong>Zero Latency</strong> mode for when you're recording through it. It handles mono, stereo and mono-to-stereo, with Linked, Dual Mono and Left/Right Independent stereo modes, and an external sidechain.</p>
-<h2>Where to go next</h2>
-<p>The same Fig Pro Audio account that runs <a href="/guides/getting-started-with-figamp/">FigAMP</a> and <a href="/guides/getting-started-with-figguteq/">FigGutEQ</a> activates FigSTRIP. When you're ready to keep it, click <strong>Buy / Activate</strong> in the plugin, or <a href="https://aldana-consulting-llc.moonbase.sh/buy/figstrip">buy FigSTRIP here</a>.</p>
+<h2>Tracking and latency</h2>
+<p>At 2× or 4× oversampling, Bass Mono uses a linear-phase filter when active on a stereo input. It adds about 14 ms. LIMIT also adds a short lookahead. Choose these settings before playback and check the total delay in the gear menu.</p>
+<p>For recording, choose <strong>Zero Latency</strong> in the gear menu. This disables oversampling, uses minimum-phase bass filtering and catches sample peaks without lookahead.</p>
+<h2 id="uc1" style="scroll-margin-top:88px">Set up FigSTRIP with an SSL UC1</h2>
+<p><a href="/downloads/FigSTRIP-UC1-1.3.0-beta1.zip" download>Download the free UC1 map (ZIP)</a> · <a href="/downloads/FigSTRIP-UC1-Guide.pdf">View all 42 assignments (PDF)</a></p>
+<p>This beta is for the FigSTRIP 1.3.0 VST3 in the channel version of SSL 360° Link. It covers Channel mode with stereo linking. The separate Link Bus Compressor, independent right-channel controls and gain-reduction meter assignments are outside this map.</p>
+<ol>
+<li>Install the FigSTRIP VST3, SSL 360° and SSL 360° Link. In a new DAW session, insert Link, scan for VST3 plug-ins, then load FigSTRIP inside Link. Scanning can start the trial. Save the session and quit your DAW.</li>
+<li>Unzip the download. Find the existing Link maps folder on your computer. Back up any existing <code>FigSTRIP.user</code> somewhere else. Copy just the new <code>FigSTRIP.user</code> into that folder.</li>
+<li>Reopen the session. In Configure Link, check for <strong>User</strong> in Control Map. Select <strong>Channel</strong> and <strong>Linked</strong> in FigSTRIP. With playback stopped, move HF Gain slightly and check that G HF Gain follows. Return it to zero before listening.</li>
+</ol>
+<p style="overflow-wrap:anywhere"><strong>Mac</strong> · In Finder, use Go to Folder with <code>/Library/Application Support/SSL/SSLPlugins/SSL360Link</code>. If needed, also check the same path under <code>~/Library</code>. Use the folder that already contains Link’s maps.</p>
+<p style="overflow-wrap:anywhere"><strong>Windows</strong> · Paste <code>%APPDATA%\SSLPlugins\SSL360Link</code> into File Explorer.</p>
+<p>Quick Access 1 and 2 switch the high-pass and low-pass filters on. Use 3 for the compressor, 4 for the gate, 5 for automatic release and 6 for an external key. Output Trim controls dry/wet mix. Use the fader for volume.</p>
+<p>If the map does not load, check <a href="https://support.solidstatelogic.com/hc/en-gb/articles/25769600597533-Where-Are-My-360-Link-Factory-User-Presets-Stored">SSL’s folder instructions</a> and use the PDF to assign controls manually in <a href="https://support.solidstatelogic.com/hc/en-gb/articles/17183407536285-SSL-360-Link-User-Guide">Configure Link</a>. To undo the installation, quit the DAW, remove the map and restore your backup.</p>
+<p>Fig Pro Audio checked each assignment against the Mac FigSTRIP VST3. Link import, Windows operation and hardware response still need verification. This independent map is free. FigSTRIP and SSL software are separate.</p>
+<h2 id="updating" style="scroll-margin-top:88px">Updating from an earlier version</h2>
+<p>Run the new installer and restart your DAW. Updating keeps the original trial start date. If you open an older session, listen to any automated Channel release and recheck the Bus release setting. The Channel range now starts at 25 ms, and two faster choices have shifted the older Bus positions.</p>
+<h2>Activate your license</h2>
+<p>After the free 14-day trial, unlicensed instances pass audio through unprocessed. To keep using the strip, <a href="https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&amp;utm_medium=guide&amp;utm_campaign=figstrip_site&amp;utm_content=getting_started_with_figstrip_lesson">buy FigSTRIP</a>, open the gear menu and activate your license. Sign in with the account you used to buy FigSTRIP. You can keep the same installation.</p>
 <p class="fpa-related"><strong>Related guides:</strong> <a href="/guides/amp-sim-tone-for-the-mix/">How to dial an amp sim for the mix, not for solo</a> · <a href="/guides/record-bass-di-and-amp-at-home/">How to record bass DI plus amp tone at home</a> · <a href="/guides/getting-started-with-figverb/">How to get started with FigVERB</a></p>
 </article>
 </main>
 <footer>
 <div class="wrap">
 <div>© 2026 Fig Pro Audio · Aldana Consulting LLC</div>
-<div><a href="/why.html">Why FigAMP</a> · <a href="/figguteq.html">FigGutEQ</a> · <a href="/figstrip.html">FigSTRIP</a> · <a href="/figtecheq.html">FigTECH EQ</a> · <a href="/figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="/support.html">Support</a> · <a href="/faq.html">FAQ</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
+<div><a href="/why.html">Why FigAMP</a> · <a href="/figguteq.html">FigGutEQ</a> · <a href="/figstrip.html">FigSTRIP</a> · <a href="/figtecheq.html">FigTECH EQ</a> · <a href="/figonseteq.html">FigOnset EQ</a> · <a href="/figmeridian.html">FigMeridian</a> · <a href="/figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="/support.html">Support</a> · <a href="/faq.html">FAQ</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
 </div>
 <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigAMP models classic amplifier styles and isn't affiliated with or endorsed by any amplifier or console maker.</div>
 </footer>
-<script src="/chat.js" defer></script>
-<script src="/nav.js" defer></script>
+<script src="/store.js?v=22acf5f926" defer></script>
+<script src="/chat.js?v=c9fee423b5" defer></script>
+<script src="/nav.js?v=72797b22a6" defer></script>
 </body>
 </html>

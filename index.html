@@ -3,18 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FigAMP guitar amp plugin | Fig Pro Audio</title>
-<meta name="description" content="FigAMP is a guitar amp simulator plugin for Mac and Windows: eight touch-sensitive classic amp voices, each with its own boutique faceplate and tolex, a Bass Mode with clean DI Blend, compressor, fuzz, phaser and console preamp pedals, a 7-band graphic EQ, chorus, flanger, guitar and bass cabinets, delay and room, an input level control with VU meter, plus your own presets. AU, VST3 and standalone. Free 14-day trial.">
+<title>Guitar Amp Simulator for Mac &amp; Windows | FigAMP</title>
+<meta name="description" content="Play the three Rust in the Machine guitar tones in FigAMP 3.5.1. Try eight amps and 103 factory presets on Mac and Windows free for 14 days.">
 <link rel="canonical" href="https://figproaudio.com/">
-<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 96x96">
+<link rel="icon" type="image/png" sizes="256x256" href="/img/logo.png">
+<link rel="apple-touch-icon" sizes="256x256" href="/img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;600;700;800&family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=ad04fca3c4">
 <link rel="stylesheet" href="chat.css">
-<meta property="og:title" content="FigAMP guitar amp plugin | Fig Pro Audio">
-<meta property="og:description" content="FigAMP is a guitar amp simulator plugin for Mac and Windows: eight touch-sensitive classic amp voices, each with its own boutique faceplate and tolex, a Bass Mode with clean DI Blend, compressor, fuzz, phaser and console preamp pedals, a 7-band graphic EQ, chorus, flanger, guitar and bass cabinets, delay and room, an input level control with VU meter, plus your own presets. AU, VST3 and standalone. Free 14-day trial.">
-<meta property="og:image" content="https://figproaudio.com/img/figamp-3.0.4.jpg">
+<link rel="stylesheet" href="first-listen.css?v=a40b99b78b">
+<meta property="og:url" content="https://figproaudio.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Guitar Amp Simulator for Mac &amp; Windows | FigAMP">
+<meta property="og:description" content="Play the three Rust in the Machine guitar tones in FigAMP 3.5.1. Try eight amps and 103 factory presets on Mac and Windows free for 14 days.">
+<meta property="og:image" content="https://figproaudio.com/img/figamp-3.5.1.jpg">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -39,7 +44,15 @@
    ],
    "legalName": "Aldana Consulting LLC",
    "url": "https://figproaudio.com/",
-   "logo": "https://figproaudio.com/img/logo.png",
+   "logo": {
+    "@type": "ImageObject",
+    "@id": "https://figproaudio.com/#logo",
+    "url": "https://figproaudio.com/img/logo.png",
+    "contentUrl": "https://figproaudio.com/img/logo.png",
+    "width": 256,
+    "height": 256,
+    "caption": "Fig Pro Audio gold double-fig logo"
+   },
    "email": "support@figproaudio.com",
    "address": {
     "@type": "PostalAddress",
@@ -53,7 +66,9 @@
     "email": "support@figproaudio.com"
    },
    "sameAs": [
-    "https://www.kvraudio.com/marketplace/fig-pro-audio"
+    "https://www.kvraudio.com/developer/fig-pro-audio",
+    "https://www.kvraudio.com/marketplace/fig-pro-audio",
+    "https://www.youtube.com/@FigProAudio"
    ]
   }
  ]
@@ -66,23 +81,28 @@
  "@id": "https://figproaudio.com/#software",
  "name": "FigAMP",
  "url": "https://figproaudio.com/",
- "description": "Guitar amp simulator plugin for Mac and Windows: eight touch-sensitive classic amp voices, each with its own boutique faceplate and tolex, a Bass Mode with clean DI Blend, compressor, fuzz, phaser and console preamp pedals, a 7-band graphic EQ, chorus, flanger, guitar and bass cabinets, delay and room, an input level control with VU meter, plus your own presets.",
+ "description": "Guitar and bass amp simulator for Mac and Windows with eight amps, native A1 and A2 .nam capture playback (v0.5.x to v0.7.0 with A2 Full/Lite switching), True Stereo Dual-Amp mode, 20 dual-blend cabinets, 103 factory presets, Practice Studio, Polyphonic Transpose, MIDI Learn, tuner, pedals, EQ, four post reverbs and a dedicated Black Panel spring tank.",
  "applicationCategory": "MultimediaApplication",
  "applicationSubCategory": "Audio plugin (AU, VST3, standalone)",
  "operatingSystem": "macOS 11 or later, Windows 10 or 11",
- "softwareVersion": "3.0.4",
- "image": "https://figproaudio.com/img/figamp-3.0.4.jpg",
- "screenshot": "https://figproaudio.com/img/figamp-3.0.4.jpg",
+ "softwareVersion": "3.5.1",
+ "image": "https://figproaudio.com/img/figamp-3.5.1.jpg",
+ "screenshot": "https://figproaudio.com/img/figamp-3.5.1.jpg",
  "featureList": [
-  "Eight touch-sensitive classic amp voices (Singer, Brit 45, Chime 30, Black Panel, Hot 20, Liquid 100, Cali V, Steel 50)",
-  "Bass Mode with clean Blend for bass guitar",
-  "Four studio console preamps",
-  "Studio Comp, Wall Fuzz and Phase 4-Stage pedals, FigChorus and Flanger",
-  "7-band graphic EQ with a live spectrum",
-  "FET input switch on five amps",
-  "Eighteen guitar cabinets and two bass cabinets from our own speaker captures, plus your own impulse responses",
-  "Tempo-synced delay, room reverb, Stereo Shift doubler and noise gate",
-  "38 factory presets and your own presets",
+  "Black Panel Vibroverb with a dedicated spring reverb, 0.5–10 Hz tremolo, adjustable intensity and a switchable FET input",
+  "Official A1 and A2 .nam Neural Amp Modeler v0.5.x–v0.7.0 capture engine (A2 Full & A2 Lite slimmable tiers, WaveNet, LSTM, ConvNet, Linear and Sequential) with boutique alligator-tolex tube .NAM head, automatic resampling and loudness matching",
+  "True Stereo Dual-Amp mode with independent left/right amps, Spread, Balance and cabinet linking",
+  "Opt-in Circuit Pro stage-by-stage tube topologies on Chime 30, Black Panel and Hot 20 (plus full circuit model on Brit 45)",
+  "Eight touch-sensitive classic amp voices (Singer, Brit 45, Chime 30, Black Panel with Vibroverb and FET, Hot 20, Liquid 100, Cali V, Steel 50)",
+  "Practice Studio with a 30-second pre-amp DI looper, DAW-synced metronome and WAV/AIFF/MP3/FLAC backing-track player",
+  "Global Polyphonic Transpose (-12 to +12 semitones), zero extra latency when unused at 0 st",
+  "MIDI Learn for knobs, pedals, wah and looper controls plus MIDI Program Change (0-99)",
+  "Pre-amp pedalboard: Studio Comp (with Opto 2A), Inductor Wah/Auto-Wah, Wall Fuzz, 3-mode Overdrive/Boost, Phase 4-Stage and four console preamps",
+  "Dual Cabinet and IR Blender with 18 guitar cabinets, two bass cabinets, custom WAV/AIFF IRs, phase alignment and Low/High Cut filters",
+  "Four reverb modes (Legacy Hall, Studio Room, Vintage Spring, Studio Plate), tempo-synced delay, FigChorus, Flanger, Stereo Shift doubler and 7-band graphic EQ",
+  "103 factory presets including Rust Machine Rhythm, Rust Machine Bends and Rust Machine Original from Rust in the Machine",
+  "Preset search, favorites, section locks, Input Auto-Calibrate, A/B comparison, undo/redo and .figamp preset sharing with embedded IRs",
+  "Bass Mode with time-aligned clean DI Blend and chromatic tuner with mute",
   "Resizable window (60% to 150%)"
  ],
  "keywords": "guitar amp simulator plugin, amp sim, guitar amp VST3, Audio Unit, Mac, Windows, bass amp plugin",
@@ -116,60 +136,219 @@
  ]
 }
 </script>
+<link rel="stylesheet" href="/lessons.css?v=268cd89f81">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Can You Hear Reverb on a High-Gain Guitar? Steel 50 Blind Test",
+  "description": "Compare the same riff with and without Crunch Room, hear the difference, then listen to FigChorus and Wall Fuzz.",
+  "thumbnailUrl": "https://figproaudio.com/img/heads/Steel50-3.0.jpg",
+  "uploadDate": "2026-12-13",
+  "duration": "PT1M57S",
+  "embedUrl": "https://www.youtube-nocookie.com/embed/Bixc5FYnGtI",
+  "url": "https://www.youtube.com/watch?v=Bixc5FYnGtI",
+  "publisher": {
+    "@id": "https://figproaudio.com/#org"
+  },
+  "hasPart": [
+    {
+      "@type": "Clip",
+      "name": "Which take has reverb?",
+      "startOffset": 0,
+      "endOffset": 16,
+      "url": "https://www.youtube.com/watch?v=Bixc5FYnGtI&t=0"
+    },
+    {
+      "@type": "Clip",
+      "name": "What Crunch Room adds",
+      "startOffset": 16,
+      "endOffset": 34,
+      "url": "https://www.youtube.com/watch?v=Bixc5FYnGtI&t=16"
+    },
+    {
+      "@type": "Clip",
+      "name": "Black Panel with FigChorus",
+      "startOffset": 34,
+      "endOffset": 56,
+      "url": "https://www.youtube.com/watch?v=Bixc5FYnGtI&t=34"
+    },
+    {
+      "@type": "Clip",
+      "name": "Wall Fuzz into Liquid 100",
+      "startOffset": 56,
+      "endOffset": 80,
+      "url": "https://www.youtube.com/watch?v=Bixc5FYnGtI&t=56"
+    },
+    {
+      "@type": "Clip",
+      "name": "The dry guitar",
+      "startOffset": 80,
+      "endOffset": 89,
+      "url": "https://www.youtube.com/watch?v=Bixc5FYnGtI&t=80"
+    },
+    {
+      "@type": "Clip",
+      "name": "Fault Line through the full rig",
+      "startOffset": 89,
+      "endOffset": 117,
+      "url": "https://www.youtube.com/watch?v=Bixc5FYnGtI&t=89"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><img src="img/logo.png" alt=""><span><b>Fig</b> Pro Audio</span></a>
     <nav>
+      <a class="free-link" href="/free-plugins.html">Free plugins</a>
       <a href="why.html">Why FigAMP</a>
       <a href="/#amps">Amps</a>
       <a href="/#features">Features</a>
+
       <div class="menu">
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="plugins-menu">Plugins</button>
         <div class="menu-list" id="plugins-menu">
-          <a href="/" aria-current="page"><img src="img/logos/figamp-96.webp" width="34" height="34" alt=""><strong>FigAMP</strong><span>Guitar amp plugin</span></a>
+          <a href="#figamp" aria-current="page"><img src="img/logos/figamp-96.webp" width="34" height="34" alt=""><strong>FigAMP</strong><span>Guitar amp plugin</span></a>
           <a href="figguteq.html"><img src="img/logos/figguteq-96.webp" width="34" height="34" alt=""><strong>FigGutEQ</strong><span>Free guitar EQ</span></a>
           <a href="figstrip.html"><img src="img/logos/figstrip-96.webp" width="34" height="34" alt=""><strong>FigSTRIP</strong><span>Channel strip</span></a>
           <a href="figtecheq.html"><img src="img/logos/figtecheq-96.webp" width="34" height="34" alt=""><strong>FigTECH EQ</strong><span>Tube program EQ</span></a>
+          <a href="figonseteq.html"><img src="img/logos/figonseteq-96.png" width="34" height="34" alt=""><strong>FigOnset EQ</strong><span>Transient and tonal EQ</span></a>
+          <a href="figmeridian.html"><img src="img/logos/figmeridian-256.png" width="34" height="34" alt=""><strong>FigMeridian</strong><span>Two-layer synthesizer</span></a>
           <a href="figverb.html"><img src="img/logos/figverb-96.webp" width="34" height="34" alt=""><strong>FigVERB</strong><span>Free guitar reverb</span></a>
         </div>
       </div>
       <a href="/guides/">Guides</a>
       <a href="support.html">Support</a>
-      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp">Buy FigAMP</a>
+      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figamp">Free trial</a>
     </nav>
   </div>
 </header>
 <main>
-<section class="hero">
+<section class="hero quick home-hero" id="figamp" style="scroll-margin-top: 66px">
   <div class="wrap">
-    <a class="ribbon" href="#new30"><span class="new">New</span> FigAMP 3.0: boutique amp heads, a pedal board and a 7-band EQ →</a>
-    <img class="plugin-logo" src="img/logos/figamp-320.webp" srcset="img/logos/figamp-320.webp 1x, img/logos/figamp-640.webp 2x" width="132" height="132" alt="The FigAMP logo">
-    <h1>Classic amp tone,<br><span>without the hassle.</span></h1>
-    <p class="lead">FigAMP is a guitar amp plugin built for players, not engineers. Pick an amp, press <strong>Classic Tone</strong>, and play. Eight classic amp voices that respond to your pick like the real thing, a pedal board with compressor, fuzz, phaser and console preamps, a 7-band EQ, matched cabinets, chorus, flanger, delay and room, laid out across five pages in signal order and in one window you can resize to fit your screen.</p>
-    <div class="ctas">
-      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp">Buy FigAMP · <s class="was">$99</s> $49</a>
-      <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/download/figamp">Try it free for 14 days</a>
+    <div class="home-intro">
+      <div class="home-title">
+        <div class="home-brand">
+          <img src="img/logos/figamp-320.webp" width="60" height="60" alt="">
+          FigAMP 3.5.1 · Guitar &amp; bass
+        </div>
+        <h1>Classic amp tone,<br><span>without the hassle.</span></h1>
+        <p class="lead">Choose from eight amps and 103 factory presets, or load your own .nam capture. Try the <a href="#rust-in-the-machine">Rust in the Machine</a> guitars on Liquid 100 and Black Panel.</p>
+      </div>
+
+      <div class="first-listen" id="listen" role="group" aria-label="Compare 12 seconds of the same guitar take">
+        <img class="first-amp" src="img/heads/Steel50-3.0.jpg" alt="FigAMP Steel 50 amp head" width="960" height="540" fetchpriority="high">
+        <div class="first-panel">
+          <div class="first-title"><strong>Compare tones</strong> <span>One riff · matched levels</span></div>
+          <div data-comparison hidden>
+            <div class="first-options" role="group" aria-label="Switch sounds during playback">
+              <button type="button" data-fx="00000" aria-pressed="false">Dry guitar</button>
+              <button type="button" data-fx="01000" aria-pressed="true">Steel 50</button>
+              <button type="button" data-fx="01001" aria-pressed="false">Add FigVERB</button>
+            </div>
+            <div class="first-transport">
+              <button type="button" class="rig-play" aria-label="Play 12-second comparison"><span class="ico" aria-hidden="true"></span></button>
+              <div class="first-wave">
+                <svg viewBox="0 0 384 40" preserveAspectRatio="none" aria-hidden="true">
+                  <path></path>
+                  <clipPath id="elapsed"><rect height="40" width="0"></rect></clipPath>
+                  <path clip-path="url(#elapsed)"></path>
+                </svg>
+                <input type="range" min="0" max="12" value="0" step="0.1" aria-label="Seek in recording, seconds">
+              </div>
+              <span class="first-timer"><span>0:00</span> / 0:12</span>
+            </div>
+            <div class="first-setting" role="status">Steel 50 · Custom Modern Rhythm</div>
+            <button type="button" class="first-copy">Copy this sound for my computer</button>
+            <input class="rig-url" type="text" readonly hidden aria-label="Link to this sound">
+            <div class="first-status" role="status"></div>
+          </div>
+          <div class="first-fallback">
+            Listen to the full take
+            <a href="audio/figamp/heavy/di.mp3">Dry guitar</a> ·
+            <a href="audio/figamp/heavy/0000.mp3">Steel 50</a> ·
+            <a href="audio/figamp/heavy/0001.mp3">With FigVERB</a>
+          </div>
+          <div class="first-links">
+            <a href="/?riff=heavy&amp;fx=01001#chain" aria-label="Open the heavy rig with Steel 50 and Crunch Room">Steel 50 + Crunch Room</a>
+            <a href="/?riff=clean&amp;fx=01001#chain" aria-label="Open the clean rig with Singer and Clean Chamber">Singer + Clean Chamber</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="home-actions">
+        <div class="ctas">
+          <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figamp">Download 14-day free trial</a>
+          <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&amp;utm_medium=demo&amp;utm_campaign=figamp_rig&amp;utm_content=steel50_home">Buy FigAMP · <s class="was">$99</s> $49</a>
+        </div>
+        <p class="install-note">No sign-in. The 14-day trial starts when you open the editor or your host prepares FigAMP to play audio.</p>
+        <p class="install-note">macOS 11+ · AU, VST3, standalone<br>Windows 10/11 x64 · VST3, standalone · <a href="/support.html#installer-warning">Unsigned installer</a></p>
+        <a class="send-link" href="mailto:?subject=Fig%20Pro%20Audio%20%E2%80%93%20figamp%20download&amp;body=https://aldana-consulting-llc.moonbase.sh/download/figamp">Email myself the download link</a>
+        <div class="first-links">
+          <a href="#nam">A2 .NAM amp head</a>
+          <a href="#new35">Hear Black Panel Vibroverb</a>
+          <a href="/guides/getting-started-with-figamp/">First session guide</a>
+        </div>
+      </div>
     </div>
-    <button type="button" class="listen listen-tour" data-src="audio/tour/fig-pro-audio.mp3" aria-label="Play a 33-second spoken tour of the five Fig Pro Audio plugins"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear the 30-second tour</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:33</span></button>
-    <p class="small">Mac (Apple Silicon and Intel) and Windows · AU, VST3 and standalone app</p>
-    <p class="small"><a href="#chain">Hear all five Fig plugins in one playable chain</a></p>
-    <p class="small"><a href="#finder" data-fb-intent="menu">Not sure FigAMP is the one? Find the right Fig plugin for your project</a></p>
-    <div class="shot"><img src="img/figamp-3.0.4.jpg" width="1440" height="900" alt="FigAMP 3.0 on its AMP page with the Brit 45 selected: a cream tolex head with gold piping, a gold control panel and a brass badge in front of its own backdrop scene, the lit tube line-up, and the PRE, AMP, EQ, CAB and POST FX page tabs along the top"></div>
+    <div class="home-choices" role="group" aria-label="Find a plugin for your project">
+      <a href="#finder" class="home-finder">Find your plugin</a>
+      <a href="figguteq.html" data-fb-intent="guitar">Record guitar</a>
+      <a href="figstrip.html" data-fb-intent="mixing">Mix a track</a>
+      <a href="figmeridian.html" data-fb-intent="synth">Play a synth</a>
+    </div>
+    <div class="first-links">
+      <a href="free-plugins.html">Free guitar EQ &amp; reverb</a>
+      <a href="#chain">Mix the five-plugin chain</a>
+      <a href="#dry-riffs">Full dry takes</a>
+      <a href="#listening-kit">Free Listening Kit</a>
+      <a href="#steel-lesson">Steel 50 blind test</a>
+    </div>
+    <div class="shot"><a href="img/figamp-3.5.0@2x.jpg" aria-label="Enlarge the Black Panel controls"><img src="img/figamp-3.5.0.jpg" srcset="img/figamp-3.5.0.jpg 1440w, img/figamp-3.5.0@2x.jpg 2880w" sizes="(max-width: 1088px) 94vw, 1040px" width="1440" height="900" alt="FigAMP with Black Panel Classic Clean, FET on and the Vibroverb controls set to Reverb 4.3, Speed 4.2 Hz and Intensity 6.5"></a></div>
   </div>
 </section>
 
 <section class="lineup" aria-labelledby="lineup-title">
   <div class="wrap">
     <div class="tag">The Fig Pro Audio line-up</div>
-    <h2 id="lineup-title">Five plugins, each with its own fig</h2>
+    <p class="small"><a href="figonseteq.html">Hear FigOnset EQ split a guitar into attack and sustain →</a></p>
+    <p class="small"><a href="figmeridian.html#listen">New · Hear eight industrial arpeggios from FigMeridian →</a></p>
+    <h2 id="lineup-title">Seven plugins, each with its own fig</h2>
     <div class="lineup-row">
       <a href="#amps"><img src="img/logos/figamp-320.webp" srcset="img/logos/figamp-320.webp 1x, img/logos/figamp-640.webp 2x" width="150" height="150" loading="lazy" alt="FigAMP"><span>Guitar amp</span></a>
       <a href="figguteq.html"><img src="img/logos/figguteq-320.webp" srcset="img/logos/figguteq-320.webp 1x, img/logos/figguteq-640.webp 2x" width="150" height="150" loading="lazy" alt="FigGutEQ"><span>Free guitar EQ</span></a>
       <a href="figstrip.html"><img src="img/logos/figstrip-320.webp" srcset="img/logos/figstrip-320.webp 1x, img/logos/figstrip-640.webp 2x" width="150" height="150" loading="lazy" alt="FigSTRIP"><span>Channel strip</span></a>
       <a href="figtecheq.html"><img src="img/logos/figtecheq-320.webp" srcset="img/logos/figtecheq-320.webp 1x, img/logos/figtecheq-640.webp 2x" width="150" height="150" loading="lazy" alt="FigTECH EQ"><span>Tube program EQ</span></a>
+      <a href="figonseteq.html"><img src="img/logos/figonseteq-256.png" srcset="img/logos/figonseteq-256.png 1x, img/logos/figonseteq-512.png 2x" width="150" height="150" loading="lazy" alt="FigOnset EQ"><span>Transient and tonal EQ</span></a>
+      <a href="figmeridian.html"><img src="img/logos/figmeridian-256.png" width="150" height="150" loading="lazy" alt="FigMeridian"><span>Two-layer synthesizer</span></a>
       <a href="figverb.html"><img src="img/logos/figverb-320.webp" srcset="img/logos/figverb-320.webp 1x, img/logos/figverb-640.webp 2x" width="150" height="150" loading="lazy" alt="FigVERB"><span>Free guitar reverb</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="song-presets" id="rust-in-the-machine" aria-labelledby="rust-title">
+  <div class="wrap split">
+    <div>
+      <div class="tag">FigAMP 3.5.1 · 3 guitar presets</div>
+      <h2 id="rust-title">Rust in the Machine</h2>
+      <p>Click the preset name and choose <strong>Rust in the Machine</strong>. Try the same riff through both Liquid 100 settings, then switch to Black Panel for the lead.</p>
+      <ul class="ticks">
+        <li><strong>Rust Machine Rhythm</strong> pairs Liquid 100 with a Brit 73 preamp and a British 60W 4×12 cabinet.</li>
+        <li><strong>Rust Machine Bends</strong> adds overdrive, a slow phaser and stereo shift to Black Panel.</li>
+        <li><strong>Rust Machine Original</strong> pairs Liquid 100 with the single-mic cabinet capture from the recording. The capture comes with FigAMP.</li>
+      </ul>
+    </div>
+    <div>
+      <a class="song-shot" href="img/figamp-3.5.1.jpg">
+        <img src="img/figamp-3.5.1.jpg" width="1920" height="1200" loading="lazy" alt="FigAMP with Liquid 100 selected and the Rust in the Machine drawer open on Rust Machine Rhythm">
+        <span>See the three guitar presets <span aria-hidden="true">↗</span></span>
+      </a>
+      <p class="song-note">Browsing keeps your input and output levels. To recall the session gain, lower your monitors, unlock the sections and check <strong>Match song levels</strong> before each selection. Bends adds 7.1 dB of input gain.</p>
+      <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/download/figamp">Download FigAMP 3.5.1</a>
+      <p class="song-more">More from the song · <a href="/figmeridian.html#rust-in-the-machine">FigMeridian</a> · <a href="/figonseteq.html#rust-in-the-machine">FigOnset EQ</a></p>
     </div>
   </div>
 </section>
@@ -177,11 +356,17 @@
 <section class="finder" id="finder" aria-labelledby="finder-title">
   <div class="wrap">
     <div class="finder-head">
-      <div class="tag">Five plugins · one account · a free trial for each</div>
+      <div class="tag">Seven plugins · two free · five with free trials</div>
       <h2 id="finder-title">What are you working on?</h2>
       <p class="sub">Pick one and we'll line up the Fig Pro Audio plugins for it, in signal-chain order, with a free trial or download for each.</p>
+    <p class="guide-jump"><a href="/guides/#compare-eqs">Which EQ fits your track? Compare three audio examples.</a></p>
     </div>
     <div class="finder-grid">
+      <a class="finder-tile finder-synth" href="figmeridian.html" data-fb-intent="synth">
+        <strong>Playing synths</strong>
+        <span class="chain"><b>FigMeridian</b></span>
+        <span class="what">Build a bass line, layer a pad or turn a chord into a sequence.</span>
+      </a>
       <a class="finder-tile" href="figguteq.html" data-fb-intent="guitar">
         <strong>Recording guitar</strong>
         <span class="chain"><b>FigGutEQ</b><i>›</i><b>FigAMP</b><i>›</i><b>FigVERB</b></span>
@@ -202,21 +387,21 @@
       </a>
       <a class="finder-tile" href="figstrip.html" data-fb-intent="mixing">
         <strong>Mixing every track</strong>
-        <span class="chain"><b>FigSTRIP</b><i>›</i><b>FigTECH EQ</b></span>
-        <span class="what">A full channel strip on vocals, drums and keys, plus tube EQ colour.</span>
+        <span class="chain"><b>FigSTRIP</b><i>›</i><b>FigOnset EQ</b><i>›</i><b>FigTECH EQ</b></span>
+        <span class="what">Shape a track, balance attack and sustain, then add tube EQ color.</span>
         <span class="go">Show me my chain</span>
       </a>
       <a class="finder-tile" href="figtecheq.html" data-fb-intent="master">
         <strong>Mix bus and mastering</strong>
         <span class="chain"><b>FigSTRIP</b> Bus<i>›</i><b>FigTECH EQ</b> M-S</span>
-        <span class="what">Glue compression, then weight in the centre and air at the edges.</span>
+        <span class="what">Glue compression, then weight in the center and air at the edges.</span>
         <span class="go">Show me my chain</span>
       </a>
-      <a class="finder-tile finder-free" href="figverb.html" data-fb-intent="free">
+      <a class="finder-tile finder-free" href="free-plugins.html">
         <strong>Something free</strong>
-        <span class="chain"><b>FigVERB</b></span>
-        <span class="what">A studio reverb made for guitar. Free for Mac, no time limit.</span>
-        <span class="go">Get it free</span>
+        <span class="chain"><b>FigGutEQ</b><i>+</i><b>FigVERB</b></span>
+        <span class="what">Free guitar EQ and reverb for Mac and Windows.</span>
+        <span class="go">See both plugins</span>
       </a>
     </div>
   </div>
@@ -225,58 +410,158 @@
 <section class="rig" id="chain" aria-labelledby="chain-title">
   <div class="wrap">
     <div class="rig-head">
-      <div class="tag">Hear every Fig plugin</div>
+      <div class="tag">Hear the five-plugin chain</div>
       <h2 id="chain-title">Play the whole Fig chain</h2>
-      <p class="sub">One guitar riff, played by Fig Audio, running through every Fig plugin in signal-chain order. Switch any plugin in or out while it plays and the riff keeps its place, so you hear exactly what each one adds.</p>
+      <p class="sub">One guitar riff, played by Fig Audio, running through five Fig plugins in signal-chain order. Switch any plugin in or out while it plays and the riff keeps its place, so you hear exactly what each one adds.</p>
     </div>
-    <div class="rig-board"><p class="rig-noscript">Turn on JavaScript to play the Fig chain.</p></div>
+    <div class="rig-board" data-clean-dir="/audio/figamp/chain/"><p class="rig-noscript">Turn on JavaScript to play the Fig chain.</p></div>
+    <section id="steel-lesson" data-lesson-video="Bixc5FYnGtI" aria-labelledby="steel-title">
+      <div class="lesson-screen">
+        <a href="https://www.youtube.com/watch?v=Bixc5FYnGtI" aria-label="Play Al’s Steel 50 blind test on YouTube">
+          <img src="/img/heads/Steel50-3.0.jpg" width="960" height="540" loading="lazy" alt="">
+          <span class="lesson-play">Play test · 1:57</span>
+        </a>
+      </div>
+      <div>
+        <div class="tag">Steel 50 · Fault Line</div>
+        <h2 id="steel-title">Can you hear the reverb?</h2>
+        <p>Listen to the stops in this high-gain riff. One take adds FigVERB. Pick A or B before Al plays the difference.</p>
+        <ul class="lesson-links" aria-label="Jump to a Steel 50 chapter">
+          <li><a href="https://www.youtube.com/watch?v=Bixc5FYnGtI&amp;t=16"><span>0:16</span>What Crunch Room adds</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Bixc5FYnGtI&amp;t=34"><span>0:34</span>Black Panel with FigChorus</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Bixc5FYnGtI&amp;t=56"><span>0:56</span>Wall Fuzz into Liquid 100</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Bixc5FYnGtI&amp;t=80"><span>1:20</span>The dry guitar</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Bixc5FYnGtI&amp;t=89"><span>1:29</span>Fault Line through the full rig</a></li>
+        </ul>
+        <div class="lesson-more"><a href="https://www.youtube.com/watch?v=Bixc5FYnGtI">Watch on YouTube</a> · <a href="/?riff=heavy&amp;fx=01001#chain">Try Steel 50 with Crunch Room</a><br><a href="/guides/getting-started-with-figamp/#short-stops">New riff test · Download the Short Stops preset</a></div>
+      </div>
+<div class="lesson-extras">
+  <details class="lesson-notes" id="steel-settings">
+    <summary>Try the Steel 50 and Crunch Room settings</summary>
+    <div class="lesson-recipe">
+      <p><strong>Guitar → FigAMP → FigVERB.</strong> Start with Steel 50 – Modern Rhythm in FigAMP. We customized the amp for this recording. Use the linked take as your reference.</p>
+      <p><strong>Crunch Room in FigVERB 1.2.0.</strong> Turn Mix Lock off and load the preset. Check Room mode, 608 ms Decay, 4 ms Pre-Delay, 200 Hz Low Cut, 10% Duck and 16% Mix.</p>
+      <p>Play a short chord and mute it. Switch FigVERB off and on while the riff plays. Listen to the short reflection after the stop.</p>
+      <p><a href="/?riff=heavy&amp;fx=01001#chain">Open the Steel 50 and Crunch Room recording</a></p>
+    </div>
+    <button class="copy-recipe" type="button" hidden>Copy settings and link</button>
+    <span class="copy-notice" role="status"></span>
+  </details>
+  <details class="lesson-notes" id="steel-transcript">
+    <summary>Read the transcript and jump to a chapter</summary>
+    <p>Steel 50 · Fault Line · 1:57 · English. This transcript includes the answer to the blind test. <a href="/downloads/lessons/steel.en.srt" download>Download English captions (.srt)</a></p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=Bixc5FYnGtI&amp;t=0">0:00 · Which take has reverb?</a></h3>
+    <p>Same riff, same amp. Can you hear which one has reverb? A or B?</p>
+    <p class="cue">[A · Steel 50 guitar riff]</p>
+    <p class="cue">[B · Same riff through Steel 50]</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=Bixc5FYnGtI&amp;t=16">0:16 · What Crunch Room adds</a></h3>
+    <p>It’s B. I used Crunch Room in FigVERB. I subtracted A from B and turned up the difference. Listen.</p>
+    <p class="cue">[Difference between B and A, up 16 dB]</p>
+    <p class="cue">[Steel 50 with Crunch Room]</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=Bixc5FYnGtI&amp;t=34">0:34 · Black Panel with FigChorus</a></h3>
+    <p>Here’s FigChorus on Black Panel. Listen to how wide the clean guitar gets.</p>
+    <p class="cue">[Clean guitar with stereo chorus]</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=Bixc5FYnGtI&amp;t=56">0:56 · Wall Fuzz into Liquid 100</a></h3>
+    <p>Here’s Wall Fuzz into Liquid 100. Listen to how the riff opens up.</p>
+    <p class="cue">[Fuzz guitar with sustained notes]</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=Bixc5FYnGtI&amp;t=80">1:20 · The dry guitar</a></h3>
+    <p>Here’s a quick dry reference. Then let’s hear the full riff through Steel 50.</p>
+    <p class="cue">[Unamplified guitar signal]</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=Bixc5FYnGtI&amp;t=89">1:29 · Fault Line through the full rig</a></h3>
+    <p class="cue">[“Fault Line” through the full chain]</p>
+    <p>Try it yourself at FigProAudio.com. Play the heavy riff and switch the plugins off one at a time.</p>
+    <p><a href="/?riff=heavy&amp;fx=11111#chain">Open all five plugins</a> · <a href="/#figchorus">Try the chorus take</a> · <a href="/#wall-fuzz">Hear Wall Fuzz</a></p>
+  </details>
+</div>
+    </section>
+<section class="listen-panel" id="listening-kit" aria-labelledby="kit-title">
+  <h2 id="kit-title">Free Fig Pro Audio Listening Kit</h2>
+  <p>How long does the room ring after the guitar stops? Can you hear when tape comes before compression on drums? How different can the same four chords sound?</p>
+  <p>Switch between seven recordings in an offline player. You can listen without plugins or use the two WAV files, FigAMP preset and MIDI chords in your DAW.</p>
+  <div class="listen-links"><a class="btn btn-primary" download href="/downloads/Fig-Pro-Audio-Listening-Kit.zip">Download the Listening Kit</a><span>ZIP · 6.8 MB</span></div>
+  <p class="listen-foot">Extract the whole ZIP, then open <strong>Listen.html</strong> in your browser. Keep the three plugin folders beside it.</p>
+</section>
   </div>
 </section>
 
 <section id="amps">
   <div class="wrap">
     <h2>Eight amps, one sweet spot each</h2>
-    <p class="sub">Each amp is modelled from its circuit, from the gain stages to the tone stack and the power amp, and since 1.3 the tubes respond to how hard you play: dig in and they bloom and squish, roll your guitar volume back and they clean up. Every amp has a Classic Tone button that loads its sweet spot with a matched cabinet, and in 3.0 each one looks the part, with its own boutique tolex, faceplate, knobs and backdrop scene, and its real tube line-up glowing behind the panel.</p>
-    <p class="sub" style="margin-bottom:16px">Hear each one through its Classic Tone preset. Singer, Brit 45, Chime 30 and Black Panel play a dry clean riff, and the gain amps play a heavier riff, so each amp gets a part that suits it. Every clip is the plugin itself, level-matched, and switching between amps on the same riff keeps your place so you only hear the amp change.</p>
-    <div class="dry-row"><button type="button" class="listen listen-dry" data-src="audio/figamp/DI.mp3" data-riff="clean" aria-label="Play the dry clean riff, before the amp"><span class="ico" aria-hidden="true"></span><span class="lbl">Dry DI, clean riff</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:42</span></button><button type="button" class="listen listen-dry" data-src="audio/figamp/DI-Heavy.mp3" data-riff="heavy" aria-label="Play the dry heavy riff, before the amp"><span class="ico" aria-hidden="true"></span><span class="lbl">Dry DI, heavy riff</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:28</span></button></div>
+    <p class="sub">Each amp is modeled from its circuit, from the gain stages to the tone stack and the power amp, and since 1.3 the tubes respond to how hard you play: dig in and they bloom and squish, roll your guitar volume back and they clean up. Every amp has a Classic Tone button that loads its sweet spot with a matched cabinet, and in 3.0 each one looks the part, with its own boutique tolex, faceplate, knobs and backdrop scene, and its real tube line-up glowing behind the panel.</p>
+    <p class="sub" style="margin-bottom:16px">Play either dry take below to hear the guitar before the amp. Switch from the heavy take to Steel 50 to hear what the amp adds. You can also switch between Hot 20 and Liquid 100 without losing your place. Compare the clean riff on Singer, Brit 45, Chime 30 and Black Panel. We matched the playback levels across all eight amps.</p>
+    <div class="dry-row" id="dry-riffs"><div class="amp-take reference-take"><span class="take-name">Dry DI, clean riff</span><button type="button" class="listen listen-dry" data-src="audio/figamp/DI.mp3?v=20261212c" data-riff="clean" aria-label="Hear it — the dry clean riff, before the amp"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:42</span></button></div><div class="amp-take reference-take"><span class="take-name">Dry DI, heavy riff</span><button type="button" class="listen listen-dry" data-src="audio/figamp/Steel50-Dry.mp3?v=e99c2daea8" data-riff="steel-50" aria-label="Hear it — dry guitar before Steel 50"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:21</span></button></div></div>
     <div class="grid">
-      <div class="card amp"><img class="head" src="img/heads/Singer-3.0.jpg" width="960" height="540" loading="lazy" alt="The Singer amp head in FigAMP 3.0: black tolex, a brushed silver panel and chrome knobs, in a dimly lit lounge"><div class="tag">Clean to smooth</div><h3>Singer</h3><p>Huge clean headroom that blooms into a smooth, vocal overdrive.</p><button type="button" class="listen" data-src="audio/figamp/Singer.mp3" data-riff="clean" aria-label="Play the Singer demo"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:43</span></button></div>
-      <div class="card amp"><img class="head" src="img/heads/Brit45-3.0.jpg" width="960" height="540" loading="lazy" alt="The Brit 45 amp head in FigAMP 3.0: cream tolex with gold piping, a gold control panel and a brass badge"><div class="tag">British crunch</div><h3>Brit 45</h3><p>Warm, woolly crunch from the amp that started British rock. <span class="new">Rebuilt in 3.0</span></p><button type="button" class="listen" data-src="audio/figamp/Brit45.mp3" data-riff="clean" aria-label="Play the Brit 45 demo"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:43</span></button></div>
-      <div class="card amp"><img class="head" src="img/heads/Chime30-3.0.jpg" width="960" height="540" loading="lazy" alt="The Chime 30 amp head in FigAMP 3.0: oxblood tolex, a diamond-pattern grille, a copper top panel and a green power light"><div class="tag">Class-A chime</div><h3>Chime 30</h3><p>Jangling cleans and raw, chiming class-A grind.</p><button type="button" class="listen" data-src="audio/figamp/Chime30.mp3" data-riff="clean" aria-label="Play the Chime 30 demo"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:43</span></button></div>
-      <div class="card amp"><img class="head" src="img/heads/BlackPanel-3.0.jpg" width="960" height="540" loading="lazy" alt="The Black Panel amp head in FigAMP 3.0: black tolex with a silver-blue control panel on top"><div class="tag">American clean</div><h3>Black Panel</h3><p>Glassy cleans, deep lows and late, sweet breakup.</p><button type="button" class="listen" data-src="audio/figamp/BlackPanel.mp3" data-riff="clean" aria-label="Play the Black Panel demo"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:43</span></button><button type="button" class="listen listen-alt" data-src="audio/figamp/BlackPanel-Comp.mp3" data-riff="clean" aria-label="Play the Black Panel demo with the compressor pedal on"><span class="ico" aria-hidden="true"></span><span class="lbl">With comp</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:43</span></button></div>
-      <div class="card amp"><img class="head" src="img/heads/Hot20-3.0.jpg" width="960" height="540" loading="lazy" alt="The Hot 20 amp head in FigAMP 3.0: surf green tolex with cream knobs"><div class="tag">Hot-rodded</div><h3>Hot 20</h3><p>Tight, modded British crunch and singing lead.</p><button type="button" class="listen" data-src="audio/figamp/Hot20.mp3" data-riff="heavy" aria-label="Play the Hot 20 demo"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:28</span></button></div>
-      <div class="card amp"><img class="head" src="img/heads/Liquid100-3.0.jpg" width="960" height="540" loading="lazy" alt="The Liquid 100 amp head in FigAMP 3.0: navy tolex, a silver panel and blue-lit controls under stage lights"><div class="tag">High gain</div><h3>Liquid 100</h3><p>Thick, liquid lead tone that sustains for days.</p><button type="button" class="listen" data-src="audio/figamp/Liquid100.mp3" data-riff="heavy" aria-label="Play the Liquid 100 demo"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:28</span></button></div>
-      <div class="card amp"><img class="head" src="img/heads/CaliV-3.0.jpg" width="960" height="540" loading="lazy" alt="The Cali V amp head in FigAMP 3.0: tobacco tolex and a wicker grille"><div class="tag">Focused lead</div><h3>Cali V</h3><p>Tight, focused lead with the famous "V" graphic EQ.</p><button type="button" class="listen" data-src="audio/figamp/CaliV.mp3" data-riff="heavy" aria-label="Play the Cali V demo"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:28</span></button></div>
-      <div class="card amp"><img class="head" src="img/heads/Steel50-3.0.jpg" width="960" height="540" loading="lazy" alt="The Steel 50 amp head in FigAMP 3.0: an all-black head with a red-lit grille in front of a red curtain"><div class="tag">Modern high gain</div><h3>Steel 50</h3><p>Tight, aggressive modern high gain: thick saturated lows, cutting mids, fast attack. <span class="new">New in 1.3</span></p><button type="button" class="listen" data-src="audio/figamp/Steel50.mp3" data-riff="heavy" aria-label="Play the Steel 50 demo"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:28</span></button></div>
+      <div class="card amp"><img class="head" src="img/heads/Singer-3.0.jpg" width="960" height="540" loading="lazy" alt="The Singer amp head in FigAMP 3.0: black tolex, a brushed silver panel and chrome knobs, in a dimly lit lounge"><div class="tag">Clean to smooth</div><h3>Singer</h3><p>Huge clean headroom that blooms into a smooth, vocal overdrive.</p><button type="button" class="listen" data-src="audio/figamp/Singer.mp3?v=20261212c" data-riff="clean" aria-label="Hear it — the Singer demo"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:43</span></button></div>
+      <div class="card amp"><img class="head" src="img/heads/Brit45-3.0.jpg" width="960" height="540" loading="lazy" alt="The Brit 45 amp head in FigAMP 3.0: cream tolex with gold piping, a gold control panel and a brass badge"><div class="tag">British crunch</div><h3>Brit 45</h3><p>Warm, woolly crunch from the amp that started British rock. <span class="new">Rebuilt in 3.0</span></p><button type="button" class="listen" data-src="audio/figamp/Brit45.mp3?v=20261212c" data-riff="clean" aria-label="Hear it — the Brit 45 demo"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:43</span></button></div>
+      <div class="card amp"><img class="head" src="img/heads/Chime30-3.0.jpg" width="960" height="540" loading="lazy" alt="The Chime 30 amp head in FigAMP 3.0: oxblood tolex, a diamond-pattern grille, a copper top panel and a green power light"><div class="tag">Class-A chime</div><h3>Chime 30</h3><p>Jangling cleans and raw, chiming class-A grind.</p><button type="button" class="listen" data-src="audio/figamp/Chime30.mp3?v=20261212c" data-riff="clean" aria-label="Hear it — the Chime 30 demo"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:43</span></button></div>
+      <div class="card amp" id="black-panel" style="scroll-margin-top:96px"><img class="head" src="img/heads/BlackPanel-3.5.0.jpg" width="2560" height="1440" loading="lazy" alt="Black Panel with the FET input and Vibroverb controls"><div class="tag">American clean</div><h3>Black Panel</h3><p>Full cleans with a smooth top end. <a href="#new35">Hear the spring and tremolo</a> or push the first tube with FET.</p><div class="amp-take panel-take"><span class="take-name">Clean</span><button type="button" class="listen" data-src="audio/figamp/BlackPanel.mp3?v=d3fdffddce" data-riff="clean" aria-label="Hear it — Black Panel with the NY 312 preamp"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:43</span></button></div><div class="amp-take panel-take"><span class="take-name">Tremolo</span><button type="button" class="listen listen-alt" data-src="audio/figamp/BlackPanel-Night-Tide.mp3?v=29e8191294" data-riff="night-tide" aria-label="Hear it — Black Panel with tremolo at 3.2 Hz"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:20</span></button></div></div>
+      <div class="card amp" id="hot-20" style="scroll-margin-top:96px"><img class="head" src="img/heads/Hot20-3.0.jpg" width="960" height="540" loading="lazy" alt="The Hot 20 amp head in FigAMP 3.0: surf green tolex with cream knobs"><div class="tag">Hot-rodded</div><h3>Hot 20</h3><p>Twenty watts of British crunch. Push Gain from 4 to 6 to hear the chords break up.</p><button type="button" class="listen" data-src="audio/figamp/Hot20.mp3?v=3699e75bda" data-riff="hot-liquid" aria-label="Hear it — Hot 20 with the FET input and a touch of delay"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:18</span></button></div>
+      <div class="card amp" id="liquid-100" style="scroll-margin-top:96px"><img class="head" src="img/heads/Liquid100-3.0.jpg" width="960" height="540" loading="lazy" alt="The Liquid 100 amp head in FigAMP 3.0: navy tolex, a silver panel and blue-lit controls under stage lights"><div class="tag">High gain</div><h3>Liquid 100</h3><p>Go from clean picking to singing sustain. Hear the palm mutes open into a ringing chord.</p><button type="button" class="listen" data-src="audio/figamp/Liquid100.mp3?v=a817d3ede5" data-riff="hot-liquid" aria-label="Hear it — Liquid 100 with the FET input and stereo Doubler"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:18</span></button></div>
+      <div class="card amp" id="cali-v" style="scroll-margin-top:96px"><img class="head" src="img/heads/CaliV-3.0.jpg" width="960" height="540" loading="lazy" alt="The Cali V amp head in FigAMP 3.0: tobacco tolex and a wicker grille"><div class="tag">Focused lead</div><h3>Cali V</h3><p>Tight, focused lead with a seven-band graphic EQ. Hear the Doubler widen a single guitar in Drop D.</p><button type="button" class="listen" data-src="audio/figamp/CaliV.mp3?v=1e6d15dfc9" data-riff="redline" aria-label="Hear it — Cali V with the stereo Doubler in Drop D"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:20</span></button></div>
+      <div class="card amp" id="steel-50" style="scroll-margin-top:96px"><img class="head" src="img/heads/Steel50-3.0.jpg" width="960" height="540" loading="lazy" alt="The Steel 50 amp head in FigAMP 3.0: an all-black head with a red-lit grille in front of a red curtain"><div class="tag">Modern high gain</div><h3>Steel 50</h3><p>Fast attack, thick lows and cutting mids.</p><button type="button" class="listen" data-src="audio/figamp/Steel50.mp3?v=a691edbcc8" data-riff="steel-50" aria-label="Hear it — the Steel 50 demo"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:21</span></button></div>
     </div>
-    <div class="dry-row" style="margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:10px"><button type="button" class="listen listen-dry" data-src="audio/figamp/Hot20-Fuzz.mp3" data-riff="heavy" aria-label="Play the Hot 20 demo with the fuzz on"><span class="ico" aria-hidden="true"></span><span class="lbl">Fuzz on Hot 20</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:28</span></button><button type="button" class="listen listen-dry" data-src="audio/figamp/BlackPanel-Chorus.mp3" data-riff="clean" aria-label="Play the Black Panel demo with FigChorus on"><span class="ico" aria-hidden="true"></span><span class="lbl">FigChorus on Black Panel</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:43</span></button><button type="button" class="listen listen-dry" data-src="audio/figamp/BlackPanel-Flanger.mp3" data-riff="clean" aria-label="Play the Black Panel demo with the Flanger on"><span class="ico" aria-hidden="true"></span><span class="lbl">Flanger on Black Panel</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:43</span></button><button type="button" class="listen listen-dry" data-src="audio/figamp/BlackPanel-Phaser.mp3" data-riff="clean" aria-label="Play the Black Panel demo with the Phaser on"><span class="ico" aria-hidden="true"></span><span class="lbl">Phaser on Black Panel</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:43</span></button></div>
-    <p class="demo-note">Audio demos: each amp's Classic Tone preset with its matched cabinet, delay and room as saved. Black Panel's second clip adds the compressor pedal (Sustain 5, Level 5). The fuzz, FigChorus, Flanger and Phaser clips are the same presets with only that effect switched on (the Wall Fuzz clip also sets Gain to 2 and Master to 8). Every clip was rendered with FigAMP 3.0. Every riff was recorded by Fig Audio: the clean riff on Singer, Brit 45, Chime 30 and Black Panel, and the heavy riff on Hot 20, Liquid 100, Cali V and Steel 50.</p>
+    <div class="dry-row" style="margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:10px"><div class="amp-take reference-take" id="wall-fuzz" style="scroll-margin-top:96px"><span class="take-name">Wall Fuzz on Liquid 100</span><button type="button" class="listen listen-dry" data-src="audio/figamp/Liquid100-Fuzz.mp3?v=6f66725de0" data-riff="wall-fuzz" aria-label="Hear it — Wall Fuzz on Liquid 100"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:19</span></button></div><div class="amp-take reference-take" id="figchorus" style="scroll-margin-top:96px"><span class="take-name">FigChorus on Black Panel</span><button type="button" class="listen listen-dry" data-src="audio/figamp/BlackPanel-FigChorus.mp3?v=c361cb528a" data-riff="figchorus" aria-label="Hear it — FigChorus on Black Panel"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:18</span></button></div><div class="amp-take reference-take"><span class="take-name">Flanger on Brit 45</span><button type="button" class="listen listen-dry" data-src="audio/figamp/Brit45-Flanger.mp3" data-riff="clean" aria-label="Hear it — the Brit 45 demo with Flanger on"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:43</span></button></div><div class="amp-take reference-take"><span class="take-name">Phaser on Brit 45</span><button type="button" class="listen listen-dry" data-src="audio/figamp/Brit45-Phaser.mp3" data-riff="clean" aria-label="Hear it — the Brit 45 demo with Phaser on"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear it</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:43</span></button></div></div>
+    <p class="demo-note">We ran the same dry guitar take through Hot 20 and Liquid 100 with the FET input on. Hot 20 uses the NY 312 preamp, a 4×12 Hot Rod 20W cabinet and a touch of delay. Liquid 100, Cali V and Steel 50 use the Brit 73 preamp and British 4×12 cabinets. On Liquid 100, the stereo Doubler widens the single guitar. The Black Panel demos use Classic Clean with the NY 312 console preamp, Drive at 3 and Level at 0 dB. For the <strong>Tremolo</strong> demo, we set Rate to 3.2 Hz, Room Size to 7.1 and Mix to 37.5%. For FigChorus on Black Panel, we set Rate to 0.77 Hz and Mix to 85%, with light compression, a 16% Doubler mix and a 324 ms delay. The Flanger and Phaser demos use the clean riff on Brit 45. For Wall Fuzz on Liquid 100, we switched off the FET input and set Sustain to 8.1, amp Gain to 2.5 and the stereo Doubler mix to 30%.</p>
+  </div>
+</section>
+
+<section id="new35" aria-labelledby="vibroverb-heading" style="padding-top:0;scroll-margin-top:96px">
+  <div class="wrap split">
+    <div>
+      <div class="tag">Black Panel · Spring reverb and tremolo</div>
+      <h2 id="vibroverb-heading">Black Panel Vibroverb</h2>
+      <p class="sub" style="margin-bottom:20px">Listen to the space between notes. The spring rings after you stop picking. Switch on tremolo and that tail pulses with the guitar. Flip FET on to hear the first tube break up as you dig in.</p>
+      <a href="img/figamp-3.5.0@2x.jpg" aria-label="See the full Black Panel amp"><img src="img/vibroverb-3.5.0.jpg" width="1018" height="372" loading="lazy" alt="Vibroverb settings for this riff. Reverb 4.3, Tremolo on, Speed 4.2 Hz, Intensity 6.5"></a>
+    </div>
+    <div class="card">
+      <h3>One riff, four sounds</h3>
+      <p>Switch sounds while the riff plays. The guitar take stays in time and the playback levels match.</p>
+      <div class="take-list" role="group" aria-label="Compare four Black Panel settings">
+        <button class="listen" type="button" data-src="audio/figamp/vibroverb-clean-3.5.0.mp3" data-riff="black-panel-350" aria-label="Classic Clean"><span class="ico" aria-hidden="true"></span><span>Classic Clean</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:12</span></button>
+        <button class="listen" type="button" data-src="audio/figamp/vibroverb-spring-3.5.0.mp3" data-riff="black-panel-350" aria-label="Add spring"><span class="ico" aria-hidden="true"></span><span>Add spring</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:12</span></button>
+        <button class="listen" type="button" data-src="audio/figamp/vibroverb-pulse-3.5.0.mp3" data-riff="black-panel-350" aria-label="Spring + tremolo"><span class="ico" aria-hidden="true"></span><span>Spring + tremolo</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:12</span></button>
+        <button class="listen" type="button" data-src="audio/figamp/vibroverb-fet-3.5.0.mp3" data-riff="black-panel-350" aria-label="Both + FET boost"><span class="ico" aria-hidden="true"></span><span>Both + FET boost</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:12</span></button>
+      </div>
+      <noscript><p><a href="audio/figamp/vibroverb-fet-3.5.0.mp3">Play the riff with spring, tremolo and FET</a></p></noscript>
+      <p><a href="/guides/getting-started-with-figamp/#vibroverb">Get settings</a> · <a href="https://aldana-consulting-llc.moonbase.sh/download/figamp">Try for 14 days</a></p>
+    </div>
   </div>
 </section>
 
 <section id="new30" style="padding-top:0">
-  <div class="wrap">
-    <div class="tag">New in 3.0</div>
-    <h2>FigAMP 3.0: a whole new look, and a bigger rig</h2>
-    <p class="sub" style="margin-bottom:16px">Your FigAMP licence works with 3.0, and sessions and presets saved with 2.x open as they were.</p>
-    <div class="grid">
-      <div class="card"><img class="head" src="img/pedals-3.0.4.jpg" width="1440" height="900" loading="lazy" alt="The FigAMP PRE page: Studio Comp, Wall Fuzz and Phase 4-Stage pedals switched on and the Console Pre set to Brit 73, standing on a big rug in a warm studio live room"><h3>A pedal board</h3><p>The PRE page puts four pedals in front of the amp: Studio Comp (Sustain, Level), the new Wall Fuzz (Sustain), Phase 4-Stage (Speed, Light Phase) and Console Pre with Brit 73, NY 312, Brit 4K and London A.</p></div>
-      <div class="card"><img class="head" src="img/eq-3.0.4.jpg" width="1440" height="900" loading="lazy" alt="The FigAMP EQ page: a 7-band graphic EQ with draggable nodes drawn over a live spectrum of the guitar, in front of a studio control room"><h3>A 7-band EQ</h3><p>A graphic EQ after the cabinet at 63, 160, 400, 1k, 2.5k, 6.3k and 12k, with a live spectrum behind it. Drag a node to shape the tone while you play.</p></div>
-      <div class="card"><img class="head" src="img/cab-3.0.4.jpg" width="1440" height="900" loading="lazy" alt="The FigAMP CAB page: a 4x12 British Vintage cabinet drawn with its four speakers and a microphone in front of one, in a wood-panelled live room"><h3>See your cabinet</h3><p>The CAB page draws the cabinet you pick, one, two or four speakers, with the mic where you put it.</p></div>
-      <div class="card"><img class="head" src="img/postfx-3.0.4.jpg" width="1440" height="900" loading="lazy" alt="The FigAMP POST FX page with all five effects switched on, FigChorus, Flanger, the Doubler (Stereo Shift), delay and room, each with its own faceplate art, in a studio with a big rug, rack gear and a tape machine"><h3>Effects after the amp</h3><p>The POST FX page holds FigChorus, Flanger, the Doubler (Stereo Shift), delay and room, in the order the sound flows.</p></div>
+  <div class="wrap" id="nam" style="scroll-margin-top:96px">
+    <p class="guide-jump"><a href="/play-my-real-amps/">Play My Real Amps · Six free Wonderland and EVH NAM captures</a></p>
+    <p class="guide-jump"><a href="/guides/getting-started-with-figamp/#nam-routing">Amp only or full rig? Choose the right CAB setting.</a></p>
+    <div id="new34" style="scroll-margin-top:96px"></div>
+    <div id="new33" style="scroll-margin-top:96px"></div>
+    <div id="new31" style="scroll-margin-top:96px"></div>
+    <div class="tag">Dual Amp · Neural Amp Modeler</div>
+    <h2>Pair your .nam capture with Black Panel</h2>
+    <p class="sub" style="margin-bottom:20px">Load an A1 or A2 capture on the left. Turn on <strong>Dual Amp</strong> and choose <strong>Black Panel</strong> on the right. Use <strong>Vibroverb · Rig R</strong> to put spring and tremolo on just that side. Adjust Spread and Balance to bring the two sounds together.</p>
+    <div class="shot" style="margin:0 0 26px"><a href="img/nam-3.5.0@2x.jpg" aria-label="Enlarge the NAM and Black Panel setup"><img src="img/nam-3.5.0.jpg" srcset="img/nam-3.5.0.jpg 1440w, img/nam-3.5.0@2x.jpg 2880w" sizes="(max-width: 1088px) 94vw, 1040px" width="1440" height="900" loading="lazy" alt="FigAMP with an A2 capture on Rig L and Black Panel Vibroverb on Rig R"></a></div>
+    <div class="split" style="margin-bottom:28px">
+      <div>
+        <h3>Play your own capture</h3>
+        <ul class="ticks">
+          <li>Click <strong>.NAM</strong> and load a Neural Amp Modeler file from v0.5.x through v0.7.0. On supported captures, switch between <strong>A2 Full</strong> and <strong>A2 Lite</strong> without reloading.</li>
+          <li>Use <strong>NORM</strong> to match the capture’s loudness when it includes that information. Leave <strong>CAB</strong> on for an amp-only capture. Turn it off if the capture includes a speaker.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Try two Black Panels</h3>
+        <ul class="ticks">
+          <li>Select Black Panel on both sides and unlink the cabinets. Try a 1×12 on the left and a 4×10 on the right. Each amp has its own spring tank and both follow the same tremolo pulse.</li>
+          <li>The FET input feeds both amps. Older Black Panel sessions open with FET off, Reverb at zero and the original tremolo intensity of 6.5. Your existing FigAMP license works with 3.5.1.</li>
+        </ul>
+      </div>
     </div>
-    <ul class="ticks" style="margin-top:18px">
-      <li><strong>Smooth switching</strong> (new in 3.0.3). Changing cabinets, or turning the gate, Studio Comp, Doubler, delay or room on and off, now crossfades instead of cutting over, so you can switch while you play.</li>
-      <li><strong>Echoes that ring out</strong> (new in 3.0.3). FigAMP now reports the real length of its delay and room tail to your DAW, so the last repeats can ring out in full, and ping-pong delay plays both sides on a mono track.</li>
-      <li><strong>Your own IR, recalled reliably</strong> (new in 3.0.3). An impulse response you loaded comes back with the session and with your saved presets. If the file has moved, FigAMP says so and plays a 1x12 until it's back.</li>
-      <li><strong>Gold logo in the window</strong> (new in 3.0.4). The gold twin-fig badge sits in the top left, with Fig in gold and AMP in white.</li>
-      <li><strong>A studio behind every page</strong> (new in 3.0.1). PRE, EQ, CAB and POST FX each sit in their own studio scene, with the pedals and effects on a big rug.</li>
-      <li><strong>Boutique amp heads.</strong> Every amp has its own tolex, faceplate, knobs and backdrop scene, from the Brit 45's cream tolex and gold panel to the Steel 50's red-lit grille, with its real tubes glowing behind the panel.</li>
-      <li><strong>Wall Fuzz.</strong> An op-amp fuzz pedal with one Sustain knob, voiced to feed a driven amp. It replaces the old fuzz switch.</li>
-      <li><strong>FET input switch</strong> on Singer, Hot 20, Liquid 100, Cali V and Steel 50, for a tighter, hotter front end.</li>
-      <li><strong>A new Brit 45 circuit,</strong> voiced against captures of the real amp.</li>
-      <li><strong>38 factory presets</strong> that now set the pedals, EQ and effects too, with every level re-measured.</li>
-    </ul>
+
+    <div class="grid">
+      <div class="card"><a href="img/nam-3.5.0.jpg" aria-label="Enlarge the FigAMP boutique alligator-tolex tube .NAM head with A2 Full and A2 Lite controls"><img class="head" src="img/nam-3.5.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP alligator-tolex tube .NAM head displaying the loaded capture filename, A2 Full and A2 Lite tier switches, loudness normalization and 3-band EQ"></a><h3>Play A1 &amp; A2 .nam captures</h3><p>Load Neural Amp Modeler v0.5.x–v0.7.0 files—including official A2 Full &amp; A2 Lite slimmable captures—on a custom alligator-tolex tube head that displays your capture name right on the faceplate.</p></div>
+      <div class="card"><a href="img/dualamp-3.5.0.jpg" aria-label="Enlarge FigAMP True Stereo Dual-Amp mode running two Black Panel amps together"><img class="head" src="img/dualamp-3.5.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP with two Black Panel amps, Circuit Pro and synchronized tremolo"></a><h3>Dual-Amp &amp; Circuit Pro</h3><p>Run two independent amps (or a .NAM capture + modeled amp) in stereo with Spread, L/R Balance and phase-coherent Clean DI blend, or switch on Circuit Pro for stage-by-stage tube topologies on Chime 30, Black Panel and Hot 20.</p></div>
+      <div class="card"><a href="img/cab-3.5.0.jpg" aria-label="Enlarge the FigAMP Dual Cabinet and IR Blender showing two blended cabinets and cut filters"><img class="head" src="img/cab-3.5.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP Dual Cabinet and IR Blender with Slot A, Slot B, Blend, Phase Align and Low/High Cut filters"></a><h3>Blend two cabs or IRs</h3><p>Mix any two built-in cabinets or custom WAV/AIFF IRs with independent mics, 0–2 ms phase alignment, phase flip and Low/High Cut filters.</p></div>
+      <div class="card"><a href="img/practice-3.5.0.jpg" aria-label="Enlarge the FigAMP Practice Studio with the DI Looper, Metronome and Backing-Track Player"><img class="head" src="img/practice-3.5.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP Practice Studio showing the 30-second DI Looper, Metronome and Backing-Track Player"></a><h3>Practice and reamp</h3><p>Record a 30-second pre-amp DI loop to audition amps and .NAM captures hands-free, play to a DAW-synced metronome or loop a WAV/MP3/FLAC backing track. Silenced automatically on offline bounces.</p></div>
+    </div>
   </div>
 </section>
 
@@ -285,41 +570,46 @@
     <div>
       <h2>A whole studio chain</h2>
       <ul class="ticks">
-        <li><strong>Wall Fuzz.</strong> A big, sustaining op-amp fuzz pedal on the PRE page, with one Sustain knob: a thick, scooped wall of sound that works on every amp. For a 90s alt-rock rhythm tone, keep Gain low, turn Master up and let the fuzz do the work. <span class="new">New in 3.0</span></li>
-        <li><strong>7-band graphic EQ.</strong> After the cabinet, with a live spectrum and nodes you drag. <span class="new">New in 3.0</span></li>
-        <li><strong>FET input.</strong> A switch on Singer, Hot 20, Liquid 100, Cali V and Steel 50 for a tighter, hotter front end. <span class="new">New in 3.0</span></li>
-        <li><strong>FigChorus.</strong> A lush three-voice stereo chorus with Rate, Depth and Mix. <span class="new">New in 2.0</span></li>
-        <li><strong>Flanger.</strong> The classic jet-plane sweep in stereo, with Rate, Depth, Regen and Mix. <span class="new">New in 2.0</span></li>
-        <li><strong>Phase 4-Stage.</strong> A four-stage phaser pedal in front of the amp, with one Speed knob that goes from a slow swoosh to a fast warble. Flip <strong>Light Phase</strong> for the smooth, slow sweep heard on so many late-70s rock records. <span class="new">New in 2.1</span></li>
-        <li><strong>Amps voiced against the real thing.</strong> Singer, Black Panel, Steel 50 and Brit 45 are tuned against captures of real amps of their type, and 3.0 rebuilds the Brit 45 circuit from the ground up. Brit 45, Chime 30 and Black Panel gain a power-amp phase inverter that gets richer as you crank them, and the Bright switch is clearly audible on every amp. <span class="new">New in 2.0</span></li>
-        <li><strong>Touch-sensitive tube stages and power amp.</strong> The stages shift their bias when you dig in and recover as the note rings, and the class-AB power amp sags, saturates its transformer and leans on the speaker harder as you turn it up. <span class="new">New in 1.3</span></li>
-        <li><strong>Input level and VU meter.</strong> An INPUT knob with a level light matches FigAMP to your interface, so every preset hits the amp the way it was designed to, and a needle VU meter shows what leaves the plugin. <span class="new">New in 1.3</span></li>
-        <li><strong>Bass Mode and Blend.</strong> One switch opens up the deep lows in every amp and cab for bass guitar, and the Blend knob mixes your clean DI back in under the amp, already lined up in time and phase. <span class="new">New in 1.3.1</span></li>
+        <li><strong>Official A1 &amp; A2 .nam captures &amp; tube .NAM head.</strong> Load Neural Amp Modeler v0.5.x–v0.7.0 files—including A2 Full &amp; A2 Lite slimmable captures—on a boutique alligator-tolex tube head right inside FigAMP’s pedalboard, Dual Cab/IR Blender and post FX.</li>
+        <li><strong>True Stereo Dual-Amp &amp; Circuit Pro.</strong> Run two independent amps left and right with Spread, Balance and phase-coherent DI blend, or engage opt-in stage-by-stage Circuit Pro tube topologies on Chime 30, Black Panel and Hot 20.</li>
+        <li><strong>Overdrive &amp; Inductor Wah.</strong> A 3-mode Overdrive/Boost (Green 808, Gold Drive, Studio Boost with Tight switch) and an Inductor Wah with Expression, Envelope and LFO modes sit right on the PRE pedalboard.</li>
+        <li><strong>Black Panel Vibroverb.</strong> Blend in spring reverb independently of Post FX. Set Speed from 0.5 to 10 Hz and Intensity from 0 to 10. Double-click to reset Speed to 4 Hz or Intensity to 6.5.</li>
+        <li><strong>Wall Fuzz.</strong> A big, sustaining op-amp fuzz pedal on the PRE page, with one Sustain knob: a thick, scooped wall of sound that works on every amp. For a 90s alt-rock rhythm tone, keep Gain low, turn Master up and let the fuzz do the work.</li>
+        <li><strong>7-band graphic EQ.</strong> After the cabinet, with a live spectrum and nodes you drag.</li>
+        <li><strong>FET input.</strong> A switch on Singer, Black Panel, Hot 20, Liquid 100, Cali V and Steel 50 for a tighter, hotter front end.</li>
+        <li><strong>FigChorus &amp; Flanger.</strong> A lush three-voice stereo chorus (Rate, Depth, Mix) and a classic stereo jet-plane flanger (Rate, Depth, Regen, Mix).</li>
+        <li><strong>Phase 4-Stage.</strong> A four-stage phaser pedal in front of the amp, with one Speed knob and a <strong>Light Phase</strong> switch for the smooth, slow late-70s sweep.</li>
+        <li><strong>Touch-sensitive tube stages and power amp.</strong> The stages shift their bias when you dig in and recover as the note rings, and the class-AB power amp sags, saturates its transformer and leans on the speaker harder as you turn it up.</li>
+        <li><strong>Input Auto-Calibrate, level light &amp; VU meter.</strong> Click CAL and strum for 3 seconds (or dial INPUT manually) to match FigAMP to your interface so every preset hits the amp right, and watch the output VU meter.</li>
+        <li><strong>Bass Mode and Blend.</strong> One switch opens up the deep lows in every amp and cab for bass guitar, and DI Blend mixes your clean DI back in under the amp, already lined up in time and phase.</li>
         <li><strong>Console preamps.</strong> Four studio preamp flavours in front of the amp: Brit 73, NY 312, Brit 4K and London A.</li>
-        <li><strong>Cabinets.</strong> Eighteen guitar cabinets and two bass cabinets (4x10 and 1x15), grouped by type in the menu, with a mic position control, or load your own impulse responses. Many are made from our own speaker captures, and your own IR files play at the same level as the built-in cabs. <span class="new">New in 2.0</span></li>
-        <li><strong>Delay.</strong> Syncs to your session tempo, with warm, darkening repeats and ping-pong.</li>
-        <li><strong>Room.</strong> From a small studio room to a big hall.</li>
-        <li><strong>Studio Comp.</strong> A compressor pedal in front of the amp, with Sustain and Level, for even picking and longer sustain.</li>
-        <li><strong>Doubler (Stereo Shift).</strong> A detune doubler for wide, thick rhythm parts.</li>
-        <li><strong>Noise gate, Stereo/Mono and Polarity switches.</strong> Quiet high gain, the right width for any track, and a polarity flip for blending with a DI or a second amp.</li>
+        <li><strong>Dual Cabinet &amp; IR Blender.</strong> Eighteen guitar cabinets, two bass cabinets (4x10 and 1x15) and two custom WAV/AIFF IR slots with A↔B Blend, 0–2 ms phase alignment, phase flip and Low/High Cut filters.</li>
+        <li><strong>Delay &amp; four reverbs.</strong> Tempo-synced stereo echo with warm darkening repeats and ping-pong, plus Legacy Hall, Studio Room, Vintage Spring and Studio Plate reverbs with Tone.</li>
+        <li><strong>Studio Comp &amp; Opto 2A.</strong> Even out your picking before it hits the amp, or switch to Opto 2A for smoother optical levelling.</li>
+        <li><strong>Doubler (Stereo Shift), Transpose, MIDI Learn &amp; Practice Studio.</strong> Widen rhythm parts, shift tuning ±12 semitones, map any control to a MIDI controller, and practice with the built-in 30-second DI looper, metronome and backing-track player.</li>
+        <li><strong>Noise gate, section locks, Stereo/Mono &amp; Polarity.</strong> Quiet high gain, lock Gate, Cab/IR, FX or Output across presets, choose stereo or mono width, and flip polarity when blending with a DI or second amp.</li>
       </ul>
     </div>
-    <img src="img/amp-Liquid100-3.0.4.jpg" width="1440" height="900" loading="lazy" alt="FigAMP 3.0 with the Liquid 100 selected: a navy tolex head with a silver panel and blue-lit controls on a stage under coloured lights">
+    <img src="img/amp-Liquid100-3.5.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP with Liquid 100 selected and the Classic Lead preset loaded">
   </div>
 </section>
 
 <section>
   <div class="wrap split">
-    <img src="img/pedals-3.0.4.jpg" width="1440" height="900" loading="lazy" alt="The FigAMP PRE page with the Studio Comp, Wall Fuzz, Phase 4-Stage and Console Pre pedals in signal order on a studio rug">
+    <img src="img/pedals-3.5.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP PRE page with Opto 2A compression, Inductor Wah, Wall Fuzz, Overdrive, Light Phase and the Brit 73 console preamp">
     <div>
       <h2>Made to be easy</h2>
       <ul class="ticks">
+        <li><strong>Smooth switching.</strong> FigAMP crossfades when you change cabinets or switch the gate, Studio Comp, Doubler, delay or room on or off. <span class="new">New in 3.0.3</span></li>
+        <li><strong>Echoes that ring out.</strong> FigAMP tells your DAW how long the delay and room tails last so the final repeats ring out. Ping-pong delay plays both sides on a mono track. <span class="new">New in 3.0.3</span></li>
+        <li><strong>Your own IR, recalled reliably.</strong> Reopen a session or load a preset to recall your impulse response. If the file has moved, FigAMP alerts you and uses a 1x12 cabinet until you restore it. <span class="new">New in 3.0.3</span></li>
+        <li><strong>Gold logo in the window.</strong> Look for the gold twin-fig badge next to the FigAMP name in the upper left. <span class="new">New in 3.0.4</span></li>
         <li><strong>A window that fits your screen.</strong> Press SIZE to pick anything from 60% to 150%, or drag the bottom-right corner. FigAMP remembers the size for next time. <span class="new">New in 2.0</span></li>
-        <li><strong>Laid out in signal order.</strong> Five pages along the top follow the sound: PRE (gate and pedals), AMP, EQ, CAB and POST FX (FigChorus, Flanger, Doubler, delay and room). <span class="new">New in 3.0</span></li>
+        <li><strong>Laid out in signal order.</strong> Five pages along the top follow the sound: PRE (gate and pedals), AMP, CAB, EQ and POST FX (FigChorus, Flanger, Doubler, delay and room). <span class="new">New in 3.0</span></li>
         <li><strong>An amp head for every amp.</strong> Each amp has its own boutique tolex, faceplate, knobs and backdrop scene, so you always know which one you're playing, with its tubes lit behind the panel. <span class="new">New in 3.0</span></li>
-        <li><strong>38 factory presets</strong> to start from, grouped by amp in the Preset menu, including a bass preset for every amp and four pedal presets. Each one sets the pedals, EQ and effects too. <span class="new">New in 3.0</span></li>
-        <li><strong>Save your own presets.</strong> Name a sound once and it's in the Preset menu under <em>My presets</em>, in the plugin and the app alike.</li>
-        <li><strong>Level-matched amps and presets,</strong> so switching never jumps in volume. Every guitar preset is now level-matched on real guitar, so cleans and driven sounds sit close together in loudness, without changing how they play. <span class="new">New in 1.5.3</span></li>
+        <li><strong>103 factory presets.</strong> Browse by amp, style and gain, or choose Bass to see sounds for all eight amps.</li>
+        <li><strong>Save your own presets.</strong> Click the preset name and choose Save. Select Mine to see your sounds in the plugin or standalone app.</li>
+        <li><strong>Compare tones at similar levels.</strong> For the song presets, leave Match song levels off to keep your own input and output settings.</li>
         <li><strong>Smooth, open high gain</strong> with no fizz. 8x oversampling at 44.1 and 48 kHz keeps high lead notes clean, and the high-gain amps keep more of their top end. <span class="new">New in 1.5</span></li>
         <li><strong>Plain-English tooltips</strong> on every knob.</li>
         <li><strong>Works in your DAW:</strong> LUNA, Logic Pro, Ableton Live, Reaper, Cubase, Studio One, FL Studio and more.</li>
@@ -341,7 +631,7 @@
       </ul>
       <p style="margin-top:16px"><a href="/guides/record-bass-di-and-amp-at-home/">Read the bass DI and amp guide</a></p>
     </div>
-    <img src="img/amp-BassMode-3.0.4.jpg" width="1440" height="900" loading="lazy" alt="FigAMP 3.0 with the Black Panel in Bass Mode: the BASS switch lit on the faceplate and the DI BLEND knob in the top bar">
+    <img src="img/amp-BassMode-3.5.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP on Black Panel Bass Clean Thump with Bass Mode on, DI Blend at 50% and Tremolo off">
   </div>
 </section>
 
@@ -351,22 +641,23 @@
       <img class="plugin-logo-sm" src="img/logos/figguteq-320.webp" width="72" height="72" loading="lazy" alt="The FigGutEQ logo">
       <div class="tag">New · Companion plugin</div>
       <h2>Pair it with FigGutEQ</h2>
-      <p class="sub" style="margin-bottom:20px">FigGutEQ is the guitar-only EQ built to sit next to FigAMP: eight bands named for where a guitar lives, Pick Attack, Tuning Lock and 18 presets voiced for before and after the amp. Zero latency.</p>
+      <p class="sub" style="margin-bottom:20px">FigGutEQ 1.3.0 brings a wide, resizable analyzer to eight guitar EQ bands. Freeze a pick attack, find the frequency and hear the change as you play. Includes Tuning Lock and 18 presets voiced for use before or after FigAMP.</p>
       <a class="btn btn-ghost" href="figguteq.html">Meet FigGutEQ</a>
     </div>
-    <a href="figguteq.html"><img src="img/figguteq-1.0.0.png" width="1000" height="700" alt="The FigGutEQ plugin window"></a>
+    <a href="figguteq.html"><img src="img/figguteq-pick-attack-1.3.0.png" width="2240" height="1480" alt="FigGutEQ Precision showing Mid Push with a 6 dB boost at 720 Hz and Pick Attack at −6 dB"></a>
   </div>
 </section>
 
 <section style="padding-top:0">
   <div class="wrap split">
-    <a href="figstrip.html"><img src="img/figstrip-channel-1.0.5.png" width="984" height="1260" alt="The FigSTRIP channel strip plugin window" style="max-width:420px;width:100%;height:auto;display:block;margin:0 auto"></a>
+    <a href="figstrip.html"><img src="img/figstrip-channel-1.3.0.png" width="984" height="1260" alt="FigSTRIP 1.3.0 in Channel mode with the new output limiter" style="max-width:420px;width:100%;height:auto;display:block;margin:0 auto"></a>
     <div>
       <img class="plugin-logo-sm" src="img/logos/figstrip-320.webp" width="72" height="72" loading="lazy" alt="The FigSTRIP logo">
-      <div class="tag">New · Channel strip</div>
+      <div class="tag">Updated · Channel strip</div>
       <h2>Meet FigSTRIP</h2>
-      <p class="sub" style="margin-bottom:20px">FigSTRIP is a complete channel strip for every track in your mix: preamp, filters, dynamics, two EQs and tape in any order, plus a Bus mode with its own glue compressor. 32 factory presets for vocals, drums, bass, guitar, keys and buses.</p>
+      <p class="sub" style="margin-bottom:20px">FigSTRIP 1.3.0 brings 48 new presets to the channel strip, for 100 in all. Dial in faster compression, center the low end with linear-phase Bass Mono and catch peaks with the final limiter. Try every feature free for 14 days.</p>
       <a class="btn btn-ghost" href="figstrip.html">Meet FigSTRIP</a>
+      <a class="btn btn-ghost" href="figstrip.html#listen-chords">Take the blind test</a>
     </div>
   </div>
 </section>
@@ -377,29 +668,57 @@
       <img class="plugin-logo-sm" src="img/logos/figverb-320.webp" width="72" height="72" loading="lazy" alt="The FigVERB logo">
       <div class="tag">New · Free plugin</div>
       <h2>Get FigVERB free</h2>
-      <p class="sub" style="margin-bottom:20px">FigVERB is a studio reverb made for guitar, and it's free: Hall, Plate, Room, Chamber and Ambience modes, a Low Cut and Duck that keep the guitar clear, and 13 guitar presets. Put it after FigAMP for a real space behind your amp. Mac, Audio Unit and VST3.</p>
+      <p class="sub" style="margin-bottom:20px">FigVERB 1.2.0 brings 20 new sounds to a library of 48 guitar presets. Try a slap behind each pick or a wide hall for stereo swells. Use Shape to set the width and soften bright reflections. Free on Mac (AU and VST3) and Windows (VST3).</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figverb">Download FigVERB free</a>
-        <a class="btn btn-ghost" href="figverb.html">Meet FigVERB</a>
+        <a class="btn btn-ghost" href="figverb.html#presets">Hear all 48 presets</a>
       </div>
     </div>
-    <a href="figverb.html"><img src="img/figverb-1.0.0.png" width="1440" height="405" loading="lazy" alt="The FigVERB reverb plugin window"></a>
+    <a href="figverb.html"><img src="img/figverb-1.2.0.png" width="1440" height="681" loading="lazy" alt="FigVERB 1.2.0 with Stereo Swells selected and the Tail graph showing an 8.2 second Hall decay"></a>
   </div>
 </section>
 
 <section style="padding-top:0">
   <div class="wrap split">
-    <a href="figtecheq.html"><img src="img/figtecheq-1.1.0.png" width="1440" height="445" loading="lazy" alt="The FigTECH EQ tube program EQ plugin window"></a>
+    <div>
+      <img class="plugin-logo-sm" src="img/logos/figonseteq-256.png" width="72" height="72" loading="lazy" alt="The FigOnset EQ logo">
+      <div class="tag">New · Transient and tonal EQ</div>
+      <h2>FigOnset EQ 1.4.2</h2>
+      <p class="sub" style="margin-bottom:20px">Bring out the pick without brightening the chord. Take the ring out of a snare and keep the crack. Try 125 factory presets plus Init, including <a href="figonseteq.html#rust-in-the-machine">five EQ settings from Rust in the Machine</a>.</p>
+      <a class="btn btn-ghost" href="figonseteq.html">Hear FigOnset EQ<span data-split-price></span></a>
+    </div>
+    <a href="figonseteq.html"><img src="img/figonseteq-1.4.2.png" width="1925" height="1190" loading="lazy" alt="The FigOnset EQ editor showing separate transient and tonal EQ curves"></a>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap split">
+    <div>
+      <img class="plugin-logo-sm" src="img/logos/figmeridian-256.png" width="72" height="72" loading="lazy" alt="The FigMeridian logo">
+      <div class="tag">Version 2.0.1 · Two-layer synthesizer</div>
+      <h2>Meet FigMeridian</h2>
+      <p class="sub" style="margin-bottom:20px">Shape a chord in Heritage, play the pads in Pulse Grid or explore 364 presets in Terra, including <a href="figmeridian.html#rust-in-the-machine">four sounds from Rust in the Machine</a>. Classic keeps the full editor close at hand. Every part of <em>Night Shift</em>, from the kick to the last metallic hit, comes from FigMeridian.</p>
+      <button type="button" class="listen listen-tour" style="margin:0 0 18px;max-width:370px" data-src="audio/figmeridian/industrial/night-shift.mp3" aria-label="Play Night Shift · Full mix"><span class="ico" aria-hidden="true"></span><span class="lbl">Night Shift · Full mix</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:34</span></button>
+      <a class="btn btn-ghost" href="figmeridian.html#views">See the four views<span data-meridian-price></span></a>
+    </div>
+    <a href="figmeridian.html"><img src="img/figmeridian-heritage-2.0.0.webp" width="1360" height="864" loading="lazy" alt="FigMeridian in Heritage with the filter dial, envelope sliders and keyboard"></a>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap split">
+    <a href="figtecheq.html"><img src="img/figtecheq-1.3.0.png" width="1680" height="519" loading="lazy" alt="The FigTECH EQ tube program EQ plugin window"></a>
     <div>
       <img class="plugin-logo-sm" src="img/logos/figtecheq-320.webp" width="72" height="72" loading="lazy" alt="The FigTECH EQ logo">
-      <div class="tag">New · Tube program EQ</div>
+      <div class="tag">Tube program EQ</div>
       <h2>Meet FigTECH EQ</h2>
-      <p class="sub" style="margin-bottom:20px">FigTECH EQ is a stereo program equalizer inspired by classic 1960s passive tube program EQs: the low-end boost-and-cut trick, a sweet high boost, tubes and transformers, and two units racked as a pair in Link, Dual or Mid-Side. 15 factory presets for drums, vocals, guitars, the mix bus and mastering.</p>
+      <p class="sub" style="margin-bottom:20px">FigTECH EQ pairs two vintage-style tube equalizers. Boost and cut the lows together, shape the mids or add air to the sides of your mix. Start with one of 150 presets, then use MATCH to compare at a similar volume.</p>
       <a class="btn btn-ghost" href="figtecheq.html">Meet FigTECH EQ</a>
     </div>
   </div>
 </section>
 
+<p class="wrap tone-guide"><a href="/guides/remove-amp-sim-fizz/">How to remove amp sim fizz →</a></p>
 <section class="buy" id="buy">
   <div class="wrap">
     <h2>Get FigAMP</h2>
@@ -407,9 +726,12 @@
     <div class="price"><s class="was">MSRP $99</s> $49</div>
     <p style="color:var(--muted);margin:0">One-time purchase. Yours to keep.</p>
     <div class="ctas">
-      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp">Buy now</a>
+      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&amp;utm_medium=product&amp;utm_campaign=figamp_site&amp;utm_content=home_purchase">Buy now</a>
       <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/download/figamp">Download the free 14-day trial</a>
     </div>
+    <p class="install-note">No sign-in. The 14-day trial starts when you open the editor or your host prepares FigAMP to play audio.</p>
+    <p class="install-note">macOS 11+ · AU, VST3, standalone<br>Windows 10/11 x64 · VST3, standalone · <a href="/support.html#installer-warning">Unsigned installer</a></p>
+    <p class="small"><a href="https://github.com/figrec-png/FigAMP-Releases/releases/tag/v3.5.1">Installer checksums and release notes</a></p>
     <div class="buy-also">
       <div class="buy-also-text">
         <strong>Add FigGutEQ</strong>, the guitar-only EQ built to sit next to FigAMP.
@@ -427,20 +749,22 @@
   <div class="wrap specs">
     <div class="card"><h3>Mac</h3><p>macOS 11 or later, Apple Silicon or Intel. Audio Unit, VST3 and standalone app.</p></div>
     <div class="card"><h3>Windows</h3><p>Windows 10 or 11, 64-bit. VST3 and standalone app.</p></div>
-    <div class="card"><h3>Licence</h3><p>Activate on your own computers with your Fig Pro Audio account. The trial is fully featured for 14 days.</p></div>
+    <div class="card"><h3>License</h3><p>Try every feature for 14 days without signing in. After purchase, activate with your Fig Pro Audio account. One license covers Mac and Windows.</p></div>
   </div>
 </section>
 </main>
 <footer>
   <div class="wrap">
-    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigAMP 3.0.4</div>
-    <div><a href="why.html">Why FigAMP</a> · <a href="figguteq.html">FigGutEQ</a> · <a href="figstrip.html">FigSTRIP</a> · <a href="figtecheq.html">FigTECH EQ</a> · <a href="figverb.html">FigVERB</a> · <a href="https://aldana-consulting-llc.moonbase.sh/download/figguteq">Get FigGutEQ free</a> · <a href="/guides/">Guides</a> · <a href="support.html">Support</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
+    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigAMP 3.5.1</div>
+    <div><a href="why.html">Why FigAMP</a> · <a href="figguteq.html">FigGutEQ</a> · <a href="figstrip.html">FigSTRIP</a> · <a href="figtecheq.html">FigTECH EQ</a> · <a href="figonseteq.html">FigOnset EQ</a> · <a href="figmeridian.html">FigMeridian</a> · <a href="figverb.html">FigVERB</a> · <a href="https://aldana-consulting-llc.moonbase.sh/download/figguteq">Get FigGutEQ free</a> · <a href="/guides/">Guides</a> · <a href="support.html">Support</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
   </div>
   <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigAMP models classic amplifier styles and isn't affiliated with or endorsed by any amplifier or console maker.</div>
 </footer>
-<script src="chat.js" defer></script>
-<script src="nav.js" defer></script>
-<script src="audio-demos.js" defer></script>
-<script src="chain.js" defer></script>
+<script src="store.js?v=22acf5f926" defer></script>
+<script src="chat.js?v=c9fee423b5" defer></script>
+<script src="nav.js?v=72797b22a6" defer></script>
+<script src="audio-demos.js?v=94025d257e" defer></script>
+<script src="chain.js?v=81322556e0" defer></script>
+<script src="/lesson-video.js?v=2e6092de5b" defer></script>
 </body>
 </html>

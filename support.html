@@ -4,17 +4,52 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support | Fig Pro Audio</title>
-<meta name="description" content="Help with installing, activating and using FigAMP, FigGutEQ, FigSTRIP, FigTECH EQ and FigVERB.">
+<meta name="description" content="Help with installing, activating and using FigAMP, FigGutEQ, FigSTRIP, FigTECH EQ, FigOnset EQ, FigMeridian and FigVERB.">
 <link rel="canonical" href="https://figproaudio.com/support.html">
 <link rel="icon" type="image/png" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;600;700;800&family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=ad04fca3c4">
 <link rel="stylesheet" href="chat.css">
+<meta property="og:url" content="https://figproaudio.com/support.html">
+<meta property="og:type" content="website">
 <meta property="og:title" content="Support | Fig Pro Audio">
-<meta property="og:description" content="Help with installing, activating and using FigAMP, FigGutEQ, FigSTRIP, FigTECH EQ and FigVERB.">
-<meta property="og:image" content="https://figproaudio.com/img/figamp-3.0.4.jpg">
+<meta property="og:description" content="Help with installing, activating and using FigAMP, FigGutEQ, FigSTRIP, FigTECH EQ, FigOnset EQ, FigMeridian and FigVERB.">
+<meta property="og:image" content="https://figproaudio.com/img/figamp-3.5.0.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Organization",
+ "@id": "https://figproaudio.com/#org",
+ "name": "Fig Pro Audio",
+ "alternateName": [
+  "Fig Audio",
+  "FigProAudio"
+ ],
+ "legalName": "Aldana Consulting LLC",
+ "url": "https://figproaudio.com/",
+ "logo": "https://figproaudio.com/img/logo.png",
+ "email": "support@figproaudio.com",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Mission Viejo",
+  "addressRegion": "CA",
+  "addressCountry": "US"
+ },
+ "contactPoint": {
+  "@type": "ContactPoint",
+  "contactType": "customer support",
+  "email": "support@figproaudio.com"
+ },
+ "sameAs": [
+  "https://www.kvraudio.com/developer/fig-pro-audio",
+  "https://www.kvraudio.com/marketplace/fig-pro-audio",
+  "https://www.youtube.com/@FigProAudio"
+ ]
+}
+</script>
+<link rel="stylesheet" href="/lessons.css?v=268cd89f81">
 </head>
 <body>
 <header class="top">
@@ -31,48 +66,99 @@
     <a href="figguteq.html"><img src="img/logos/figguteq-96.webp" width="34" height="34" alt=""><strong>FigGutEQ</strong><span>Free guitar EQ</span></a>
     <a href="figstrip.html"><img src="img/logos/figstrip-96.webp" width="34" height="34" alt=""><strong>FigSTRIP</strong><span>Channel strip</span></a>
     <a href="figtecheq.html"><img src="img/logos/figtecheq-96.webp" width="34" height="34" alt=""><strong>FigTECH EQ</strong><span>Tube program EQ</span></a>
+    <a href="figonseteq.html"><img src="img/logos/figonseteq-96.png" width="34" height="34" alt=""><strong>FigOnset EQ</strong><span>Transient and tonal EQ</span></a>
+    <a href="figmeridian.html"><img src="img/logos/figmeridian-256.png" width="34" height="34" alt=""><strong>FigMeridian</strong><span>Two-layer synthesizer</span></a>
     <a href="figverb.html"><img src="img/logos/figverb-96.webp" width="34" height="34" alt=""><strong>FigVERB</strong><span>Free guitar reverb</span></a>
   </div>
 </div>
 <a href="/guides/">Guides</a>
 <a href="support.html">Support</a>
-<a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp">Buy FigAMP</a>
+<a class="btn btn-primary" href="mailto:support@figproaudio.com">Email support</a>
 </nav>
 </div>
 </header>
 <main class="wrap page">
 <h1>Support</h1>
-<p>Questions or problems? Email <a href="mailto:support@figproaudio.com">support@figproaudio.com</a> and we'll get back to you. Questions about formats, DAWs, prices and licences are answered in the <a href="faq.html">FAQ</a>.</p>
+<p>Questions or problems? Email <a href="mailto:support@figproaudio.com">support@figproaudio.com</a> and we'll get back to you. Questions about formats, DAWs, prices and licenses are answered in the <a href="faq.html">FAQ</a>.</p>
+
+<p><a href="#installer-warning">Installer warning</a> · <a href="#free-activation">Free activation</a> · <a href="#trial-ended">Trial ended or already paid?</a></p>
+<h2 id="trials" style="scroll-margin-top:100px">Starting your 14-day trial</h2>
+<p><a href="/">FigAMP</a>, <a href="figstrip.html">FigSTRIP</a>, <a href="figtecheq.html">FigTECH EQ</a>, <a href="figonseteq.html">FigOnset EQ</a> and <a href="figmeridian.html">FigMeridian</a> each give you 14 days with every feature. No sign-in, purchase or activation is needed to try them.</p>
+<ol>
+<li>Choose the free trial on the product page. Pick Mac or Windows on the Moonbase download page, close your DAW and run the installer.</li>
+<li>Restart your DAW and insert the plugin on a track, or open the standalone app if included. Look for <strong>TRIAL</strong> and the number of days left. You’re ready to play.</li>
+</ol>
+<details><summary>Why did my trial start early or show as expired?</summary><p>FigAMP 3.5.1 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Downloading the installer alone doesn’t start the clock. If the remaining time looks wrong, check that your computer can save files in your user account. Email <a href="mailto:support@figproaudio.com">support@figproaudio.com</a> with the plugin name and version, your operating system, your DAW and the message you see.</p></details>
+<p>Using <a href="figguteq.html">FigGutEQ</a> or <a href="figverb.html">FigVERB</a>? Click <strong>ACTIVATE FREE</strong> in the plugin and sign in or create a free account. There’s no time limit.</p>
+
+<p>Ready to listen? <a href="/guides/getting-started-with-figamp/#short-stops">Import a Steel 50 preset</a> · <a href="/guides/tape-before-or-after-compression/#settings">Find Tape Into Glue</a> · <a href="/guides/getting-started-with-figmeridian/#horizon-chords">Play the Horizon MIDI</a></p>
 
 <h2>Installing</h2>
-<details><summary>Mac (FigAMP)</summary><p>Run the downloaded installer, <strong>FigAMP-3.0.4-Mac.pkg</strong>. The installer is signed and notarized by Apple, so there are no security warnings. It asks for your Mac password and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.</p></details>
-<details><summary>Windows (FigAMP)</summary><p>Run the downloaded installer, <strong>FigAMP-3.0.4-Windows-Setup.exe</strong>. It installs <strong>FigAMP.vst3</strong> into <em>C:\Program Files\Common Files\VST3</em> and the standalone app into <em>Program Files › Fig Audio › FigAMP</em>, with a Start menu entry and an uninstaller. No separate Microsoft runtime download is needed. If Windows shows the blue "Windows protected your PC" screen, click <em>More info</em>, then <em>Run anyway</em>. Then restart your DAW and rescan plugins if it asks.</p></details>
+<p>Get the installers with the <a href="/faq.html#rust-in-the-machine">Rust in the Machine presets</a>.</p>
+<p><a href="https://aldana-consulting-llc.moonbase.sh/download/figamp">FigAMP 3.5.1</a> · <a href="https://aldana-consulting-llc.moonbase.sh/download/figmeridian">FigMeridian 2.0.1</a> · <a href="https://aldana-consulting-llc.moonbase.sh/download/figspliteq">FigOnset EQ 1.4.2</a></p>
+<details id="installer-warning"><summary>What if I see a security warning?</summary><p>All seven current Windows installers are unsigned, so Windows may show a warning. Aldana Consulting, LLC signs the Mac installers and Apple notarizes them. If your computer blocks the installer or you’re unsure about a warning, stop and email <a href="mailto:support@figproaudio.com">support@figproaudio.com</a> with the filename and the exact message. Leave your security settings in place.</p></details>
+<details><summary>Mac (FigAMP)</summary><p>Run the downloaded installer, <strong>FigAMP-3.5.1-Mac.pkg</strong>. Aldana Consulting, LLC signs the installer and Apple notarizes it. It asks for your Mac password and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.</p></details>
+<details><summary>Windows (FigAMP)</summary><p>Run the downloaded installer, <strong>FigAMP-3.5.1-Windows-Setup.exe</strong>. It installs <strong>FigAMP.vst3</strong> into <em>C:\Program Files\Common Files\VST3</em> and the standalone app into <em>Program Files › Fig Audio › FigAMP</em>, with a Start menu entry and an uninstaller. No separate Microsoft runtime download is needed. Restart your DAW and rescan plugins if it asks.</p></details>
 
-<details><summary>Mac (FigGutEQ)</summary><p>Run the downloaded installer, <strong>FigGutEQ-1.1.0-Mac.pkg</strong>. It is signed and notarized by Apple, asks for your Mac password, and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.</p></details>
-<details><summary>Windows (FigGutEQ)</summary><p>Run the downloaded installer, <strong>FigGutEQ-1.1.0-Windows-Setup.exe</strong>. It installs <strong>FigGutEQ.vst3</strong> into <em>C:\Program Files\Common Files\VST3</em> and the standalone app into <em>Program Files › Fig Audio › FigGutEQ</em>, with an uninstaller. If Windows shows the blue "Windows protected your PC" screen, click <em>More info</em>, then <em>Run anyway</em>. Then restart your DAW and rescan plugins if it asks.</p></details>
+<details><summary>Mac (FigGutEQ)</summary><p>Quit your DAW and open <strong>FigGutEQ-1.3.0-Mac.pkg</strong>. Aldana Consulting, LLC signs the installer and Apple notarizes it. It installs the Audio Unit, VST3 and standalone app. Reopen your DAW when installation finishes.</p></details>
+<details><summary>Windows (FigGutEQ)</summary><p>Download <strong>FigGutEQ-1.3.0-Windows-Setup.exe</strong>. This Windows installer is unsigned, so Windows may display a warning. Close your DAW before installing. The installer puts the VST3 in the shared VST3 folder and the standalone app in Program Files › Fig Audio › FigGutEQ. Reopen your DAW and rescan your plugins if needed.</p></details>
 
-<details><summary>Mac (FigSTRIP)</summary><p>Run the downloaded installer, <strong>FigSTRIP-1.0.1-Mac.pkg</strong>. It is signed and notarized by Apple, asks for your Mac password, and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.</p></details>
-<details><summary>Windows (FigSTRIP)</summary><p>Run the downloaded installer, <strong>FigSTRIP-1.0.1-Windows-Setup.exe</strong>. It installs <strong>FigSTRIP.vst3</strong> into <em>C:\Program Files\Common Files\VST3</em> and the standalone app into <em>Program Files › Fig Audio › FigSTRIP</em>, with an uninstaller. If Windows shows the blue "Windows protected your PC" screen, click <em>More info</em>, then <em>Run anyway</em>. Then restart your DAW and rescan plugins if it asks.</p></details>
+<details><summary>Mac (FigSTRIP)</summary><p>Run the downloaded installer, <strong>FigSTRIP-1.3.0-Mac.pkg</strong>. Aldana Consulting, LLC signs the installer and Apple notarizes it. It asks for your Mac password and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.</p></details>
+<details><summary>Windows (FigSTRIP)</summary><p>Run the downloaded installer, <strong>FigSTRIP-1.3.0-Windows-Setup.exe</strong>. This installer is unsigned, so Windows may show a warning. It installs <strong>FigSTRIP.vst3</strong> into <em>C:\Program Files\Common Files\VST3</em> and the standalone app into <em>Program Files › Fig Audio › FigSTRIP</em>, with an uninstaller. Restart your DAW and rescan plugins if it asks.</p></details>
+<details><summary>Where do I get the free FigSTRIP map for SSL UC1?</summary><p><a href="/figstrip.html#uc1">Get the free beta map and printable guide</a>. Use the FigSTRIP VST3 in SSL 360° Link with Channel mode and Linked stereo. Back up your map first. <a href="/guides/getting-started-with-figstrip/#uc1">See setup and removal instructions</a>.</p></details>
 
-<details><summary>Mac (FigTECH EQ)</summary><p>Run the downloaded installer, <strong>FigTECH-EQ-1.0.0-Mac.pkg</strong>. It is signed and notarized by Apple and asks for your Mac password. Its Customize page lists the Audio Unit, VST3 and CLAP plugins and the standalone app, all ticked; untick any you don't want. Then restart your DAW.</p></details>
-<details><summary>Windows (FigTECH EQ)</summary><p>Run the downloaded installer, <strong>FigTECH-EQ-1.0.0-Windows-Setup.exe</strong>. It installs the VST3 and CLAP plugins and the standalone app, each optional, with an uninstaller. If Windows shows the blue "Windows protected your PC" screen, click <em>More info</em>, then <em>Run anyway</em>. Then restart your DAW and rescan plugins if it asks.</p></details>
+<details id="onset-update"><summary>How do I update FigSplitEQ to FigOnset EQ?</summary><p>Quit your DAW, install <a href="https://aldana-consulting-llc.moonbase.sh/download/figspliteq">FigOnset EQ</a> over your existing copy and select the same formats. Reopen your session and look for FigOnset EQ under Fig Audio. Rescan if your DAW still shows the old name. Your license, trial time and presets carry over. Leave the FigSplitEQ files and folders in place so existing sessions can find them.</p></details>
+<details><summary>Mac (FigOnset EQ)</summary><p>Quit your DAW and open <strong>FigOnsetEQ-1.4.2-Mac.pkg</strong>. The signed and notarized package installs AU and VST3 on Apple silicon or Intel Macs running macOS 12 or later. Choose Customize to select formats.</p></details>
+<details><summary>Windows (FigOnset EQ)</summary><p><strong>FigOnsetEQ-1.4.2-Windows-Setup.exe is unsigned.</strong> Windows may display a SmartScreen warning. The installer includes VST3 for x64 hosts. If you’re unsure about a warning, contact support before continuing.</p></details>
+<details><summary>How does FigOnset EQ launch pricing work?</summary><p><strong>$49</strong> until <time datetime="2027-01-11T15:40:00-08:00">January 11, 2027 at 3:40 PM Pacific</time>, then $99. Already bought a paid Fig Pro Audio plugin? Sign in at checkout with your purchase email for <strong>$39</strong> until the same deadline. Free downloads alone don’t qualify. <a href="/figonseteq.html#buy">See the current offer</a>.</p></details>
+<details><summary>Mac (FigMeridian)</summary><p>Quit your DAW and open <strong>FigMeridian-2.0.1-Mac.pkg</strong>. The signed and notarized package installs AU, VST3 and the standalone instrument on Apple silicon or Intel Macs running macOS 11 or later. Choose Customize to select formats.</p></details>
+<details><summary>Windows (FigMeridian)</summary><p><strong>FigMeridian-2.0.1-Windows-Setup.exe is unsigned.</strong> Windows may display a SmartScreen warning. The installer includes VST3 and the standalone synth for Windows x64. If you’re unsure about a warning, contact support before continuing.</p></details>
+<details><summary>How does FigMeridian launch pricing work?</summary><p><strong>$49</strong> until <time datetime="2027-01-11T16:20:00-08:00">January 11, 2027 at 4:20 PM Pacific</time>, then $99. Already bought a paid Fig Pro Audio plugin? Sign in at checkout with your purchase email for <strong>$39</strong> until the same deadline. Free downloads alone don’t qualify. <a href="/figmeridian.html#buy">See the current offer</a>.</p></details>
+<details><summary>Mac (FigTECH EQ)</summary><p>Quit your DAW and open <strong>FigTECH-EQ-1.3.0-Mac.pkg</strong>. Aldana Consulting, LLC signs the installer and Apple notarizes it. Choose the formats you need on the Customize screen, then reopen your DAW.</p></details>
+<details><summary>Windows (FigTECH EQ)</summary><p>Download <strong>FigTECH-EQ-1.3.0-Windows-Setup.exe</strong>. This Windows installer is unsigned, so Windows may display a warning. Close your DAW before installing. Choose VST3, CLAP or the standalone app, then reopen your DAW and rescan your plugins if needed.</p></details>
 
-<details><summary>Mac (FigVERB)</summary><p>Run the downloaded installer, <strong>FigVERB-1.0.0-Mac.pkg</strong>. It is signed and notarized by Apple, asks for your Mac password, and installs the Audio Unit and VST3 into the standard folders. Then restart your DAW. FigVERB is for Mac only.</p></details>
+<details><summary>Mac (FigVERB)</summary><p>Run the downloaded installer, <strong>FigVERB-1.2.0-Mac.pkg</strong>. Aldana Consulting, LLC signs the installer and Apple notarizes it. It asks for your Mac password and installs the Audio Unit and VST3 into the standard folders. Then restart your DAW.</p></details>
+<details><summary>Windows (FigVERB)</summary><p>Close your DAW and run <strong>FigVERB-1.2.0-Windows-Setup.exe</strong>. The installer is unsigned and Windows may show a SmartScreen warning. Restart your DAW, rescan VST3 plugins if needed and insert FigVERB on a track. Click <strong>ACTIVATE FREE</strong>.</p></details>
 
 <h2>Activating</h2>
-<details><summary>How do I activate my licence?</summary><p>Open FigAMP or FigSTRIP and click <strong>Buy / Activate</strong> in the top right. In FigGutEQ or FigVERB, click <strong>ACTIVATE FREE</strong>. In FigTECH EQ, click <strong>TRIAL</strong> in the top bar, or use the gear menu. Sign in with the account you used to buy, and the plugin activates on that computer. One account covers every Fig Pro Audio plugin. You can also activate offline with a machine file from your account page.</p></details>
-<details><summary>Are FigGutEQ and FigVERB really free?</summary><p>Yes. Open FigGutEQ or FigVERB in your DAW and click <strong>ACTIVATE FREE</strong>. Your browser opens: sign in with your Fig Pro Audio account, or make one for free, and the plugin activates on that computer. There's no trial and no time limit. Until you activate it, the plugin passes your guitar through unprocessed. <strong>MORE OPTIONS</strong> has offline activation.</p></details>
-<details><summary>What happens when the trial ends?</summary><p>FigAMP and FigSTRIP pass your audio through unprocessed until you activate a licence. FigTECH EQ keeps working but drops out for two seconds every 45 seconds, with short fades so there are no clicks. Your sessions and settings are kept.</p></details>
+<details><summary>How do I activate a purchased license?</summary><p>Click <strong>Buy / Activate</strong> at the bottom of FigAMP. In FigSTRIP, open the gear menu to activate your license. In FigTECH EQ or FigOnset EQ, click <strong>TRIAL</strong> in the top bar, or use the gear menu. In FigMeridian, click <strong>TRIAL</strong> or <strong>ACTIVATE</strong> at the top. Sign in with the account you used to buy, and the plugin activates on that computer. One account covers every Fig Pro Audio plugin. You can also activate offline with a machine file from your account page.</p></details>
+<details><summary>Are FigGutEQ and FigVERB really free?</summary><p>Yes. Open FigGutEQ or FigVERB in your DAW and click <strong>ACTIVATE FREE</strong>. When your browser opens, sign in with your Fig Pro Audio account or make one for free. There's no trial and no time limit. Until you activate it, the plugin passes your guitar through unprocessed. <strong>MORE OPTIONS</strong> has offline activation.</p>
+</details>
+<details id="free-activation"><summary>Seeing “Purchase” or “No available licenses” for a free plugin?</summary><p>Claim your free <a href="https://aldana-consulting-llc.moonbase.sh/buy/figverb">FigVERB</a> or <a href="https://aldana-consulting-llc.moonbase.sh/buy/figguteq">FigGutEQ</a> license using the same email you used to sign in. Check that the total is $0. Then return to the plugin, click <strong>ACTIVATE FREE</strong> again, and choose <strong>Use License</strong> if prompted. No reinstall needed.</p></details>
+<h2 id="trial-ended">What happens when my trial ends?</h2>
+<p>After 14 days your settings and sessions are kept. <strong>Already bought it?</strong> Activate with the same email you used at checkout. You don’t need to buy it again.</p>
+<ul>
+<li><strong>FigAMP</strong> · Guitar sounds dry. Activate your license on the trial screen.</li>
+<li><strong>FigSTRIP</strong> · Audio passes through unchanged. Activate your license on the trial screen or in the gear menu.</li>
+<li><strong>FigTECH EQ</strong> · Audio cuts out for two seconds every 45 seconds. Click <strong>TRIAL ENDED</strong>, then activate your license.</li>
+<li><strong>FigOnset EQ</strong> · Audio passes through unchanged. Open the gear menu and choose <strong>Activate license…</strong>.</li>
+<li><strong>FigMeridian</strong> · The instrument goes silent. Click <strong>ACTIVATE</strong> in the top bar.</li>
+</ul>
+<p>If the plugin still says your trial ended, check the email on your receipt and <a href="mailto:support@figproaudio.com">contact support</a> with the plugin version and exact message. For FigGutEQ and FigVERB, use <a href="#free-activation">free activation</a>. Neither expires.</p>
+<details id="trial-purchase"><summary>I’ve tried it and want a license</summary>
+<p>Choose your plugin and confirm the product and total on Moonbase before paying. Purchases are final. <a href="faq.html#prices">Check prices and any launch offer</a>.</p>
+<p><a href="https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&amp;utm_medium=support&amp;utm_campaign=figamp_site&amp;utm_content=support_trial_end_figamp">Buy FigAMP</a> · <a href="https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&amp;utm_medium=support&amp;utm_campaign=figstrip_site&amp;utm_content=support_trial_end_figstrip">Buy FigSTRIP</a> · <a href="https://aldana-consulting-llc.moonbase.sh/buy/figtecheq?utm_source=figproaudio&amp;utm_medium=support&amp;utm_campaign=figtecheq_site&amp;utm_content=support_trial_end_figtecheq">Buy FigTECH EQ</a> · <a href="https://aldana-consulting-llc.moonbase.sh/buy/figspliteq?utm_source=figproaudio&amp;utm_medium=support&amp;utm_campaign=figspliteq_site&amp;utm_content=support_trial_end_figspliteq">Buy FigOnset EQ</a> · <a href="https://aldana-consulting-llc.moonbase.sh/buy/figmeridian?utm_source=figproaudio&amp;utm_medium=support&amp;utm_campaign=figmeridian_site&amp;utm_content=support_trial_end_figmeridian">Buy FigMeridian</a></p>
+</details>
 
 <h2>Buying</h2>
-<details><summary>Do you offer refunds?</summary><p>No. Every plugin has a fully featured free 14-day trial, and that trial is the evaluation period, so purchases are final. Please install the trial and run it on the computer and in the DAW you plan to use before you buy. If something you bought will not install, activate or run on a system we list as supported, email <a href="mailto:support@figproaudio.com">support@figproaudio.com</a> and we will work with you to get it running. See our <a href="terms.html">terms</a> for the full policy.</p></details>
-<details><summary>Who takes my payment?</summary><p>Moonbase, our reseller and merchant of record. Your receipt, your licence and any billing questions come from Moonbase on our behalf. Prices are one-time purchases, not subscriptions.</p></details>
+<details><summary>Do you offer refunds?</summary><p>No. Every paid plugin has a fully featured free 14-day trial, and that trial is the evaluation period, so purchases are final. Please install the trial and run it on the computer and in the DAW you plan to use before you buy. If something you bought will not install, activate or run on a system we list as supported, email <a href="mailto:support@figproaudio.com">support@figproaudio.com</a> and we will work with you to get it running. See our <a href="terms.html">terms</a> for the full policy.</p></details>
+<details><summary>Who takes my payment?</summary><p>Moonbase, our reseller and merchant of record. Your receipt, your license and any billing questions come from Moonbase on our behalf. Prices are one-time purchases, not subscriptions.</p></details>
 
 <h2>Common questions</h2>
 <details><summary>The standalone app doesn't hear my guitar</summary><p>On a Mac, allow microphone access: <em>System Settings › Privacy &amp; Security › Microphone</em>, switch FigAMP on, then reopen the app. In the app's audio settings, choose your interface and the input your guitar is plugged into. Once it hears you, our guide to <a href="/guides/clean-di-guitar-signal/">recording a clean DI guitar signal</a> covers setting the input level and getting rid of hum.</p></details>
-<details><summary>My DAW doesn't show FigAMP, FigGutEQ, FigSTRIP, FigTECH EQ or FigVERB</summary><p>Restart the DAW after installing and run its plugin rescan. On a Mac, LUNA and Logic use the Audio Unit version; most other DAWs use VST3.</p></details>
-<details><summary>How do I save my own presets?</summary><p>Dial in a sound, open the Preset menu and choose <strong>Save preset…</strong>. Give it a name and it appears under <em>My presets</em> in the same menu, in the plugin and the standalone app. <strong>Delete preset</strong> and <strong>Show presets folder</strong> are right below. Presets are small files in <em>Library › Audio › Presets › Fig Audio › FigAMP</em> on a Mac and <em>%APPDATA%\Fig Audio\FigAMP\Presets</em> on Windows, so you can back them up or copy them to another computer.</p></details>
-<details><summary>What does the Compressor do?</summary><p>It's a pedal-style compressor in front of the amp. Switch it on, turn <strong>Sustain</strong> up for longer notes and more even picking, and use <strong>Level</strong> to set how hard the signal hits the amp (5 is about unity). Factory presets leave it off; your own presets remember it.</p></details>
+<details><summary>My DAW doesn't show FigAMP, FigGutEQ, FigSTRIP, FigTECH EQ, FigOnset EQ, FigMeridian or FigVERB</summary><p>Restart the DAW after installing and run its plugin rescan. On a Mac, LUNA and Logic use the Audio Unit version; most other DAWs use VST3.</p></details>
+<details><summary>How do I save my own presets?</summary><p>Click the preset name in FigAMP, choose <strong>Save</strong> and give your sound a name. Select <strong>Mine</strong> to find it in the plugin or standalone app. Choose <strong>Folder</strong> to open <em>Library › Audio › Presets › Fig Audio › FigAMP</em> on Mac or <em>%APPDATA%\Fig Audio\FigAMP\Presets</em> on Windows.</p></details>
+<details><summary>How do I share a FigAMP preset?</summary><p>Open the preset browser and choose <strong>Export</strong>. If you use your own cabinet impulse response, select <strong>Embed User IR file</strong> to include it. On the other computer, choose <strong>Import</strong> and open the .figamp file.</p></details>
+<details><summary>How do I compare two tones?</summary><p>Start in A, click <strong>A→B</strong> and select B. Try a new cabinet or change the gain, then switch between A and B. The arrow copies the current sound over the other slot.</p></details>
+<details><summary>How do I tune silently?</summary><p>Click <strong>Tuner</strong>, select <strong>Mute</strong> and play one string at a time. Closing the tuner restores the sound.</p></details>
+<details><summary>How do I keep the sound of an older FigAMP session?</summary><p>Leave the original voicing in place. If you see <strong>Update</strong> at the bottom of the window, click it to try the revised voicing. Use Undo to go back. Older sessions keep Legacy Hall reverb, Circuit Pro off and every newer feature bypassed automatically.</p></details>
+<details><summary>How do I load an A1 or A2 .nam capture in FigAMP?</summary><p>Click the <strong>.NAM</strong> pill on the amp bar and choose <strong>Load .NAM…</strong> to open any open-standard Neural Amp Modeler v0.5.x–v0.7.0 file—including A2 Full &amp; A2 Lite slimmable captures, WaveNet, LSTM, ConvNet, Linear and Sequential models. For slimmable A2 captures, switch between <strong>A2 FULL</strong> and <strong>A2 LITE</strong> right on the boutique alligator-tolex tube head without reloading. FigAMP resamples automatically across 44.1–192 kHz, applies embedded loudness normalization when <strong>NORM</strong> is on, and bypasses the cabinet automatically for full-rig captures.</p></details>
+<details><summary>Where are Black Panel’s spring reverb and FET switch?</summary><p>Select Black Panel on AMP. Look beside Bright for FET and to the right of Master for Vibroverb. The spring works with Tremolo off. If you use a .nam capture on the left and Black Panel on the right, look for Vibroverb · Rig R on the .NAM panel. <a href="/guides/getting-started-with-figamp/#vibroverb">Try the demo settings.</a></p></details>
+<details><summary>How do Dual-Amp stereo and Circuit Pro work?</summary><p>On the AMP page, click <strong>DUAL AMP</strong> to split your signal after the pre-amp pedals into Rig L (primary amp or .nam + Cab A) and Rig R (second amp + linked Cab A or independent Cab B), with Spread and L/R Balance controls. Click <strong>CIRCUIT PRO</strong> on Chime 30, Black Panel or Hot 20 to engage stage-by-stage ADAA tube circuit models (Brit 45 always uses its full circuit model).</p></details>
+<details><summary>How do I use the Practice Studio (DI Looper, Metronome and Backing Track)?</summary><p>Click <strong>PRACTICE</strong> in the top bar. Record up to 30 seconds of raw pre-amp DI so you can audition amps and cabs hands-free (use <strong>REAMP</strong> to mute live input while tweaking), turn on the metronome with Tap Tempo or DAW Host Sync, or load a WAV, AIFF, MP3 or FLAC backing track with Loop A–B. All practice playback is silenced automatically during offline DAW bounces.</p></details>
+<details><summary>How do Polyphonic Transpose and MIDI Learn work?</summary><p>Click <strong>0 ST</strong> in the top bar to pitch-shift from −12 to +12 semitones. Left at 0 st it adds zero latency; once engaged it latches ~11 ms of host-compensated latency so mid-session changes stay glitch-free. Right-click any knob, toggle or selector to <strong>MIDI Learn</strong> a hardware CC, or click <strong>MIDI</strong> to bind expression wah, looper controls and MIDI Program Change (0–99).</p></details>
+<details><summary>What do CAL (Auto-Calibrate) and Section Locks do?</summary><p>Click <strong>CAL</strong> next to the input meter and strum hard for 3 seconds to match FigAMP’s Input knob to your guitar and interface automatically, or pick an interface headroom preset. Click any padlock icon on <strong>Gate</strong>, <strong>Cab/IR</strong>, <strong>FX</strong> or <strong>Output</strong> to keep that section unchanged while browsing presets.</p></details>
+<details><summary>What does the Compressor do?</summary><p>Studio Comp evens out your picking before the amp. Raise <strong>Sustain</strong> for longer notes and use <strong>Level</strong> to set how hard you hit the amp. Try <strong>Opto 2A</strong> for smoother compression.</p></details>
 <details><summary>What do the INPUT knob and its light do?</summary><p>INPUT matches FigAMP to your audio interface. Play your hardest and set it so the light stays green with the odd amber flash; red means the input is clipping. It's saved with your session, not with presets, so every preset hits the amp the way it was designed to.</p></details>
 <details><summary>What does the VU meter show?</summary><p>The level leaving FigAMP. Around 0 VU on normal playing is right for a mix; use the OUTPUT knob to get there.</p></details>
 <details><summary>What does the POLARITY button do?</summary><p>It flips the output polarity (phase). If FigAMP sounds thin or hollow next to a DI track or a second amp on the same guitar, try it and keep whichever sounds fuller. Like STEREO/MONO and INPUT it is saved with your session, not with presets.</p></details>
@@ -82,16 +168,17 @@
 <details><summary>What does the Wall Fuzz pedal do?</summary><p>It's an op-amp fuzz pedal on the PRE page, with one Sustain knob, that puts a big, sustaining fuzz in front of the amp for a thick, scooped wall of sound. It works on every amp and replaces the Fuzz switch from FigAMP 2. For a 90s alt-rock rhythm tone, try low Gain and high Master and let the fuzz do the work.</p></details>
 <details><summary>What are FigChorus and Flanger?</summary><p><strong>FigChorus</strong> is a three-voice stereo chorus with Rate, Depth and Mix. <strong>Flanger</strong> is the classic jet-plane sweep, with Rate, Depth, Regen and Mix; 50% Mix is the classic sound. Both sit after the cabinet and are off until you switch them on.</p></details>
 <details><summary>What is the Phaser and Light Phase?</summary><p>The <strong>Phaser</strong> is a four-stage phaser pedal that sits in front of the amp, between the compressor and the preamp. <strong>Speed</strong> sets how fast it sweeps. <strong>Light Phase</strong> switches to a smoother voicing at the slowest speed, about one sweep every seven seconds, and greys out the Speed knob while it is on. The Phaser is off until you switch it on.</p></details>
-<details><summary>Can I use my own cabinet impulse responses?</summary><p>Yes. Click <strong>Load IR…</strong> in the Cabinet section and choose a .wav file.</p></details>
+<details><summary>Can I use my own cabinet impulse responses?</summary><p>On the CAB page, choose <strong>Load IR A…</strong> or <strong>Load IR B…</strong> and select a WAV or AIFF file (up to 30 seconds). Use <strong>A↔B Blend</strong>, <strong>Align</strong> (0–2 ms), <strong>Phase</strong> and the <strong>Low Cut / High Cut</strong> filters to blend two cabinets or IRs cleanly. If a saved file has moved, click <strong>Missing IR · Locate</strong> at the bottom of the window to find it again.</p></details>
 </main>
 <footer>
 <div class="wrap">
 <div>© 2026 Fig Pro Audio · Aldana Consulting LLC</div>
-<div><a href="why.html">Why FigAMP</a> · <a href="figguteq.html">FigGutEQ</a> · <a href="figstrip.html">FigSTRIP</a> · <a href="figtecheq.html">FigTECH EQ</a> · <a href="figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="support.html">Support</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
+<div><a href="why.html">Why FigAMP</a> · <a href="figguteq.html">FigGutEQ</a> · <a href="figstrip.html">FigSTRIP</a> · <a href="figtecheq.html">FigTECH EQ</a> · <a href="figonseteq.html">FigOnset EQ</a> · <a href="figmeridian.html">FigMeridian</a> · <a href="figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="support.html">Support</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
 </div>
 <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigAMP models classic amplifier styles and isn't affiliated with or endorsed by any amplifier or console maker.</div>
 </footer>
-<script src="chat.js" defer></script>
-<script src="nav.js" defer></script>
+<script src="store.js?v=22acf5f926" defer></script>
+<script src="chat.js?v=c9fee423b5" defer></script>
+<script src="nav.js?v=72797b22a6" defer></script>
 </body>
 </html>

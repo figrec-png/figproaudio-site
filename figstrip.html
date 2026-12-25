@@ -3,18 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FigSTRIP channel strip plugin | Fig Pro Audio</title>
-<meta name="description" content="FigSTRIP is a channel strip plugin for Mac and Windows: Preamp, Filters, Dynamics, Color EQ, G EQ and Tape in any order, with a Bus mode and its own glue compressor. 32 factory presets, A/B, undo and Zero Latency mode. AU, VST3 and standalone. Free 14-day trial.">
+<title>FigSTRIP Channel Strip Plugin for Mac &amp; Windows | Fig Pro Audio</title>
+<meta name="description" content="Take a blind listening test on guitar and drums. Reorder six sections, mix with 100 presets and try FigSTRIP free for 14 days on Mac or Windows.">
 <link rel="canonical" href="https://figproaudio.com/figstrip.html">
 <link rel="icon" type="image/png" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;600;700;800&family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=Inter:wght@400;600;700;800&amp;family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=ad04fca3c4">
 <link rel="stylesheet" href="chat.css">
-<meta property="og:title" content="FigSTRIP channel strip plugin | Fig Pro Audio">
-<meta property="og:description" content="One strip, every stage of the signal. Preamp, filters, dynamics, two EQs and tape in any order, plus a Bus mode with its own glue compressor. Free 14-day trial.">
-<meta property="og:image" content="https://figproaudio.com/img/figstrip-channel-1.0.5.png">
+<meta property="og:title" content="FigSTRIP Channel Strip Plugin for Mac &amp; Windows | Fig Pro Audio">
+<meta property="og:description" content="Take a blind listening test on guitar and drums. Reorder six sections, mix with 100 presets and try FigSTRIP free for 14 days on Mac or Windows.">
+<meta property="og:url" content="https://figproaudio.com/figstrip.html">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://figproaudio.com/img/figstrip-channel-1.3.0.png">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -22,19 +24,21 @@
  "@id": "https://figproaudio.com/figstrip.html#software",
  "name": "FigSTRIP",
  "url": "https://figproaudio.com/figstrip.html",
- "description": "A channel strip plugin: Preamp, Filters, Dynamics, Color EQ, G EQ and Tape in any order, with an Output section, a Bus mode with its own glue compressor, 32 factory presets, A/B and undo.",
+ "description": "A channel strip for Mac and Windows with six movable sections, dedicated Channel and Bus compressors, stereo shaping, an optional output limiter and 100 searchable factory presets. All features are free to try for 14 days.",
  "applicationCategory": "MultimediaApplication",
  "applicationSubCategory": "Audio plugin (AU, VST3, standalone)",
  "operatingSystem": "macOS 11 or later, Windows 10 or 11",
- "softwareVersion": "1.0.5",
- "image": "https://figproaudio.com/img/figstrip-channel-1.0.5.png",
- "screenshot": "https://figproaudio.com/img/figstrip-channel-1.0.5.png",
+ "softwareVersion": "1.3.0",
+ "image": "https://figproaudio.com/img/figstrip-channel-1.3.0.png",
+ "screenshot": "https://figproaudio.com/img/figstrip-channel-1.3.0.png",
  "featureList": [
   "Preamp, Filters, Dynamics, Color EQ, G EQ and Tape in any order",
   "Channel and Bus modes, with a glue compressor in Bus mode",
-  "External sidechain",
+  "Parallel compression, 25 ms minimum release and external sidechain monitoring",
+  "Stereo Width, linear-phase Bass Mono and temporary mono monitoring",
+  "Stereo-linked final limiter with a sample ceiling from -12 to 0 dBFS",
   "2x/4x oversampling or Zero Latency mode",
-  "32 factory presets, A/B and undo/redo"
+  "100 searchable factory presets, A/B and undo/redo"
  ],
  "keywords": "channel strip plugin, mixing, bus compressor, VST3, Audio Unit, Mac, Windows",
  "downloadUrl": "https://aldana-consulting-llc.moonbase.sh/download/figstrip",
@@ -69,8 +73,27 @@
 .shots img { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55); }
 .shots figcaption { color: var(--muted); font-size: 14px; text-align: center; margin-top: 10px; }
 .shots figure { margin: 0; }
+#presets .grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+#presets .card { display: flex; flex-direction: column; }
+#presets .card p { flex: 1; }
+#presets .listen-dry { width: 100%; max-width: none; margin: 16px 0 0; }
 .split img.tall { max-width: 420px; justify-self: center; width: 100%; height: auto; }
 @media (max-width: 640px) { .shots { grid-template-columns: 1fr; } }
+#uc1 { padding: 0 0 72px; scroll-margin-top: 90px; }
+.uc1-strip { display: grid; gap: 34px; grid-template-columns: 1.55fr 1fr; align-items: center; }
+.uc1-strip p { color: var(--muted); margin: 10px 0; }
+.uc1-strip strong { color: var(--text); }
+.uc1-strip .uc1-note { font-size: 14px; margin-bottom: 0; }
+.uc1-actions { margin: 20px 0 12px; display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; }
+.uc1-keys { background: linear-gradient(140deg,#202636,#12151a); border: 1px solid #42485a; border-radius: var(--radius); padding: 25px; }
+.uc1-keys h3 { margin: 0; font: 700 14px var(--mono); text-transform: uppercase; letter-spacing: 1.8px; color: var(--gold-hi); }
+.uc1-keys ol { list-style: none; padding: 0; counter-reset: key; display: grid; gap: 12px; margin: 22px 0; grid-template-columns: 1fr 1fr; }
+.uc1-keys li { counter-increment: key; display: flex; gap: 9px; align-items: center; font-size: 14px; line-height: 1.3; }
+.uc1-keys li::before { content: counter(key); flex: 0 0 30px; line-height: 30px; text-align: center; background: #101622; color: var(--plum-light); font-family: var(--mono); border: 1px solid #596582; border-radius: 5px; }
+.uc1-keys a { font-size: 15px; }
+@media (max-width: 900px) { .uc1-strip { grid-template-columns: minmax(0,1fr); gap: 22px; } }
+@media (max-width: 430px) { .uc1-keys { padding: 16px; } .uc1-keys ol { grid-template-columns: 1fr; gap: 8px; } .uc1-actions .btn { font-size: 14px; padding: 12px 16px; } }
+
 </style>
 <script type="application/ld+json">
 {
@@ -98,16 +121,102 @@
   "email": "support@figproaudio.com"
  },
  "sameAs": [
-  "https://www.kvraudio.com/marketplace/fig-pro-audio"
+  "https://www.kvraudio.com/developer/fig-pro-audio",
+  "https://www.kvraudio.com/marketplace/fig-pro-audio",
+  "https://www.youtube.com/@FigProAudio"
  ]
 }
 </script>
+<link rel="stylesheet" href="/figstrip-listen.css?v=03e7f16bf6">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "FigSTRIP in 5 Minutes | Drum Compression, Tape Order & SSL UC1 Setup",
+  "description": "Al demonstrates parallel drum compression, sidechain filtering, tape order, stereo width and the free SSL UC1 beta map in FigSTRIP.",
+  "thumbnailUrl": "https://figproaudio.com/img/figstrip-lesson.webp",
+  "uploadDate": "2026-12-19",
+  "duration": "PT5M",
+  "embedUrl": "https://www.youtube-nocookie.com/embed/qllyR8HzuSY",
+  "url": "https://www.youtube.com/watch?v=qllyR8HzuSY",
+  "hasPart": [
+    {
+      "@type": "Clip",
+      "name": "Which drum pass would you keep?",
+      "startOffset": 0,
+      "endOffset": 23,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=0"
+    },
+    {
+      "@type": "Clip",
+      "name": "Ghost notes and parallel compression",
+      "startOffset": 23,
+      "endOffset": 83,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=23"
+    },
+    {
+      "@type": "Clip",
+      "name": "Filter the compressor sidechain",
+      "startOffset": 83,
+      "endOffset": 118,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=83"
+    },
+    {
+      "@type": "Clip",
+      "name": "Tape or compressor first?",
+      "startOffset": 118,
+      "endOffset": 163,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=118"
+    },
+    {
+      "@type": "Clip",
+      "name": "Check the guitar in mono",
+      "startOffset": 163,
+      "endOffset": 200,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=163"
+    },
+    {
+      "@type": "Clip",
+      "name": "Stereo playback and the SSL UC1 beta map",
+      "startOffset": 200,
+      "endOffset": 242,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=200"
+    },
+    {
+      "@type": "Clip",
+      "name": "Map folders and first check",
+      "startOffset": 242,
+      "endOffset": 274,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=242"
+    },
+    {
+      "@type": "Clip",
+      "name": "The two Mix controls",
+      "startOffset": 274,
+      "endOffset": 289,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=274"
+    },
+    {
+      "@type": "Clip",
+      "name": "Try the swap on your drums",
+      "startOffset": 289,
+      "endOffset": 300,
+      "url": "https://www.youtube.com/watch?v=qllyR8HzuSY&t=289"
+    }
+  ],
+  "publisher": {
+    "@id": "https://figproaudio.com/#org"
+  }
+}
+</script>
+<link rel="stylesheet" href="/lessons.css?v=268cd89f81">
 </head>
 <body data-fig="strip">
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><img src="img/logo.png" alt=""><span><b>Fig</b> Pro Audio</span></a>
     <nav>
+      <a class="free-link" href="/free-plugins.html">Free plugins</a>
       <div class="menu">
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="plugins-menu">Plugins</button>
         <div class="menu-list" id="plugins-menu">
@@ -115,6 +224,8 @@
           <a href="figguteq.html"><img src="img/logos/figguteq-96.webp" width="34" height="34" alt=""><strong>FigGutEQ</strong><span>Free guitar EQ</span></a>
           <a href="figstrip.html" aria-current="page"><img src="img/logos/figstrip-96.webp" width="34" height="34" alt=""><strong>FigSTRIP</strong><span>Channel strip</span></a>
           <a href="figtecheq.html"><img src="img/logos/figtecheq-96.webp" width="34" height="34" alt=""><strong>FigTECH EQ</strong><span>Tube program EQ</span></a>
+          <a href="figonseteq.html"><img src="img/logos/figonseteq-96.png" width="34" height="34" alt=""><strong>FigOnset EQ</strong><span>Transient and tonal EQ</span></a>
+          <a href="figmeridian.html"><img src="img/logos/figmeridian-256.png" width="34" height="34" alt=""><strong>FigMeridian</strong><span>Two-layer synthesizer</span></a>
           <a href="figverb.html"><img src="img/logos/figverb-96.webp" width="34" height="34" alt=""><strong>FigVERB</strong><span>Free guitar reverb</span></a>
         </div>
       </div>
@@ -122,25 +233,156 @@
       <a href="figstrip.html#bus">Bus mode</a>
       <a href="/guides/">Guides</a>
       <a href="support.html">Support</a>
-      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figstrip">Buy FigSTRIP</a>
+      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figstrip">Free 14-day trial</a>
     </nav>
   </div>
 </header>
 <main>
-<section class="hero">
+<section class="hero quick strip-hero">
   <div class="wrap">
-    <img class="plugin-logo" src="img/logos/figstrip-320.webp" srcset="img/logos/figstrip-320.webp 1x, img/logos/figstrip-640.webp 2x" width="132" height="132" alt="The FigSTRIP logo">
-    <h1>One strip,<br><span>every stage of the signal.</span></h1>
-    <p class="lead">FigSTRIP puts a complete recording chain on every track: a preamp that warms and thickens, clean high- and low-pass filters, a compressor and gate, two EQs with different personalities, and a tape stage that rounds off transients and tames harsh highs. Drag the sections into any order, or flip one switch to turn it into a bus processor.</p>
-    <div class="ctas">
-      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figstrip">Buy FigSTRIP · <s class="was">$79</s> $39</a>
-      <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/download/figstrip">Try it free for 14 days</a>
+    <div class="strip-intro">
+      <div>
+        <div class="strip-name"><img src="img/logos/figstrip-320.webp" srcset="img/logos/figstrip-640.webp 2x" width="62" height="62" alt="">Tracks &amp; buses · v1.3.0</div>
+        <h1>FigSTRIP <span>channel strip</span></h1>
+        <p class="lead">Start with one of 100 presets. Move the preamp, filters, dynamics, two EQs and tape into any order. Switch to Bus mode to bring a drum group or a whole mix together.</p>
+        <div class="ctas">
+          <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figstrip" aria-label="Download the free 14-day FigSTRIP trial">Free 14-day trial</a>
+          <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&amp;utm_medium=product&amp;utm_campaign=figstrip_site&amp;utm_content=figstrip_hero">Buy · <s class="was">$79</s> $39</a>
+        </div>
+        <p class="install-note">No sign-in. The 14-day trial starts on first load, which can include a DAW scan.</p>
+        <p class="install-note">macOS 11+ · AU, VST3, standalone<br>Windows 10/11 x64 · VST3, standalone · <a href="/support.html#installer-warning">Unsigned installer</a></p>
+        <a class="send-link" href="mailto:?subject=Fig%20Pro%20Audio%20%E2%80%93%20figstrip%20download&amp;body=https://aldana-consulting-llc.moonbase.sh/download/figstrip">Email myself the download link</a>
+      </div>
+      <div class="blind" id="blind-test" data-blind-test="chords" role="region" aria-labelledby="listen-heading">
+      <div class="blind-label"><span>Blind listening test</span><span data-time>0:00 / 0:12</span></div>
+      <h2 id="listen-heading">Which take would you keep?</h2>
+      <p data-cue>Hear the same performance three ways at matched levels. One version has FigSTRIP off.</p>
+      <div data-controls hidden>
+        <div class="blind-tabs" role="group" aria-label="Choose a recording">
+          <button type="button" id="listen-chords" data-take="chords">Chords</button>
+          <button type="button" id="listen-clean" data-take="clean">Picking</button>
+          <button type="button" id="listen-heavy" data-take="heavy">High gain</button>
+          <button type="button" id="listen-drums" data-take="drums">Drums</button>
+        </div>
+        <div class="blind-transport">
+          <button type="button" data-play aria-label="Play A"></button>
+          <div data-wave>
+            <svg viewBox="0 0 480 64" aria-hidden="true" preserveAspectRatio="none"><path></path></svg>
+            <svg viewBox="0 0 480 64" aria-hidden="true" preserveAspectRatio="none"><path></path></svg>
+            <input type="range" data-seek min="0" max="12" value="0" step="0.01" aria-label="Position in the 12-second loop">
+          </div>
+        </div>
+        <div class="blind-keys" role="group" aria-label="Switch versions">
+          <button type="button" data-choice><strong>A</strong><span>Listen</span></button>
+          <button type="button" data-choice><strong>B</strong><span>Listen</span></button>
+          <button type="button" data-choice><strong>C</strong><span>Listen</span></button>
+        </div>
+        <p data-status role="status">Choose A, B or C to start.</p>
+        <div class="blind-actions">
+          <button type="button" data-pick disabled>Pick A &amp; reveal</button>
+          <button type="button" data-share>Copy test link</button>
+        </div>
+        <span data-share-text role="status"></span>
+        <input data-backup hidden readonly aria-label="Test link">
+        <div data-result aria-live="polite" hidden>
+          <strong data-winner></strong>
+          <p data-tip></p>
+          <a data-lesson href="/guides/getting-started-with-figstrip/#new-presets">See the settings</a>
+          <div data-offer hidden>
+            <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figstrip">Free 14-day trial</a>
+            <a href="https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&amp;utm_medium=demo&amp;utm_campaign=figstrip_ears&amp;utm_content=blind_test">Buy FigSTRIP · $39</a>
+            <small>All features. No sign-in. The trial starts on first load, including a DAW scan.</small>
+          </div>
+        </div>
+      </div>
+      <div data-fallback>
+        <p>Use these labelled recordings if the interactive player is unavailable.</p>
+        <p><a href="#presets">Play the named guitar recordings</a></p>
+        <p>Drums · <a href="/audio/figstrip-order-1.3.0/beat.mp3">Bypass</a> · <a href="/audio/figstrip-order-1.3.0/tape-first.mp3">Tape first</a> · <a href="/audio/figstrip-order-1.3.0/comp-first.mp3">Compressor first</a></p>
+      </div>
     </div>
-    <button type="button" class="listen listen-tour" data-src="audio/tour/figstrip.mp3" aria-label="Play a 23-second spoken introduction to FigSTRIP"><span class="ico" aria-hidden="true"></span><span class="lbl">Hear what it does</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:23</span></button>
-    <p class="small">Mac (Apple Silicon and Intel) and Windows · AU, VST3 and standalone app</p>
+    </div>
+    <p class="strip-notes"><a href="#tutorial">Watch the 5-minute tutorial</a> · <a href="/guides/getting-started-with-figstrip/">First session guide</a> · <a href="#uc1">Free UC1 map</a> · <a href="#whats-new">New in 1.3.0</a> · <a href="#presets">Hear six guitar presets</a></p>
+    <section id="tutorial" data-lesson-video="qllyR8HzuSY" aria-labelledby="lesson-heading">
+      <div class="lesson-screen">
+        <a href="https://www.youtube.com/watch?v=qllyR8HzuSY" aria-label="Play the five-minute FigSTRIP tutorial with Al on YouTube">
+          <img src="/img/figstrip-lesson.webp" width="1280" height="720" loading="lazy" alt="">
+          <span class="lesson-play">Play tutorial · 5:00</span>
+        </a>
+      </div>
+      <div>
+        <div class="tag">FigSTRIP tutorial</div>
+        <h2 id="lesson-heading">Mix by ear with Al</h2>
+        <p>Listen for the quiet snare hit just before the loud one. Follow Al on screen as he brings it forward and swaps the order of tape and compression.</p>
+        <ul class="lesson-links" aria-label="Jump to a chapter">
+          <li><a href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=23"><span>0:23</span> Bring out ghost notes</a></li>
+          <li><a href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=83"><span>1:23</span> Filter the sidechain</a></li>
+          <li><a href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=118"><span>1:58</span> Tape or compressor first?</a></li>
+          <li><a href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=163"><span>2:43</span> Check a wide guitar in mono</a></li>
+          <li><a href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=200"><span>3:20</span> Set up the SSL UC1 map</a></li>
+        </ul>
+        <div class="lesson-more"><a href="https://www.youtube.com/watch?v=qllyR8HzuSY">Watch on YouTube</a> · <a href="#uc1">Get the free UC1 map</a></div>
+      </div>
+<div class="lesson-extras">
+  <details class="lesson-notes" id="strip-settings">
+    <summary>Try the Tape Into Glue drum settings</summary>
+    <div class="lesson-recipe">
+      <p><strong>FigSTRIP 1.3.0 · Bus mode.</strong> Start with Tape Into Glue. These are the edits for the 80 BPM blind test. Choose 2× oversampling and leave the final LIMIT off.</p>
+      <p><strong>Tape.</strong> Set Input to +9 dB and Saturation to 80%. Keep Tape Clip on.</p>
+      <p><strong>Dynamics.</strong> Try a −11 dB threshold, 4:1 ratio, 10 ms attack, 0.1 s release and 100% Bus Mix.</p>
+      <p>Leave headroom. Start with Tape just before Dynamics, then drag it immediately after Dynamics. Match playback levels against bypass and listen for the quiet snare hits.</p>
+      <p><a href="/guides/tape-before-or-after-compression/">Take the drum test and check the settings</a></p>
+    </div>
+    <button class="copy-recipe" type="button" hidden>Copy settings and link</button>
+    <span class="copy-notice" role="status"></span>
+  </details>
+  <details class="lesson-notes" id="strip-transcript">
+    <summary>Read the transcript and jump to a chapter</summary>
+    <p>FigSTRIP 1.3.0 · 5:00 · English. The independent UC1 map is a beta. We have not verified the mapping on physical UC1 hardware. <a href="/downloads/lessons/strip.en.srt" download>Download English captions (.srt)</a></p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=0">0:00 · Which drum pass would you keep?</a></h3>
+    <p>Hey, it’s Al. Two passes. Same drum loop. Same knob settings. Listen for the little snare hit right before the big one. I’ve matched the levels. Pick A or B.</p>
+    <p class="cue">[Drums · A]</p>
+    <p class="cue">[Drums · B]</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=23">0:23 · Ghost notes and parallel compression</a></h3>
+    <p>I moved one thing in FigSTRIP. Hang on to your answer till we get to the fill. First, that little tap? That’s a ghost note. In Channel mode, open Presets, go to Drums, and double click Ghost Note Lift. Leave Mix under the meters at 100%. Come across to Dynamics. Turn Comp Mix down to zero. Listen to how far apart those hits are in volume.</p>
+    <p class="cue">[Drums · Comp Mix at 0%]</p>
+    <p>Now all the way up. Here’s the compressed signal.</p>
+    <p class="cue">[Drums · Comp Mix at 100%]</p>
+    <p>Hear it sneak up on the big one? I like that, but I miss some of the crack. Let’s go back to the preset’s 41%.</p>
+    <p class="cue">[Drums · Comp Mix at 41%]</p>
+    <p>Start at zero and ease it up until you can just follow the rhythm of those quiet notes. If the main hit gets soft, back it off a hair. Your EQ and tape stay right where you put ’em. Even the gate still works if it’s on. The other Mix knob blends the whole strip with the original track.</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=83">1:23 · Filter the compressor sidechain</a></h3>
+    <p>Now, what if the whole kit ducks every time the kick hits? I’m switching off HP IN up in Filters so the kick keeps its bottom. Down in Dynamics, hit Listen. Here’s one bar with the sidechain high pass off, and one at 120 Hz.</p>
+    <p class="cue">[Sidechain · High-pass off]</p>
+    <p class="cue">[Sidechain · High-pass at 120 Hz]</p>
+    <p>Turn Listen back off. You were hearing the signal that tells the compressor when to turn down. The compressor’s less sensitive to the bottom of the kick, and the low end is still there in the track.</p>
+    <p class="cue">[Full kit · Listen off]</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=118">1:58 · Tape or compressor first?</a></h3>
+    <p>Okay, A or B? A was tape first. B was the compressor first. Switch to Bus and load Tape Into Glue. Turn your monitors down a little. I pushed the tape input up +9 dB, with saturation at 80%, so the difference is easier to hear. I’m running the bus compressor at 4:1, 10 ms of attack, 100 ms of release. Grab the Tape header. Drag it across Dynamics, wait for the gold line, and let go. With tape first, you round off the peaks going into the compressor. Swap them, and the compressor gets first crack at the snare. I’ve matched the levels again. Here’s a different fill.</p>
+    <p class="cue">[Drums · A · Tape first]</p>
+    <p class="cue">[Drums · B · Compressor first]</p>
+    <p>That second pass has more bite up front.</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=163">2:43 · Check the guitar in mono</a></h3>
+    <p>Speaking of guitars, grab a stereo part with some chorus or delay. In Channel mode, load Shimmer Pedals. I’ll start with Width at 100%, then go to 127%. Follow the edges of that ringing chord.</p>
+    <p class="cue">[Guitar · Width at 100%]</p>
+    <p class="cue">[Guitar · Width at 127%]</p>
+    <p>Now hold Mono. Can you still hear the notes in the middle of that chord?</p>
+    <p class="cue">[Guitar · Mono check]</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=200">3:20 · Stereo playback and the SSL UC1 beta map</a></h3>
+    <p>Let go for stereo. If the part gets lost in mono, bring the width in a little and check again with the vocal up. Got an SSL UC1? Grab the free map on the FigSTRIP page at figproaudio.com. It’s our independent beta. We checked all 42 assignments against the Mac VST3. We still need to test Link import, Windows, and the physical controller. Install the FigSTRIP VST3, SSL 360°, and the channel version of 360° Link. Insert Link in a new session. If you’re on the trial, keep in mind that a plug-in scan can start the clock. Scan for plug-ins and load FigSTRIP inside Link. Save and quit your recording software.</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=242">4:02 · Map folders and first check</a></h3>
+    <p>Unzip the download. There’s a two-page guide in there. Pause here for the folder paths. Find the folder that already holds your Link maps. Back up any existing FigSTRIP.user file somewhere safe. Copy just the new one into that folder. Reopen the session. In Configure Link, look for User under Control Map. Set FigSTRIP to Channel with stereo linked. Stop playback. Give high frequency gain on the UC1 a tiny turn. Watch the top gain knob in the G EQ. Bring it back to zero.</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=274">4:34 · The two Mix controls</a></h3>
+    <p>Go back to Ghost Note Lift and try this on a drum loop. Quick Access 3 switches the compressor in and out. Comp Mix gives you the parallel blend we just did. On this map, Output Trim blends the whole strip. The fader controls volume.</p>
+    <h3><a class="chapter-time" href="https://www.youtube.com/watch?v=qllyR8HzuSY&amp;t=289">4:49 · Try the swap on your drums</a></h3>
+    <p>Try that tape swap on your own drums with the whole song playing. Match the volume, close your eyes, and pick the one that makes you wanna play along. Thanks for hanging out with me.</p>
+    <p><a href="/guides/tape-before-or-after-compression/#settings">Get the dry drum loop and Tape Into Glue settings</a> · <a href="#uc1">Get the beta map</a></p>
+  </details>
+</div>
+    </section>
     <div class="shots">
-      <figure><img src="img/figstrip-channel-1.0.5.png" width="984" height="1260" alt="FigSTRIP in Channel mode: Preamp, Filters and Dynamics on the left, Color EQ, G EQ and Tape in the middle, and the VU meter, fader, pan, mix and preset strip on the right"><figcaption>Channel mode</figcaption></figure>
-      <figure><img src="img/figstrip-bus-1.0.5.png" width="984" height="1260" alt="FigSTRIP in Bus mode with the bus compressor in place of the channel dynamics and the gain reduction meter"><figcaption>Bus mode</figcaption></figure>
+      <figure><img src="img/figstrip-channel-1.3.0.png" width="984" height="1260" alt="FigSTRIP 1.3 in Channel mode with parallel compression, a sidechain filter and a linked output limiter"><figcaption>Channel mode · Compressor and gate</figcaption></figure>
+      <figure><img src="img/figstrip-bus-1.3.0.png" width="984" height="1260" alt="FigSTRIP 1.3 in Bus mode with the compressor set to a 50 ms release and the gain reduction meter above the fader"><figcaption>Bus mode · Stereo bus compressor</figcaption></figure>
     </div>
   </div>
 </section>
@@ -148,25 +390,61 @@
 <section class="rig" id="chain" aria-labelledby="chain-title">
   <div class="wrap">
     <div class="rig-head">
-      <div class="tag">Hear every Fig plugin</div>
+      <div class="tag">Hear the five-plugin chain</div>
       <h2 id="chain-title">Hear FigSTRIP in a real chain</h2>
-      <p class="sub">A guitar riff through FigAMP and the rest of the Fig plugins, with FigSTRIP after the amp. Switch it in and out while it plays: the riff keeps its place, so you hear only what the strip adds.</p>
+      <p class="sub">A guitar riff through FigAMP and four more Fig plugins, with FigSTRIP after the amp. Switch FigSTRIP in and out as the riff plays to hear what the strip adds.</p>
     </div>
+    <div class="audition" role="group" aria-label="Compare FigSTRIP guitar recordings"><button type="button" class="listen" data-riff="clean" data-src="audio/chain/clean/0000.mp3" aria-label="FigSTRIP before demo"><span class="ico" aria-hidden="true"></span>Before</button><button type="button" class="listen" data-riff="clean" data-src="audio/chain/clean/0100.mp3" aria-label="FigSTRIP after demo"><span class="ico" aria-hidden="true"></span>After</button></div>
     <div class="rig-board" data-focus="strip"><p class="rig-noscript">Turn on JavaScript to play the Fig chain.</p></div>
+  </div>
+</section>
+
+<section id="presets" aria-labelledby="presets-title" style="padding-top:0;scroll-margin-top:88px">
+  <div class="wrap">
+    <div class="tag">Listen · 12 seconds each</div>
+    <h2 id="presets-title">Six new guitar presets</h2>
+    <p class="sub">Start with FigSTRIP off, then switch presets as the guitar plays. Each group uses the same FigAMP recording, matched for level and timing.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="tag">Singer</div>
+        <h3>Clean picking</h3>
+        <p>Compare the pick attack and the warmth of the lower notes.</p>
+        <button type="button" class="listen listen-dry" data-riff="strip130-clean" data-src="audio/figstrip-1.3.0/clean-before.mp3" aria-label="Play or pause clean picking with FigSTRIP off"><span class="ico" aria-hidden="true"></span><span>FigSTRIP off</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="strip130-clean" data-src="audio/figstrip-1.3.0/nashville-snap.mp3" aria-label="Play or pause clean picking with Nashville Snap"><span class="ico" aria-hidden="true"></span><span>Nashville Snap</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="strip130-clean" data-src="audio/figstrip-1.3.0/jazz-box.mp3" aria-label="Play or pause clean picking with Jazz Box"><span class="ico" aria-hidden="true"></span><span>Jazz Box</span><span class="bar" aria-hidden="true"><i></i></span></button>
+      </div>
+      <div class="card">
+        <div class="tag">Steel 50</div>
+        <h3>High gain</h3>
+        <p>Listen to the gaps between chords and the edge of the distortion.</p>
+        <button type="button" class="listen listen-dry" data-riff="strip130-heavy" data-src="audio/figstrip-1.3.0/heavy-before.mp3" aria-label="Play or pause high gain with FigSTRIP off"><span class="ico" aria-hidden="true"></span><span>FigSTRIP off</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="strip130-heavy" data-src="audio/figstrip-1.3.0/palm-mute-tight.mp3" aria-label="Play or pause high gain with Palm Mute Tight"><span class="ico" aria-hidden="true"></span><span>Palm Mute Tight</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="strip130-heavy" data-src="audio/figstrip-1.3.0/fuzz-fizz-control.mp3" aria-label="Play or pause high gain with Fuzz Fizz Control"><span class="ico" aria-hidden="true"></span><span>Fuzz Fizz Control</span><span class="bar" aria-hidden="true"><i></i></span></button>
+      </div>
+      <div class="card">
+        <div class="tag">Black Panel with chorus</div>
+        <h3>Stereo chords</h3>
+        <p>Check the low strings and the width of the chorus on headphones.</p>
+        <button type="button" class="listen listen-dry" data-riff="strip130-chords" data-src="audio/figstrip-1.3.0/chords-before.mp3" aria-label="Play or pause stereo chords with FigSTRIP off"><span class="ico" aria-hidden="true"></span><span>FigSTRIP off</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="strip130-chords" data-src="audio/figstrip-1.3.0/acoustic-strum-lift.mp3" aria-label="Play or pause stereo chords with Acoustic Strum Lift"><span class="ico" aria-hidden="true"></span><span>Acoustic Strum Lift</span><span class="bar" aria-hidden="true"><i></i></span></button>
+        <button type="button" class="listen" data-riff="strip130-chords" data-src="audio/figstrip-1.3.0/shimmer-pedals.mp3" aria-label="Play or pause stereo chords with Shimmer Pedals"><span class="ico" aria-hidden="true"></span><span>Shimmer Pedals</span><span class="bar" aria-hidden="true"><i></i></span></button>
+      </div>
+    </div>
+    <p class="tone-guide"><a href="/guides/getting-started-with-figstrip/#new-presets">Find a preset for your track →</a></p>
   </div>
 </section>
 
 <section id="sections">
   <div class="wrap">
     <h2>Six sections, in any order</h2>
-    <p class="sub">Every section has its own IN switch. Drag them into the order you want, or flip Dynamics before or after the EQ with one switch.</p>
+    <p class="sub">Every section has its own IN switch. Drag them into the order you want, or flip Dynamics before or after the EQ with one switch. <a href="/guides/tape-before-or-after-compression/">Listen to tape before and after compression on a drum bus.</a></p>
     <div class="grid">
       <div class="card"><div class="tag">Warmth and weight</div><h3>Preamp</h3><p>Gain in 5 dB steps or continuous, and a Drive control that adds rich, mostly even harmonics, with a transformer that saturates the low end first. Drive is level matched, so more character never just means louder.</p></div>
       <div class="card"><div class="tag">Clean up</div><h3>Filters</h3><p>An 18 dB per octave high-pass and a 12 dB per octave low-pass that can also feed the compressor's sidechain.</p></div>
-      <div class="card"><div class="tag">Control</div><h3>Dynamics</h3><p>A compressor with soft knee, RMS or peak detection, fast attack, auto release and auto make-up, plus a gate that turns into a gentle expander. Live gain-reduction needle and a transfer curve that shows where your signal sits.</p></div>
+      <div class="card"><div class="tag">Control</div><h3>Dynamics</h3><p>Blend compression with COMP MIX while the gate keeps working. Filter the detector with SC HPF and press LISTEN to hear what triggers the compressor. Choose manual or automatic release.</p></div>
       <div class="card"><div class="tag">Musical broad strokes</div><h3>Color EQ</h3><p>Low and mid bands on hand-picked frequency steps, a smooth high shelf and a stepped high-pass, all with a broad, forgiving shape: boosts widen, cuts tighten. A Fine mode frees every frequency.</p></div>
       <div class="card"><div class="tag">Precision</div><h3>G EQ</h3><p>Four fully parametric bands, with shelf or bell on the outer bands and x3 and ÷3 range switches on the mids.</p></div>
-      <div class="card"><div class="tag">Glue and polish</div><h3>Tape</h3><p>Input drive, saturation with odd-harmonic density, a Warmth control that smooths only the top end, an output transformer, and a clip that never lets a peak past -0.3 dBFS.</p></div>
+      <div class="card"><div class="tag">Glue and polish</div><h3>Tape</h3><p>Drive the tape, smooth the top end with Warmth and catch peaks at the Tape stage with Clip. Later stages can raise the level. Use LIMIT to set a ceiling after the output fader.</p></div>
     </div>
   </div>
 </section>
@@ -177,12 +455,12 @@
       <h2>Channel or Bus, one switch</h2>
       <ul class="ticks">
         <li><strong>Channel</strong> is the full strip for a single track, with the channel compressor and gate, both EQs and Tape.</li>
-        <li><strong>Bus</strong> swaps in a glue compressor built for mix buses, drum buses, stems and groups: threshold, stepped attack and release with a two-stage Auto release, 2, 4 and 10 to 1 ratios, make-up, a sidechain high-pass and Mix for parallel compression.</li>
-        <li><strong>Sets itself up for the job.</strong> Switching to Bus links the stereo channels and sets the rest of the strip up for a bus, but only on sections you haven't touched. It's one undo step, and it crossfades so you can switch while playing.</li>
-        <li><strong>The big meter follows the mode,</strong> from VU on a channel to gain reduction on a bus, and the scope opens.</li>
+        <li><strong>Bus</strong> swaps in a glue compressor built for mix buses, drum buses, stems and groups. It has stepped attack and release, a two-stage Auto release, 2, 4 and 10 to 1 ratios, make-up, a sidechain high-pass and Mix for parallel compression.</li>
+        <li><strong>Switching to Bus</strong> links the stereo channels and adjusts only the sections you haven’t touched. The two modes crossfade during playback. Undo takes you back in one step.</li>
+        <li><strong>The large meter</strong> shows VU on a channel and gain reduction on a bus.</li>
       </ul>
     </div>
-    <img class="tall" src="img/figstrip-scope-1.0.5.png" width="656" height="840" alt="FigSTRIP with the scope open above the Preamp section">
+    <img class="tall" loading="lazy" src="img/figstrip-scope-1.3.0.png" width="656" height="840" alt="FigSTRIP with the scope open above the Preamp section">
   </div>
 </section>
 
@@ -190,23 +468,65 @@
   <div class="wrap split">
     <div class="card">
       <h3>Output</h3>
-      <p style="margin-top:8px">Fader, pan, polarity, Mix for parallel processing, and Auto Gain that keeps the processed sound at the level you started with, so you hear the tone, not the loudness. Peak meters, a correlation meter and a scribble strip that shows the preset name.</p>
+      <p style="margin-top:8px">Use Auto Gain to compare levels. Set Width and Bass Mono on the processed signal, blend it with the original using Mix, then set the fader, pan and polarity. Hold MONO for a quick check. LIMIT links both channels and shows gain reduction in dB.</p>
     </div>
     <div>
       <h2>Made for real sessions</h2>
       <ul class="ticks">
-        <li><strong>32 factory presets</strong> across vocals, drums, bass, guitar, keys and buses, plus your own presets in folders.</li>
+        <li><strong>100 searchable presets</strong> for vocals, drums, bass, guitar, keys, buses and utility tasks. Save your own in folders.</li>
         <li><strong>Undo, redo and A/B compare,</strong> so you can try an idea and get back.</li>
         <li><strong>2x or 4x oversampling,</strong> or a Zero Latency mode for tracking.</li>
         <li><strong>Mono, stereo and mono-to-stereo,</strong> with Linked, Dual Mono and Left/Right Independent stereo modes, and an external sidechain.</li>
-        <li><strong>Click-free automation</strong> on every control.</li>
+        <li><strong>Sidechain status</strong> shows when an external key is missing, quiet or active.</li>
         <li><strong>A tall, resizable console-strip window</strong> that stays sharp at any size.</li>
-        <li><strong>Works in your DAW:</strong> LUNA, Logic Pro, Ableton Live, Reaper, Cubase, Studio One, FL Studio and more.</li>
+        <li><strong>AU on Mac and VST3 on both platforms</strong> for Logic Pro, LUNA, Ableton Live, REAPER, Cubase, Studio One, FL Studio and more.</li>
       </ul>
     </div>
   </div>
 </section>
 
+<section id="uc1" aria-labelledby="uc1-title">
+  <div class="wrap uc1-strip">
+    <div>
+      <div class="tag">Free download · Beta 1</div>
+      <h2 id="uc1-title">Control FigSTRIP with SSL UC1</h2>
+      <p>Reach for the filters, four-band G EQ, compressor, gate and tape from your controller. This free map connects 42 controls in SSL 360° Link to FigSTRIP 1.3.0.</p>
+      <p>Load the FigSTRIP VST3 inside SSL 360° Link. Choose <strong>Channel</strong> and <strong>Linked</strong>. The ZIP includes the user map and a two-page guide. FigSTRIP is available separately with a free 14-day trial.</p>
+      <div class="uc1-actions">
+        <a class="btn btn-primary" download href="/downloads/FigSTRIP-UC1-1.3.0-beta1.zip">Download free UC1 map · ZIP</a>
+        <a href="/downloads/FigSTRIP-UC1-Guide.pdf">Control reference (PDF)</a>
+      </div>
+      <p class="uc1-note">All 42 assignments were checked against the Mac VST3. Import into Link, Windows and physical UC1 operation remain unverified. Independent map by Fig Pro Audio.</p>
+    </div>
+    <div class="uc1-keys">
+      <h3>Quick Access</h3>
+      <ol>
+        <li>High-pass on</li><li>Low-pass on</li><li>Compressor in</li><li>Gate in</li><li>Auto release</li><li>External sidechain</li>
+      </ol>
+      <a href="/guides/getting-started-with-figstrip/#uc1">Set up your map on Mac or Windows →</a>
+    </div>
+  </div>
+</section>
+
+<section id="whats-new" aria-labelledby="update-title" style="padding-top:0;scroll-margin-top:88px">
+  <div class="wrap split">
+    <div>
+      <div class="tag">48 new sounds · 100 in all</div>
+      <h2 id="update-title">What’s new in FigSTRIP 1.3.0</h2>
+      <ul class="ticks">
+        <li><strong>Find a starting point.</strong> Search by instrument or task, or choose NEW 48 for 36 Channel and 12 Bus presets. The original 52 keep their slots.</li>
+        <li><strong>Let the compressor recover sooner.</strong> Both modes now go down to 25 ms. Try Sibilance Tamer on a vocal or Ghost Note Lift on a snare.</li>
+        <li><strong>Keep the low end centered.</strong> Linear-phase Bass Mono narrows the lows while keeping the stereo difference aligned with the mono sum. Hold MONO to check the result.</li>
+        <li><strong>Catch the last peak.</strong> Turn on LIMIT to control sample peaks after the fader. The ceiling starts at −1 dBFS and stays put when you change presets.</li>
+        <li><strong>Track without delay.</strong> Zero Latency uses a minimum-phase bass filter and instantaneous limiting. The gear menu shows the current delay.</li>
+      </ul>
+      <p><a href="/guides/getting-started-with-figstrip/#new-presets">Explore the 48 additions by instrument</a> · <a href="/guides/getting-started-with-figstrip/#updating">Updating from 1.1?</a></p>
+    </div>
+    <img class="tall" loading="lazy" src="img/figstrip-presets-1.3.0.png" width="656" height="840" alt="FigSTRIP preset browser with all 100 presets available, source filters and a tip below each name">
+  </div>
+</section>
+
+<p class="wrap tone-guide"><a href="/guides/double-tracked-guitars/">How to mix double-tracked guitars →</a></p>
 <section class="buy" id="buy">
   <div class="wrap">
     <h2>Get FigSTRIP</h2>
@@ -214,30 +534,35 @@
     <div class="price"><s class="was">MSRP $79</s> $39</div>
     <p style="color:var(--muted);margin:0">One-time purchase. Yours to keep.</p>
     <div class="ctas">
-      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figstrip">Buy now</a>
+      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&amp;utm_medium=product&amp;utm_campaign=figstrip_site&amp;utm_content=figstrip_purchase">Buy now</a>
       <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/download/figstrip">Download the free 14-day trial</a>
     </div>
+    <p class="install-note">No sign-in. The 14-day trial starts on first load, which can include a DAW scan.</p>
+    <p class="install-note">macOS 11+ · AU, VST3, standalone<br>Windows 10/11 x64 · VST3, standalone · <a href="/support.html#installer-warning">Unsigned installer</a></p>
   </div>
 </section>
 
 <section>
   <div class="wrap specs">
     <div class="card"><h3>Mac</h3><p>macOS 11 or later, Apple Silicon or Intel. Audio Unit, VST3 and standalone app, from a signed and notarized installer.</p></div>
-    <div class="card"><h3>Windows</h3><p>Windows 10 or 11, 64-bit. VST3 and standalone app.</p></div>
-    <div class="card"><h3>Licence</h3><p>Activate on your own computers with your Fig Pro Audio account, the same one FigAMP and FigGutEQ use. One licence covers Mac and Windows. The trial is fully featured for 14 days.</p></div>
+    <div class="card"><h3>Windows</h3><p>Windows 10 or 11, 64-bit. VST3 and standalone app. The installer is unsigned, so Windows may show a warning. <a href="/support.html">Installation help</a></p></div>
+    <div class="card"><h3>License</h3><p>Try every feature free for 14 days without signing in. The clock starts on first load, including a DAW scan. After purchase, open the gear menu to activate your license. One license covers Mac and Windows.</p></div>
   </div>
 </section>
 </main>
 <footer>
   <div class="wrap">
-    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigSTRIP 1.0.5</div>
-    <div><a href="/">FigAMP</a> · <a href="figguteq.html">FigGutEQ</a> · <a href="figstrip.html">FigSTRIP</a> · <a href="figtecheq.html">FigTECH EQ</a> · <a href="figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="support.html">Support</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
+    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigSTRIP 1.3.0</div>
+    <div><a href="/">FigAMP</a> · <a href="figguteq.html">FigGutEQ</a> · <a href="figstrip.html">FigSTRIP</a> · <a href="figtecheq.html">FigTECH EQ</a> · <a href="figonseteq.html">FigOnset EQ</a> · <a href="figmeridian.html">FigMeridian</a> · <a href="figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="support.html">Support</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
   </div>
   <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigSTRIP isn't affiliated with or endorsed by any console, tape machine or equipment maker.</div>
 </footer>
-<script src="chat.js" defer></script>
-<script src="nav.js" defer></script>
-<script src="audio-demos.js" defer></script>
-<script src="chain.js" defer></script>
+<script src="store.js?v=22acf5f926" defer></script>
+<script src="chat.js?v=c9fee423b5" defer></script>
+<script src="nav.js?v=72797b22a6" defer></script>
+<script src="audio-demos.js?v=94025d257e" defer></script>
+<script src="chain.js?v=81322556e0" defer></script>
+<script src="/figstrip-listen.js?v=db1509d38b" defer></script>
+<script src="/lesson-video.js?v=2e6092de5b" defer></script>
 </body>
 </html>

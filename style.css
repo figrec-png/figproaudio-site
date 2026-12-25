@@ -24,6 +24,8 @@
 body[data-fig="guteq"] { --plum: #2a8a45; --plum-light: #93dba4; --hero-img: url("/img/bg/bg-live-room-2.webp"); }
 body[data-fig="strip"] { --plum: #2f55d4; --plum-light: #a3b8ff; --hero-img: url("/img/bg/bg-control-room.webp"); }
 body[data-fig="tech"]  { --plum: #c4601a; --plum-light: #ffc084; --hero-img: url("/img/bg/bg-tubes-2.webp"); }
+body[data-fig="split"] { --plum: #285b87; --plum-light: #a8d9ff; --hero-img: url("/img/bg/bg-control-room-2.webp"); }
+body[data-fig="meridian"] { --plum: #81522a; --plum-light: #fbd098; --hero-img: url("/img/bg/meridian-studio.webp"); --buy-img: url("/img/bg/meridian-keys.webp"); }
 body[data-fig="verb"]  { --plum: #12897c; --plum-light: #8be4d7; --hero-img: url("/img/bg/bg-live-room-3.webp"); }
 
 * { box-sizing: border-box; }
@@ -207,7 +209,7 @@ ul.ticks li::before { content: ""; position: absolute; left: 5px; top: 19px; wid
 .buy-also-price .was { font-size: 16px; color: var(--muted); margin-right: 8px; }
 .buy-also .ctas { margin-top: 18px; }
 
-.specs { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.specs { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
 .specs .card h3 { font-family: var(--mono); font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
 
 details { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; margin-bottom: 10px;
@@ -240,7 +242,7 @@ footer a:hover { color: var(--gold); }
   .hero { padding: 56px 0 36px; }
   .buy .price { font-size: 52px; }
 }
-@media (max-width: 440px) {
+@media (max-width: 600px) {
   /* keep the name for screen readers; the logo alone fits beside Plugins and the buy button */
   .brand span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
@@ -332,6 +334,18 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 720px; font-s
 .listen .lbl { white-space: nowrap; }
 .dry-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 24px; }
 .dry-row .listen-dry { margin: 0; flex: 1 1 240px; }
+.amp-take .take-name { display: block; color: var(--muted); font-size: 13px; font-weight: 600; margin: 0 0 5px; }
+.amp-take.panel-take { margin-top: 10px; }
+.amp-take.panel-take .listen { margin-top: 0; }
+.dry-row .reference-take { flex: 1 1 240px; max-width: 360px; min-width: 0; }
+.dry-row .reference-take .listen { width: 100%; }
+.audition .hero-take { min-width: 0; }
+.audition .hero-take .listen { margin: 0 auto; }
+.audition .hero-take .lbl { min-width: 0; }
+@media (max-width: 410px) {
+  .audition:has(.hero-take) { gap: 6px; }
+  .audition .hero-take .listen { font-size: 13px; padding: 4px 6px 4px 4px; gap: 4px; }
+}
 /* the spoken tour under a hero's buttons (same player as the guitar demos) */
 .listen-tour { width: auto; min-width: min(100%, 360px); max-width: 420px; margin: 22px auto 0;
   background: rgba(13, 10, 8, 0.7); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border-color: rgba(244, 236, 223, 0.22); }
@@ -411,9 +425,9 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 720px; font-s
 .rig-play .ico { position: relative; width: 34px; height: 34px; border-radius: 50%; background: #1a1408; }
 .rig-play .ico::before { content: ""; position: absolute; left: 13px; top: 10px; border-style: solid; border-width: 7px 0 7px 11px;
   border-color: transparent transparent transparent var(--gold); }
-.rig-board[data-playing] .rig-play .ico::before { left: 12px; top: 11px; width: 10px; height: 12px; border: 0;
+:is(.rig-board, .first-listen)[data-playing] .rig-play .ico::before { left: 12px; top: 11px; width: 10px; height: 12px; border: 0;
   border-left: 3px solid var(--gold); border-right: 3px solid var(--gold); }
-.rig-board[data-loading] .rig-play .ico::after { content: ""; position: absolute; inset: -3px; border-radius: 50%;
+:is(.rig-board, .first-listen)[data-loading] .rig-play .ico::after { content: ""; position: absolute; inset: -3px; border-radius: 50%;
   border: 2px solid transparent; border-top-color: #1a1408; animation: rig-spin 0.8s linear infinite; }
 @keyframes rig-spin { to { transform: rotate(360deg); } }
 .rig-meter { flex: 1; min-width: 0; }
@@ -461,6 +475,119 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 720px; font-s
   .rig-get-item > a:first-child { margin-right: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .rig-board[data-playing] .rig-cable, .rig-board[data-loading] .rig-play .ico::after { animation: none; }
+  .rig-board[data-playing] .rig-cable, :is(.rig-board, .first-listen)[data-loading] .rig-play .ico::after { animation: none; }
   .rig-unit { transition: none; }
 }
+
+/* Listen and download */
+.quick.hero { padding-top: 36px; }
+.quick .plugin-logo { width: 86px; height: 86px; margin-bottom: 16px; }
+.quick p.lead { max-width: 640px; margin-bottom: 18px; }
+.audition { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 0 auto 22px; }
+.audition .listen { width: auto; margin: 0; min-height: 46px; }
+.quick .small a, nav .free-link { color: var(--gold); }
+.duo { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; max-width: 960px; margin: 28px auto; }
+.duo .card { display: flex; flex-direction: column; align-items: center; padding: 24px; }
+.duo .card img { width: 100%; height: 165px; object-fit: contain; margin-bottom: 20px; }
+.duo .card h2 { margin-bottom: 6px; }
+.duo .card strong { color: var(--gold); }
+.duo .card p { margin: 12px 0 18px; }
+.duo .audition { margin-top: auto; }
+@media (max-width: 1050px) {
+  nav { gap: 14px; }
+  nav > a:not(.btn):not(.free-link) { display: none; }
+  nav > a.free-link { display: block; white-space: nowrap; }
+}
+@media (max-width: 700px) {
+  .quick.hero { padding-top: 22px; }
+  .quick .plugin-logo { width: 64px; height: 64px; margin-bottom: 10px; }
+  .quick h1 { font-size: clamp(32px,9vw,44px); margin-bottom: 12px; }
+  .quick p.lead { font-size: 16px; line-height: 1.45; }
+  .audition { gap: 6px; margin-bottom: 16px; }
+  .audition .listen { padding: 6px 10px 6px 6px; gap: 5px; font-size: 14px; }
+  .duo { grid-template-columns: 1fr; }
+  .duo .card { padding: 18px 12px; }
+  .duo .card img { height: 110px; }
+  .top nav { gap: 10px; }
+  .top nav .btn { padding: 8px 11px; }
+}
+@media (max-width: 410px) {
+  .top nav a.free-link { white-space: normal; width: 47px; line-height: 1.1; font-size: 13px; }
+  .top nav .btn { font-size: 12px; padding: 8px; }
+}
+
+.brand img { flex-shrink: 0; }
+.send-link { display: none; }
+@media (max-width: 700px) {
+  .send-link { display: inline-block; padding: 10px; font-size: 14px; }
+}
+@media (max-width: 369px) {
+  header.top .wrap { padding: 0 10px; gap: 4px; }
+  .top nav { gap: 6px; }
+  .top .brand img { width: 30px; height: 30px; }
+  .top nav .btn { font-size: 11px; }
+  .top .menu-toggle { font-size: 13px; }
+}
+@media (max-width: 369px) {
+  .audition .listen { gap: 4px; padding: 4px 6px 4px 4px; font-size: 13px; }
+  .audition .ico { transform: scale(.85); }
+}
+
+.rig-share { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; }
+.rig-share .btn { font: inherit; font-size: 14px; padding: 9px 16px; cursor: pointer; }
+.rig-share .rig-note { margin: 0; }
+.rig-url { width: 100%; padding: 8px; }
+.tone-guide { text-align: center; margin: 28px auto; }
+.fpa-guide .audition { justify-content: flex-start; }
+.fpa-guide .listen { color: var(--text); }
+.fpa-guide .tip { color: var(--muted); font-size: 15px; }
+.fpa-guide .btn-primary { color: #191109; text-decoration: none; }
+@media print {
+  .print-chart .top, .print-chart footer, .print-chart .fb-launch, .print-chart .fb-nudge, .print-chart .fb-panel, .print-chart .online, .print-chart .page::before { display: none !important; }
+  .print-chart, .print-chart * { color: black !important; background: white !important; box-shadow: none !important; }
+  .print-chart .page { padding: 0; }
+  .print-chart .page h1 { font-size: 25pt; }
+  .print-chart .page table { width: 100%; font-size: 11pt; }
+  .print-chart .page td, .print-chart .page th { padding: 7px; }
+}
+
+/* Keep the seven instruments and effects in one row on wide screens. */
+@media (min-width: 1040px) {
+  .lineup-row { gap: 16px; }
+  .lineup-row a { width: calc((100% - 96px) / 7); }
+  .lineup-row img { width: min(138px, 100%); height: auto; }
+}
+@media (min-width: 801px) and (max-width: 1039px) {
+  .lineup-row { max-width: 740px; margin: auto; }
+}
+@media (max-height: 560px) { .menu-list { margin-top: 0; max-height: calc(100dvh - 86px); overflow-y: auto; } }
+@media (min-width: 561px) {
+  .finder-grid .finder-synth { grid-column: 1 / -1; }
+}
+
+/* Installation and free activation */
+.install-note { margin: 10px auto; color: #d3c6b7; font-size: 14px; line-height: 1.55; text-align: center; }
+.install-note a { display: inline-block; }
+.install-note strong, .free-steps strong { color: var(--text); }
+.free-steps { max-width: 710px; margin: 0 auto 22px; padding: 14px 18px; border: 1px solid #59442c;
+  border-radius: 12px; background: #17120ee6; color: #ded1c3; font-size: 16px; line-height: 1.6; }
+#dry-riffs, #installer-warning, #free-activation, .first-listen { scroll-margin-top: 84px; }
+@media (min-width: 901px) { .strip-intro .install-note { text-align: left; } }
+
+/* Song presets share the product page's colours and split layout. */
+.song-presets {
+  scroll-margin-top: 84px;
+  padding: clamp(40px, 6vw, 76px) 0;
+  background: linear-gradient(120deg, var(--panel-2), var(--bg) 76%);
+  border-block: 1px solid var(--line);
+}
+.song-presets .split > div { min-width: 0; }
+.song-presets p { margin: 0 0 14px; }
+.song-presets .ticks { font-size: 16px; }
+.song-shot { display: block; text-decoration: none; }
+.song-shot img { width: 100%; }
+.song-shot > span { display: block; margin-top: 10px; font-size: 14px; text-decoration: underline; }
+.song-presets .song-note { color: var(--muted); margin: 18px 0; font-size: 15px; }
+.song-presets .song-note strong { color: var(--text); }
+.song-presets .song-more { margin: 16px 0 0; font-size: 14px; color: var(--muted); }
+.song-presets .btn { white-space: normal; text-align: center; }

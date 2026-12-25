@@ -3,20 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Guides | Fig Pro Audio</title>
-<meta name="description" content="Free how-to guides: getting started with FigAMP, FigGutEQ, FigSTRIP, FigTECH EQ and FigVERB, plus recording a clean DI signal, amp sim tones for the mix, and bass DI plus amp blends.">
+<title>Guitar Recording, EQ and Mixing Guides | Fig Pro Audio</title>
+<meta name="description" content="Find setup guides for Fig Pro Audio plugins, record clean guitar and bass, and hear how tape and compression interact on a drum bus.">
 <link rel="canonical" href="https://figproaudio.com/guides/">
 <link rel="icon" type="image/png" href="/img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=Inter:wght@400;600;700;800&amp;family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=ad04fca3c4">
+<link rel="stylesheet" href="/lessons.css?v=268cd89f81">
 <link rel="stylesheet" href="/chat.css">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Guides | Fig Pro Audio">
-<meta property="og:description" content="Free how-to guides: getting started with FigAMP, FigGutEQ, FigSTRIP, FigTECH EQ and FigVERB, plus recording a clean DI signal, amp sim tones for the mix, and bass DI plus amp blends.">
+<meta property="og:title" content="Guitar Recording, EQ and Mixing Guides | Fig Pro Audio">
+<meta property="og:description" content="Find setup guides for Fig Pro Audio plugins, record clean guitar and bass, and hear how tape and compression interact on a drum bus.">
 <meta property="og:url" content="https://figproaudio.com/guides/">
-<meta property="og:image" content="https://figproaudio.com/img/figamp-3.0.4.jpg">
+<meta property="og:image" content="https://figproaudio.com/img/figamp-3.5.0.jpg">
 <style>
 /* Guide-page extras, prefixed .fpa- so nothing else on the site shifts. */
 .fpa-guide .fpa-byline { margin: 0 0 28px; }
@@ -28,15 +29,48 @@
 .fpa-guides-list .card h2 a { color: var(--text); text-decoration: none; }
 .fpa-guides-list .card h2 a:hover { color: var(--gold); }
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Organization",
+ "@id": "https://figproaudio.com/#org",
+ "name": "Fig Pro Audio",
+ "alternateName": [
+  "Fig Audio",
+  "FigProAudio"
+ ],
+ "legalName": "Aldana Consulting LLC",
+ "url": "https://figproaudio.com/",
+ "logo": "https://figproaudio.com/img/logo.png",
+ "email": "support@figproaudio.com",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Mission Viejo",
+  "addressRegion": "CA",
+  "addressCountry": "US"
+ },
+ "contactPoint": {
+  "@type": "ContactPoint",
+  "contactType": "customer support",
+  "email": "support@figproaudio.com"
+ },
+ "sameAs": [
+  "https://www.kvraudio.com/developer/fig-pro-audio",
+  "https://www.kvraudio.com/marketplace/fig-pro-audio",
+  "https://www.youtube.com/@FigProAudio"
+ ]
+}
+</script>
 </head>
 <body>
 <header class="top">
 <div class="wrap">
 <a class="brand" href="/"><img src="/img/logo.png" alt=""><span><b>Fig</b> Pro Audio</span></a>
 <nav>
+      <a class="free-link" href="/free-plugins.html">Free plugins</a>
 <a href="/why.html">Why FigAMP</a>
 <a href="/#amps">Amps</a>
-<a href="/#features">Features</a>
+
 <div class="menu">
   <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="plugins-menu">Plugins</button>
   <div class="menu-list" id="plugins-menu">
@@ -44,24 +78,60 @@
     <a href="/figguteq.html"><img src="/img/logos/figguteq-96.webp" width="34" height="34" alt=""><strong>FigGutEQ</strong><span>Free guitar EQ</span></a>
     <a href="/figstrip.html"><img src="/img/logos/figstrip-96.webp" width="34" height="34" alt=""><strong>FigSTRIP</strong><span>Channel strip</span></a>
     <a href="/figtecheq.html"><img src="/img/logos/figtecheq-96.webp" width="34" height="34" alt=""><strong>FigTECH EQ</strong><span>Tube program EQ</span></a>
+    <a href="/figonseteq.html"><img src="/img/logos/figonseteq-96.png" width="34" height="34" alt=""><strong>FigOnset EQ</strong><span>Transient and tonal EQ</span></a>
+    <a href="/figmeridian.html"><img src="/img/logos/figmeridian-256.png" width="34" height="34" alt=""><strong>FigMeridian</strong><span>Two-layer synthesizer</span></a>
     <a href="/figverb.html"><img src="/img/logos/figverb-96.webp" width="34" height="34" alt=""><strong>FigVERB</strong><span>Free guitar reverb</span></a>
   </div>
 </div>
 <a href="/guides/">Guides</a>
 <a href="/support.html">Support</a>
-<a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp">Buy FigAMP</a>
+<a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&amp;utm_medium=guide&amp;utm_campaign=figamp_site&amp;utm_content=guides_header">Buy FigAMP</a>
 </nav>
 </div>
 </header>
 <main class="wrap page">
-<h1>Guides</h1>
-<p>How-to guides for recording guitar and bass at home, and a getting-started guide for each Fig Pro Audio plugin, written by Al, the developer of FigAMP.</p>
+<h1>Guitar recording and mixing guides</h1>
+<section class="listen-panel" id="listening-kit" aria-labelledby="kit-title">
+  <h2 id="kit-title">Free Fig Pro Audio Listening Kit</h2>
+  <p>How long does the room ring after the guitar stops? Can you hear when tape comes before compression on drums? How different can the same four chords sound?</p>
+  <p>Switch between seven recordings in an offline player. You can listen without plugins or use the two WAV files, FigAMP preset and MIDI chords in your DAW.</p>
+  <div class="listen-links"><a class="btn btn-primary" download href="/downloads/Fig-Pro-Audio-Listening-Kit.zip">Download the Listening Kit</a><span>ZIP · 6.8 MB</span></div>
+  <p class="listen-foot">Extract the whole ZIP, then open <strong>Listen.html</strong> in your browser. Keep the three plugin folders beside it.</p>
+</section>
+<div class="eq-compare" id="compare-eqs">
+  <h2 id="eq-question">Which Fig EQ should I use?</h2>
+  <table aria-labelledby="eq-question">
+    <tbody>
+      <tr>
+        <th scope="row"><a href="/figguteq.html">FigGutEQ</a><span>Free</span></th>
+        <td>For boomy palm mutes, shape the guitar before it hits the amp. Start with a small Bottom cut near 100 Hz.
+          <a href="/guides/guitar-eq-frequency-chart/#palm-mutes">Hear Tight Low End on Steel 50</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="/figonseteq.html">FigOnset EQ</a><span>14-day trial</span></th>
+        <td>For a pick that gets lost in the chord, lift the attack separately from the ringing strings.
+          <a href="/figonseteq.html#listen">Compare the attack and sustain</a></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="/figtecheq.html">FigTECH EQ</a><span>14-day trial</span></th>
+        <td>For stereo drums with rumble at the edges, filter the sides while leaving the center alone.
+          <a href="/figtecheq.html#side-rumble">Hear the drum mix and the sides alone</a></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<div class="grid fpa-guides-list" style="grid-template-columns:1fr;margin-top:16px"><div class="card"><div class="tag">Guitar · Audio example</div><h2><a href="/guides/guitar-eq-frequency-chart/">Guitar EQ frequency chart</a></h2><p>Find mud, pick attack and fizz on a printable guitar EQ chart. Hear a heavy guitar with and without the Tight Low End preset.</p></div>
+<div class="card"><div class="tag">Guitar · Audio example</div><h2><a href="/guides/remove-amp-sim-fizz/">How to remove amp sim fizz</a></h2><p>Separate harsh pick attack from high-frequency fizz, then tune the cabinet and EQ while the full mix plays.</p></div>
+<div class="card"><div class="tag">Guitar · Audio example</div><h2><a href="/guides/guitar-reverb-without-mud/">How to keep guitar reverb clear</a></h2><p>Use pre-delay, low cut and ducking to keep fast notes clear while the reverb rings between phrases.</p></div>
+<div class="card"><div class="tag">Guitar · Audio example</div><h2><a href="/guides/double-tracked-guitars/">How to mix double-tracked guitars</a></h2><p>Record two rhythm takes, compare them in mono and hear what a channel strip adds to a high-gain guitar.</p></div>
+</div>
+<p>How-to guides for recording guitar and bass at home, including plugin setup guides by Al, developer of FigAMP.</p>
 <h2 style="margin-top:28px">Plugin guides</h2>
 <div class="grid fpa-guides-list" style="grid-template-columns:1fr;margin-top:16px">
 <div class="card">
 <div class="tag">FigAMP · Amp plugin</div>
 <h2><a href="/guides/getting-started-with-figamp/">Get Started with FigAMP</a></h2>
-<p>A first session step by step: set the INPUT level, pick an amp and press Classic Tone, shape the sound, set the output and save your own presets.</p>
+<p>Set your guitar input and try Classic Tone. <a href="/guides/getting-started-with-figamp/#short-stops">Download the Steel 50 preset and dry guitar</a> to hear the difference with and without reverb.</p>
 </div>
 <div class="card">
 <div class="tag">FigGutEQ · Guitar EQ</div>
@@ -71,17 +141,32 @@
 <div class="card">
 <div class="tag">FigSTRIP · Channel strip</div>
 <h2><a href="/guides/getting-started-with-figstrip/">Get Started with FigSTRIP</a></h2>
-<p>Channel or Bus mode, the six sections and an order to work in, plus Auto Gain, Mix and Zero Latency for tracking.</p>
+<p>Explore 48 new presets by task, dial in compressor release, control stereo bass and set an output ceiling. Includes trial and activation help.</p>
+</div>
+<div class="card">
+<div class="tag">Drum bus · Listening test</div>
+<h2><a href="/guides/tape-before-or-after-compression/">Should tape go before or after compression?</a></h2>
+<p>Pick one of three versions by ear. <a href="/guides/tape-before-or-after-compression/#settings">Get the dry 80 BPM loop</a> and try both orders on your drum bus.</p>
+</div>
+<div class="card">
+<div class="tag">FigOnset EQ · Transient and tonal EQ</div>
+<h2><a href="/guides/getting-started-with-figonseteq/">Get Started with FigOnset EQ</a></h2>
+<p>Solo the pick and the ringing chord, adjust one curve at a time and hear a clean guitar preset.</p>
+</div>
+<div class="card">
+<div class="tag">FigMeridian · Two-layer synthesizer</div>
+<h2><a href="/guides/getting-started-with-figmeridian/">Get Started with FigMeridian</a></h2>
+<p>Start with a minor seventh and split the keyboard. <a href="/guides/getting-started-with-figmeridian/#horizon-chords">Play the Horizon MIDI</a> with two different arpeggios.</p>
 </div>
 <div class="card">
 <div class="tag">FigTECH EQ · Tube program EQ</div>
 <h2><a href="/guides/getting-started-with-figtecheq/">Get Started with FigTECH EQ</a></h2>
-<p>Link, Dual or Mid-Side, the low boost and atten trick, the high boost and atten, and Drive on the analog panel.</p>
+<p>Learn the low-end boost and cut trick, find a Quick Fix preset, shape the mids, monitor the sides and match levels in FigTECH EQ 1.3.0.</p>
 </div>
 <div class="card">
 <div class="tag">FigVERB · Free reverb</div>
 <h2><a href="/guides/getting-started-with-figverb/">Get Started with FigVERB</a></h2>
-<p>Activate it free, choose a mode, and use Pre-Delay, Low Cut and Duck to keep the guitar in front of the reverb.</p>
+<p>Try the Shape tab, set up an insert or send and find playing tips for all 48 presets, including the 20 new sounds.</p>
 </div>
 </div>
 <h2 style="margin-top:36px">Recording guides</h2>
@@ -107,11 +192,12 @@
 <footer>
 <div class="wrap">
 <div>© 2026 Fig Pro Audio · Aldana Consulting LLC</div>
-<div><a href="/why.html">Why FigAMP</a> · <a href="/figguteq.html">FigGutEQ</a> · <a href="/figstrip.html">FigSTRIP</a> · <a href="/figtecheq.html">FigTECH EQ</a> · <a href="/figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="/support.html">Support</a> · <a href="/faq.html">FAQ</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
+<div><a href="/why.html">Why FigAMP</a> · <a href="/figguteq.html">FigGutEQ</a> · <a href="/figstrip.html">FigSTRIP</a> · <a href="/figtecheq.html">FigTECH EQ</a> · <a href="/figonseteq.html">FigOnset EQ</a> · <a href="/figmeridian.html">FigMeridian</a> · <a href="/figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="/support.html">Support</a> · <a href="/faq.html">FAQ</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
 </div>
 <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigAMP models classic amplifier styles and isn't affiliated with or endorsed by any amplifier or console maker.</div>
 </footer>
-<script src="/chat.js" defer></script>
-<script src="/nav.js" defer></script>
+<script src="/store.js?v=22acf5f926" defer></script>
+<script src="/chat.js?v=c9fee423b5" defer></script>
+<script src="/nav.js?v=72797b22a6" defer></script>
 </body>
 </html>

@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Get Started with FigAMP: Amp, Level, Presets</title>
-<meta name="description" content="A step-by-step first session with FigAMP: set the INPUT level, pick an amp and press Classic Tone, shape the sound, set the output and save your own presets.">
+<meta name="description" content="Set your guitar input, choose an amp and import a Steel 50 preset. Download the dry guitar and hear how Crunch Room changes the stops in a riff.">
 <link rel="canonical" href="https://figproaudio.com/guides/getting-started-with-figamp/">
 <link rel="icon" type="image/png" href="/img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;family=Inter:wght@400;600;700;800&amp;family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=ad04fca3c4">
 <link rel="stylesheet" href="/chat.css">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Get Started with FigAMP: Amp, Level, Presets">
-<meta property="og:description" content="A step-by-step first session with FigAMP: set the INPUT level, pick an amp and press Classic Tone, shape the sound, set the output and save your own presets.">
+<meta property="og:description" content="Set your guitar input, choose an amp and import a Steel 50 preset. Download the dry guitar and hear how Crunch Room changes the stops in a riff.">
 <meta property="og:url" content="https://figproaudio.com/guides/getting-started-with-figamp/">
-<meta property="og:image" content="https://figproaudio.com/img/figamp-3.0.4.jpg">
+<meta property="og:image" content="https://figproaudio.com/img/figamp-3.5.1.jpg">
 <style>
 /* Guide-page extras, prefixed .fpa- so nothing else on the site shifts. */
 .fpa-guide .fpa-byline { margin: 0 0 28px; }
@@ -36,12 +36,12 @@
    "@type": "TechArticle",
    "@id": "https://figproaudio.com/guides/getting-started-with-figamp/#article",
    "headline": "How to get started with FigAMP",
-   "description": "A step-by-step first session with FigAMP: set the INPUT level, pick an amp and press Classic Tone, shape the sound, set the output and save your own presets.",
+   "description": "Set your guitar input, choose an amp and import a Steel 50 preset. Download the dry guitar and hear how Crunch Room changes the stops in a riff.",
    "url": "https://figproaudio.com/guides/getting-started-with-figamp/",
    "mainEntityOfPage": "https://figproaudio.com/guides/getting-started-with-figamp/",
-   "image": "https://figproaudio.com/img/figamp-3.0.4.jpg",
+   "image": "https://figproaudio.com/img/figamp-3.5.1.jpg",
    "datePublished": "2026-10-27",
-   "dateModified": "2026-10-27",
+   "dateModified": "2026-12-24",
    "author": {
     "@type": "Person",
     "name": "Al",
@@ -101,12 +101,15 @@
     "email": "support@figproaudio.com"
    },
    "sameAs": [
-    "https://www.kvraudio.com/marketplace/fig-pro-audio"
+    "https://www.kvraudio.com/developer/fig-pro-audio",
+    "https://www.kvraudio.com/marketplace/fig-pro-audio",
+    "https://www.youtube.com/@FigProAudio"
    ]
   }
  ]
 }
 </script>
+<link rel="stylesheet" href="/lessons.css?v=268cd89f81">
 </head>
 <body>
 <header class="top">
@@ -123,31 +126,60 @@
     <a href="/figguteq.html"><img src="/img/logos/figguteq-96.webp" width="34" height="34" alt=""><strong>FigGutEQ</strong><span>Free guitar EQ</span></a>
     <a href="/figstrip.html"><img src="/img/logos/figstrip-96.webp" width="34" height="34" alt=""><strong>FigSTRIP</strong><span>Channel strip</span></a>
     <a href="/figtecheq.html"><img src="/img/logos/figtecheq-96.webp" width="34" height="34" alt=""><strong>FigTECH EQ</strong><span>Tube program EQ</span></a>
+    <a href="/figonseteq.html"><img src="/img/logos/figonseteq-96.png" width="34" height="34" alt=""><strong>FigOnset EQ</strong><span>Transient and tonal EQ</span></a>
+    <a href="/figmeridian.html"><img src="/img/logos/figmeridian-256.png" width="34" height="34" alt=""><strong>FigMeridian</strong><span>Two-layer synthesizer</span></a>
     <a href="/figverb.html"><img src="/img/logos/figverb-96.webp" width="34" height="34" alt=""><strong>FigVERB</strong><span>Free guitar reverb</span></a>
   </div>
 </div>
 <a href="/guides/">Guides</a>
 <a href="/support.html">Support</a>
-<a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp">Buy FigAMP</a>
+<a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&amp;utm_medium=guide&amp;utm_campaign=figamp_site&amp;utm_content=getting_started_with_figamp_header">Buy FigAMP</a>
 </nav>
 </div>
 </header>
 <main class="wrap page">
 <article class="fpa-guide">
 <h1>How to get started with FigAMP</h1>
-<p class="fpa-byline"><em>By Al, developer of FigAMP</em></p>
+<p class="fpa-byline"><em>By Al, developer of FigAMP · Version 3.5.1</em></p>
+<p><a href="#short-stops">Hear and download a Steel 50 preset</a> · <a href="#nam-routing">Already have a .nam file? Choose the right cabinet setting.</a></p>
 <p>FigAMP is built so you can pick an amp, press one button and play. This guide walks through a first session in order: getting your level right, choosing an amp, shaping the sound, and saving it so you can get it back. It takes about fifteen minutes, and everything here works the same in the plugin and the standalone app.</p>
 <h2>Install it and open it</h2>
-<p>Download the <a href="https://aldana-consulting-llc.moonbase.sh/download/figamp">free 14-day trial</a>, which has every feature working. Run the installer, then restart your DAW and let it rescan plugins if it asks. On a Mac, LUNA and Logic use the Audio Unit version and most other DAWs use VST3; on Windows it's VST3. The <a href="/support.html">Support page</a> has the details for each system.</p>
+<p>Download the <a href="https://aldana-consulting-llc.moonbase.sh/download/figamp">free 14-day trial</a>. Run the installer, then restart your DAW and let it rescan plugins if it asks. On a Mac, LUNA and Logic use the Audio Unit version and most other DAWs use VST3; on Windows it's VST3. The <a href="/support.html">Support page</a> has the details for each system.</p>
+<p>Load FigAMP on a track and look for <strong>TRIAL</strong> with the days remaining. You can use every feature without signing in. FigAMP 3.5.1 starts the trial when you first open its editor or your host prepares it to play audio. <a href="/support.html#trials">Trouble starting the trial?</a></p>
 <p>Put FigAMP on a mono audio track with your guitar's DI signal coming in. If you just want to play without a DAW, open the standalone app, choose your audio interface and the input your guitar is plugged into in its audio settings, and on a Mac allow microphone access in <em>System Settings › Privacy &amp; Security › Microphone</em>.</p>
-<h2>Set the INPUT level first</h2>
-<p>This is the step people skip, and it changes everything after it. Your audio interface decides how loud your guitar arrives, and every amp and preset in FigAMP is designed to be hit at a certain level. The <strong>INPUT</strong> knob matches the two.</p>
+<p>Click <strong>Tuner</strong> and play one string at a time. Choose <strong>Mute</strong> to tune silently. Close the tuner to hear the amp again.</p>
+<h2>Set the INPUT level</h2>
+<p>This is the step people skip, and it changes everything after it. Your audio interface decides how loud your guitar arrives, and every amp and preset in FigAMP is designed to be hit at a certain level. The <strong>INPUT</strong> knob — or one-click <strong>CAL</strong> auto-calibration — matches the two.</p>
 <ol>
-<li>Play the hardest you'll play in the song: big open chords, digging in.</li>
-<li>Turn INPUT until the light next to it stays green with the odd amber flash.</li>
+<li>Click <strong>CAL</strong> next to the input meter and strum your loudest chord for 3 seconds (or dial <strong>INPUT</strong> manually while digging in).</li>
+<li>Aim for the input light to stay green with the odd amber flash.</li>
 <li>If it shows red, the input is clipping. Turn it down.</li>
 </ol>
 <p>INPUT is saved with your session, not with presets, so once it's set, every preset you try hits the amp the way it was meant to. If the signal from your interface is noisy or clipping before it even reaches FigAMP, fix that first with our <a href="/guides/clean-di-guitar-signal/">clean DI guide</a>.</p>
+<div class="listen-panel online" id="short-stops" role="region" aria-labelledby="short-stops-heading">
+  <div class="tag">Steel 50 · 12 seconds</div>
+  <h2 id="short-stops-heading">What do you hear when the guitar stops?</h2>
+  <p>Switch between the two takes. At 3, 7 and 11 seconds the guitar cuts out. Listen for the room that hangs behind the last chord. Both takes use the <strong>Short Stops</strong> preset below.</p>
+  <div class="take-list" role="group" aria-label="Compare the amp alone and the same amp with reverb">
+    <button class="listen" type="button" data-src="/audio/lessons/short-stops-amp.mp3" data-riff="short-stops" aria-label="Amp alone"><span class="ico" aria-hidden="true"></span><span>Amp alone</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
+    <button class="listen" type="button" data-src="/audio/lessons/short-stops-room.mp3" data-riff="short-stops" aria-label="Add Crunch Room"><span class="ico" aria-hidden="true"></span><span>Add Crunch Room</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
+  </div>
+  <noscript><p><a href="/audio/lessons/short-stops-amp.mp3">Amp alone</a> · <a href="/audio/lessons/short-stops-room.mp3">Add Crunch Room</a></p></noscript>
+  <div class="listen-links">
+    <a class="btn btn-primary" download="Short-Stops.figamp" href="/downloads/lessons/Short-Stops.figamp">Get the .figamp preset</a>
+    <a download="Short-Stops-DI.wav" href="/downloads/lessons/Short-Stops-DI.wav">Dry guitar · WAV, 1.7 MB</a>
+    <a href="/#listening-kit">Get the free Listening Kit</a>
+  </div>
+  <p>Click the preset name in FigAMP, choose <strong>Import</strong> and open <strong>Short-Stops.figamp</strong>. Find it again under <strong>Mine → Steel 50 - Short Stops</strong>. It uses a built-in cabinet. This is a new setting for this comparison, separate from <a href="/#steel-settings">Al’s video sound</a>.</p>
+  <details>
+    <summary>Match the recording and add free FigVERB</summary>
+    <p>Drop the dry file on a mono track in a 48 kHz session. Use a fresh FigAMP with INPUT at 0 dB and stereo output. Leave clip gain at zero and normalization off. INPUT stays with your session, so importing the preset won’t reset it.</p>
+    <p>For the second take, insert <a href="/figverb.html">FigVERB</a> after FigAMP, turn Mix Lock off and load <strong>Crunch Room</strong>. Check for 16% Mix, 608 ms decay, 4 ms pre-delay and 10% Duck. FigVERB needs a free activation and is separate from the preset.</p>
+    <p>We edited three phrases from the <a href="/#dry-riffs">heavy guitar take</a> and left a second after each. Both clips use the same amp render. After adding reverb to one copy we matched average K-weighted playback levels to within 0.01 dB.</p>
+  </details>
+  <p class="listen-credit">Fig Pro Audio · Tested with version 3.4.0 of FigAMP and FigVERB 1.2.0 · Checked <time datetime="2026-12-20">20 December 2026</time></p>
+  <p class="listen-foot"><a href="https://aldana-consulting-llc.moonbase.sh/download/figamp">Try FigAMP for 14 days</a> · <a href="/support.html#free-activation">Help activating FigVERB</a></p>
+</div>
 <h2>Pick an amp and press Classic Tone</h2>
 <p>FigAMP has eight amps, each with its own faceplate and knobs so you always know which one you're playing:</p>
 <ul>
@@ -160,40 +192,75 @@
 <li><strong>Cali V:</strong> tight, focused lead with the "V" graphic EQ.</li>
 <li><strong>Steel 50:</strong> tight, aggressive modern high gain.</li>
 </ul>
-<p>Choose the one closest to the style of the song, then press its <strong>Classic Tone</strong> button. That loads the amp's sweet spot with a matched cabinet. It's the fastest way to hear what each amp is about, and because the amps are level-matched, flicking between them won't fool you with a volume jump.</p>
-<p>If you'd rather start from a finished sound, open the <strong>Preset menu</strong>. There are 38 factory presets grouped by amp, including a bass preset for every amp.</p>
+<p>Choose the one closest to the style of the song, then press its <strong>Classic Tone</strong> button. That loads the amp's sweet spot with a matched cabinet. It's the fastest way to hear what each amp is about, and because the amps are level-matched, flicking between them won't fool you with a volume jump. Want to try an open-standard A1 or A2 neural capture or run two amps in stereo? Click <strong>.NAM</strong> on the amp bar or <strong>DUAL AMP</strong> above the amp head. On Chime 30, Black Panel and Hot 20 you can also try opt-in <strong>CIRCUIT PRO</strong>.</p>
+<p>Click the preset name to browse 103 factory sounds by amp, style and gain. Search for <strong>Swamp Pulse</strong> to try Black Panel tremolo. Click the star to put it in <strong>Favs</strong>, or choose <strong>Bass</strong> to see bass presets for all eight amps.</p>
+
+<h2 id="rust-in-the-machine">Play the Rust in the Machine guitars</h2>
+<p>Click the preset name and select <strong>Rust in the Machine</strong>. Play a low chord with <strong>Rust Machine Rhythm</strong>, then switch to <strong>Rust Machine Original</strong> to hear the earlier Liquid 100 voicing and the single-mic cabinet capture. FigAMP includes the capture. For the lead, try a sustained note with <strong>Rust Machine Bends</strong> and listen for the slow phaser.</p>
+<p>Leave <strong>Match song levels</strong> off to keep your input and output settings. To use the recorded levels, turn your monitors down, unlock the sections and check the box before each selection. Bends adds 7.1 dB of input gain. <a href="/#rust-in-the-machine">See the FigAMP preset drawer</a>.</p>
+<h2 id="vibroverb" style="scroll-margin-top:96px">Get the Black Panel Vibroverb sound</h2>
+<p><a href="/#new35">Listen to the four versions of the riff</a>. Start with <strong>Black Panel → Classic Tone</strong>. Turn off Gate, Delay and Post FX reverb so you can hear the amp on its own.</p>
+<ol>
+  <li>Leave FET and Tremolo off. Turn the amp’s <strong>Reverb</strong> to <strong>4.3</strong>. Play a short chord and mute the strings to hear the spring trail off.</li>
+  <li>Switch <strong>Tremolo</strong> on. Set <strong>Speed</strong> to <strong>4.2 Hz</strong> and <strong>Intensity</strong> to <strong>6.5</strong>. The tremolo pulses the spring return too.</li>
+  <li>Turn on <strong>FET</strong> beside Bright and play the same chord harder. The boost feeds the first tube. Lower Output if you want to compare at the same volume.</li>
+</ol>
+<p>To keep the spring without the pulse, switch Tremolo off. To keep the pulse without the spring, turn Reverb to zero.</p>
+
+<div class="listen-panel online" id="nam-routing" role="region" aria-labelledby="nam-routing-heading">
+  <h2 id="nam-routing-heading">Can I use a cabinet with A1 and A2 NAM captures?</h2>
+  <p>Yes. Check what the capture contains before choosing a cabinet. FigAMP plays compatible A1 and A2 <strong>.nam</strong> files. You train the model separately.</p>
+  <ol>
+    <li><strong>Amp only.</strong> Switch CAB on. Start with one cabinet or impulse response and listen to a chord before you blend a second one.</li>
+    <li><strong>Full rig or an IR capture.</strong> Leave CAB off if the speaker sound is already in the file. FigAMP bypasses the cabinet for recognized full-rig and IR captures. A second cabinet can make the part sound muffled.</li>
+  </ol>
+  <p>Click <strong>.NAM</strong> on the amp bar, then <strong>Load .NAM…</strong>. If the file’s name is unclear, check the capture notes and compare CAB off and on at the same volume. A1 or A2 alone won’t tell you which cabinet path to use.</p>
+  <p class="listen-credit">Fig Pro Audio · Tested with version 3.4.0 of FigAMP · Checked <time datetime="2026-12-20">20 December 2026</time></p>
+  <div class="listen-links"><a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figamp">Try FigAMP for 14 days</a><a href="/#nam">See the .NAM amp head</a></div>
+</div>
+<h3>Capture controls</h3>
+<p>FigAMP 3.5.1 supports Neural Amp Modeler v0.5.x through v0.7.0 files, including A2 Full and A2 Lite slimmable captures.</p>
+<ul>
+<li><strong>Switch A2 tiers live:</strong> for slimmable A2 captures, click <strong>A2 FULL</strong> or <strong>A2 LITE</strong> (or pick from the tier menu) right on the amp head without reloading. Your tier choice saves with your session, user presets, A/B compare and Undo/Redo.</li>
+<li><strong>Shape the capture:</strong> see the loaded filename on the nameplate and faceplate, dial <strong>Input Drive</strong> (−12 to +12 dB), tweak the neutral-centered <strong>Bass / Middle / Treble</strong> 3-band EQ, and balance level with <strong>Output</strong> (−18 to +18 dB).</li>
+<li><strong>Smart loudness &amp; cab routing:</strong> leave <strong>NORM</strong> on to match embedded capture loudness metadata automatically. Full-rig and IR captures bypass FigAMP’s cabinet automatically; flip <strong>CAB</strong> on for amp-only captures to use FigAMP’s Dual Cabinet &amp; IR Blender.</li>
+<li><strong>Combine with the whole rig:</strong> put FigAMP’s PRE pedals in front, blend two IRs after, sculpt with the 7-band EQ and Post FX, reamp a 30-second DI loop hands-free, or turn on <strong>DUAL AMP</strong> to run your <strong>.NAM</strong> capture on Left alongside any of the eight modeled amps on Right.</li>
+</ul>
 <h2>Play it, then adjust</h2>
+<p>With A selected, click <strong>A→B</strong>, then switch to B. Change one thing and play the same riff. Switch back to A to hear the difference. Use Undo or Redo to step through your changes.</p>
 <p>The amps respond to how hard you play. Dig in and they bloom and squish, roll your guitar's volume back and they clean up. Before you reach for a knob, try changing your picking and guitar volume; a lot of tone lives in your hands.</p>
 <p>When you do adjust, a few habits help:</p>
 <ul>
 <li><strong>Gain a little lower than feels perfect.</strong> It almost always sounds heavier once the band is playing. Our guide to <a href="/guides/amp-sim-tone-for-the-mix/">dialling an amp sim for the mix</a> explains why.</li>
-<li><strong>Try the console preamps.</strong> Brit 73, NY 312, Brit 4K and London A sit in front of the amp and each colour the guitar differently before it hits the gain stages.</li>
-<li><strong>Use the compressor pedal for even picking.</strong> Switch it on, raise Sustain for longer notes, and use Level to set how hard it hits the amp (5 is about unity). Factory presets leave it off.</li>
-<li><strong>Move the mic, or load your own cab.</strong> The cabinet section has eighteen guitar cabinets, two bass cabinets and a mic position control. Click <strong>Load IR…</strong> to use your own impulse response .wav file.</li>
+<li><strong>Try the pre-amp pedals and console preamps.</strong> On PRE, combine Studio Comp (with Opto 2A), Inductor Wah (Expression, Envelope or LFO), Wall Fuzz, 3-mode Overdrive/Boost (Green 808, Gold Drive, Studio Boost + Tight), Phase 4-Stage and four console preamps (Brit 73, NY 312, Brit 4K and London A).</li>
+<li><strong>Blend two cabs or IRs.</strong> On CAB, pick a primary cabinet or custom WAV/AIFF IR in Slot A, add a second cab or IR in Slot B with A↔B Blend and 0–2 ms phase alignment, and tame lows or fizz with Low Cut and High Cut. Lock the Cab/IR padlock to keep your favorite IR across presets.</li>
+<li><strong>Practice hands-free.</strong> Click <strong>PRACTICE</strong> to loop a 30-second pre-amp DI riff while you tweak amps and cabs, turn on the metronome or play along with a backing track. Use <strong>0 ST</strong> to transpose ±12 semitones without retuning, and right-click any control for <strong>MIDI Learn</strong>.</li>
 <li><strong>Turn on the noise gate for high gain</strong> so the gaps between phrases stay quiet.</li>
 </ul>
 <h2>Add space, then decide on width</h2>
-<p>FigAMP has a tempo-synced <strong>Delay</strong> with warm, darkening repeats and ping-pong, a <strong>Room</strong> that goes from a small studio to a big hall, <strong>Stereo Shift</strong>, a detune doubler for wide rhythm parts, and since 2.0 <strong>FigChorus</strong> and a <strong>Flanger</strong>. A <strong>Phaser</strong> sits in front of the amp, with a Light Phase switch for a slow, smooth sweep. They sound lovely on their own; in a full song, use less than you think.</p>
+<p>On POST FX, switch on Reverb and choose <strong>Studio Room</strong> for natural early reflections, <strong>Vintage Spring</strong> for classic spring drip, <strong>Studio Plate</strong> for lush studio decay or <strong>Legacy Hall</strong> for the original FigAMP hall. Start with Mix low and shape brightness with Tone. Add a tempo-synced Delay for repeats, or use Stereo Shift to widen a rhythm part.</p>
 <p>The <strong>STEREO/MONO</strong> switch sets the width for the track. For a main rhythm part, a mono track recorded twice and panned left and right usually sounds bigger and clearer than one stereo patch. Like INPUT, STEREO/MONO is saved with your session rather than with presets.</p>
 <h2>Set the output with the VU meter</h2>
-<p>The needle VU meter shows the level leaving FigAMP. Aim for around 0 VU on normal playing and use the <strong>OUTPUT</strong> knob to get there. That leaves your DAW's fader near where it started and gives any plugins after FigAMP a sensible level to work with.</p>
+<p>The VU meter shows the level leaving FigAMP. Aim for around 0 VU on normal playing and use the <strong>OUTPUT</strong> knob to get there. That leaves your DAW's fader near where it started and gives any plugins after FigAMP a sensible level to work with.</p>
 <h2>Save your sound</h2>
-<p>When you've got something you like, open the Preset menu and choose <strong>Save preset…</strong>. Give it a name and it appears under <strong>My presets</strong>, in the plugin and the standalone app alike. Presets are small files you can back up or copy to another computer; the <a href="/support.html">Support page</a> lists where they live on Mac and Windows.</p>
+<p>Click the preset name, choose <strong>Save</strong> and give the sound a name. Find it again under <strong>Mine</strong>. To take it to another computer, select <strong>Export</strong>, then open the .figamp file with <strong>Import</strong> on the other machine. See <a href="/support.html">Support</a> for file locations and how to include a cabinet impulse response.</p>
 <h2>Playing bass through FigAMP</h2>
 <p>Turn on <strong>Bass Mode</strong> (next to the Bright switch) so a bass guitar's deepest notes get through every amp and cabinet, pick the 4x10 or 1x15 bass cabinet, and turn up <strong>Blend</strong> to mix your clean DI back in under the amp. Around 40 to 60% is a good start. FigAMP lines the two up in time and polarity for you. Every amp has a bass preset to start from, and the <a href="/guides/record-bass-di-and-amp-at-home/">bass DI and amp guide</a> goes further.</p>
 <h2>Where to go next</h2>
-<p>FigAMP works well with the other Fig plugins: <a href="/guides/getting-started-with-figguteq/">FigGutEQ</a> in front of it or after it to shape the guitar, and <a href="/guides/getting-started-with-figverb/">FigVERB</a> after it for a real hall, plate or chamber behind your amp. One Fig Pro Audio account activates them all. When you're ready to keep FigAMP, click <strong>Buy / Activate</strong> in the top right of the plugin, or <a href="https://aldana-consulting-llc.moonbase.sh/buy/figamp">buy it here</a>.</p>
+<p>FigAMP works well with the other Fig plugins: <a href="/guides/getting-started-with-figguteq/">FigGutEQ</a> in front of it or after it to shape the guitar, and <a href="/guides/getting-started-with-figverb/">FigVERB</a> after it for a real hall, plate or chamber behind your amp. One Fig Pro Audio account activates them all. When you're ready to keep FigAMP, click <strong>Buy / Activate</strong> at the bottom of FigAMP, or <a href="https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&amp;utm_medium=guide&amp;utm_campaign=figamp_site&amp;utm_content=getting_started_with_figamp_lesson">buy it here</a>.</p>
 <p class="fpa-related"><strong>Related guides:</strong> <a href="/guides/clean-di-guitar-signal/">How to record a clean DI guitar signal</a> · <a href="/guides/amp-sim-tone-for-the-mix/">How to dial an amp sim for the mix, not for solo</a> · <a href="/guides/getting-started-with-figguteq/">How to get started with FigGutEQ</a></p>
 </article>
 </main>
 <footer>
 <div class="wrap">
 <div>© 2026 Fig Pro Audio · Aldana Consulting LLC</div>
-<div><a href="/why.html">Why FigAMP</a> · <a href="/figguteq.html">FigGutEQ</a> · <a href="/figstrip.html">FigSTRIP</a> · <a href="/figtecheq.html">FigTECH EQ</a> · <a href="/figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="/support.html">Support</a> · <a href="/faq.html">FAQ</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
+<div><a href="/why.html">Why FigAMP</a> · <a href="/figguteq.html">FigGutEQ</a> · <a href="/figstrip.html">FigSTRIP</a> · <a href="/figtecheq.html">FigTECH EQ</a> · <a href="/figonseteq.html">FigOnset EQ</a> · <a href="/figmeridian.html">FigMeridian</a> · <a href="/figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="/support.html">Support</a> · <a href="/faq.html">FAQ</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
 </div>
 <div class="wrap" style="margin-top:12px;font-size:12px">All product names are Fig Pro Audio originals. FigAMP models classic amplifier styles and isn't affiliated with or endorsed by any amplifier or console maker.</div>
 </footer>
-<script src="/chat.js" defer></script>
-<script src="/nav.js" defer></script>
+<script src="/store.js?v=22acf5f926" defer></script>
+<script src="/chat.js?v=c9fee423b5" defer></script>
+<script src="/nav.js?v=72797b22a6" defer></script>
+<script src="/audio-demos.js?v=94025d257e" defer></script>
 </body>
 </html>
