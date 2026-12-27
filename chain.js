@@ -10,9 +10,9 @@
   var TRY = "https://aldana-consulting-llc.moonbase.sh/download/";
   var UNITS = [
     { id: "gut", name: "FigGutEQ", role: "Guitar EQ", page: "figguteq.html", slug: "figguteq", price: "Free", free: true, freeLabel: "Download free" },
-    { id: "amp", name: "FigAMP", role: "Amp, cab and pedals", page: "/", slug: "figamp", price: "$49", was: "$99" },
-    { id: "strip", name: "FigSTRIP", role: "Channel strip", page: "figstrip.html", slug: "figstrip", price: "$39", was: "$79" },
-    { id: "tech", name: "FigTECH EQ", role: "Tube program EQ", page: "figtecheq.html", slug: "figtecheq", price: "$49", was: "$99" },
+    { id: "amp", name: "FigAMP", role: "Amp, cab and pedals", page: "/", slug: "figamp", price: "$49" },
+    { id: "strip", name: "FigSTRIP", role: "Channel strip", page: "figstrip.html", slug: "figstrip", price: "$39" },
+    { id: "tech", name: "FigTECH EQ", role: "Tube program EQ", page: "figtecheq.html", slug: "figtecheq", price: "$49" },
     { id: "verb", name: "FigVERB", role: "Guitar reverb", page: "figverb.html", slug: "figverb", price: "Free", free: true, freeLabel: "Download free" }
   ];
   var RIFFS = {
@@ -386,10 +386,7 @@
       var name = el("a", null, u.name);
       name.href = u.page;
       item.appendChild(name);
-      var p = el("span", "rig-get-price");
-      if (u.was) { var s = el("s", "was", u.was); p.appendChild(s); p.appendChild(document.createTextNode(" ")); }
-      p.appendChild(document.createTextNode(u.price));
-      item.appendChild(p);
+      item.appendChild(el("span", "rig-get-price", u.price));
       if (!u.free) {
         var buy = el("a", "rig-get-buy", "Buy");
         buy.href = window.FigStore.checkout(u.slug, "chain", "rig");

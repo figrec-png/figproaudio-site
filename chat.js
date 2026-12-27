@@ -14,7 +14,7 @@
   var P = {
     figamp: {
       name: "FigAMP", role: "Guitar amp", page: "./", img: "img/figamp-3.5.2.jpg",
-      price: 49, msrp: 99, priceNote: "On sale", mac: true, win: true,
+      price: 49, mac: true, win: true,
       line: "FigAMP 3.5.2 lets you loop your rhythm, change amps for the lead and set each level separately. Black Panel includes spring reverb, adjustable tremolo and an FET boost. It has eight amps, official A1 & A2 .nam capture playback (with A2 Full/Lite switching on a boutique tube .NAM head), Dual-Amp stereo, 20 dual-blend cabinets, 103 presets, Overdrive, Wah, four reverbs, Practice Studio, Transpose and MIDI Learn.",
       install: { mac: "run the installer, FigAMP-3.5.2-Mac.pkg. It's signed and notarized, asks for your Mac password and puts the Audio Unit, VST3 and standalone app in the right places.",
         win: "run FigAMP-3.5.2-Windows-Setup.exe. The Windows installer is unsigned, so SmartScreen may show a warning. It installs the VST3 into C:\\Program Files\\Common Files\\VST3 and the standalone app into Program Files, with a Start menu entry and an uninstaller. No extra Microsoft runtime is needed." },
@@ -32,7 +32,7 @@
     },
     figstrip: {
       name: "FigSTRIP", role: "Channel strip", page: "figstrip.html", img: "img/figstrip-channel-1.3.0.png", tall: true,
-      price: 39, msrp: 79, priceNote: "Launch price", mac: true, win: true,
+      price: 39, mac: true, win: true,
       line: "FigSTRIP 1.3.0 combines six sections in any order with a Bus compressor, 100 presets, linear-phase Bass Mono and a final limiter. Try every feature free for 14 days.",
       install: { mac: "run the FigSTRIP Mac installer (.pkg). It's signed and notarized, asks for your Mac password and installs the Audio Unit, VST3 and standalone app.",
         win: "run the unsigned FigSTRIP Windows setup. It installs FigSTRIP.vst3 into C:\\Program Files\\Common Files\\VST3 and the standalone app, with an uninstaller." },
@@ -41,7 +41,7 @@
     },
     figtecheq: {
       name: "FigTECH EQ", role: "Tube program EQ", page: "figtecheq.html", img: "img/figtecheq-1.3.0.png",
-      price: 49, msrp: 99, priceNote: "Introductory price", mac: true, win: true,
+      price: 49, mac: true, win: true,
       line: "Two tube program EQs with three mid bands, high-pass and low-pass filters, level matching and 150 presets. Choose Link, Dual or Mid-Side.",
       install: { mac: "run FigTECH-EQ-1.3.0-Mac.pkg. It's signed and notarized. Its Customize page lists the Audio Unit, VST3 and CLAP plugins and the standalone app, all ticked, so untick any you don't want.",
         win: "run FigTECH-EQ-1.3.0-Windows-Setup.exe. The Windows installer is unsigned, so Windows may display a warning. It installs the VST3 and CLAP plugins and the standalone app, each optional, with an uninstaller." },
@@ -51,7 +51,7 @@
     figonseteq: {
       name: "FigOnset EQ", role: "Attack and Body EQ", page: "figonseteq.html", img: "img/figonseteq-rust-piston-1.4.4.png",
       offer: "split", get price() { return window.FigStore.active(this.offer) ? 49 : 99; },
-      msrp: 99, mac: true, win: true,
+      then: 99, mac: true, win: true,
       line: "In FigOnset EQ 1.4.4, the Onset Engine gives Attack and Body separate EQ curves. You get eight bands, spectral dynamics and 125 factory presets plus Init. Five track settings come from Rust in the Machine.",
       install: { mac: "open the signed and notarized installer FigOnsetEQ-1.4.4-Mac.pkg. Choose AU or VST3 under Customize.",
         win: "use the FigOnsetEQ-1.4.4-Windows-Setup.exe x64 VST3 installer. It is unsigned and Windows may show a SmartScreen warning." },
@@ -61,7 +61,7 @@
     figmeridian: {
       name: "FigMeridian", role: "Two-layer synthesizer", page: "figmeridian.html", img: "img/figmeridian-tine-heritage-2.1.0.png",
       offer: "meridian", get price() { return window.FigStore.active(this.offer) ? 49 : 99; },
-      msrp: 99, mac: true, win: true,
+      then: 99, mac: true, win: true,
       line: "FigMeridian 2.1.0 opens in Heritage. Search for Tine Piano or Vintage Poly in Terra to find the ten new sounds. Play the 16 pads in Pulse Grid, preview 374 sounds in Terra or open Classic to edit both layers. In Terra, choose Return to restore your edits or Keep to use the new sound. Switching views also keeps it.",
       install: { mac: "open the signed and notarized FigMeridian-2.1.0-Mac.pkg installer. Choose AU, VST3 or standalone under Customize.",
         win: "use the FigMeridian-2.1.0-Windows-Setup.exe x64 VST3 and standalone installer. It is unsigned and Windows may show a SmartScreen warning." },
@@ -70,7 +70,7 @@
     },
     figecho: {
       name: "FigEcho", role: "Stereo tape echo", page: "figecho.html", img: "img/figecho-2.1.2.png",
-      price: 39, msrp: 39, mac: true, win: true,
+      price: 39, mac: true, win: true,
       line: "FigEcho 2.1.2 includes 72 factory presets. Try Memphis Tape Slap for one short repeat or Wide Stereo Ping-Pong for echoes that move left and right. Use Duck to keep your playing clear.",
       install: { mac: "open the signed and notarized FigEcho-2.1.2-Mac.pkg installer. Choose Customize for AU, VST3 or standalone.",
         win: "use FigEcho-2.1.2-Windows-Setup.exe for VST3 and standalone. The installer is unsigned and SmartScreen may show a warning." },
@@ -347,10 +347,9 @@
   // ---------- UI ----------
   function priceText(p) {
     if (!p.price) return "Free";
-    if (p.price === p.msrp) return "$" + p.price;
-    if (p.offer) return "$" + p.price + " until " + window.FigStore.deadline(p.offer) +
-      ", then $" + p.msrp + ". Prior paid customers can sign in with their purchase email for $39 until then.";
-    return "$" + p.price + " (MSRP $" + p.msrp + ", " + p.priceNote.toLowerCase() + ")";
+    if (!p.offer || p.price === p.then) return "$" + p.price;
+    return "$" + p.price + " until " + window.FigStore.deadline(p.offer) +
+      ", then $" + p.then + ". Prior paid customers can sign in with their purchase email for $39 until then.";
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
@@ -406,7 +405,7 @@
   function save() {
     // keep the conversation as you move between pages (this browser tab only)
     while (log.children.length > 40) log.removeChild(log.firstChild);
-    store.set("fb-log-2", log.innerHTML, true);
+    store.set("fb-log-3", log.innerHTML, true);
   }
   function scroll() { log.scrollTop = log.scrollHeight; }
 
@@ -434,7 +433,7 @@
 
   function card(id, why, step, intent) {
     var p = P[id];
-    var price = p.price ? '<span class="fb-price">$' + p.price + '</span>' + (p.price < p.msrp ? ' <s>$' + p.msrp + '</s>' : '') : '<span class="fb-price">Free</span>';
+    var price = '<span class="fb-price">' + (p.price ? "$" + p.price : "Free") + "</span>";
     var btns = p.price
       ? '<a class="fb-btn fb-btn-try" href="' + p.trial + '">Try free 14 days</a><a class="fb-btn fb-btn-buy" href="' + esc(window.FigStore.checkout(id, intent ? "finder" : "help", intent || "card")) + '">Buy $' + p.price + "</a>"
       : '<a class="fb-btn fb-btn-buy" href="' + p.trial + '">Download free</a>';
@@ -681,7 +680,7 @@
   }
 
   // ---------- Restore the conversation from the last page ----------
-  var saved = store.get("fb-log-2", true);
+  var saved = store.get("fb-log-3", true);
   // Conversation cards can survive a page change or an offer deadline.
   function refreshPrices() {
     log.querySelectorAll("[data-prices]").forEach(function (answer) {
@@ -691,8 +690,6 @@
       var p = P[card.dataset.product];
       card.querySelector(".fb-price").textContent = "$" + p.price;
       card.querySelector(".fb-btn-buy").textContent = "Buy $" + p.price;
-      var oldPrice = card.querySelector(".fb-cost s");
-      if (oldPrice) oldPrice.hidden = p.price === p.msrp;
     });
   }
   document.addEventListener("fig:prices", refreshPrices);

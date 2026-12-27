@@ -205,8 +205,6 @@ ul.ticks li::before { content: ""; position: absolute; left: 5px; top: 19px; wid
 .buy::after { content: ""; position: absolute; inset: 0; z-index: -1;
   background: radial-gradient(ellipse 55% 70% at 50% 45%, rgba(13, 10, 8, 0.92), rgba(13, 10, 8, 0.72) 70%, rgba(13, 10, 8, 0.58)); }
 .buy .price { font-family: var(--display); font-size: 64px; font-weight: 600; margin: 8px 0 4px; line-height: 1.1; }
-.buy .price .was { font-family: var(--sans); font-size: 24px; font-weight: 600; color: var(--muted); margin-right: 12px; }
-.was { opacity: 0.75; font-weight: 500; }
 .sale { display: inline-block; margin-top: 6px; padding: 5px 13px; border-radius: 999px; background: var(--plum); color: #fff;
   font-size: 14px; font-weight: 700;
   box-shadow: 0 0 22px color-mix(in srgb, var(--plum) 55%, transparent); }
@@ -215,7 +213,6 @@ ul.ticks li::before { content: ""; position: absolute; left: 5px; top: 19px; wid
 .buy-also-text { color: var(--muted); }
 .buy-also-text strong { color: var(--text); }
 .buy-also-price { display: block; margin-top: 6px; font-size: 24px; font-weight: 700; color: var(--text); }
-.buy-also-price .was { font-size: 16px; color: var(--muted); margin-right: 8px; }
 .buy-also .ctas { margin-top: 18px; }
 
 .specs { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
@@ -459,7 +456,6 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 720px; font-s
   border-radius: 999px; background: var(--panel); font-size: 14px; }
 .rig-get-item > a:first-child { color: var(--text); font-weight: 700; text-decoration: none; }
 .rig-get-price { color: var(--gold); font-weight: 700; }
-.rig-get-price .was { color: var(--muted); font-weight: 400; }
 .rig-get-buy, .rig-get-try { padding: 3px 10px; border-radius: 999px; text-decoration: none; font-size: 14px; font-weight: 600; }
 .rig-get-buy { background: var(--gold); color: #1a1408; }
 .rig-get-try { border: 1px solid var(--line); color: var(--text); }

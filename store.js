@@ -35,10 +35,10 @@
 
   function showOffer(key, promo) {
     document.querySelectorAll("[data-" + key + "-price]").forEach(function (el) {
-      el.innerHTML = promo ? ' · <s class="was">$99</s> $49' : " · $99";
+      el.textContent = promo ? " · $49" : " · $99";
     });
     document.querySelectorAll("[data-" + key + "-total]").forEach(function (el) {
-      el.innerHTML = promo ? '<s class="was">MSRP $99</s> $49' : "$99";
+      el.textContent = promo ? "$49" : "$99";
     });
     document.querySelectorAll("[data-" + key + "-sale], [data-" + key + "-offer]").forEach(function (el) {
       el.hidden = !promo;

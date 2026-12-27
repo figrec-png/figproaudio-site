@@ -14,7 +14,6 @@
       "ends": "bypass"
     },
     "priceUSD": 49,
-    "msrpUSD": 99,
     "launch": null,
     "verified": "2026-12-26",
     "source": "https://figproaudio.com/",
@@ -36,7 +35,6 @@
       "timeLimit": null
     },
     "priceUSD": 0,
-    "msrpUSD": null,
     "launch": null,
     "verified": "2026-12-20",
     "source": "https://figproaudio.com/figguteq.html",
@@ -58,7 +56,6 @@
       "timeLimit": null
     },
     "priceUSD": 0,
-    "msrpUSD": null,
     "launch": null,
     "verified": "2026-12-20",
     "source": "https://figproaudio.com/figverb.html",
@@ -80,7 +77,6 @@
       "ends": "bypass"
     },
     "priceUSD": 39,
-    "msrpUSD": 79,
     "launch": null,
     "verified": "2026-12-20",
     "source": "https://figproaudio.com/figstrip.html",
@@ -102,7 +98,6 @@
       "ends": "two seconds of silence every 45 seconds"
     },
     "priceUSD": 49,
-    "msrpUSD": 99,
     "launch": null,
     "verified": "2026-12-20",
     "source": "https://figproaudio.com/figtecheq.html",
@@ -124,11 +119,11 @@
       "ends": "bypass"
     },
     "priceUSD": 49,
-    "msrpUSD": 99,
     "launch": {
       "key": "split",
       "from": "2026-12-12T15:40:00-08:00",
       "until": "2027-01-11T15:40:00-08:00",
+      "thenUSD": 99,
       "previousBuyerUSD": 39,
       "eligibility": "Previous paid purchase. Sign in with the purchase email. Free downloads alone do not qualify."
     },
@@ -152,11 +147,11 @@
       "ends": "silence"
     },
     "priceUSD": 49,
-    "msrpUSD": 99,
     "launch": {
       "key": "meridian",
       "from": "2026-12-12T16:20:00-08:00",
       "until": "2027-01-11T16:20:00-08:00",
+      "thenUSD": 99,
       "previousBuyerUSD": 39,
       "eligibility": "Previous paid purchase. Sign in with the purchase email. Free downloads alone do not qualify."
     },
@@ -181,7 +176,6 @@
       "ends": "bypass"
     },
     "priceUSD": 39,
-    "msrpUSD": 39,
     "launch": null,
     "verified": "2026-12-27",
     "source": "https://figproaudio.com/figecho.html",

@@ -45,6 +45,9 @@ def check_public_copy(where, text):
     # Check the source too, so a byline in JSON-LD or alt text cannot slip through.
     # Credits name the brand, never a person.
     check(not re.search(r'\bAl\b', unescape(text)), where, 'credit Fig Pro Audio, not a person')
+    # Show the price people pay. No list prices, struck-out amounts or open-ended sale labels.
+    check(not re.search(r'\bMSRP\b|ListPrice|<(?:s|del|strike)[ >]|\bon sale\b|\bintroductory price\b', text, re.I),
+          where, 'show only the current price')
 
 
 def path_for(url):
@@ -105,9 +108,7 @@ def reader_text(url, doc):
             prefix = '#' * min(6, int(el.name[1]) + 1) + ' '
         el.insert_before('\n' + prefix)
         el.insert_after('\n')
-    # Strike-through pricing is ambiguous as plain text. Label both amounts.
-    text = re.sub(r'(?:MSRP )?(\$\d+) (\$\d+)', r'\2 (MSRP \1)', main.get_text())
-    lines = (clean(line) for line in text.splitlines())
+    lines = (clean(line) for line in main.get_text().splitlines())
     return '\n\n'.join(line for line in lines if line.strip('-#· '))
 
 
@@ -412,7 +413,6 @@ def check_release(slug, record, docs, summary, chat, store):
     version = record['version']
     count = record['presets']
     price = record['priceUSD']
-    msrp = record['msrpUSD']
     launch = record['launch']
     doc = docs[record['source']]
     guide = docs[SITE + 'guides/getting-started-with-' + record.get('pageSlug', slug) + '/']
@@ -421,7 +421,7 @@ def check_release(slug, record, docs, summary, chat, store):
         why = docs[SITE + 'why.html']
         check(f'{name} {version} · Guitar & Bass' in visible(why.select_one('.hero'))
               and f'{count} factory presets' in visible(why.main), 'Why FigAMP', 'release or preset count')
-        check(visible(why.select_one('.buy .price')) == f'MSRP ${msrp} ${price}'
+        check(visible(why.select_one('.buy .price')) == f'${price}'
               and why.select_one(f'.buy a[href="{record["distribution"]}"]'), 'Why FigAMP', 'price or download')
         images = [why.find(property='og:image')['content']]
         for img in why.select('main img'):
@@ -472,9 +472,7 @@ def check_release(slug, record, docs, summary, chat, store):
     price_faq = faq.find('h3', string='How much do Fig plugins cost?').find_next_sibling().text
     description = next(line for line in summary.splitlines() if line.startswith('- [' + name + ']'))
     card = chat.split('    ' + slug + ': {', 1)[1].split('\n    }', 1)[0]
-    discounted = price and price != msrp
-    expected = f'MSRP ${msrp} ${price}' if discounted else f'${price}'
-    check(visible(doc.select_one('.buy .price')) == expected, name, 'visible price')
+    check(visible(doc.select_one('.buy .price')) == f'${price}', name, 'visible price')
     check(data['name'] == name and data['softwareVersion'] == version, name, 'software version')
     check(data['url'] == record['source'] and data['downloadUrl'] == record['distribution'],
           name, 'software URL')
@@ -518,24 +516,22 @@ def check_release(slug, record, docs, summary, chat, store):
             check(endings[access['ends']] in copy, name, 'trial ending')
         check(f'{access["trialDays"]}-day' in hero and
               ('prepares' if 'editor' in access['starts'] else 'first load') in hero, name, 'trial start')
-        check(f'${price}' in hero and f'${price}' in description and f'${msrp}' in description,
-              name, 'buyer price')
-        check(f'msrp: {msrp},' in card, name, 'assistant list price')
+        check(f'${price}' in hero and f'${price}' in description, name, 'buyer price')
         if not launch:
-            faq_amount = f'${price} (MSRP ${msrp})' if discounted else f'${price}.'
-            check(f'{name} is {faq_amount}' in price_faq, name, 'FAQ price')
+            check(f'{name} is ${price}.' in price_faq, name, 'FAQ price')
     else:
         check(access['activation'] in hero and 'free account' in hero.lower() and
               access['activation'] in card and 'free' in description.lower(), name, 'free activation')
     if launch:
-        key, start, end = launch['key'], launch['from'], launch['until']
+        key, start, end, then = launch['key'], launch['from'], launch['until'], launch['thenUSD']
         expired = datetime.now(timezone.utc) >= datetime.fromisoformat(end)
         check(not expired, name, 'offer has expired, refresh static prices before publishing')
         check(offer.get('validFrom') == start and offer.get('validThrough') == end and
               f'{key}: {{ start: "{start}", end: "{end}" }}' in store, name, 'offer window')
-        check(f'each cost ${price} during launch, then ${msrp}' in price_faq and
-              f'data.offers.price = promo ? "{price}" : "{msrp}"' in store, name, 'launch pricing')
-        check(f'active(this.offer) ? {price} : {msrp}' in card, name, 'assistant launch price')
+        check(f'each cost ${price} during launch, then ${then}' in price_faq and
+              f'data.offers.price = promo ? "{price}" : "{then}"' in store, name, 'launch pricing')
+        check(f'active(this.offer) ? {price} : {then}' in card and f'then: {then},' in card and
+              f'then ${then}' in description, name, 'assistant or summary launch price')
         clock = datetime.fromisoformat(end).strftime('%I:%M %p').lstrip('0') + ' Pacific'
         for copy in (description, price_faq, hero):
             check(clock in copy and f'${launch["previousBuyerUSD"]}' in copy and
@@ -560,7 +556,7 @@ def main():
     check_public_copy('llms.txt', short)
     check_public_copy('chat.js', chat)
     check_public_copy('store.js', store)
-    check_public_copy('chat.js', chat)
+    check_public_copy('chain.js', (ROOT / 'chain.js').read_text())
     parts = [short.strip()]
     for url, doc in docs.items():
         check_public_copy(url, str(doc))
