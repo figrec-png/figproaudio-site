@@ -201,10 +201,17 @@ def check_metadata(url, doc):
 # Reference files checked against the plugin renders. Recheck the audio before
 # replacing a digest, even if the new file has the same format and filename.
 DEMO_FILES = {
-    '/audio/figecho-2.1.2/amp.mp3': 'e5714a8b811c118e27a24f38b65fed4786598dda274772386545a5e67c968d9f',
-    '/audio/figecho-2.1.2/memphis.mp3': 'd32baecdc825319cddeb9fa7598665a1e2311c5ff036afe75f573462de26c81a',
-    '/audio/figecho-2.1.2/velvet.mp3': 'c6b4f525d7467e3d110ccebdf8ae0decd4fafc8e4761780be7b7f07768ea7346',
-    '/audio/figecho-2.1.2/ping-pong.mp3': '9da8722a52477b6ad1e5a46060fdde01c5b43b40edff5a5650ba337471cf40da',
+    '/audio/figecho-2.1.2/clean-amp.mp3': '06c2df0098547582fc04daef0954afb775a1757609ab552801c0105e85af306b',
+    '/audio/figecho-2.1.2/clean-memphis.mp3': '7eb6205784e0f70fde7708fc9c91f963c002b13ba3b694cea888fec780e7592d',
+    '/audio/figecho-2.1.2/clean-velvet.mp3': '2e311fe21d8f8f2ffff2991ccd4d75134daab4dfb9904400c7493d3c9ca437ee',
+    '/audio/figecho-2.1.2/clean-ping-pong.mp3': 'ee577225b3360301c5b96cc862a763b7d2586010d25e9923d51528684201dae7',
+    '/audio/figecho-2.1.2/amp.mp3': 'd3ff31bb16c9613ff26091e0e2694cfc0ede5b49fcf3da04c8f0beebd09cd87a',
+    '/audio/figecho-2.1.2/memphis.mp3': '99ab07a82f2025e3a73887508b1e9080106111db04033c8e1b652569e45049af',
+    '/audio/figecho-2.1.2/velvet.mp3': 'f65da7b3b497b8ad0728901dd1ce569cdb143cc4ac6157088e9cda44f5e8d1b2',
+    '/audio/figecho-2.1.2/ping-pong.mp3': 'a1411abeb0f3920fa005739f2fdb1ad6e21168aeda7e07460ec4f41224e1fa55',
+    '/audio/figamp/chain/di.mp3': '0f6b0b3635d5711643f655871c064944fd8bcda7fe10944118452f7e18f3a5f6',
+    '/audio/figamp/chain/0000.mp3': '3900d4ae00a7d5438d1e6a86cd963a2c4713bf18c5677c3b190d7b4992bc332b',
+    '/audio/figamp/chain/1000.mp3': '28285744a4afa9d5365d03de8862c4ca94c0a55666776cb5460f06e8aff87eed',
     '/downloads/lessons/Short-Stops.figamp': '835d5cd01ae5aecdc24260cf01924fd3113eb6a0cc7edcfc06bebc581c426d14',
     '/downloads/lessons/Short-Stops-DI.wav': '9ad736d187974f5501fcc87f75398987d6667ccf5c55176b7ba9c75595be7027',
     '/downloads/lessons/Tape-Into-Glue-80BPM.wav': '255ab7a3a41ad17e67a0f23129fcd8c9a3c77571ac21377b2c4bdf56e6de010e',
@@ -292,15 +299,38 @@ def check_demos(docs, short, chat):
           and [b.get_text(strip=True) for b in solos] == ['Original', 'Attack', 'Body', 'Full EQ'],
           'FigOnset EQ', 'tuned guitar solos or labels')
     echo = docs[SITE + 'figecho.html']
-    takes = [path for path in DEMO_FILES if path.startswith('/audio/figecho-')]
-    check([b['data-src'] for b in echo.select('#listen .listen[data-riff="echo-stops"]')] == takes
-          and [a['href'] for a in echo.select('#listen noscript a')] == takes,
-          'FigEcho', 'preset comparisons or fallback')
-    for page in (docs[SITE], echo, docs[guides + 'getting-started-with-figecho/']):
-        check(page.select_one('script[src*="audio-demos.js"]')
-              and all(btn['data-src'] in takes for btn in page.select('.listen[data-riff="echo-stops"]'))
-              and page.select_one('.audition .listen[data-riff="echo-stops"]'),
-              'FigEcho', 'missing guitar comparison or player')
+    echo_guide = docs[guides + 'getting-started-with-figecho/']
+    root = '/audio/figecho-' + RELEASES['figecho']['version'] + '/'
+    sounds = ['amp', 'memphis', 'velvet', 'ping-pong']
+    clean = [root + 'clean-' + name + '.mp3' for name in sounds]
+    stops = [root + name + '.mp3' for name in sounds]
+    check(all(path in DEMO_FILES for path in clean + stops)
+          and [b['data-src'] for b in echo.select('#listen .listen[data-riff="echo-clean"]')] == clean
+          and [a['href'] for a in echo.select('#listen noscript a')] == clean
+          and [t.text for t in echo.select('#listen .t')] == ['0:45'] * len(clean),
+          'FigEcho', 'clean Singer comparison, durations or fallback')
+    for page in (docs[SITE], echo):
+        buttons = page.select('.audition .listen[data-riff="echo-clean"]')
+        check([b['data-src'] for b in buttons] == [clean[0], clean[-1]],
+              'FigEcho', 'clean riff preview')
+    guide_clips = echo_guide.select('.audition .listen[data-riff="echo-stops"]')
+    check([urlsplit(b['data-src']).path for b in guide_clips] == stops,
+          'FigEcho', 'Short Stops guide comparison')
+    reverb = docs[SITE + 'figverb.html']
+    check(reverb.select_one('.rig-board[data-clean-dir="/audio/figamp/chain/"]'),
+          'FigVERB', 'chain must use the pitch-corrected Singer takes')
+    presets = reverb.select('#presets .listen[data-riff="figverb120"]')
+    stereo = reverb.select('.listen[data-riff="verb-stereo"]')
+    check(len({b['data-src'] for b in presets}) == RELEASES['figverb']['presets'] + 1
+          and [Path(urlsplit(b['data-src']).path).stem for b in stereo] == ['stereo-0', 'stereo-100'],
+          'FigVERB', 'dry reference, preset previews or stereo comparison')
+    for page in (docs[SITE], echo, echo_guide, reverb):
+        check(page.select_one('script[src*="audio-demos.js"]'), page.title.text, 'missing player')
+    for button in guide_clips + reverb.select('.listen[data-src]'):
+        src = urlsplit(button['data-src'])
+        file = path_for(src.path)
+        check(file.is_file() and src.query == 'v=' + hashlib.sha256(file.read_bytes()).hexdigest()[:10],
+              src.path, 'stale demo cache key')
     meridian = docs[SITE + 'figmeridian.html']
     keyboards = [path for path in DEMO_FILES if path.startswith('/audio/figmeridian/keyboards/')]
     buttons = meridian.select('#keyboards .listen[data-riff="meridian-keyboards"]')
