@@ -49,12 +49,12 @@
       formats: "Mac: macOS 12 or later, Apple Silicon or Intel, Audio Unit, VST3, CLAP and standalone. Windows: 10 or 11, 64-bit, VST3, CLAP and standalone."
     },
     figspliteq: {
-      name: "FigOnset EQ", role: "Transient and tonal EQ", page: "figonseteq.html", img: "img/figonseteq-rust-piston-1.4.2.png",
+      name: "FigOnset EQ", role: "Attack and Body EQ", page: "figonseteq.html", img: "img/figonseteq-rust-piston-1.4.3.png",
       offer: "split", get price() { return window.FigStore.active(this.offer) ? 49 : 99; },
       msrp: 99, mac: true, win: true,
-      line: "FigOnset EQ 1.4.2 gives attack and sustain separate EQ curves, with eight bands, spectral dynamics and 125 factory presets plus Init. Five track settings come from Rust in the Machine.",
-      install: { mac: "open the signed and notarized installer FigOnsetEQ-1.4.2-Mac.pkg. Choose AU or VST3 under Customize.",
-        win: "use the FigOnsetEQ-1.4.2-Windows-Setup.exe x64 VST3 installer. It is unsigned and Windows may show a SmartScreen warning." },
+      line: "In FigOnset EQ 1.4.3, the Onset Engine gives Attack and Body separate EQ curves. You get eight bands, spectral dynamics and 125 factory presets plus Init. Five track settings come from Rust in the Machine.",
+      install: { mac: "open the signed and notarized installer FigOnsetEQ-1.4.3-Mac.pkg. Choose AU or VST3 under Customize.",
+        win: "use the FigOnsetEQ-1.4.3-Windows-Setup.exe x64 VST3 installer. It is unsigned and Windows may show a SmartScreen warning." },
       activate: "click TRIAL or choose Activate license in FigOnset EQ settings",
       formats: "AU and VST3 for macOS 12 or later on Apple silicon or Intel. VST3 on Windows x64."
     },
@@ -104,7 +104,7 @@
       guide: ["guides/amp-sim-tone-for-the-mix/", "Make an amp sim tone sit in the mix"] },
     mixing: { label: "Mixing every track", title: "A recording chain on every track",
       chain: [["figstrip", "Mix vocals, drums, bass, guitar and keys with a preamp, filters, compressor and gate, two EQs and tape. Pick from 100 presets."],
-              ["figspliteq", "Treat attack and sustain separately on drums, bass and vocals."],
+              ["figspliteq", "Treat Attack and Body separately on drums, bass and vocals."],
               ["figtecheq", "Broad, musical tube EQ moves on kick, bass, vocals and buses, including the low boost and cut trick."]],
       guide: ["guides/getting-started-with-figstrip/", "Getting started with FigSTRIP"] },
     master: { label: "Mix bus and mastering", title: "Glue and polish on the mix bus",
@@ -189,13 +189,16 @@
     { id: "refund", label: "Refunds",
       keys: ["refund", "money back", "return", "cancel"],
       answer: function () { return "Purchases are final, because every paid plugin has a fully featured 14-day trial as the evaluation period. Please run the trial on the computer and DAW you plan to use before you buy. If something you bought won't install, activate or run on a supported system, email " + mail + " and we'll work with you to get it running. Details are in our <a href=\"" + url("terms.html") + "\">terms</a>."; } },
+    { id: "onset-engine", label: "What do Attack and Body do?",
+      keys: ["onset engine", "attack and body", "solo attack", "solo body", "split engine", "transient and tonal"],
+      answer: function () { return 'In FigOnset EQ, the gold Attack curve shapes the first hit and the blue Body curve shapes the sound that rings out. In the Onset Engine, try Solo Attack and Solo Body one at a time. <a href="' + url("/figonseteq.html#listen") + '">Hear the difference on guitar</a>.'; } },
     { id: "meridian-keyboards", label: "Find the electric piano and vintage synths",
       keys: ["electric piano", "tine piano", "stage 73", "vintage poly", "amber brass", "dusk strings", "keyboard presets"],
       answer: function () { return 'In FigMeridian, open Terra and search Library for Tine Piano. Select Stage 73 for a warm electric piano, then choose Keep. Search for Vintage Poly for the synth sounds. <a href="' + url("/figmeridian.html#keyboards") + '">Hear Stage 73, Amber Brass and Dusk Strings</a>.'; } },
     { id: "rust-in-the-machine", label: "Find the Rust in the Machine presets",
       keys: ["rust in the machine", "rust machine", "song presets", "rust presets", "full bore", "wire rhythm", "pulse kick", "rust piston"],
       answer: function () {
-        return 'All 12 Rust in the Machine presets are built in.<br><a href="' + url("/#rust-in-the-machine") + '">FigAMP 3.5.2</a> · Choose the song in the drawer for Rust Machine Rhythm, Bends and Original.<br><a href="' + url("/figmeridian.html#rust-in-the-machine") + '">FigMeridian 2.1.0</a> · Search for the song in Terra for Rust Machine Bass, Brass, Stack and Kiln.<br><a href="' + url("/figonseteq.html#rust-in-the-machine") + '">FigOnset EQ 1.4.2</a> · Open Factory → Rust in the Machine for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Lower your monitors before using Match song levels.';
+        return 'All 12 Rust in the Machine presets are built in.<br><a href="' + url("/#rust-in-the-machine") + '">FigAMP 3.5.2</a> · Choose the song in the drawer for Rust Machine Rhythm, Bends and Original.<br><a href="' + url("/figmeridian.html#rust-in-the-machine") + '">FigMeridian 2.1.0</a> · Search for the song in Terra for Rust Machine Bass, Brass, Stack and Kiln.<br><a href="' + url("/figonseteq.html#rust-in-the-machine") + '">FigOnset EQ 1.4.3</a> · Open Factory → Rust in the Machine for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Lower your monitors before using Match song levels.';
       } },
     { id: "short-stops", label: "Get the Steel 50 Short Stops preset",
       keys: ["short stops", "short-stops", "steel 50 preset", "steel 50 settings", "download the steel 50", "import the steel 50", "dry guitar file"],
@@ -226,7 +229,7 @@
       answer: function () { return "In FigAMP, start on A. Click A→B to copy the sound, select B and try a change. Switch between A and B to compare. The arrow overwrites the other slot."; } },
     { id: "eq-compare", label: "Which Fig EQ should I use?",
       keys: ["which eq", "which fig eq", "compare eq", "compare the eq", "compare fig eq"],
-      answer: function () { return "Use FigGutEQ to shape guitar tone, FigOnset EQ to separate the attack from the sustain, or FigTECH EQ to work on the center and sides of a stereo mix. <a href=\"" + url("/guides/#compare-eqs") + "\">Compare the three EQs</a>."; } },
+      answer: function () { return "Use FigGutEQ to shape guitar tone, FigOnset EQ to shape Attack and Body separately, or FigTECH EQ to work on the center and sides of a stereo mix. <a href=\"" + url("/guides/#compare-eqs") + "\">Compare the three EQs</a>."; } },
     { id: "palm-mutes", label: "Where do I cut muddy palm mutes?",
       keys: ["palm mute", "palm-mute", "palm muting", "muddy guitar"],
       answer: function () { return "Try a small Bottom cut near 100 Hz in FigGutEQ before the amp. If the guitar loses weight, ease off. <a href=\"" + url("/guides/guitar-eq-frequency-chart/#palm-mutes") + "\">Hear what the Tight Low End preset changes</a>."; },
@@ -245,7 +248,7 @@
       cards: function () { return ["figstrip"]; } },
     { id: "bright-pick", label: "Can I brighten the pick without brightening the chord?",
       keys: ["brighten the pick", "pick attack alone", "brightening the chord", "pick without", "electric clean: sparkle"],
-      answer: function () { return "Yes. In FigOnset EQ, start flat and boost the transient band at 3 kHz. The full Sparkle preset also adds treble to the sustain. <a href=\"" + url("/figonseteq.html#listen") + "\">Hear the separate moves and the full preset</a>."; },
+      answer: function () { return "Yes. In FigOnset EQ, start flat and boost the gold Attack curve at 3 kHz. The full Sparkle preset also adds treble to Body. <a href=\"" + url("/figonseteq.html#listen") + "\">Hear the separate moves and the full preset</a>."; },
       cards: function () { return ["figspliteq"]; } },
     { id: "side-rumble", label: "How do I clear low rumble on the sides and keep the kick centered?",
       keys: ["side rumble", "low rumble", "rumble on the sides", "kick centered", "kick centred", "stereo rumble"],
@@ -296,7 +299,7 @@
       cards: function () { return ["figstrip"]; } },
     { id: "compare", label: "How do the plugins differ?",
       keys: ["difference", "differ", "compare", "versus", " vs ", "which eq", "both eq", "guteq or", "tech eq or", "which one"],
-      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigOnset EQ shapes attack and sustain with separate EQ curves.\n• FigMeridian is a two-layer synthesizer with 374 presets (including 187 industrial sounds and the 100-preset Horizon expansion).\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
+      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigOnset EQ shapes Attack and Body with separate EQ curves.\n• FigMeridian is a two-layer synthesizer with 374 presets (including 187 industrial sounds and the 100-preset Horizon expansion).\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
       intents: true },
     { id: "human", label: "Talk to a person",
       keys: ["human", "person", "contact", "email", "support", "help me", "agent", "talk", "someone"],
@@ -497,7 +500,7 @@
   function mentionedProduct(t) {
     var al = { figamp: ["figamp", "fig amp"], figguteq: ["figguteq", "gut eq", "guteq", "guitar eq"], figstrip: ["figstrip", "fig strip", "channel strip"],
       figmeridian: ["figmeridian", "fig meridian", "meridian", "synth", "arpeggiator", "fig meridium"],
-      figspliteq: ["figonset eq", "figonseteq", "fig onset eq", "fig onset", "onset eq", "figonset", "figspliteq", "figsplit eq", "figsplit", "fig split", "split eq", "transient eq", "tonal eq"],
+      figspliteq: ["figonset eq", "figonseteq", "fig onset eq", "fig onset", "onset eq", "figonset", "figspliteq", "figsplit eq", "figsplit", "fig split", "split eq", "attack and body", "onset engine", "transient eq", "tonal eq"],
       figtecheq: ["figtech", "fig tech", "tech eq", "tube eq", "program eq", "pultec"], figverb: ["figverb", "fig verb", "reverb"] };
     for (var id in al) for (var i = 0; i < al[id].length; i++) if (t.indexOf(al[id][i]) >= 0) return id;
     return null;

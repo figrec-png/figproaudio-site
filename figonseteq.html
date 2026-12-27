@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Transient and Tonal EQ Plugin for Mac &amp; Windows | FigOnset EQ</title>
-<meta name="description" content="Shape attack and sustain separately in FigOnset EQ 1.4.2. Try 125 factory presets, including five track settings from Rust in the Machine, free for 14 days.">
+<title>Attack and Body EQ Plugin for Mac &amp; Windows | FigOnset EQ</title>
+<meta name="description" content="Shape Attack and Body separately with the Onset Engine in FigOnset EQ 1.4.3. Try all 125 factory presets on Mac or Windows free for 14 days.">
 <link rel="canonical" href="https://figproaudio.com/figonseteq.html">
 <link rel="icon" type="image/png" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,9 +14,9 @@
 <link rel="stylesheet" href="chat.css?v=9599133eb2">
 <meta property="og:url" content="https://figproaudio.com/figonseteq.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Transient and Tonal EQ Plugin for Mac &amp; Windows | FigOnset EQ">
-<meta property="og:description" content="Shape attack and sustain separately in FigOnset EQ 1.4.2. Try 125 factory presets, including five track settings from Rust in the Machine, free for 14 days.">
-<meta property="og:image" content="https://figproaudio.com/img/figonseteq-rust-piston-1.4.2.png">
+<meta property="og:title" content="Attack and Body EQ Plugin for Mac &amp; Windows | FigOnset EQ">
+<meta property="og:description" content="Shape Attack and Body separately with the Onset Engine in FigOnset EQ 1.4.3. Try all 125 factory presets on Mac or Windows free for 14 days.">
+<meta property="og:image" content="https://figproaudio.com/img/figonseteq-rust-piston-1.4.3.png">
 <script id="split-software" type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -25,15 +25,15 @@
  "name": "FigOnset EQ",
  "alternateName": "FigSplitEQ",
  "url": "https://figproaudio.com/figonseteq.html",
- "description": "Shape attack and sustain separately in FigOnset EQ 1.4.2. Try 125 factory presets, including five track settings from Rust in the Machine, free for 14 days.",
+ "description": "Shape Attack and Body separately with the Onset Engine in FigOnset EQ 1.4.3. Try all 125 factory presets on Mac or Windows free for 14 days.",
  "applicationCategory": "MultimediaApplication",
  "applicationSubCategory": "Audio plugin (AU, VST3)",
  "operatingSystem": "macOS 12 or later, Windows x64",
- "softwareVersion": "1.4.2",
- "image": "https://figproaudio.com/img/figonseteq-rust-piston-1.4.2.png",
+ "softwareVersion": "1.4.3",
+ "image": "https://figproaudio.com/img/figonseteq-rust-piston-1.4.3.png",
  "featureList": [
-  "Eight EQ bands with separate transient and tonal gain",
-  "Hybrid multi-resolution split with pre-echo gate",
+  "Eight EQ bands with separate Attack and Body gain",
+  "Onset Engine with multi-resolution analysis and a pre-echo gate",
   "Analog, Natural and Linear phase modes with phase-aware Auto Gain",
   "Split Match, Spectral Dynamics and Collision View",
   "125 factory presets plus Init",
@@ -61,8 +61,8 @@
 .split-offer strong, .split-offer a { color: var(--gold-hi); }
 .split-solo { text-align: center; margin: 28px auto 0; }
 .split-solo .sub { margin: 0 auto 22px; }
-.split-solo button[data-src$="transient.mp3"] { color: var(--gold-hi); }
-.split-solo button[data-src$="tonal.mp3"] { color: #9dd6ff; }
+.split-solo button[data-src*="/transient.mp3"] { color: var(--gold-hi); }
+.split-solo button[data-src*="/tonal.mp3"] { color: #9dd6ff; }
 #controls, #listen, #whats-new, #buy { scroll-margin-top: 72px; }
 #controls .grid, #listen .grid { grid-template-columns: repeat(auto-fit, minmax(min(275px, 100%), 1fr)); }
 #whats-new .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -118,7 +118,7 @@
           <a href="figguteq.html"><img src="img/logos/figguteq-96.webp" width="34" height="34" alt=""><strong>FigGutEQ</strong><span>Free guitar EQ</span></a>
           <a href="figstrip.html"><img src="img/logos/figstrip-96.webp" width="34" height="34" alt=""><strong>FigSTRIP</strong><span>Channel strip</span></a>
           <a href="figtecheq.html"><img src="img/logos/figtecheq-96.webp" width="34" height="34" alt=""><strong>FigTECH EQ</strong><span>Tube program EQ</span></a>
-          <a href="figonseteq.html" aria-current="page"><img src="img/logos/figonseteq-96.png" width="34" height="34" alt=""><strong>FigOnset EQ</strong><span>Transient and tonal EQ</span></a>
+          <a href="figonseteq.html" aria-current="page"><img src="img/logos/figonseteq-96.png" width="34" height="34" alt=""><strong>FigOnset EQ</strong><span>Attack and Body EQ</span></a>
           <a href="figmeridian.html"><img src="img/logos/figmeridian-256.png" width="34" height="34" alt=""><strong>FigMeridian</strong><span>Two-layer synthesizer</span></a>
           <a href="figverb.html"><img src="img/logos/figverb-96.webp" width="34" height="34" alt=""><strong>FigVERB</strong><span>Free guitar reverb</span></a>
         </div>
@@ -135,9 +135,9 @@
 <section class="hero quick">
   <div class="wrap">
     <img class="plugin-logo" src="img/logos/figonseteq-256.png" srcset="img/logos/figonseteq-256.png 1x, img/logos/figonseteq-512.png 2x" width="132" height="132" alt="FigOnset EQ">
-    <h1>Shape the attack.<br><span>Keep the body.</span></h1>
-    <p class="lead"><strong>FigOnset EQ 1.4.2</strong> gives the pick and the ringing chord their own EQ curves. Bring out the pick without brightening the chord, or start with one of 125 factory presets.</p>
-    <div class="audition" role="group" aria-label="Compare the same clean guitar through FigOnset EQ"><button type="button" class="listen" data-riff="split-clean" data-src="audio/figspliteq/before.mp3" aria-label="Play Before on clean guitar"><span class="ico" aria-hidden="true"></span>Before</button><button type="button" class="listen" data-riff="split-clean" data-src="audio/figspliteq/sparkle.mp3" aria-label="Play After on clean guitar"><span class="ico" aria-hidden="true"></span>After</button></div>
+    <h1>Shape the Attack.<br><span>Keep the Body.</span></h1>
+    <p class="lead"><strong>FigOnset EQ 1.4.3</strong> gives the pick and the ringing chord their own EQ curves. Use the Onset Engine to hear each part on its own, or start with one of 125 factory presets.</p>
+    <div class="audition" role="group" aria-label="Compare the same clean guitar through FigOnset EQ"><button type="button" class="listen" data-riff="split-clean" data-src="audio/figspliteq/before.mp3?v=1.4.3" aria-label="Play Before on clean guitar"><span class="ico" aria-hidden="true"></span>Before</button><button type="button" class="listen" data-riff="split-clean" data-src="audio/figspliteq/sparkle.mp3?v=1.4.3" aria-label="Play After on clean guitar"><span class="ico" aria-hidden="true"></span>After</button></div>
     <div class="ctas">
       <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figspliteq">Download 14-day free trial</a>
       <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/buy/figspliteq?utm_source=figproaudio&amp;utm_medium=product&amp;utm_campaign=figspliteq_site&amp;utm_content=figspliteq_hero">Buy FigOnset EQ<span data-split-price> · <s class="was">$99</s> $49</span></a>
@@ -145,15 +145,15 @@
     <p class="split-offer" data-split-offer><strong>$49</strong> until <time datetime="2027-01-11T15:40:00-08:00">January 11, 2027 at 3:40 PM Pacific</time>, then $99. Already bought a paid Fig Pro Audio plugin? Sign in at checkout with your purchase email for <strong>$39</strong> until the same deadline. Free downloads alone don’t qualify.</p>
     <p class="install-note">No sign-in. The 14-day trial starts on first load, which can include a DAW scan.</p>
     <p class="install-note">macOS 12+ · AU, VST3<br>Windows x64 · VST3 · <a href="/support.html#installer-warning">Unsigned installer</a></p>
-    <p class="small"><a href="/guides/getting-started-with-figonseteq/">First session guide</a> · <a href="#listen">Compare five EQ settings</a> · <a href="#rust-in-the-machine">Rust in the Machine presets</a> · <a href="#whats-new">How the split works</a> · <a href="#requirements">Requirements</a></p>
+    <p class="small"><a href="/guides/getting-started-with-figonseteq/">First session guide</a> · <a href="#listen">Compare five EQ settings</a> · <a href="#rust-in-the-machine">Rust in the Machine presets</a> · <a href="#whats-new">How the Onset Engine works</a> · <a href="#requirements">Requirements</a></p>
     <p class="install-note" id="new-name">FigSplitEQ is now FigOnset EQ. Same sound, same presets. <a href="/support.html#onset-update">Updating an existing session?</a></p>
-    <div class="shot"><img src="img/figonseteq-1.4.2.png" width="1925" height="1190" alt="FigOnset EQ with a drum bus setting, gold transient and blue tonal curves, eight bands and separate output meters"></div>
+    <div class="shot"><img src="img/figonseteq-1.4.3.png" width="1925" height="1190" alt="FigOnset EQ with a drum bus setting, gold Attack and blue Body curves, eight bands and separate output meters"></div>
   </div>
 </section>
 <section class="song-presets" id="rust-in-the-machine" aria-labelledby="rust-title">
   <div class="wrap split">
     <div>
-      <div class="tag">FigOnset EQ 1.4.2 · 5 track presets</div>
+      <div class="tag">FigOnset EQ 1.4.3 · 5 track presets</div>
       <h2 id="rust-title">Rust in the Machine</h2>
       <p>Open <strong>Factory → Rust in the Machine</strong>. Start with <strong>EQ only</strong> to try the curves with the output trim at 0 dB.</p>
       <ul class="ticks">
@@ -165,12 +165,12 @@
       </ul>
     </div>
     <div>
-      <a class="song-shot" href="img/figonseteq-rust-piston-1.4.2.png">
-        <img src="img/figonseteq-rust-piston-1.4.2.png" width="1980" height="1224" loading="lazy" alt="FigOnset EQ shows the gold transient and blue tonal curves for Rust Piston">
+      <a class="song-shot" href="img/figonseteq-rust-piston-1.4.3.png">
+        <img src="img/figonseteq-rust-piston-1.4.3.png" width="1980" height="1224" loading="lazy" alt="FigOnset EQ shows the gold Attack and blue Body curves for Rust Piston">
         <span>See the Rust Piston curves <span aria-hidden="true">↗</span></span>
       </a>
       <p class="song-note">Lower your monitors before using <strong>Match song levels</strong>. It recalls the session trims, including +9.75 dB for Pulse Kick and +4.86 dB for Wire Rhythm.</p>
-      <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/download/figspliteq">Download FigOnset EQ 1.4.2</a>
+      <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/download/figspliteq">Download FigOnset EQ 1.4.3</a>
       <p class="song-more">More from the song · <a href="/#rust-in-the-machine">FigAMP</a> · <a href="/figmeridian.html#rust-in-the-machine">FigMeridian</a></p>
     </div>
   </div>
@@ -178,50 +178,50 @@
 
 <section id="listen">
   <div class="wrap split-solo">
-    <div class="tag">Listen to the split</div>
+    <div class="tag">Hear Attack and Body</div>
     <div class="listen-panel" id="pick-attack" role="region" aria-labelledby="pick-question">
       <h2 id="pick-question">Can I brighten the pick without brightening the chord?</h2>
-      <p>Yes. Start flat and lift the transient curve <strong>3 dB at 3 kHz</strong>. Leave the tonal curve flat. Compare the first two clips and listen for the edge of the pick as each note starts.</p>
+      <p>Yes. Start flat and lift the gold Attack curve <strong>3 dB at 3 kHz</strong>. Leave the blue Body curve flat. Compare the first two clips and listen for the edge of the pick as each note starts.</p>
   <div class="take-list" role="group" aria-label="Five 12-second passes of the same guitar">
-    <button class="listen" type="button" data-src="/audio/lessons/split-flat.mp3" data-riff="sparkle-12" aria-label="Flat"><span class="ico" aria-hidden="true"></span><span>Flat</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
-    <button class="listen" type="button" data-src="/audio/lessons/split-pick.mp3" data-riff="sparkle-12" aria-label="Pick +3 dB"><span class="ico" aria-hidden="true"></span><span>Pick +3 dB</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
-    <button class="listen" type="button" data-src="/audio/lessons/split-ring.mp3" data-riff="sparkle-12" aria-label="Sustain −2 dB"><span class="ico" aria-hidden="true"></span><span>Sustain −2 dB</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
-    <button class="listen" type="button" data-src="/audio/lessons/split-both.mp3" data-riff="sparkle-12" aria-label="Both moves"><span class="ico" aria-hidden="true"></span><span>Both moves</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
-    <button class="listen" type="button" data-src="/audio/lessons/split-sparkle.mp3" data-riff="sparkle-12" aria-label="Full Sparkle preset"><span class="ico" aria-hidden="true"></span><span>Full Sparkle preset</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
+    <button class="listen" type="button" data-src="/audio/lessons/split-flat.mp3?v=1.4.3" data-riff="sparkle-12" aria-label="Flat"><span class="ico" aria-hidden="true"></span><span>Flat</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
+    <button class="listen" type="button" data-src="/audio/lessons/split-pick.mp3?v=1.4.3" data-riff="sparkle-12" aria-label="Attack +3 dB"><span class="ico" aria-hidden="true"></span><span>Attack +3 dB</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
+    <button class="listen" type="button" data-src="/audio/lessons/split-ring.mp3?v=1.4.3" data-riff="sparkle-12" aria-label="Body −2 dB"><span class="ico" aria-hidden="true"></span><span>Body −2 dB</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
+    <button class="listen" type="button" data-src="/audio/lessons/split-both.mp3?v=1.4.3" data-riff="sparkle-12" aria-label="Both moves"><span class="ico" aria-hidden="true"></span><span>Both moves</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
+    <button class="listen" type="button" data-src="/audio/lessons/split-sparkle.mp3?v=1.4.3" data-riff="sparkle-12" aria-label="Full Sparkle preset"><span class="ico" aria-hidden="true"></span><span>Full Sparkle preset</span><span class="bar" aria-hidden="true"><i></i></span><span class="t" aria-hidden="true">0:12</span></button>
   </div>
-  <noscript><p><a href="/audio/lessons/split-flat.mp3">Flat</a> · <a href="/audio/lessons/split-pick.mp3">Pick +3 dB</a> · <a href="/audio/lessons/split-ring.mp3">Sustain −2 dB</a> · <a href="/audio/lessons/split-both.mp3">Both moves</a> · <a href="/audio/lessons/split-sparkle.mp3">Full Sparkle preset</a></p></noscript>
-      <p>Now cut <strong>2 dB at 300 Hz</strong> on the tonal curve. Listen for less weight as the strings ring. Compare both moves together with <strong>Electric Clean: Sparkle</strong>. The full preset also rolls off lows below 90 Hz and adds treble to both parts.</p>
-      <p class="listen-credit">Fig Pro Audio · Recorded with FigSplitEQ 1.4.0 before the name change · Checked <time datetime="2026-12-20">20 December 2026</time></p>
+  <noscript><p><a href="/audio/lessons/split-flat.mp3?v=1.4.3">Flat</a> · <a href="/audio/lessons/split-pick.mp3?v=1.4.3">Attack +3 dB</a> · <a href="/audio/lessons/split-ring.mp3?v=1.4.3">Body −2 dB</a> · <a href="/audio/lessons/split-both.mp3?v=1.4.3">Both moves</a> · <a href="/audio/lessons/split-sparkle.mp3?v=1.4.3">Full Sparkle preset</a></p></noscript>
+      <p>Now cut <strong>2 dB at 300 Hz</strong> on the blue Body curve. Listen for less weight as the strings ring. Compare both moves together with <strong>Electric Clean: Sparkle</strong>. The full preset also rolls off lows below 90 Hz and adds treble to both parts.</p>
+      <p class="listen-credit">Fig Pro Audio · Tuned clean guitar · FigOnset EQ 1.4.3 · Checked <time datetime="2026-12-26">26 December 2026</time></p>
       <details>
         <summary>Recreate the five passes</summary>
-        <p>Load Electric Clean: Sparkle. Bypass bands 1, 3, 5 and 7 for the flat pass. Switch on just band 5 for the pick, just band 3 for the sustain, then 3 and 5 together. Both bells use Q 1.0. Restore band 1 (90 Hz high-pass) and band 7 (9 kHz shelf, +1 dB transient, +2 dB tonal) for the full preset.</p>
-        <p>We used seconds 18–30 of the <a href="/audio/figspliteq/before.mp3">original guitar</a> and FigSplitEQ 1.4.0 at 48 kHz. We aligned the recordings, matched their playback levels and checked the exported files. Average K-weighted levels agree within 0.01 dB.</p>
+        <p>Load Electric Clean: Sparkle. Bypass bands 1, 3, 5 and 7 for the flat pass. Switch on just band 5 for Attack, just band 3 for Body, then 3 and 5 together. Both bells use Q 1.0. Restore band 1 (90 Hz high-pass) and band 7 (9 kHz shelf, +1 dB Attack, +2 dB Body) for the full preset.</p>
+        <p>All five clips use seconds 18–30 of the same <a href="/audio/figspliteq/before.mp3?v=1.4.3">tuned guitar take</a> through FigOnset EQ 1.4.3 at 48 kHz. We aligned the recordings, matched their playback levels and checked the exported files. Average K-weighted levels agree within 0.01 dB.</p>
       </details>
-      <div class="listen-links"><a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figspliteq">Try FigOnset EQ for 14 days</a><a href="/guides/getting-started-with-figonseteq/">Set up the split</a><a href="/guides/#compare-eqs">Compare EQs</a></div>
+      <div class="listen-links"><a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figspliteq">Try FigOnset EQ for 14 days</a><a href="/guides/getting-started-with-figonseteq/">Set up the Onset Engine</a><a href="/guides/#compare-eqs">Compare EQs</a></div>
     </div>
     <h3>Hear the pick and the ringing strings separately</h3>
-    <p class="sub">On this longer take, switch between Transient and Tonal. Listen for how much of the chord comes through with the pick, then return to the full sound.</p>
-    <div class="audition" role="group" aria-label="Compare the same clean guitar through FigOnset EQ"><button type="button" class="listen" data-riff="split-clean" data-src="audio/figspliteq/before.mp3" aria-label="Play Original on clean guitar"><span class="ico" aria-hidden="true"></span>Original</button><button type="button" class="listen" data-riff="split-clean" data-src="audio/figspliteq/transient.mp3" aria-label="Play Transient on clean guitar"><span class="ico" aria-hidden="true"></span>Transient</button><button type="button" class="listen" data-riff="split-clean" data-src="audio/figspliteq/tonal.mp3" aria-label="Play Tonal on clean guitar"><span class="ico" aria-hidden="true"></span>Tonal</button><button type="button" class="listen" data-riff="split-clean" data-src="audio/figspliteq/sparkle.mp3" aria-label="Play Full EQ on clean guitar"><span class="ico" aria-hidden="true"></span>Full EQ</button></div>
+    <p class="sub">Choose <strong>Attack</strong> to hear the pick hit the strings. Switch to <strong>Body</strong> to hear the chord ring, then play <strong>Full EQ</strong> to hear them together.</p>
+    <div class="audition" role="group" aria-label="Compare the same clean guitar through FigOnset EQ"><button type="button" class="listen" data-riff="split-clean" data-src="audio/figspliteq/before.mp3?v=1.4.3" aria-label="Play Original on clean guitar"><span class="ico" aria-hidden="true"></span>Original</button><button type="button" class="listen" data-riff="split-clean" data-src="audio/figspliteq/transient.mp3?v=1.4.3" aria-label="Play Attack on clean guitar"><span class="ico" aria-hidden="true"></span>Attack</button><button type="button" class="listen" data-riff="split-clean" data-src="audio/figspliteq/tonal.mp3?v=1.4.3" aria-label="Play Body on clean guitar"><span class="ico" aria-hidden="true"></span>Body</button><button type="button" class="listen" data-riff="split-clean" data-src="audio/figspliteq/sparkle.mp3?v=1.4.3" aria-label="Play Full EQ on clean guitar"><span class="ico" aria-hidden="true"></span>Full EQ</button></div>
   </div>
 </section>
 <section id="controls">
   <div class="wrap">
     <h2>Two curves on one graph</h2>
-    <p class="sub">Gold follows the transient. Blue follows the tonal part. Drag a pair together or hold Option on Mac or Alt on Windows to move just one.</p>
+    <p class="sub">The gold <strong>Attack</strong> curve shapes the first hit. The blue <strong>Body</strong> curve shapes the sound that rings out. Drag a pair together or hold Option on Mac or Alt on Windows to move just one.</p>
     <div class="grid">
-      <div class="card"><div class="tag">Drums</div><h3>Less ring, same crack</h3><p>Solo the tonal part of a snare and find the ring. Pull down the blue curve there and bring the attack back in.</p></div>
+      <div class="card"><div class="tag">Drums</div><h3>Less ring, same crack</h3><p>Click Solo Body in the Onset Engine. Find the snare ring, lower the blue curve there and turn Solo Body off to hear the crack again.</p></div>
       <div class="card"><div class="tag">Bass</div><h3>Let the pick through</h3><p>Lift the gold curve where you hear the pick. Leave the low end of the sustained note alone so it still sits under the kick.</p></div>
-      <div class="card"><div class="tag">Vocals</div><h3>Soften a hard consonant</h3><p>Use dynamics on the transient side to catch the loudest consonants. The air in the held vowels stays in the mix.</p></div>
+      <div class="card"><div class="tag">Vocals</div><h3>Soften a hard consonant</h3><p>Use dynamics on the Attack curve to catch the loudest consonants. The air in the held vowels stays in the mix.</p></div>
     </div>
   </div>
 </section>
 <section>
   <div class="wrap split">
-    <img src="img/figonseteq-match-1.4.2.png" width="1925" height="1190" loading="lazy" alt="The Split Match panel showing separate target curves for the attack and sustain">
+    <img src="img/figonseteq-match-1.4.3.png" width="1925" height="1190" loading="lazy" alt="The Split Match panel showing separate target curves for Attack and Body">
     <div>
       <div class="tag">Split Match</div>
       <h2>Match the part you like</h2>
-      <p class="sub">Use a reference to shape the attack and sustain separately. Try matching the snap of a drum recording while keeping the room sound from your own take.</p>
+      <p class="sub">Use a reference to shape Attack and Body separately. Try matching the snap of a drum recording while keeping the room sound from your own take.</p>
       <ul class="ticks">
         <li>Eight bands with separate gain for each part</li>
         <li>Spectral dynamics and Collision View</li>
@@ -234,9 +234,9 @@
 </section>
 <section id="whats-new">
   <div class="wrap">
-    <div class="tag">Inside FigOnset EQ</div>
-    <h2>Hear where the pick ends and the note begins</h2>
-    <p class="sub">The split follows quick attacks and low notes at different speeds. Normal mode keeps the same latency as before. Your license and all 120 previous presets still work.</p>
+    <div class="tag">Onset Engine</div>
+    <h2>Dial in what you hear on each curve</h2>
+    <p class="sub">In the Onset Engine, switch between <strong>Solo Attack</strong> and <strong>Solo Body</strong>. Turn Separation up to send more sound to Attack or down to send more to Body. Raise Decay to keep more of each hit on the Attack curve.</p>
     <div class="grid">
       <div class="card"><div class="tag">Separation</div><h3>Keep the edge of a hit</h3><p>Short analysis windows catch the snap of a snare. Longer windows follow the pitch of the kick. A new gate reduces the faint sound that can appear just before a hit.</p></div>
       <div class="card"><div class="tag">EQ</div><h3>Fine-tune the top end</h3><p>Natural mode makes narrow boosts and cuts smoother to sweep at high frequencies. Linear mode spreads filter updates over time. The graph and Auto Gain now follow the phase mode you choose.</p></div>
@@ -258,8 +258,8 @@
     </div>
     <p class="install-note">No sign-in. The 14-day trial starts on first load, which can include a DAW scan.</p>
     <p class="install-note">macOS 12+ · AU, VST3<br>Windows x64 · VST3 · <a href="/support.html#installer-warning">Unsigned installer</a></p>
-    <p class="small" id="update-test">We loaded a saved FigSplitEQ 1.4.1 session state and a user preset in FigOnset EQ 1.4.2. All 234 parameter values matched.</p>
-    <p class="small"><a href="https://github.com/figrec-png/FigOnsetEQ-Releases/releases/tag/v1.4.2">Installer checksums and release notes</a></p>
+    <p class="small" id="update-test">We loaded a saved FigSplitEQ 1.4.1 session state and a user preset in FigOnset EQ 1.4.3. All 234 parameter values matched.</p>
+    <p class="small"><a href="https://github.com/figrec-png/FigOnsetEQ-Releases/releases/tag/v1.4.3">Installer checksums and release notes</a></p>
   </div>
 </section>
 <section id="requirements">
@@ -272,12 +272,12 @@
 </main>
 <footer>
   <div class="wrap">
-    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigOnset EQ 1.4.2</div>
+    <div>© 2026 Fig Pro Audio · Aldana Consulting LLC · FigOnset EQ 1.4.3</div>
     <div><a href="/">FigAMP</a> · <a href="figguteq.html">FigGutEQ</a> · <a href="figstrip.html">FigSTRIP</a> · <a href="figtecheq.html">FigTECH EQ</a> · <a href="figonseteq.html">FigOnset EQ</a> · <a href="figmeridian.html">FigMeridian</a> · <a href="figverb.html">FigVERB</a> · <a href="/guides/">Guides</a> · <a href="support.html">Support</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support@figproaudio.com">support@figproaudio.com</a></div>
   </div>
 </footer>
 <script src="store.js?v=22acf5f926" defer></script>
-<script src="chat.js?v=efe2d1c195" defer></script>
+<script src="chat.js?v=146a1958d9" defer></script>
 <script src="nav.js?v=72797b22a6" defer></script>
 <script src="audio-demos.js?v=94025d257e" defer></script>
 </body>

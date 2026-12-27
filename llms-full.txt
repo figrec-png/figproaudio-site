@@ -1,6 +1,6 @@
 # Fig Pro Audio
 
-> Fig Pro Audio is a brand of Aldana Consulting LLC in Mission Viejo, California. FigAMP models guitar amps. FigSTRIP is a channel strip. FigTECH EQ is a stereo tube program EQ. FigOnset EQ shapes attack and sustain separately. FigMeridian is a two-layer synthesizer. These five plugins are one-time purchases through Moonbase and include a 14-day trial. FigGutEQ and FigVERB are free guitar plugins with account activation. All seven support AU on Mac and VST3 on Mac and Windows x64. FigTECH EQ and FigOnset EQ need macOS 12 or later. The other five support macOS 11 or later. All support Apple silicon and Intel Macs. There is no AAX version.
+> Fig Pro Audio is a brand of Aldana Consulting LLC in Mission Viejo, California. FigAMP models guitar amps. FigSTRIP is a channel strip. FigTECH EQ is a stereo tube program EQ. FigOnset EQ shapes Attack and Body separately. FigMeridian is a two-layer synthesizer. These five plugins are one-time purchases through Moonbase and include a 14-day trial. FigGutEQ and FigVERB are free guitar plugins with account activation. All seven support AU on Mac and VST3 on Mac and Windows x64. FigTECH EQ and FigOnset EQ need macOS 12 or later. The other five support macOS 11 or later. All support Apple silicon and Intel Macs. There is no AAX version.
 
 ## Products
 
@@ -10,7 +10,7 @@
 - [Free SSL UC1 user map](https://figproaudio.com/figstrip.html#uc1) for FigSTRIP 1.3.0 in SSL 360° Link. The beta covers 42 controls in Channel mode with stereo linking. The Mac VST3 assignments were tested. Link import, Windows and UC1 hardware operation remain unverified.
 - [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modeled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Each unit has optional BODY, DIP and PRESENCE bands and high-pass and low-pass filters. The analog panel includes a response display, INPUT, compensated DRIVE, MIX, WIDTH, pair variance, optional hum and noise, and up to 8x oversampling with separate offline settings. MATCH measures three seconds of active audio and holds the trim. Hold MID or SIDE to monitor in stereo. There are 150 searchable presets in 13 categories, including 30 Quick Fixes, plus A/B, copy and paste. Audio Unit, VST3, CLAP and standalone on macOS 12 or later (Apple silicon or Intel). VST3, CLAP and standalone on Windows 10 or 11 x64. Version 1.3.0. Introductory price $49 (MSRP $99). Buy at https://aldana-consulting-llc.moonbase.sh/buy/figtecheq?utm_source=figproaudio&utm_medium=reference&utm_campaign=figtecheq_site&utm_content=llms_catalog. Download the trial at https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
 - [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 374 factory presets, including 187 industrial sounds and the 100-preset Horizon expansion (50 dark industrial, 50 melodic), plus a 16-step sequencer and an arpeggiator. [Switch between four views](https://figproaudio.com/figmeridian.html#views) to explore Heritage, Pulse Grid, Terra and Classic. [Hear two Horizon presets](https://figproaudio.com/figmeridian.html#horizon) or [compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 2.1.0 adds five Tine Piano and five Vintage Poly presets. [Compare Stage 73, Amber Brass and Dusk Strings](https://figproaudio.com/figmeridian.html#keyboards) on the same performance. The library also includes [four Rust in the Machine sounds](https://figproaudio.com/figmeridian.html#rust-in-the-machine) in Terra. Search for Rust Machine Bass, Rust Machine Brass, Rust Machine Stack or Rust Machine Kiln. [Download FigMeridian](https://aldana-consulting-llc.moonbase.sh/download/figmeridian). It runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. After the trial, FigMeridian goes silent until activation. Existing FigMeridian licenses work with 2.1.0. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge. Launch price $49 until January 11, 2027 at 4:20 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
-- [FigOnset EQ](https://figproaudio.com/figonseteq.html) (formerly FigSplitEQ) separates attack and sustain for independent EQ and dynamics. Version 1.4.2 updates the name and artwork. The sound and presets stay the same. It includes [Rust in the Machine EQ presets](https://figproaudio.com/figonseteq.html#rust-in-the-machine) for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Choose EQ only for 0 dB output trim or Match song levels for the original trims. [Download FigOnset EQ](https://aldana-consulting-llc.moonbase.sh/download/figspliteq) for 125 factory presets in 13 categories plus Init, Natural and Linear phase modes, Auto Gain and Band Solo. Includes a 14-day trial and a perpetual license with purchase. Launch price $49 until January 11, 2027 at 3:40 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figonseteq/).
+- [FigOnset EQ](https://figproaudio.com/figonseteq.html) (formerly FigSplitEQ) separates Attack and Body for independent EQ and dynamics. In version 1.4.3, the Onset Engine has Solo Attack and Solo Body controls. Gold A shapes the initial hit and blue B shapes the sound that rings out. Existing sessions and automation keep their settings. It includes [Rust in the Machine EQ presets](https://figproaudio.com/figonseteq.html#rust-in-the-machine) for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Choose EQ only for 0 dB output trim or Match song levels for the original trims. [Download FigOnset EQ](https://aldana-consulting-llc.moonbase.sh/download/figspliteq) for 125 factory presets in 13 categories plus Init, Natural and Linear phase modes, Auto Gain and Band Solo. Includes a 14-day trial and a perpetual license with purchase. Launch price $49 until January 11, 2027 at 3:40 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figonseteq/).
 - [FigVERB](https://figproaudio.com/figverb.html) is a free guitar reverb for macOS 11 or later (Audio Unit and VST3, Apple silicon or Intel) and Windows (64-bit VST3). Version 1.2.0 has 48 presets including 20 new sounds in Hall, Plate, Room, Chamber and Ambience. Shape controls Stereo In, Width, Early, High Cut and ducking Release. The Tail graph adjusts Decay and Tone. Use Pre-Delay, Size, wet Low Cut, Mod, Duck, Mix, Output and Bypass. Mix Lock keeps your blend while browsing. Zero added latency, mono or stereo input, 44.1 to 192 kHz. Activate with a free account. [Hear all 48 presets](https://figproaudio.com/figverb.html#presets) or [download the plugin](https://aldana-consulting-llc.moonbase.sh/download/figverb).
 
 ## Listen before downloading
@@ -24,7 +24,7 @@
 - [How can I keep reverb clear?](https://figproaudio.com/guides/guitar-reverb-without-mud/#pre-delay) Compare 0 ms, 20 ms and 20 ms with 55% Duck on the same Singer take. Clean Chamber starts at 18 ms.
 - [Do .nam captures need a cabinet?](https://figproaudio.com/guides/getting-started-with-figamp/#nam-routing) Use CAB with an amp-only capture. Leave it off for a full rig that already includes a cabinet. FigAMP plays A1 and A2 captures.
 - [Does tape first reduce peaks?](https://figproaudio.com/guides/tape-before-or-after-compression/#method) On the FigSTRIP drum loop, tape first peaked about 3.9 dB higher than compression first at the same average level.
-- [How do I brighten the pick alone?](https://figproaudio.com/figonseteq.html#listen) Start flat with a 3 kHz transient lift. Compare five level-matched clips. The complete Sparkle preset also changes the sustain.
+- [How do I brighten the pick alone?](https://figproaudio.com/figonseteq.html#listen) Start flat and lift the gold Attack curve at 3 kHz. Compare five level-matched clips. The complete Sparkle preset also changes Body.
 - [How do I cut stereo rumble?](https://figproaudio.com/figtecheq.html#side-rumble) Side Rumble filters the sides at 120 Hz. On this drum loop, side energy from 20 to 100 Hz fell 11.6 dB and the center changed by less than 0.1 dB.
 - [Can the same chords sound industrial and melodic?](https://figproaudio.com/figmeridian.html#horizon) Hear Arp Copper Coil and Arp Starlight from Horizon over the same four chords.
 - [Steel 50 guitar transcript and captions](https://figproaudio.com/#steel-transcript) and [FigSTRIP drum transcript and captions](https://figproaudio.com/figstrip.html#strip-transcript).
@@ -92,7 +92,7 @@ Channel strip
 
 Tube program EQ
 
-Transient and tonal EQ
+Attack and Body EQ
 
 Two-layer synthesizer
 
@@ -160,7 +160,7 @@ Mixing every track
 
 FigSTRIP›FigOnset EQ›FigTECH EQ
 
-Shape a track, balance attack and sustain, then add tube EQ color.
+Shape a track, balance Attack and Body, then add tube EQ color.
 
 Show me my chain
 
@@ -502,11 +502,11 @@ Download FigVERB free
 
 Hear all 48 presets
 
-New · Transient and tonal EQ
+New · Attack and Body EQ
 
-### FigOnset EQ 1.4.2
+### FigOnset EQ 1.4.3
 
-Bring out the pick without brightening the chord. Take the ring out of a snare and keep the crack. Try 125 factory presets plus Init, including five EQ settings from Rust in the Machine.
+Use the Onset Engine to bring out the pick without brightening the chord. Tame the ring of a snare and keep the crack. Try 125 factory presets plus Init, including five EQ settings from Rust in the Machine.
 
 Hear FigOnset EQ
 
@@ -1524,9 +1524,9 @@ Try every feature for 14 days without signing in. After purchase, activate with 
 
 ## Page: https://figproaudio.com/figonseteq.html
 
-## Shape the attack. Keep the body.
+## Shape the Attack. Keep the Body.
 
-FigOnset EQ 1.4.2 gives the pick and the ringing chord their own EQ curves. Bring out the pick without brightening the chord, or start with one of 125 factory presets.
+FigOnset EQ 1.4.3 gives the pick and the ringing chord their own EQ curves. Use the Onset Engine to hear each part on its own, or start with one of 125 factory presets.
 
 Download 14-day free trial
 
@@ -1538,11 +1538,11 @@ No sign-in. The 14-day trial starts on first load, which can include a DAW scan.
 
 macOS 12+ · AU, VST3 Windows x64 · VST3 · Unsigned installer
 
-First session guide · Compare five EQ settings · Rust in the Machine presets · How the split works · Requirements
+First session guide · Compare five EQ settings · Rust in the Machine presets · How the Onset Engine works · Requirements
 
 FigSplitEQ is now FigOnset EQ. Same sound, same presets. Updating an existing session?
 
-FigOnset EQ 1.4.2 · 5 track presets
+FigOnset EQ 1.4.3 · 5 track presets
 
 ### Rust in the Machine
 
@@ -1562,51 +1562,51 @@ See the Rust Piston curves
 
 Lower your monitors before using Match song levels. It recalls the session trims, including +9.75 dB for Pulse Kick and +4.86 dB for Wire Rhythm.
 
-Download FigOnset EQ 1.4.2
+Download FigOnset EQ 1.4.3
 
 More from the song · FigAMP · FigMeridian
 
-Listen to the split
+Hear Attack and Body
 
 ### Can I brighten the pick without brightening the chord?
 
-Yes. Start flat and lift the transient curve 3 dB at 3 kHz. Leave the tonal curve flat. Compare the first two clips and listen for the edge of the pick as each note starts.
+Yes. Start flat and lift the gold Attack curve 3 dB at 3 kHz. Leave the blue Body curve flat. Compare the first two clips and listen for the edge of the pick as each note starts.
 
-- [Flat](https://figproaudio.com/audio/lessons/split-flat.mp3)
+- [Flat](https://figproaudio.com/audio/lessons/split-flat.mp3?v=1.4.3)
 
-- [Pick +3 dB](https://figproaudio.com/audio/lessons/split-pick.mp3)
+- [Attack +3 dB](https://figproaudio.com/audio/lessons/split-pick.mp3?v=1.4.3)
 
-- [Sustain −2 dB](https://figproaudio.com/audio/lessons/split-ring.mp3)
+- [Body −2 dB](https://figproaudio.com/audio/lessons/split-ring.mp3?v=1.4.3)
 
-- [Both moves](https://figproaudio.com/audio/lessons/split-both.mp3)
+- [Both moves](https://figproaudio.com/audio/lessons/split-both.mp3?v=1.4.3)
 
-- [Full Sparkle preset](https://figproaudio.com/audio/lessons/split-sparkle.mp3)
+- [Full Sparkle preset](https://figproaudio.com/audio/lessons/split-sparkle.mp3?v=1.4.3)
 
-Now cut 2 dB at 300 Hz on the tonal curve. Listen for less weight as the strings ring. Compare both moves together with Electric Clean: Sparkle. The full preset also rolls off lows below 90 Hz and adds treble to both parts.
+Now cut 2 dB at 300 Hz on the blue Body curve. Listen for less weight as the strings ring. Compare both moves together with Electric Clean: Sparkle. The full preset also rolls off lows below 90 Hz and adds treble to both parts.
 
-Fig Pro Audio · Recorded with FigSplitEQ 1.4.0 before the name change · Checked 20 December 2026
+Fig Pro Audio · Tuned clean guitar · FigOnset EQ 1.4.3 · Checked 26 December 2026
 
 #### Recreate the five passes
 
-Load Electric Clean: Sparkle. Bypass bands 1, 3, 5 and 7 for the flat pass. Switch on just band 5 for the pick, just band 3 for the sustain, then 3 and 5 together. Both bells use Q 1.0. Restore band 1 (90 Hz high-pass) and band 7 (9 kHz shelf, +1 dB transient, +2 dB tonal) for the full preset.
+Load Electric Clean: Sparkle. Bypass bands 1, 3, 5 and 7 for the flat pass. Switch on just band 5 for Attack, just band 3 for Body, then 3 and 5 together. Both bells use Q 1.0. Restore band 1 (90 Hz high-pass) and band 7 (9 kHz shelf, +1 dB Attack, +2 dB Body) for the full preset.
 
-We used seconds 18–30 of the original guitar and FigSplitEQ 1.4.0 at 48 kHz. We aligned the recordings, matched their playback levels and checked the exported files. Average K-weighted levels agree within 0.01 dB.
+All five clips use seconds 18–30 of the same tuned guitar take through FigOnset EQ 1.4.3 at 48 kHz. We aligned the recordings, matched their playback levels and checked the exported files. Average K-weighted levels agree within 0.01 dB.
 
-Try FigOnset EQ for 14 daysSet up the splitCompare EQs
+Try FigOnset EQ for 14 daysSet up the Onset EngineCompare EQs
 
 #### Hear the pick and the ringing strings separately
 
-On this longer take, switch between Transient and Tonal. Listen for how much of the chord comes through with the pick, then return to the full sound.
+Choose Attack to hear the pick hit the strings. Switch to Body to hear the chord ring, then play Full EQ to hear them together.
 
 ### Two curves on one graph
 
-Gold follows the transient. Blue follows the tonal part. Drag a pair together or hold Option on Mac or Alt on Windows to move just one.
+The gold Attack curve shapes the first hit. The blue Body curve shapes the sound that rings out. Drag a pair together or hold Option on Mac or Alt on Windows to move just one.
 
 Drums
 
 #### Less ring, same crack
 
-Solo the tonal part of a snare and find the ring. Pull down the blue curve there and bring the attack back in.
+Click Solo Body in the Onset Engine. Find the snare ring, lower the blue curve there and turn Solo Body off to hear the crack again.
 
 Bass
 
@@ -1618,13 +1618,13 @@ Vocals
 
 #### Soften a hard consonant
 
-Use dynamics on the transient side to catch the loudest consonants. The air in the held vowels stays in the mix.
+Use dynamics on the Attack curve to catch the loudest consonants. The air in the held vowels stays in the mix.
 
 Split Match
 
 ### Match the part you like
 
-Use a reference to shape the attack and sustain separately. Try matching the snap of a drum recording while keeping the room sound from your own take.
+Use a reference to shape Attack and Body separately. Try matching the snap of a drum recording while keeping the room sound from your own take.
 
 - Eight bands with separate gain for each part
 
@@ -1636,11 +1636,11 @@ Use a reference to shape the attack and sustain separately. Try matching the sna
 
 - 125 factory presets plus Init, A/B comparison and Auto Gain
 
-Inside FigOnset EQ
+Onset Engine
 
-### Hear where the pick ends and the note begins
+### Dial in what you hear on each curve
 
-The split follows quick attacks and low notes at different speeds. Normal mode keeps the same latency as before. Your license and all 120 previous presets still work.
+In the Onset Engine, switch between Solo Attack and Solo Body. Turn Separation up to send more sound to Attack or down to send more to Body. Raise Decay to keep more of each hit on the Attack curve.
 
 Separation
 
@@ -1684,7 +1684,7 @@ No sign-in. The 14-day trial starts on first load, which can include a DAW scan.
 
 macOS 12+ · AU, VST3 Windows x64 · VST3 · Unsigned installer
 
-We loaded a saved FigSplitEQ 1.4.1 session state and a user preset in FigOnset EQ 1.4.2. All 234 parameter values matched.
+We loaded a saved FigSplitEQ 1.4.1 session state and a user preset in FigOnset EQ 1.4.3. All 234 parameter values matched.
 
 Installer checksums and release notes
 
@@ -1860,7 +1860,7 @@ For help with installation and activation, see Support or email support@figproau
 
 #### Which Fig EQ should I use?
 
-Use FigGutEQ to shape guitar tone, FigOnset EQ to separate the attack from the sustain, or FigTECH EQ to work on the center and sides of a stereo mix. Compare the three EQs.
+Use FigGutEQ to shape guitar tone, FigOnset EQ to shape Attack and Body separately, or FigTECH EQ to work on the center and sides of a stereo mix. Compare the three EQs.
 
 #### Where do I cut muddy palm mutes?
 
@@ -1880,7 +1880,7 @@ Try both orders at the same average level. On our drum loop, tape first peaked a
 
 #### Can I brighten the pick without brightening the chord?
 
-Yes. In FigOnset EQ, start flat and boost the transient band at 3 kHz. The full Sparkle preset also adds treble to the sustain. Hear the separate moves and the full preset.
+Yes. In FigOnset EQ, start flat and boost the gold Attack curve at 3 kHz. The full Sparkle preset also adds treble to Body. Hear the separate moves and the full preset.
 
 #### How do I clear low rumble on the sides and keep the kick centered?
 
@@ -1898,7 +1898,7 @@ Yes. In FigMeridian, open Browse / Save in Heritage view and select Horizon. Try
 
 #### How do I load the Rust in the Machine presets?
 
-All 12 presets come with the plugins. In FigAMP 3.5.2, choose Rust in the Machine in the preset drawer for three guitar tones. In FigMeridian 2.1.0, search for the song in Terra to find four synth sounds. In FigOnset EQ 1.4.2, open Factory → Rust in the Machine for five track settings. Lower your monitors before choosing Match song levels in FigAMP or FigOnset EQ.
+All 12 presets come with the plugins. In FigAMP 3.5.2, choose Rust in the Machine in the preset drawer for three guitar tones. In FigMeridian 2.1.0, search for the song in Terra to find four synth sounds. In FigOnset EQ 1.4.3, open Factory → Rust in the Machine for five track settings. Lower your monitors before choosing Match song levels in FigAMP or FigOnset EQ.
 
 #### How do I import the Steel 50 Short Stops preset into FigAMP?
 
@@ -1916,11 +1916,11 @@ Play Cm7, A♭maj7, B♭add9 and Gm for one bar each at 120 BPM. In FigMeridian,
 
 #### What happened to FigSplitEQ?
 
-FigSplitEQ is now FigOnset EQ. The onset is the start of a sound, like the click of a pick or the crack of a snare. You can EQ that moment separately from the sustain. Version 1.4.2 changes the name, keeps the same processing and uses your existing license and presets. See how to update.
+FigSplitEQ is now FigOnset EQ. In the Onset Engine, Attack shapes the pick or the crack of a snare. Body shapes the ringing chord or drum. Version 1.4.3 keeps the same processing, license and preset settings. See how to update.
 
 #### What is Fig Pro Audio?
 
-Fig Pro Audio, also called Fig Audio, is a small audio plugin maker in Mission Viejo, California, and a brand of Aldana Consulting LLC. It makes seven plugins for Mac and Windows, including FigAMP (guitar amp simulator), FigGutEQ (EQ made only for guitar), FigSTRIP (channel strip), FigTECH EQ (stereo tube program EQ), FigOnset EQ (transient and tonal EQ), FigMeridian (a two-layer synthesizer) and FigVERB (free reverb made for guitar on Mac and Windows).
+Fig Pro Audio, also called Fig Audio, is a small audio plugin maker in Mission Viejo, California, and a brand of Aldana Consulting LLC. It makes seven plugins for Mac and Windows, including FigAMP (guitar amp simulator), FigGutEQ (EQ made only for guitar), FigSTRIP (channel strip), FigTECH EQ (stereo tube program EQ), FigOnset EQ (Attack and Body EQ), FigMeridian (a two-layer synthesizer) and FigVERB (free reverb made for guitar on Mac and Windows).
 
 #### Where do I buy Fig Pro Audio plugins?
 
@@ -2180,7 +2180,7 @@ Ready to listen? Import a Steel 50 preset · Find Tape Into Glue · Play the Hor
 
 Get the installers with the Rust in the Machine presets.
 
-FigAMP 3.5.2 · FigMeridian 2.1.0 · FigOnset EQ 1.4.2
+FigAMP 3.5.2 · FigMeridian 2.1.0 · FigOnset EQ 1.4.3
 
 #### What if I see a security warning?
 
@@ -2216,15 +2216,15 @@ Get the free beta map and printable guide. Use the FigSTRIP VST3 in SSL 360° Li
 
 #### How do I update FigSplitEQ to FigOnset EQ?
 
-Quit your DAW, install FigOnset EQ over your existing copy and select the same formats. Reopen your session and look for FigOnset EQ under Fig Audio. Rescan if your DAW still shows the old name. Your license, trial time and presets carry over. Leave the FigSplitEQ files and folders in place so existing sessions can find them.
+Quit your DAW, install FigOnset EQ over your existing copy and select the same formats. Reopen your session and look for FigOnset EQ under Fig Audio. Rescan if your DAW still shows the old name. In the Onset Engine, use Solo Attack for the first hit and Solo Body for the ringing sound. Your license, trial time and presets carry over. Leave the FigSplitEQ files and folders in place so existing sessions can find them.
 
 #### Mac (FigOnset EQ)
 
-Quit your DAW and open FigOnsetEQ-1.4.2-Mac.pkg. The signed and notarized package installs AU and VST3 on Apple silicon or Intel Macs running macOS 12 or later. Choose Customize to select formats.
+Quit your DAW and open FigOnsetEQ-1.4.3-Mac.pkg. The signed and notarized package installs AU and VST3 on Apple silicon or Intel Macs running macOS 12 or later. Choose Customize to select formats.
 
 #### Windows (FigOnset EQ)
 
-FigOnsetEQ-1.4.2-Windows-Setup.exe is unsigned. Windows may display a SmartScreen warning. The installer includes VST3 for x64 hosts. If you’re unsure about a warning, contact support before continuing.
+FigOnsetEQ-1.4.3-Windows-Setup.exe is unsigned. Windows may display a SmartScreen warning. The installer includes VST3 for x64 hosts. If you’re unsure about a warning, contact support before continuing.
 
 #### How does FigOnset EQ launch pricing work?
 
@@ -2498,7 +2498,7 @@ Extract the whole ZIP, then open Listen.html in your browser. Keep the three plu
 
 FigGutEQ Free | For boomy palm mutes, shape the guitar before it hits the amp. Start with a small Bottom cut near 100 Hz. Hear Tight Low End on Steel 50
 
-FigOnset EQ 14-day trial | For a pick that gets lost in the chord, lift the attack separately from the ringing strings. Compare the attack and sustain
+FigOnset EQ 14-day trial | For a pick that gets lost in the chord, lift the attack separately from the ringing strings. Compare Attack and Body
 
 FigTECH EQ 14-day trial | For stereo drums with rumble at the edges, filter the sides while leaving the center alone. Hear the drum mix and the sides alone
 
@@ -2554,11 +2554,11 @@ Drum bus · Listening test
 
 Pick one of three versions by ear. Get the dry 80 BPM loop and try both orders on your drum bus.
 
-FigOnset EQ · Transient and tonal EQ
+FigOnset EQ · Attack and Body EQ
 
 ### Get Started with FigOnset EQ
 
-Solo the pick and the ringing chord, adjust one curve at a time and hear a clean guitar preset.
+Use the Onset Engine to hear the pick and the ringing chord separately, then shape each curve.
 
 FigMeridian · Two-layer synthesizer
 
@@ -3592,7 +3592,7 @@ Related guides: How to get started with FigSTRIP · How to get started with FigG
 
 ## Get started with FigOnset EQ
 
-Fig Pro Audio · Version 1.4.2
+Fig Pro Audio · Version 1.4.3
 
 Loop a few bars of clean guitar. Listen for the first click of the pick and then the sound of the strings ringing. FigOnset EQ lets you change those two sounds independently.
 
@@ -3602,15 +3602,17 @@ Quit your DAW and download FigOnset EQ. On a Mac, run the signed package and cho
 
 Reopen your DAW and insert FigOnset EQ on the guitar track. The 14-day trial starts on first load, sometimes during the plugin scan. No account is needed to try it.
 
-### Hear the split
+### Hear Attack and Body in the Onset Engine
 
-Start with Init. On the split bar, solo the transient stream, then the tonal stream. Adjust Separation and Decay until the pick comes through clearly on the transient side. Turn off both solos to hear the whole performance again.
+Start with Init. Find the Onset Engine at the bottom left. Click Solo Attack to hear the pick hit the strings. Turn it off and click Solo Body to hear the ringing chord. Adjust Separation and Decay, then turn both solos off to hear the full performance.
+
+Gold A controls shape Attack. Blue B controls shape Body. The A and B buttons in the top bar still compare two sets of settings.
 
 ### Lift the pick without thinning out the chord
 
-Choose Electric Clean: Sparkle in the Guitar presets. The gold curve lifts the attack around 3 kHz. The blue curve makes a small cut at 300 Hz to clear the low mids of the ringing chord. The preset also cuts below 90 Hz and boosts the highs at 9 kHz on both parts. For a change to the pick alone, start flat and add just the 3 kHz transient band. Hear this preset on our guitar loop.
+Choose Electric Clean: Sparkle in the Guitar presets. The gold Attack curve lifts the pick around 3 kHz. The blue Body curve makes a small cut at 300 Hz to clear the low mids of the ringing chord. The preset also cuts below 90 Hz and boosts the highs at 9 kHz on both parts. For a change to the pick alone, start flat and boost only the Attack curve at 3 kHz. Hear this preset on our guitar loop.
 
-Hold Option on Mac or Alt on Windows and drag one gold node to adjust only the attack. Scroll over it to change the width. Try a small move first, then compare with Bypass EQ. Master AUTO helps keep the level steady as you adjust.
+Hold Option on Mac or Alt on Windows and drag one gold node to adjust only Attack. Scroll over it to change the width. Try a small move first, then compare with Bypass EQ. Master AUTO helps keep the level steady as you adjust.
 
 ### Try the Rust in the Machine EQ settings
 
@@ -3620,7 +3622,7 @@ EQ only keeps the output trim at 0 dB. Lower your monitors before using Match so
 
 ### Save a setting and activate
 
-For an acoustic take with noisy chord changes, try Acoustic: Spectral Finger Squeak under Guitar. Loop a chord change and use SOLO T to hear the slide. Switch the solo off and listen for the pick and the ringing strings together.
+For an acoustic take with noisy chord changes, try Acoustic: Spectral Finger Squeak under Guitar. Loop a chord change and use Solo Attack to hear the slide. Switch the solo off and listen for the pick and the ringing strings together.
 
 Save your setting in the preset menu. For a lower delay while playing, turn on LIVE. Switch it off again for mixing.
 

@@ -204,6 +204,15 @@ DEMO_FILES = {
     '/audio/figmeridian/keyboards/stage-73.mp3': '94de21df69543b21ca7fbb515d26af18239cde846760828b029aadb4ef032a42',
     '/audio/figmeridian/keyboards/amber-brass.mp3': '4a24b056806727799a4e79117da0ca39370a24b820f5cf68de14c3aa41cec69f',
     '/audio/figmeridian/keyboards/dusk-strings.mp3': '62dcfff2bdd96128c8c85c92035702d6a5d9f783df10cf2c500c2dde03d47ae9',
+    '/audio/lessons/split-flat.mp3': '73dbc613f77b254edb37d6bd5ef253690c9ea9ecae580a86fdcc59887e2a4a65',
+    '/audio/lessons/split-pick.mp3': 'ca57217487f8f70f9bfd4ce8423eea2847be1f595f8aefe20ccafc31e594ce86',
+    '/audio/lessons/split-ring.mp3': 'df9ec186746ced6641c3dcfbebec46681aa468ab151bff3beb891a091f5772c5',
+    '/audio/lessons/split-both.mp3': '766410fddf1bfd0a5fc96dc48e1e4f87668f5f8b074c24d38f2fbba13b8f63e7',
+    '/audio/lessons/split-sparkle.mp3': '304178d25984807f058988b165179a54cadbd8995ca3358738725720516c8001',
+    '/audio/figspliteq/before.mp3': 'a0764e7c6db0faa285ce1cf72d734daf9c0342ae8da1e7e5bbf4fdf2135f2788',
+    '/audio/figspliteq/transient.mp3': 'da60fe6ab37487dcff97f6da316a291a9e83b47eb5dc165248017782fb369fe4',
+    '/audio/figspliteq/tonal.mp3': 'a9b9235e7b1d78add0c32030c78dd8aaf1f2307e718536a362d2340a3e1ed9b0',
+    '/audio/figspliteq/sparkle.mp3': '41643baf7bdbfb1e930cfac795d54379384754540b51a05912f13b037048c57e',
 }
 
 
@@ -243,9 +252,35 @@ def check_demos(docs, short, chat):
         check(preset and decay in preset.text and all(el and name in el.text and decay in el.text for el in examples),
               name, 'match the mode-specific decay shown in FigVERB')
     clips = [x['data-src'] for x in amp.select('#short-stops .listen[data-riff="short-stops"]')]
-    expected = [path for path in DEMO_FILES if path.startswith('/audio/lessons/') and path.endswith('.mp3')]
+    expected = [path for path in DEMO_FILES if path.startswith('/audio/lessons/short-stops-') and path.endswith('.mp3')]
     check(clips == expected == [x['href'] for x in amp.select('#short-stops noscript a')]
           and amp.select_one('script[src^="/audio-demos.js"]'), 'Short Stops', 'A/B playback or fallback')
+    onset = docs[SITE + 'figonseteq.html']
+    guide = docs[SITE + 'guides/getting-started-with-figonseteq/']
+    version = RELEASES['figspliteq']['version']
+    shots = {f'img/figonseteq{view}-{version}.png' for view in ('', '-match', '-rust-piston')}
+    for url, page in docs.items():
+        images = {img['src'].lstrip('/') for img in page.select('img[src*="img/figonseteq-"]')}
+        check(images <= shots, url, 'outdated FigOnset EQ screenshot')
+    check(all(onset.select_one(f'img[src="{path}"]') for path in shots)
+          and all(page.select_one(f'img[src$="img/figonseteq-{version}.png"]') for page in (docs[SITE], guide))
+          and f'img/figonseteq-rust-piston-{version}.png' in chat, 'FigOnset EQ', 'missing current screenshot')
+    for page in (onset, guide):
+        copy = visible(page.main)
+        check(all(label in copy for label in ('Attack', 'Body', 'Onset Engine'))
+              and not re.search(r'\b(?:transient|tonal|split engine|solo [tns])\b', copy, re.I),
+              'FigOnset EQ', 'outdated control name')
+    passes = [p for p in DEMO_FILES if p.startswith('/audio/lessons/split-')]
+    clips = onset.select('#pick-attack .listen[data-riff="sparkle-12"]')
+    check([urlsplit(b['data-src']).path for b in clips] == passes
+          and [b['data-src'] for b in clips] == [a['href'] for a in onset.select('#pick-attack noscript a')]
+          and [b['aria-label'] for b in clips] == ['Flat', 'Attack +3 dB', 'Body −2 dB', 'Both moves', 'Full Sparkle preset'],
+          'FigOnset EQ', 'tuned comparison, labels or fallback')
+    solos = onset.select('.split-solo .listen[data-riff="split-clean"]')
+    check(['/' + urlsplit(b['data-src']).path for b in solos] ==
+          [p for p in DEMO_FILES if p.startswith('/audio/figspliteq/')]
+          and [b.get_text(strip=True) for b in solos] == ['Original', 'Attack', 'Body', 'Full EQ'],
+          'FigOnset EQ', 'tuned guitar solos or labels')
     meridian = docs[SITE + 'figmeridian.html']
     keyboards = [path for path in DEMO_FILES if path.startswith('/audio/figmeridian/keyboards/')]
     buttons = meridian.select('#keyboards .listen[data-riff="meridian-keyboards"]')
