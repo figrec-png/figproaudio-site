@@ -33,7 +33,13 @@ def check(condition, where, problem):
         errors.append(f'{where}: {problem}')
 
 
+def checkout_url(slug):
+    return SITE + 'buy/figonseteq/' if slug == 'figonseteq' else STORE + 'buy/' + slug
+
+
 def check_public_copy(where, text):
+    check(not re.search(r'fig[\s_-]*split[\s_-]*eq', unescape(text), re.I),
+          where, 'obsolete EQ brand in public copy or metadata')
     check(not re.search(r'\blicences?\b', text, re.I), where,
           'use US spelling for license in public copy and metadata')
     # Check the source too, so a byline in JSON-LD or alt text cannot slip through.
@@ -146,9 +152,9 @@ def check_links(docs):
                 page = target.split('#')[0].split('?')[0]
                 if parsed.fragment and page in docs:
                     check(docs[page].find(id=unquote(parsed.fragment)), url, 'broken anchor ' + raw)
-            if not target.startswith(STORE):
+            if not target.startswith(STORE) and target.split('?')[0] != checkout_url('figonseteq'):
                 continue
-            slug = parsed.path.split('/')[-1]
+            slug = parsed.path.rstrip('/').split('/')[-1]
             check(slug in RELEASES, url, 'unknown store product ' + raw)
             if parsed.path.startswith('/buy/') and RELEASES.get(slug, {}).get('priceUSD'):
                 params = parse_qs(parsed.query, keep_blank_values=True)
@@ -209,10 +215,10 @@ DEMO_FILES = {
     '/audio/lessons/split-ring.mp3': 'df9ec186746ced6641c3dcfbebec46681aa468ab151bff3beb891a091f5772c5',
     '/audio/lessons/split-both.mp3': '766410fddf1bfd0a5fc96dc48e1e4f87668f5f8b074c24d38f2fbba13b8f63e7',
     '/audio/lessons/split-sparkle.mp3': '304178d25984807f058988b165179a54cadbd8995ca3358738725720516c8001',
-    '/audio/figspliteq/before.mp3': 'a0764e7c6db0faa285ce1cf72d734daf9c0342ae8da1e7e5bbf4fdf2135f2788',
-    '/audio/figspliteq/transient.mp3': 'da60fe6ab37487dcff97f6da316a291a9e83b47eb5dc165248017782fb369fe4',
-    '/audio/figspliteq/tonal.mp3': 'a9b9235e7b1d78add0c32030c78dd8aaf1f2307e718536a362d2340a3e1ed9b0',
-    '/audio/figspliteq/sparkle.mp3': '41643baf7bdbfb1e930cfac795d54379384754540b51a05912f13b037048c57e',
+    '/audio/figonseteq/before.mp3': 'a0764e7c6db0faa285ce1cf72d734daf9c0342ae8da1e7e5bbf4fdf2135f2788',
+    '/audio/figonseteq/transient.mp3': 'da60fe6ab37487dcff97f6da316a291a9e83b47eb5dc165248017782fb369fe4',
+    '/audio/figonseteq/tonal.mp3': 'a9b9235e7b1d78add0c32030c78dd8aaf1f2307e718536a362d2340a3e1ed9b0',
+    '/audio/figonseteq/sparkle.mp3': '41643baf7bdbfb1e930cfac795d54379384754540b51a05912f13b037048c57e',
 }
 
 
@@ -257,7 +263,7 @@ def check_demos(docs, short, chat):
           and amp.select_one('script[src^="/audio-demos.js"]'), 'Short Stops', 'A/B playback or fallback')
     onset = docs[SITE + 'figonseteq.html']
     guide = docs[SITE + 'guides/getting-started-with-figonseteq/']
-    version = RELEASES['figspliteq']['version']
+    version = RELEASES['figonseteq']['version']
     shots = {f'img/figonseteq{view}-{version}.png' for view in ('', '-match', '-rust-piston')}
     for url, page in docs.items():
         images = {img['src'].lstrip('/') for img in page.select('img[src*="img/figonseteq-"]')}
@@ -278,7 +284,7 @@ def check_demos(docs, short, chat):
           'FigOnset EQ', 'tuned comparison, labels or fallback')
     solos = onset.select('.split-solo .listen[data-riff="split-clean"]')
     check(['/' + urlsplit(b['data-src']).path for b in solos] ==
-          [p for p in DEMO_FILES if p.startswith('/audio/figspliteq/')]
+          [p for p in DEMO_FILES if p.startswith('/audio/figonseteq/')]
           and [b.get_text(strip=True) for b in solos] == ['Original', 'Attack', 'Body', 'Full EQ'],
           'FigOnset EQ', 'tuned guitar solos or labels')
     meridian = docs[SITE + 'figmeridian.html']
@@ -301,7 +307,7 @@ def check_trial_help(docs, chat):
         if not release['priceUSD']:
             check(support.select_one(f'#free-activation a[href="{STORE}buy/{slug}"]'), slug, 'free license')
             continue
-        link = support.select_one(f'#trial-purchase a[href^="{STORE}buy/{slug}?"]')
+        link = support.select_one(f'#trial-purchase a[href^="{checkout_url(slug)}?"]')
         tags = parse_qs(urlsplit(link['href']).query) if link else {}
         check(link and release['name'] in visible(link) and tags.get('utm_medium') == ['support']
               and tags.get('utm_content') == ['support_trial_end_' + slug], slug, 'trial checkout')
@@ -333,23 +339,33 @@ def check_release(slug, record, docs, summary, chat, store):
             images.extend(item.split()[0] for item in img.get('srcset', '').split(',') if item.strip())
         for image in set(images):
             check(version in image and path_for(image).is_file(), 'Why FigAMP', 'missing or outdated ' + image)
-    if record.get('previousName'):
-        # The old store key remains the licensed product. The new slug is for public pages.
-        page_slug = record['pageSlug']
-        check(data.get('alternateName') == record['previousName'], name, 'missing former name')
-        check(record['previousName'] in visible(doc.main), name, 'missing transition note')
-        check(record['distribution'] == STORE + 'download/' + slug, name, 'download identity')
-        for old, new in [(slug + '.html', page_slug + '.html'),
-                         ('guides/getting-started-with-' + slug + '/', 'guides/getting-started-with-' + page_slug + '/')]:
+    if slug == 'figonseteq':
+        # Only the two noindex handoffs use the licensed Moonbase key.
+        legacy = 'figspliteq'
+        check('alternateName' not in data, name, 'unexpected alternate name')
+        check(record['distribution'] == SITE + 'download/figonseteq/', name, 'download identity')
+        for action in ('buy', 'download'):
+            route = SITE + action + '/' + slug + '/'
+            handoff = BeautifulSoup(path_for(route).read_text(), 'html.parser')
+            target = STORE + action + '/' + legacy
+            check(route not in docs and handoff.select_one('meta[name=robots][content=noindex]')
+                  and handoff.select_one(f'#store[href="{target}"]')
+                  and handoff.select_one(f'meta[http-equiv=refresh][content="0; url={target}"]')
+                  and 'location.replace(destination.href)' in str(handoff), name, 'store route ' + action)
+            check_public_copy(route, visible(handoff))
+        page_slug = slug
+        for old, new in [(legacy + '.html', page_slug + '.html'),
+                         ('guides/getting-started-with-' + legacy + '/', 'guides/getting-started-with-' + page_slug + '/')]:
             check(SITE + old not in docs and SITE + new in docs, name, 'redirect in sitemap')
             stub = BeautifulSoup(path_for(SITE + old).read_text(), 'html.parser')
+            check_public_copy(old, str(stub))
             check(stub.select_one(f'link[rel=canonical][href="{SITE + new}"]')
                   and stub.select_one(f'a[href="/{new}"]')
                   and stub.select_one(f'meta[http-equiv=refresh][content="0; url=/{new}"]')
                   and f'location.replace("/{new}" + location.search + location.hash)' in str(stub),
                   name, 'legacy link ' + old)
         for url, page in docs.items():
-            check(not page.select_one(f'a[href*="{slug}.html"], a[href*="with-{slug}/"], img[src*="img/{slug}-"], img[src*="logos/{slug}-"]'),
+            check(not page.select_one(f'a[href*="{legacy}.html"], a[href*="with-{legacy}/"], img[src*="img/{legacy}-"], img[src*="logos/{legacy}-"]'),
                   url, 'stale internal product link or image')
             check(page.select_one(f'a[href$="{page_slug}.html"] img[src$="logos/{page_slug}-96.png"]'),
                   url, 'missing navigation logo')
@@ -370,9 +386,9 @@ def check_release(slug, record, docs, summary, chat, store):
     check(data['url'] == record['source'] and data['downloadUrl'] == record['distribution'],
           name, 'software URL')
     check(offer['priceCurrency'] == 'USD' and float(offer['price']) == price and
-          offer['url'] in (record['source'], STORE + 'buy/' + slug), name, 'structured offer')
+          offer['url'] in (record['source'], checkout_url(slug)), name, 'structured offer')
     for placement in doc.select('.hero a[href*="/buy/"], .buy a[href*="/buy/"]'):
-        if price and placement.get('href').split('?')[0] == STORE + 'buy/' + slug:
+        if price and placement.get('href').split('?')[0] == checkout_url(slug):
             amounts = re.findall(r'\$(\d+)', visible(placement))
             check(not amounts or int(amounts[-1]) == price, name, 'checkout amount')
     check(version in data['image'] and version in hero and version in description, name, 'release copy')
@@ -448,6 +464,8 @@ def main():
     store = (ROOT / 'store.js').read_text()
     full = ROOT / 'llms-full.txt'
     check_public_copy('llms.txt', short)
+    check_public_copy('chat.js', chat)
+    check_public_copy('store.js', store)
     check_public_copy('chat.js', chat)
     parts = [short.strip()]
     for url, doc in docs.items():

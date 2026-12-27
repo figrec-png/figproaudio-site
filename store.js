@@ -11,7 +11,9 @@
   var canonical = document.querySelector('link[rel="canonical"]');
   var page = canonical ? new URL(canonical.href).pathname.replace(/\.html$/, "").replace(/^\/|\/$/g, "").replace(/[/-]/g, "_") : "";
   function checkout(product, medium, placement) {
-    var url = new URL("https://aldana-consulting-llc.moonbase.sh/buy/" + product);
+    var url = new URL(product === "figonseteq"
+      ? "https://figproaudio.com/buy/figonseteq/"
+      : "https://aldana-consulting-llc.moonbase.sh/buy/" + product);
     url.searchParams.set("utm_source", "figproaudio");
     url.searchParams.set("utm_medium", medium);
     url.searchParams.set("utm_campaign", product + "_site");

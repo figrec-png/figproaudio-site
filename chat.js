@@ -48,7 +48,7 @@
       activate: "click TRIAL in the top bar of FigTECH EQ, or use the gear menu",
       formats: "Mac: macOS 12 or later, Apple Silicon or Intel, Audio Unit, VST3, CLAP and standalone. Windows: 10 or 11, 64-bit, VST3, CLAP and standalone."
     },
-    figspliteq: {
+    figonseteq: {
       name: "FigOnset EQ", role: "Attack and Body EQ", page: "figonseteq.html", img: "img/figonseteq-rust-piston-1.4.3.png",
       offer: "split", get price() { return window.FigStore.active(this.offer) ? 49 : 99; },
       msrp: 99, mac: true, win: true,
@@ -78,10 +78,10 @@
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit and VST3. Windows: 64-bit VST3."
     }
   };
-  var ORDER = ["figamp", "figguteq", "figstrip", "figtecheq", "figspliteq", "figmeridian", "figverb"];
+  var ORDER = ["figamp", "figguteq", "figstrip", "figtecheq", "figonseteq", "figmeridian", "figverb"];
   Object.keys(P).forEach(function (id) {
     P[id].id = id;
-    P[id].trial = STORE + "/download/" + id;
+    P[id].trial = id === "figonseteq" ? "https://figproaudio.com/download/figonseteq/" : STORE + "/download/" + id;
   });
 
   // ---------- What the visitor is working on ----------
@@ -104,7 +104,7 @@
       guide: ["guides/amp-sim-tone-for-the-mix/", "Make an amp sim tone sit in the mix"] },
     mixing: { label: "Mixing every track", title: "A recording chain on every track",
       chain: [["figstrip", "Mix vocals, drums, bass, guitar and keys with a preamp, filters, compressor and gate, two EQs and tape. Pick from 100 presets."],
-              ["figspliteq", "Treat Attack and Body separately on drums, bass and vocals."],
+              ["figonseteq", "Treat Attack and Body separately on drums, bass and vocals."],
               ["figtecheq", "Broad, musical tube EQ moves on kick, bass, vocals and buses, including the low boost and cut trick."]],
       guide: ["guides/getting-started-with-figstrip/", "Getting started with FigSTRIP"] },
     master: { label: "Mix bus and mastering", title: "Glue and polish on the mix bus",
@@ -163,7 +163,7 @@
     { id: "trial", label: "Free trials",
       keys: ["trial", "demo", "try", "14 day", "days left", "evaluate"],
       answer: function () { return "FigAMP, FigSTRIP, FigTECH EQ, FigOnset EQ and FigMeridian each offer a full 14-day trial. FigAMP 3.5.2 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP, FigSTRIP and FigOnset EQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
-      cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq", "figspliteq", "figmeridian"]; } },
+      cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq", "figonseteq", "figmeridian"]; } },
     { id: "meridian-updates", label: "FigMeridian updates",
       keys: ["figmeridian update", "meridian upgrades", "meridian updates", "meridian 1 x", "meridian 2 0", "meridian 2 x", "meridian purchase include", "include version 1 0", "meridian 0 4 purchase"],
       answer: function () { return "Existing FigMeridian licenses work with 2.1.0. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge."; } },
@@ -215,7 +215,7 @@
         if (p.id === "figamp") return "Click the preset name in FigAMP to browse 103 factory presets. Select Rust in the Machine for Rhythm, Bends and Original. Star a sound to add it to Favs. Choose Save to name your own sound and find it under Mine. Use Export and Import to share .figamp files. Presets live in Library › Audio › Presets › Fig Audio › FigAMP on a Mac and %APPDATA%\\Fig Audio\\FigAMP\\Presets on Windows.";
         if (p.id === "figtecheq") return "Open PRESETS to search 150 sounds in 13 categories. Quick Fixes includes 30 starting points like Vocal Mud and Guitar Cab Fizz. Click to audition, press Enter to load and close, then use SAVE for your own settings. FOLDER shows your saved presets on disk.";
         if (p.id === "figmeridian") return "In Terra, open Library to search all 374 presets. Try Tine Piano, Vintage Poly or Rust in the Machine. Choose Keep to load a sound or Return to restore your edits. In Heritage, open Browse / Save to save your own settings.";
-        if (p.id === "figspliteq") return "Click the preset name to browse 125 factory presets in 13 categories, plus Init. Choose Factory → Rust in the Machine for the five song presets. Click SAVE to name your own setting. The original folder name stays the same. Find saved presets in ~/Library/Audio/Presets/Fig Audio/FigSplitEQ on Mac or %APPDATA%\\Fig Audio\\FigSplitEQ\\Presets on Windows.";
+        if (p.id === "figonseteq") return "Click the preset name to browse 125 factory presets in 13 categories, plus Init. Choose Factory → Rust in the Machine for the five song presets. Click SAVE to name your own setting.";
         if (p.id === "figverb") return "Open PRESETS to browse 48 sounds. Choose NEW 20 for the latest additions or search by sound or technique. MIX LOCK holds your blend as you browse. Click SAVE to name your own sound or FOLDER to find it on disk.";
         return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 103 factory presets, FigGutEQ 18, FigSTRIP 100, FigTECH EQ 150, FigOnset EQ 125 plus Init, FigMeridian 374 and FigVERB 48."; } },
     { id: "latency", label: "Latency for tracking",
@@ -249,7 +249,7 @@
     { id: "bright-pick", label: "Can I brighten the pick without brightening the chord?",
       keys: ["brighten the pick", "pick attack alone", "brightening the chord", "pick without", "electric clean: sparkle"],
       answer: function () { return "Yes. In FigOnset EQ, start flat and boost the gold Attack curve at 3 kHz. The full Sparkle preset also adds treble to Body. <a href=\"" + url("/figonseteq.html#listen") + "\">Hear the separate moves and the full preset</a>."; },
-      cards: function () { return ["figspliteq"]; } },
+      cards: function () { return ["figonseteq"]; } },
     { id: "side-rumble", label: "How do I clear low rumble on the sides and keep the kick centered?",
       keys: ["side rumble", "low rumble", "rumble on the sides", "kick centered", "kick centred", "stereo rumble"],
       answer: function () { return "In FigTECH EQ, try Side Rumble. It high-passes the sides at 120 Hz and leaves the center filter off. <a href=\"" + url("/figtecheq.html#side-rumble") + "\">Hear the full drum loop and isolated sides</a>."; },
@@ -311,7 +311,6 @@
   var path = location.pathname.toLowerCase();
   var pageProduct = null;
   ORDER.forEach(function (id) { if (path.indexOf(id) >= 0) pageProduct = id; });
-  if (!pageProduct && /figonseteq/.test(path)) pageProduct = "figspliteq";
   if (!pageProduct && /figtech-eq/.test(path)) pageProduct = "figtecheq";
   var isHome = /\/(index\.html)?$/.test(path) && path.split("/").filter(Boolean).length <= 1 && path.indexOf("guides") < 0;
   if (!pageProduct && (isHome || /why\.html$/.test(path))) pageProduct = "figamp";
@@ -500,7 +499,7 @@
   function mentionedProduct(t) {
     var al = { figamp: ["figamp", "fig amp"], figguteq: ["figguteq", "gut eq", "guteq", "guitar eq"], figstrip: ["figstrip", "fig strip", "channel strip"],
       figmeridian: ["figmeridian", "fig meridian", "meridian", "synth", "arpeggiator", "fig meridium"],
-      figspliteq: ["figonset eq", "figonseteq", "fig onset eq", "fig onset", "onset eq", "figonset", "figspliteq", "figsplit eq", "figsplit", "fig split", "split eq", "attack and body", "onset engine", "transient eq", "tonal eq"],
+      figonseteq: ["figonset eq", "figonseteq", "fig onset eq", "fig onset", "onset eq", "figonset", "attack and body", "onset engine", "transient eq", "tonal eq"],
       figtecheq: ["figtech", "fig tech", "tech eq", "tube eq", "program eq", "pultec"], figverb: ["figverb", "fig verb", "reverb"] };
     for (var id in al) for (var i = 0; i < al[id].length; i++) if (t.indexOf(al[id][i]) >= 0) return id;
     return null;
@@ -520,9 +519,9 @@
     var t = norm(text);
     var prod = mentionedProduct(t);
     if (prod) state.product = prod;
-    if (prod === "figspliteq" && (/\b(formerly|renamed|rename|rebranded|happened|changed name|new name|same plugin|old name|what is the difference)\b/.test(t) || /^fig ?split ?eq$/.test(t.trim()))) {
+    if (prod === "figonseteq" && /\b(rescan|missing|insert|updating|update|find in my daw|not showing)\b/.test(t)) {
       return reply(function () {
-        add('FigSplitEQ is now FigOnset EQ. The sound, presets and license carry over. <a href="' + url("/support.html#onset-update") + '">How to update</a>', "bot");
+        add('Look for FigOnset EQ under Fig Audio. Reopen your DAW and rescan plugins if needed. <a href="' + url("/support.html#onset-update") + '">Installation help</a>', "bot");
       });
     }
     if (/\bwindows\b|\bpc\b/.test(t)) setPlat("win");
@@ -673,7 +672,7 @@
     log.querySelectorAll("[data-prices]").forEach(function (answer) {
       answer.textContent = byId("price").answer();
     });
-    log.querySelectorAll('.fb-card[data-product="figspliteq"], .fb-card[data-product="figmeridian"]').forEach(function (card) {
+    log.querySelectorAll('.fb-card[data-product="figonseteq"], .fb-card[data-product="figmeridian"]').forEach(function (card) {
       var p = P[card.dataset.product];
       card.querySelector(".fb-price").textContent = "$" + p.price;
       card.querySelector(".fb-btn-buy").textContent = "Buy $" + p.price;
