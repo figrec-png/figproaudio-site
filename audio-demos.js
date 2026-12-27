@@ -67,6 +67,37 @@
     });
   });
 
+  // A preset bank can offer two performances. Keep the chosen effect, but start
+  // the other performance at the beginning, even if the first one was paused.
+  document.querySelectorAll("[data-riff-set]").forEach(function (bank) {
+    var choices = bank.querySelectorAll("[data-choose-riff]");
+    var clips = bank.querySelectorAll(".listen[data-alt-src]");
+    choices.forEach(function (choice) {
+      choice.addEventListener("click", function () {
+        if (choice.getAttribute("aria-pressed") === "true") return;
+        var previous = current && bank.contains(current) ? current : null;
+        var playing = previous && !audio.paused;
+        if (previous) {
+          ++request;
+          audio.pause();
+          reset(previous);
+          current = null;
+          pendingTime = 0;
+        }
+        clips.forEach(function (btn) {
+          var src = btn.dataset.src;
+          btn.dataset.src = btn.dataset.altSrc;
+          btn.dataset.altSrc = src;
+          btn.dataset.riff = choice.dataset.chooseRiff;
+        });
+        choices.forEach(function (btn) {
+          btn.setAttribute("aria-pressed", btn === choice ? "true" : "false");
+        });
+        if (playing) play(previous);
+      });
+    });
+  });
+
   // One sound at a time: tell the other players (the Fig chain) to stop when a demo starts,
   // and stop the demo when one of them starts.
   audio.addEventListener("play", function () {

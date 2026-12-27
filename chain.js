@@ -16,6 +16,10 @@
     { id: "verb", name: "FigVERB", role: "Guitar reverb", page: "figverb.html", slug: "figverb", price: "Free", free: true, freeLabel: "Download free" }
   ];
   var RIFFS = {
+    "night-tide": {
+      label: "Night Tide", amp: "Black Panel", version: "193cd1febc",
+      presets: { gut: "Clean Sparkle", amp: "Black Panel, 3.2 Hz tremolo", strip: "Electric Track", tech: "Stereo Gtr Spread", verb: "Stereo Swells" }
+    },
     clean: {
       label: "Clean riff", amp: "Singer", dir: "/audio/chain/clean/",
       presets: { gut: "Clean Sparkle", amp: "Singer, Classic Singer, Gain 6", strip: "Electric Track", tech: "Stereo Gtr Spread", verb: "Clean Chamber" }
@@ -73,7 +77,8 @@
   }
 
   async function copySound(riff, switches, status, manual) {
-    var url = new URL("/", window.location.origin);
+    // A page-specific take must open on the board that offers it.
+    var url = new URL(RIFFS[riff].dir ? "/" : window.location.pathname, window.location.origin);
     url.searchParams.set("riff", riff);
     url.searchParams.set("fx", switches);
     url.hash = "chain";
@@ -222,7 +227,10 @@
     var self = this;
     this.root = root;
     this.focus = root.getAttribute("data-focus") || "";
-    this.riff = "clean";
+    var takes = Object.keys(RIFFS).filter(function (key) {
+      return RIFFS[key].dir || root.getAttribute("data-" + key + "-dir");
+    });
+    this.riff = takes[0];
     this.on = { gut: false, amp: true, strip: false, tech: false, verb: true };
     if (this.focus && this.focus !== "amp") {
       this.on = { gut: false, amp: true, strip: false, tech: false, verb: false };
@@ -231,7 +239,7 @@
     // A shared link contains only the riff and the five switches, never visitor data.
     var params = new URLSearchParams(window.location.search);
     var riff = params.get("riff"), switches = params.get("fx");
-    if ((riff === "clean" || riff === "heavy") && /^[01]{5}$/.test(switches)) {
+    if (takes.indexOf(riff) !== -1 && /^[01]{5}$/.test(switches)) {
       this.riff = riff;
       UNITS.forEach(function (u, i) { self.on[u.id] = switches[i] === "1"; });
     }
@@ -247,11 +255,11 @@
     riffs.setAttribute("role", "group");
     riffs.setAttribute("aria-label", "Choose the riff");
     this.riffBtns = {};
-    Object.keys(RIFFS).forEach(function (k) {
+    takes.forEach(function (k) {
       var b = el("button", "rig-riff");
       b.type = "button";
       b.appendChild(el("strong", null, RIFFS[k].label));
-      b.appendChild(el("span", null, "on FigAMP " + RIFFS[k].amp));
+      b.appendChild(el("span", null, (takes.length > 2 ? "" : "on FigAMP ") + RIFFS[k].amp));
       b.addEventListener("click", function () { self.setRiff(k); });
       self.riffBtns[k] = b;
       riffs.appendChild(b);
@@ -334,6 +342,7 @@
     this.get = el("div", "rig-get");
     root.appendChild(this.get);
     root.appendChild(el("p", "rig-note",
+      (this.riffBtns["night-tide"] ? "Night Tide uses Black Panel with tremolo at 3.2 Hz. " : "") +
       "Clean uses Classic Singer with Gain at 6. Heavy uses the same two guitar takes and settings as the Steel 50 demo, including a touch of room. " +
       "We matched the playback levels. Switch FigAMP off to hear the dry guitar."));
 

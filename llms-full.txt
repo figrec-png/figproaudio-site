@@ -12,7 +12,7 @@
 - [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 374 factory presets, including 187 industrial sounds and the 100-preset Horizon expansion (50 dark industrial, 50 melodic), plus a 16-step sequencer and an arpeggiator. [Switch between four views](https://figproaudio.com/figmeridian.html#views) to explore Heritage, Pulse Grid, Terra and Classic. [Hear two Horizon presets](https://figproaudio.com/figmeridian.html#horizon) or [compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 2.1.0 adds five Tine Piano and five Vintage Poly presets. [Compare Stage 73, Amber Brass and Dusk Strings](https://figproaudio.com/figmeridian.html#keyboards) on the same performance. The library also includes [four Rust in the Machine sounds](https://figproaudio.com/figmeridian.html#rust-in-the-machine) in Terra. Search for Rust Machine Bass, Rust Machine Brass, Rust Machine Stack or Rust Machine Kiln. [Download FigMeridian](https://aldana-consulting-llc.moonbase.sh/download/figmeridian). It runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. After the trial, FigMeridian goes silent until activation. Existing FigMeridian licenses work with 2.1.0. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge. Launch price $49 until January 11, 2027 at 4:20 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
 - [FigOnset EQ](https://figproaudio.com/figonseteq.html) separates Attack and Body for independent EQ and dynamics. In version 1.4.4, the Onset Engine has Solo Attack and Solo Body controls. Gold A shapes the initial hit and blue B shapes the sound that rings out. Look for FigOnset EQ under Fig Audio. If you used an earlier build, save a user preset before updating and reinsert the plugin in older projects. It includes [Rust in the Machine EQ presets](https://figproaudio.com/figonseteq.html#rust-in-the-machine) for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Choose EQ only for 0 dB output trim or Match song levels for the original trims. [Download FigOnset EQ](https://figproaudio.com/download/figonseteq/) for 125 factory presets in 13 categories plus Init, Natural and Linear phase modes, Auto Gain and Band Solo. Includes a 14-day trial and a perpetual license with purchase. Launch price $49 until January 11, 2027 at 3:40 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figonseteq/).
 - [FigEcho](https://figproaudio.com/figecho.html) 2.1.2 is a stereo tape echo with 72 factory presets, tap tempo, DAW sync, ping-pong delay, flutter, ducking and loop hold. [Compare three echoes synced to Night Tide at 64 BPM](https://figproaudio.com/figecho.html#listen) or [set up an insert or send](https://figproaudio.com/guides/getting-started-with-figecho/). $39 USD one-time with a 14-day trial from first load. [Download FigEcho](https://aldana-consulting-llc.moonbase.sh/download/figecho) for macOS 11 or later on Apple silicon or Intel (AU, VST3, standalone) or Windows x64 (VST3, standalone). The Mac installer is signed and notarized. The Windows installer is unsigned.
-- [FigVERB](https://figproaudio.com/figverb.html) is a free guitar reverb for macOS 11 or later (Audio Unit and VST3, Apple silicon or Intel) and Windows (64-bit VST3). Version 1.2.0 has 48 presets including 20 new sounds in Hall, Plate, Room, Chamber and Ambience. Shape controls Stereo In, Width, Early, High Cut and ducking Release. The Tail graph adjusts Decay and Tone. Use Pre-Delay, Size, wet Low Cut, Mod, Duck, Mix, Output and Bypass. Mix Lock keeps your blend while browsing. Zero added latency, mono or stereo input, 44.1 to 192 kHz. Activate with a free account. [Hear all 48 presets](https://figproaudio.com/figverb.html#presets) or [download the plugin](https://aldana-consulting-llc.moonbase.sh/download/figverb).
+- [FigVERB](https://figproaudio.com/figverb.html) is a free guitar reverb for macOS 11 or later (Audio Unit and VST3, Apple silicon or Intel) and Windows (64-bit VST3). Version 1.2.0 has 48 presets including 20 new sounds in Hall, Plate, Room, Chamber and Ambience. Shape controls Stereo In, Width, Early, High Cut and ducking Release. The Tail graph adjusts Decay and Tone. Use Pre-Delay, Size, wet Low Cut, Mod, Duck, Mix, Output and Bypass. Mix Lock keeps your blend while browsing. Zero added latency, mono or stereo input, 44.1 to 192 kHz. Activate with a free account. [Hear Night Tide through all 48 presets](https://figproaudio.com/figverb.html#presets) or [download the plugin](https://aldana-consulting-llc.moonbase.sh/download/figverb).
 
 ## Listen before downloading
 
@@ -961,7 +961,7 @@ Free plugin
 
 ## Big studio reverb for guitar, free.
 
-Choose from 48 presets across five spaces. Give a rhythm part a tight room or let a stereo delay spill into a wide hall. Free for Mac and Windows.
+Hear the Night Tide riff with and without Stereo Swells. Choose from 48 presets across five spaces, from a tight room to a wide hall. Free for Mac and Windows.
 
 Free account required. Choose ACTIVATE FREE in the plugin, then sign in or create your account. No time limit. Missing a free license?
 
@@ -977,7 +977,7 @@ Hear the five-plugin chain
 
 ### Hear FigVERB in a real chain
 
-A guitar riff through FigAMP and four more Fig plugins, with FigVERB at the end. Switch the reverb in and out while the riff plays to hear the space it adds.
+Start with Night Tide through FigAMP’s Black Panel. Switch FigVERB on and off to hear how the hall fills the gaps between tremolo pulses.
 
 Turn on JavaScript to play the Fig chain.
 
@@ -995,7 +995,7 @@ Open Shape to control how your guitar enters the reverb and how the space comes 
 
 - Release sets how quickly the reverb returns after Duck turns it down. Try 90 ms for quick picking or 500 ms for a slower swell.
 
-Try headphones. Listen to the same clean riff with alternating left and right delay repeats through Stereo Swells at 100% wet. The clips are level matched. Switch between them while the riff plays.
+Hear Night Tide through FigEcho’s Wide Stereo Ping-Pong at 64 BPM. The repeats trade sides every 625 ms. Both clips use Stereo Swells at 100% wet with matched levels. Try headphones and switch between mono and stereo inputs.
 
 Pre-Delay changes keep held notes in tune. Size sweeps make fewer transitions. A bass fix can make custom Hall and Chamber settings sound leaner at large sizes and short decays. Read the guide.
 
@@ -1061,7 +1061,7 @@ Mostly early reflections and a very short tail: space around the guitar without 
 
 ### Hear all 48 guitar presets
 
-All 48 presets use the same pitch-corrected clean riff through FigGutEQ and FigAMP’s Singer amp. Switch sounds while the guitar plays to hear the same phrase in a different space. Each clip uses the preset’s saved Mix and fades out at 12 seconds.
+Choose a pitch-corrected guitar take, then switch presets as the riff plays. Each preset uses its saved Mix. Listen for the reverb tail after the last chord.
 
 #### Hall
 

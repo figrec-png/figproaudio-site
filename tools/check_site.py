@@ -237,6 +237,51 @@ DEMO_FILES = {
 }
 
 
+def check_demo_url(url):
+    src = urlsplit(url)
+    file = path_for(src.path)
+    check(file.is_file() and src.query == 'v=' + hashlib.sha256(file.read_bytes()).hexdigest()[:10],
+          src.path, 'missing demo or stale cache key')
+
+
+def check_verb_demos(reverb):
+    def clip_names(buttons):
+        return [Path(urlsplit(b['data-src']).path).stem for b in buttons]
+
+    verb_dir = 'audio/figverb-' + RELEASES['figverb']['version'] + '/'
+    tide_dir = verb_dir + 'night-tide/'
+    board = reverb.select_one('.rig-board[data-clean-dir="/audio/figamp/chain/"]')
+    check(board and board.get('data-night-tide-dir') == '/' + tide_dir + 'chain/',
+          'FigVERB', 'missing Night Tide or clean Singer chain')
+    combinations = ['di'] + [format(i, '04b') for i in range(16)]
+    chain = [path_for(tide_dir + 'chain/' + key + '.mp3') for key in combinations]
+    digests = [hashlib.sha256(f.read_bytes()).hexdigest() for f in chain if f.is_file()]
+    version = hashlib.sha256(''.join(digests).encode()).hexdigest()[:10]
+    check(len(set(digests)) == len(chain) and version in (ROOT / 'chain.js').read_text(),
+          'FigVERB', 'missing or duplicate chain takes, or stale Night Tide cache key')
+
+    choices = reverb.select('#presets[data-riff-set] [data-choose-riff]')
+    check([(b['data-choose-riff'], b['aria-pressed']) for b in choices] ==
+          [('verb-night-tide', 'true'), ('verb-singer', 'false')], 'FigVERB', 'riff selector')
+    presets = reverb.select('#presets .listen')
+    hero = reverb.select('.hero .listen')
+    stereo = reverb.select('#whats-new .listen')
+    check(len(presets) == len(set(clip_names(presets))) == RELEASES['figverb']['presets'] + 1
+          and clip_names(presets[:1]) == ['dry']
+          and clip_names(hero) == ['dry', 'stereo-swells']
+          and clip_names(stereo) == ['stereo-0', 'stereo-100']
+          and all(b.get('data-riff') == 'verb-night-tide'
+                  and b['data-src'].startswith(tide_dir) for b in hero + stereo + presets),
+          'FigVERB', 'Night Tide reference, presets or stereo comparison')
+    for button in presets:
+        alt = button.get('data-alt-src', '')
+        check(urlsplit(alt).path == verb_dir + Path(urlsplit(button['data-src']).path).name,
+              'FigVERB', 'missing or mismatched Singer preview ' + alt)
+        check_demo_url(alt)
+    for button in hero + stereo + presets:
+        check_demo_url(button['data-src'])
+
+
 def check_demos(docs, short, chat):
     guides = SITE + 'guides/'
     examples = [
@@ -329,20 +374,11 @@ def check_demos(docs, short, chat):
     check([urlsplit(b['data-src']).path for b in guide_clips] == stops,
           'FigEcho', 'Short Stops guide comparison')
     reverb = docs[SITE + 'figverb.html']
-    check(reverb.select_one('.rig-board[data-clean-dir="/audio/figamp/chain/"]'),
-          'FigVERB', 'chain must use the pitch-corrected Singer takes')
-    presets = reverb.select('#presets .listen[data-riff="figverb120"]')
-    stereo = reverb.select('.listen[data-riff="verb-stereo"]')
-    check(len({b['data-src'] for b in presets}) == RELEASES['figverb']['presets'] + 1
-          and [Path(urlsplit(b['data-src']).path).stem for b in stereo] == ['stereo-0', 'stereo-100'],
-          'FigVERB', 'dry reference, preset previews or stereo comparison')
+    check_verb_demos(reverb)
     for page in (docs[SITE], echo, echo_guide, reverb):
         check(page.select_one('script[src*="audio-demos.js"]'), page.title.text, 'missing player')
-    for button in guide_clips + reverb.select('.listen[data-src]'):
-        src = urlsplit(button['data-src'])
-        file = path_for(src.path)
-        check(file.is_file() and src.query == 'v=' + hashlib.sha256(file.read_bytes()).hexdigest()[:10],
-              src.path, 'stale demo cache key')
+    for button in guide_clips:
+        check_demo_url(button['data-src'])
     meridian = docs[SITE + 'figmeridian.html']
     keyboards = [path for path in DEMO_FILES if path.startswith('/audio/figmeridian/keyboards/')]
     buttons = meridian.select('#keyboards .listen[data-riff="meridian-keyboards"]')
