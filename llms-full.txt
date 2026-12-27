@@ -1,6 +1,6 @@
 # Fig Pro Audio
 
-> Fig Pro Audio is a brand of Aldana Consulting LLC in Mission Viejo, California. FigAMP models guitar amps. FigSTRIP is a channel strip. FigTECH EQ is a stereo tube program EQ. FigOnset EQ shapes Attack and Body separately. FigMeridian is a two-layer synthesizer. FigEcho is a stereo tape echo. These six plugins are one-time purchases through Moonbase and include a 14-day trial. FigGutEQ and FigVERB are free guitar plugins with account activation. All eight support AU on Mac and VST3 on Mac and Windows x64. FigTECH EQ and FigOnset EQ need macOS 12 or later. The other six support macOS 11 or later. All support Apple silicon and Intel Macs. There is no AAX version.
+> Fig Pro Audio is a brand of Aldana Consulting LLC, a US company. FigAMP models guitar amps. FigSTRIP is a channel strip. FigTECH EQ is a stereo tube program EQ. FigOnset EQ shapes Attack and Body separately. FigMeridian is a two-layer synthesizer. FigEcho is a stereo tape echo. These six plugins are one-time purchases through Moonbase and include a 14-day trial. FigGutEQ and FigVERB are free guitar plugins with account activation. All eight support AU on Mac and VST3 on Mac and Windows x64. FigTECH EQ and FigOnset EQ need macOS 12 or later. The other six support macOS 11 or later. All support Apple silicon and Intel Macs. There is no AAX version.
 
 ## Products
 
@@ -2051,7 +2051,7 @@ Open your effects list and look for FigOnset EQ under Fig Audio. If it doesn’t
 
 #### What is Fig Pro Audio?
 
-Fig Pro Audio is a small audio plugin maker in Mission Viejo, California, and a brand of Aldana Consulting LLC. It makes eight plugins for Mac and Windows, including FigAMP (guitar amp simulator), FigGutEQ (EQ made only for guitar), FigSTRIP (channel strip), FigTECH EQ (stereo tube program EQ), FigOnset EQ (Attack and Body EQ), FigMeridian (a two-layer synthesizer), FigEcho (stereo tape echo) and FigVERB (free reverb made for guitar on Mac and Windows).
+Fig Pro Audio is a small US audio plugin maker and a brand of Aldana Consulting LLC. It makes eight plugins for Mac and Windows, including FigAMP (guitar amp simulator), FigGutEQ (EQ made only for guitar), FigSTRIP (channel strip), FigTECH EQ (stereo tube program EQ), FigOnset EQ (Attack and Body EQ), FigMeridian (a two-layer synthesizer), FigEcho (stereo tape echo) and FigVERB (free reverb made for guitar on Mac and Windows).
 
 #### Where do I buy Fig Pro Audio plugins?
 
@@ -2599,7 +2599,7 @@ On the CAB page, choose Load IR A… or Load IR B… and select a WAV or AIFF fi
 
 Last updated 27 December 2026.
 
-Fig Pro Audio is a brand of Aldana Consulting LLC in Mission Viejo, California. For privacy questions or requests, email support@figproaudio.com.
+Fig Pro Audio is a brand of Aldana Consulting LLC, a US company. For privacy questions or requests, email support@figproaudio.com.
 
 ### This website
 
@@ -2657,7 +2657,7 @@ Last updated 27 December 2026.
 
 ### Who sells Fig Pro Audio plugins
 
-Fig Pro Audio is a brand of Aldana Consulting LLC, Mission Viejo, California. The Moonbase company named at checkout is the seller. It takes your payment and handles receipts, tax, billing and refunds under its buyer terms. Aldana Consulting LLC licenses the plugin to you under the terms on this page and supports it. If you buy from another marketplace, such as KVR, the seller and terms on your order apply.
+Fig Pro Audio is a brand of Aldana Consulting LLC, a US company. The Moonbase company named at checkout is the seller. It takes your payment and handles receipts, tax, billing and refunds under its buyer terms. Aldana Consulting LLC licenses the plugin to you under the terms on this page and supports it. If you buy from another marketplace, such as KVR, the seller and terms on your order apply.
 
 ### Your license
 
