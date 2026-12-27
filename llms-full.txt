@@ -62,7 +62,7 @@ FigAMP, FigSTRIP, FigTECH EQ, FigOnset EQ and FigMeridian each give you 14 days 
 
 ## Page: https://figproaudio.com/
 
-FigAMP 3.5.2 · Guitar & bass
+FigAMP 3.5.2 · Guitar & Bass
 
 ## Classic amp tone, without the hassle.
 
