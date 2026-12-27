@@ -141,8 +141,8 @@
   },
   "figmeridian": {
     "name": "FigMeridian",
-    "version": "2.0.1",
-    "presets": 364,
+    "version": "2.1.0",
+    "presets": 374,
     "macOS": "11+",
     "windows": "x64",
     "formats": "AU, VST3, standalone",
@@ -163,7 +163,7 @@
       "eligibility": "Previous paid purchase. Sign in with the purchase email. Free downloads alone do not qualify."
     },
     "includedUpdates": "1.0 and all 1.x updates at no extra charge",
-    "verified": "2026-12-22",
+    "verified": "2026-12-26",
     "source": "https://figproaudio.com/figmeridian.html",
     "support": "https://figproaudio.com/support.html",
     "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figmeridian"

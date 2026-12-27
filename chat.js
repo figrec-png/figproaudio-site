@@ -59,12 +59,12 @@
       formats: "AU and VST3 for macOS 12 or later on Apple silicon or Intel. VST3 on Windows x64."
     },
     figmeridian: {
-      name: "FigMeridian", role: "Two-layer synthesizer", page: "figmeridian.html", img: "img/figmeridian-terra-2.0.1.jpg",
+      name: "FigMeridian", role: "Two-layer synthesizer", page: "figmeridian.html", img: "img/figmeridian-tine-heritage-2.1.0.png",
       offer: "meridian", get price() { return window.FigStore.active(this.offer) ? 49 : 99; },
       msrp: 99, mac: true, win: true,
-      line: "FigMeridian 2.0.1 opens in Heritage. Search for Rust in the Machine in Terra to find four new sounds. Play the 16 pads in Pulse Grid, preview 364 sounds in Terra or open Classic to edit both layers. In Terra, choose Return to restore your edits or Keep to use the new sound. Switching views also keeps it.",
-      install: { mac: "open the signed and notarized FigMeridian-2.0.1-Mac.pkg installer. Choose AU, VST3 or standalone under Customize.",
-        win: "use the FigMeridian-2.0.1-Windows-Setup.exe x64 VST3 and standalone installer. It is unsigned and Windows may show a SmartScreen warning." },
+      line: "FigMeridian 2.1.0 opens in Heritage. Search for Tine Piano or Vintage Poly in Terra to find the ten new sounds. Play the 16 pads in Pulse Grid, preview 374 sounds in Terra or open Classic to edit both layers. In Terra, choose Return to restore your edits or Keep to use the new sound. Switching views also keeps it.",
+      install: { mac: "open the signed and notarized FigMeridian-2.1.0-Mac.pkg installer. Choose AU, VST3 or standalone under Customize.",
+        win: "use the FigMeridian-2.1.0-Windows-Setup.exe x64 VST3 and standalone installer. It is unsigned and Windows may show a SmartScreen warning." },
       activate: "click TRIAL or ACTIVATE at the top of FigMeridian",
       formats: "AU, VST3 and standalone for macOS 11 or later on Apple silicon or Intel. VST3 and standalone on Windows x64."
     },
@@ -166,7 +166,7 @@
       cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq", "figspliteq", "figmeridian"]; } },
     { id: "meridian-updates", label: "FigMeridian updates",
       keys: ["figmeridian update", "meridian upgrades", "meridian updates", "meridian 1 x", "meridian 2 0", "meridian 2 x", "meridian purchase include", "include version 1 0", "meridian 0 4 purchase"],
-      answer: function () { return "Existing FigMeridian licenses work with 2.0.1. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge."; } },
+      answer: function () { return "Existing FigMeridian licenses work with 2.1.0. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge."; } },
     { id: "price", label: "Prices",
       keys: ["price", "cost", "how much", "buy", "purchase", "sale", "discount", "pay", "checkout", "cheap", "\\$"],
       answer: function () { return "Every paid plugin is a one-time purchase, not a subscription:\n" + ORDER.map(function (id) { var p = P[id]; return "• " + p.name + ": " + priceText(p); }).join("\n") + "\nMoonbase takes the payment as our reseller, and every paid plugin has a 14-day trial first."; } },
@@ -189,10 +189,13 @@
     { id: "refund", label: "Refunds",
       keys: ["refund", "money back", "return", "cancel"],
       answer: function () { return "Purchases are final, because every paid plugin has a fully featured 14-day trial as the evaluation period. Please run the trial on the computer and DAW you plan to use before you buy. If something you bought won't install, activate or run on a supported system, email " + mail + " and we'll work with you to get it running. Details are in our <a href=\"" + url("terms.html") + "\">terms</a>."; } },
+    { id: "meridian-keyboards", label: "Find the electric piano and vintage synths",
+      keys: ["electric piano", "tine piano", "stage 73", "vintage poly", "amber brass", "dusk strings", "keyboard presets"],
+      answer: function () { return 'In FigMeridian, open Terra and search Library for Tine Piano. Select Stage 73 for a warm electric piano, then choose Keep. Search for Vintage Poly for the synth sounds. <a href="' + url("/figmeridian.html#keyboards") + '">Hear Stage 73, Amber Brass and Dusk Strings</a>.'; } },
     { id: "rust-in-the-machine", label: "Find the Rust in the Machine presets",
       keys: ["rust in the machine", "rust machine", "song presets", "rust presets", "full bore", "wire rhythm", "pulse kick", "rust piston"],
       answer: function () {
-        return 'All 12 Rust in the Machine presets are built in.<br><a href="' + url("/#rust-in-the-machine") + '">FigAMP 3.5.2</a> · Choose the song in the drawer for Rust Machine Rhythm, Bends and Original.<br><a href="' + url("/figmeridian.html#rust-in-the-machine") + '">FigMeridian 2.0.1</a> · Search for the song in Terra for Rust Machine Bass, Brass, Stack and Kiln.<br><a href="' + url("/figonseteq.html#rust-in-the-machine") + '">FigOnset EQ 1.4.2</a> · Open Factory → Rust in the Machine for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Lower your monitors before using Match song levels.';
+        return 'All 12 Rust in the Machine presets are built in.<br><a href="' + url("/#rust-in-the-machine") + '">FigAMP 3.5.2</a> · Choose the song in the drawer for Rust Machine Rhythm, Bends and Original.<br><a href="' + url("/figmeridian.html#rust-in-the-machine") + '">FigMeridian 2.1.0</a> · Search for the song in Terra for Rust Machine Bass, Brass, Stack and Kiln.<br><a href="' + url("/figonseteq.html#rust-in-the-machine") + '">FigOnset EQ 1.4.2</a> · Open Factory → Rust in the Machine for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Lower your monitors before using Match song levels.';
       } },
     { id: "short-stops", label: "Get the Steel 50 Short Stops preset",
       keys: ["short stops", "short-stops", "steel 50 preset", "steel 50 settings", "download the steel 50", "import the steel 50", "dry guitar file"],
@@ -208,10 +211,10 @@
       answer: function (p) {
         if (p.id === "figamp") return "Click the preset name in FigAMP to browse 103 factory presets. Select Rust in the Machine for Rhythm, Bends and Original. Star a sound to add it to Favs. Choose Save to name your own sound and find it under Mine. Use Export and Import to share .figamp files. Presets live in Library › Audio › Presets › Fig Audio › FigAMP on a Mac and %APPDATA%\\Fig Audio\\FigAMP\\Presets on Windows.";
         if (p.id === "figtecheq") return "Open PRESETS to search 150 sounds in 13 categories. Quick Fixes includes 30 starting points like Vocal Mud and Guitar Cab Fizz. Click to audition, press Enter to load and close, then use SAVE for your own settings. FOLDER shows your saved presets on disk.";
-        if (p.id === "figmeridian") return "In Terra, search all 364 presets for Rust in the Machine. Choose Keep to use one of the four sounds or Return to restore your edits. In Heritage, open Browse / Save to save your own settings.";
+        if (p.id === "figmeridian") return "In Terra, open Library to search all 374 presets. Try Tine Piano, Vintage Poly or Rust in the Machine. Choose Keep to load a sound or Return to restore your edits. In Heritage, open Browse / Save to save your own settings.";
         if (p.id === "figspliteq") return "Click the preset name to browse 125 factory presets in 13 categories, plus Init. Choose Factory → Rust in the Machine for the five song presets. Click SAVE to name your own setting. The original folder name stays the same. Find saved presets in ~/Library/Audio/Presets/Fig Audio/FigSplitEQ on Mac or %APPDATA%\\Fig Audio\\FigSplitEQ\\Presets on Windows.";
         if (p.id === "figverb") return "Open PRESETS to browse 48 sounds. Choose NEW 20 for the latest additions or search by sound or technique. MIX LOCK holds your blend as you browse. Click SAVE to name your own sound or FOLDER to find it on disk.";
-        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 103 factory presets, FigGutEQ 18, FigSTRIP 100, FigTECH EQ 150, FigOnset EQ 125 plus Init, FigMeridian 364 and FigVERB 48."; } },
+        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 103 factory presets, FigGutEQ 18, FigSTRIP 100, FigTECH EQ 150, FigOnset EQ 125 plus Init, FigMeridian 374 and FigVERB 48."; } },
     { id: "latency", label: "Latency for tracking",
       keys: ["latency", "delay when", "lag", "tracking", "real time", "realtime", "zero latency"],
       answer: function () { return "FigVERB adds no latency, and neither does FigGutEQ at 1x (its optional 2x and 4x oversampling adds under a tenth of a millisecond). For FigSTRIP tracking, choose Zero Latency in the gear menu. At 2x or 4x, active stereo Bass Mono adds about 14 ms and LIMIT adds a short lookahead. Check the total in the gear menu. FigTECH EQ lets you turn oversampling off while you play and keep it on for offline bounces. FigOnset EQ has a lower-latency Live mode for tracking."; } },
@@ -293,7 +296,7 @@
       cards: function () { return ["figstrip"]; } },
     { id: "compare", label: "How do the plugins differ?",
       keys: ["difference", "differ", "compare", "versus", " vs ", "which eq", "both eq", "guteq or", "tech eq or", "which one"],
-      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigOnset EQ shapes attack and sustain with separate EQ curves.\n• FigMeridian is a two-layer synthesizer with 364 presets (including 182 industrial sounds and the 100-preset Horizon expansion).\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
+      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigOnset EQ shapes attack and sustain with separate EQ curves.\n• FigMeridian is a two-layer synthesizer with 374 presets (including 187 industrial sounds and the 100-preset Horizon expansion).\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
       intents: true },
     { id: "human", label: "Talk to a person",
       keys: ["human", "person", "contact", "email", "support", "help me", "agent", "talk", "someone"],

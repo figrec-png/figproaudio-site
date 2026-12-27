@@ -21,7 +21,7 @@ STORE = 'https://aldana-consulting-llc.moonbase.sh/'
 RELEASES = json.loads((ROOT / 'tools/releases.json').read_text())
 ASSETS = ['style.css', 'first-listen.css', 'store.js', 'chat.js', 'chain.js', 'nav.js',
           'lessons.css', 'lesson-video.js', 'audio-demos.js', 'preset-copy.js', 'figstrip-listen.js',
-          'chat.css', 'figstrip-listen.css', 'meridian-demos.css', 'play-my-real-amps/amps.css']
+          'chat.css', 'figstrip-listen.css', 'meridian-demos.css', 'meridian-arps.js', 'play-my-real-amps/amps.css']
 PROFILES = {'https://www.kvraudio.com/developer/fig-pro-audio',
             'https://www.kvraudio.com/marketplace/fig-pro-audio',
             'https://www.youtube.com/@FigProAudio'}
@@ -201,6 +201,9 @@ DEMO_FILES = {
     '/downloads/lessons/Horizon-Chords.mid': '1ff76ec197e419ff1ddd4bd9d52a22ac6b8cc63264a0c4a48c8e7d186c690584',
     '/audio/lessons/short-stops-amp.mp3': 'bcf8246a00e1129aa7a242fed99907758b47354d008a4e75b9f0331e31e07374',
     '/audio/lessons/short-stops-room.mp3': 'bb944e29b2d3c71aecacca1965bc55e1296f367b4b627abc753eb0f21ba6f30c',
+    '/audio/figmeridian/keyboards/stage-73.mp3': '94de21df69543b21ca7fbb515d26af18239cde846760828b029aadb4ef032a42',
+    '/audio/figmeridian/keyboards/amber-brass.mp3': '4a24b056806727799a4e79117da0ca39370a24b820f5cf68de14c3aa41cec69f',
+    '/audio/figmeridian/keyboards/dusk-strings.mp3': '62dcfff2bdd96128c8c85c92035702d6a5d9f783df10cf2c500c2dde03d47ae9',
 }
 
 
@@ -240,10 +243,18 @@ def check_demos(docs, short, chat):
         check(preset and decay in preset.text and all(el and name in el.text and decay in el.text for el in examples),
               name, 'match the mode-specific decay shown in FigVERB')
     clips = [x['data-src'] for x in amp.select('#short-stops .listen[data-riff="short-stops"]')]
-    expected = [path for path in DEMO_FILES if path.endswith('.mp3')]
+    expected = [path for path in DEMO_FILES if path.startswith('/audio/lessons/') and path.endswith('.mp3')]
     check(clips == expected == [x['href'] for x in amp.select('#short-stops noscript a')]
           and amp.select_one('script[src^="/audio-demos.js"]'), 'Short Stops', 'A/B playback or fallback')
-    check(docs[SITE + 'figmeridian.html'].select_one('#horizon a[download][href="/downloads/lessons/Horizon-Chords.mid"]'),
+    meridian = docs[SITE + 'figmeridian.html']
+    keyboards = [path for path in DEMO_FILES if path.startswith('/audio/figmeridian/keyboards/')]
+    buttons = meridian.select('#keyboards .listen[data-riff="meridian-keyboards"]')
+    check([b.select_one('strong').text for b in buttons] == ['Stage 73', 'Amber Brass', 'Dusk Strings']
+          and ['/' + b['data-src'] for b in buttons] == keyboards
+          and ['/' + a['href'] for a in meridian.select('#keyboards noscript a')] == keyboards
+          and meridian.select_one('script[src^="meridian-arps.js"]'),
+          'FigMeridian', 'keyboard comparisons or fallback')
+    check(meridian.select_one('#horizon a[download][href="/downloads/lessons/Horizon-Chords.mid"]'),
           'FigMeridian', 'missing companion MIDI')
 
 

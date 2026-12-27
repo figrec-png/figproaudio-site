@@ -1,19 +1,19 @@
-// These short renders have a common tempo and chord timeline. Decode on demand
+// Each set of renders shares a tempo and chord timeline. Decode on demand
 // so we can change presets at the same musical position even without HTTP ranges.
 (() => {
   'use strict';
-  const clips = [...document.querySelectorAll('[data-riff="meridian-industrial-chords"]')];
+  const clips = [...document.querySelectorAll('[data-riff="meridian-industrial-chords"], [data-riff="meridian-keyboards"]')];
   const Context = window.AudioContext || window.webkitAudioContext;
   if (!Context || !window.fetch || !clips.length) return; // Standard site player
   const cache = new Map();
   let context, playing, pending, paused, frame;
 
-  function mark(button, state, offset = 0, duration = 9) {
+  function mark(button, state, offset = 0, duration) {
     if (button.dataset.state !== state) {
       button.dataset.state = state;
       button.setAttribute('aria-pressed', String(state === 'playing' || state === 'loading'));
     }
-    button.querySelector('.bar i').style.width = Math.min(100, 100 * offset / duration) + '%';
+    button.querySelector('.bar i').style.width = duration ? Math.min(100, 100 * offset / duration) + '%' : '0%';
     button.querySelector('.t').textContent = state === 'loading' ? '…' :
       state === 'playing' || state === 'paused' ? '0:' + String(Math.floor(offset)).padStart(2, '0') :
       button.dataset.dur;
@@ -76,7 +76,8 @@
       const [, data] = await Promise.all([context.resume(), load(button)]);
       if (pending !== request) return;
       // Continue the previous part while the new file loads. Crossfade in 18 ms.
-      const position = playing ? elapsed() : offset;
+      const samePart = playing && playing.button.dataset.riff === button.dataset.riff;
+      const position = samePart ? elapsed() : offset;
       const start = position < data.duration - .03 ? position : 0;
       const source = context.createBufferSource();
       const gain = context.createGain();
