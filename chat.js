@@ -68,6 +68,15 @@
       activate: "click TRIAL or ACTIVATE at the top of FigMeridian",
       formats: "AU, VST3 and standalone for macOS 11 or later on Apple silicon or Intel. VST3 and standalone on Windows x64."
     },
+    figecho: {
+      name: "FigEcho", role: "Stereo tape echo", page: "figecho.html", img: "img/figecho-2.1.2.png",
+      price: 39, msrp: 39, mac: true, win: true,
+      line: "FigEcho 2.1.2 includes 72 factory presets. Try Memphis Tape Slap for one short repeat or Wide Stereo Ping-Pong for echoes that move left and right. Use Duck to keep your playing clear.",
+      install: { mac: "open the signed and notarized FigEcho-2.1.2-Mac.pkg installer. Choose Customize for AU, VST3 or standalone.",
+        win: "use FigEcho-2.1.2-Windows-Setup.exe for VST3 and standalone. The installer is unsigned and SmartScreen may show a warning." },
+      activate: "click TRIAL or ACTIVATE at the top of FigEcho",
+      formats: "AU, VST3 and standalone for macOS 11 or later on Apple silicon or Intel. VST3 and standalone on Windows x64."
+    },
     figverb: {
       name: "FigVERB", role: "Free guitar reverb", page: "figverb.html", img: "img/figverb-1.2.0.png",
       price: 0, mac: true, win: true,
@@ -78,7 +87,7 @@
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit and VST3. Windows: 64-bit VST3."
     }
   };
-  var ORDER = ["figamp", "figguteq", "figstrip", "figtecheq", "figonseteq", "figmeridian", "figverb"];
+  var ORDER = ["figamp", "figguteq", "figstrip", "figtecheq", "figonseteq", "figmeridian", "figecho", "figverb"];
   Object.keys(P).forEach(function (id) {
     P[id].id = id;
     P[id].trial = id === "figonseteq" ? "https://figproaudio.com/download/figonseteq/" : STORE + "/download/" + id;
@@ -138,7 +147,7 @@
       keys: ["smartscreen", "protected your pc", "windows protected", "run anyway", "unknown publisher", "blocked", "warning", "unsigned", "cannot be opened", "can't be opened", "damaged", "unidentified developer", "gatekeeper", "apple could not verify", "malware"],
       answer: function (p, plat) {
         var mac = "Our Mac installers are signed and notarized. ";
-        var win = "All seven current Windows installers are unsigned. ";
+        var win = "All eight current Windows installers are unsigned. ";
         return (plat === "mac" ? mac : plat === "win" ? win : mac + win) +
           "If your computer blocks an installer or you’re unsure about a warning, stop and email " + mail + " with your operating system, the filename and the exact message. Leave your security settings in place.";
       } },
@@ -156,14 +165,14 @@
       } },
     { id: "scan-trial", label: "Can a DAW scan start a trial?",
       keys: ["scan start", "start the trial", "start my trial", "trial start", "scan trigger", "trial during a scan"],
-      answer: function () { return "A DAW scan can start the 14-day trial by loading FigSTRIP, FigTECH EQ, FigOnset EQ or FigMeridian. FigAMP 3.5.2 starts when you open its editor or the host prepares it for audio. <a href=\"" + url("support.html#trials") + "\">Check your trial</a>."; } },
+      answer: function () { return "A DAW scan can start the 14-day trial by loading FigSTRIP, FigTECH EQ, FigOnset EQ, FigMeridian or FigEcho. FigAMP 3.5.2 starts when you open its editor or the host prepares it for audio. <a href=\"" + url("support.html#trials") + "\">Check your trial</a>."; } },
     { id: "trial-ended", label: "My trial ended or I already paid",
       keys: ["trial ended", "trial expired", "trial ends", "trial expires", "after the trial", "already paid", "already bought", "paid but", "every 45 seconds", "goes silent", "stopped processing"],
-      answer: function () { return "Already paid? Choose Activate inside the plugin and sign in with the email used at checkout. You keep your settings. FigAMP, FigSTRIP and FigOnset EQ pass audio through unprocessed after the trial. FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. <a href=\"" + url("support.html#trial-ended") + "\">Find your activation button</a>. FigGutEQ and FigVERB have <a href=\"" + url("support.html#free-activation") + "\">free activation</a> and never expire."; } },
+      answer: function () { return "Already paid? Choose Activate inside the plugin and sign in with the email used at checkout. You keep your settings. FigAMP, FigSTRIP, FigOnset EQ and FigEcho pass audio through unprocessed after the trial. FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. <a href=\"" + url("support.html#trial-ended") + "\">Find your activation button</a>. FigGutEQ and FigVERB have <a href=\"" + url("support.html#free-activation") + "\">free activation</a> and never expire."; } },
     { id: "trial", label: "Free trials",
       keys: ["trial", "demo", "try", "14 day", "days left", "evaluate"],
-      answer: function () { return "FigAMP, FigSTRIP, FigTECH EQ, FigOnset EQ and FigMeridian each offer a full 14-day trial. FigAMP 3.5.2 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP, FigSTRIP and FigOnset EQ pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
-      cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq", "figonseteq", "figmeridian"]; } },
+      answer: function () { return "FigAMP, FigSTRIP, FigTECH EQ, FigOnset EQ, FigMeridian and FigEcho each offer a full 14-day trial. FigAMP 3.5.2 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Look for TRIAL and the days left. No sign-in or purchase required. <a href=\"" + url("support.html#trials") + "\">Trial help</a>\nAfter 14 days, FigAMP, FigSTRIP, FigOnset EQ and FigEcho pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your settings are kept.\nFor FigGutEQ and FigVERB, click ACTIVATE FREE and sign in or create a free account. There’s no time limit."; },
+      cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq", "figonseteq", "figmeridian", "figecho"]; } },
     { id: "meridian-updates", label: "FigMeridian updates",
       keys: ["figmeridian update", "meridian upgrades", "meridian updates", "meridian 1 x", "meridian 2 0", "meridian 2 x", "meridian purchase include", "include version 1 0", "meridian 0 4 purchase"],
       answer: function () { return "Existing FigMeridian licenses work with 2.1.0. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge."; } },
@@ -216,8 +225,9 @@
         if (p.id === "figtecheq") return "Open PRESETS to search 150 sounds in 13 categories. Quick Fixes includes 30 starting points like Vocal Mud and Guitar Cab Fizz. Click to audition, press Enter to load and close, then use SAVE for your own settings. FOLDER shows your saved presets on disk.";
         if (p.id === "figmeridian") return "In Terra, open Library to search all 374 presets. Try Tine Piano, Vintage Poly or Rust in the Machine. Choose Keep to load a sound or Return to restore your edits. In Heritage, open Browse / Save to save your own settings.";
         if (p.id === "figonseteq") return "Click the preset name to browse 125 factory presets in 13 categories, plus Init. Choose Factory → Rust in the Machine for the five song presets. Click SAVE to name your own setting.";
+        if (p.id === "figecho") return 'Click the preset name to search 72 factory presets. Try Memphis Tape Slap or Wide Stereo Ping-Pong. MIX LOCK keeps your blend while you browse. Click SAVE to keep your setting. <a href="' + url("/guides/getting-started-with-figecho/") + '">Get started with FigEcho</a>.';
         if (p.id === "figverb") return "Open PRESETS to browse 48 sounds. Choose NEW 20 for the latest additions or search by sound or technique. MIX LOCK holds your blend as you browse. Click SAVE to name your own sound or FOLDER to find it on disk.";
-        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 103 factory presets, FigGutEQ 18, FigSTRIP 100, FigTECH EQ 150, FigOnset EQ 125 plus Init, FigMeridian 374 and FigVERB 48."; } },
+        return "Every Fig Pro Audio plugin lets you save your own presets from its preset menu, next to the factory ones. FigAMP has 103 factory presets, FigGutEQ 18, FigSTRIP 100, FigTECH EQ 150, FigOnset EQ 125 plus Init, FigMeridian 374, FigEcho 72 and FigVERB 48."; } },
     { id: "latency", label: "Latency for tracking",
       keys: ["latency", "delay when", "lag", "tracking", "real time", "realtime", "zero latency"],
       answer: function () { return "FigVERB adds no latency, and neither does FigGutEQ at 1x (its optional 2x and 4x oversampling adds under a tenth of a millisecond). For FigSTRIP tracking, choose Zero Latency in the gear menu. At 2x or 4x, active stereo Bass Mono adds about 14 ms and LIMIT adds a short lookahead. Check the total in the gear menu. FigTECH EQ lets you turn oversampling off while you play and keep it on for offline bounces. FigOnset EQ has a lower-latency Live mode for tracking."; } },
@@ -234,6 +244,10 @@
       keys: ["palm mute", "palm-mute", "palm muting", "muddy guitar"],
       answer: function () { return "Try a small Bottom cut near 100 Hz in FigGutEQ before the amp. If the guitar loses weight, ease off. <a href=\"" + url("/guides/guitar-eq-frequency-chart/#palm-mutes") + "\">Hear what the Tight Low End preset changes</a>."; },
       cards: function () { return ["figguteq"]; } },
+    { id: "tape-echo", label: "How do I hear the echo between chords?",
+      keys: ["slapback", "memphis tape slap", "dark velvet repeats", "ping-pong", "ping pong", "delay pedal", "echo between", "echo on guitar", "tape delay", "delay plugin"],
+      answer: function () { return 'Try Memphis Tape Slap for a quick repeat or Wide Stereo Ping-Pong for a synced echo. Raise Duck to turn the repeats down while you play. <a href="' + url("/figecho.html#listen") + '">Compare three FigEcho presets</a>.'; },
+      cards: function () { return ["figecho"]; } },
     { id: "clear-reverb", label: "How do I keep reverb clear between fast notes?",
       keys: ["clear reverb", "fast notes", "pre-delay", "predelay", "pre delay", "reverb clear", "muddy reverb"],
       answer: function () { return "Try a 20 ms pre-delay, then raise Duck if the tail masks the next pick. The Clean Chamber preset starts at 18 ms. <a href=\"" + url("/guides/guitar-reverb-without-mud/#pre-delay") + "\">Compare three settings in FigVERB</a>."; },
@@ -299,7 +313,7 @@
       cards: function () { return ["figstrip"]; } },
     { id: "compare", label: "How do the plugins differ?",
       keys: ["difference", "differ", "compare", "versus", " vs ", "which eq", "both eq", "guteq or", "tech eq or", "which one"],
-      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigOnset EQ shapes Attack and Body with separate EQ curves.\n• FigMeridian is a two-layer synthesizer with 374 presets (including 187 industrial sounds and the 100-preset Horizon expansion).\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
+      answer: function () { return "In short:\n• FigAMP is the guitar (and bass) amp.\n• FigGutEQ is an EQ only for guitar, before or after the amp, with zero latency.\n• FigSTRIP is a full channel strip for any track, with a Bus mode.\n• FigTECH EQ is a colourful tube program EQ for buses, mixes and mastering, as well as single tracks.\n• FigOnset EQ shapes Attack and Body with separate EQ curves.\n• FigMeridian is a two-layer synthesizer with 374 presets (including 187 industrial sounds and the 100-preset Horizon expansion).\n• FigEcho is a stereo tape delay with tap tempo, sync and ducking.\n• FigVERB is a free guitar reverb (Mac and Windows).\nTell me what you're working on and I'll show you which to try."; },
       intents: true },
     { id: "human", label: "Talk to a person",
       keys: ["human", "person", "contact", "email", "support", "help me", "agent", "talk", "someone"],
@@ -498,6 +512,7 @@
   }
   function mentionedProduct(t) {
     var al = { figamp: ["figamp", "fig amp"], figguteq: ["figguteq", "gut eq", "guteq", "guitar eq"], figstrip: ["figstrip", "fig strip", "channel strip"],
+      figecho: ["figecho", "fig echo", "tape echo", "tape delay", "stereo delay", "slapback", "ping-pong", "ping pong"],
       figmeridian: ["figmeridian", "fig meridian", "meridian", "synth", "arpeggiator", "fig meridium"],
       figonseteq: ["figonset eq", "figonseteq", "fig onset eq", "fig onset", "onset eq", "figonset", "attack and body", "onset engine", "transient eq", "tonal eq"],
       figtecheq: ["figtech", "fig tech", "tech eq", "tube eq", "program eq", "pultec"], figverb: ["figverb", "fig verb", "reverb"] };

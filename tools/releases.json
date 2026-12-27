@@ -165,5 +165,27 @@
     "source": "https://figproaudio.com/figmeridian.html",
     "support": "https://figproaudio.com/support.html",
     "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figmeridian"
+  },
+  "figecho": {
+    "name": "FigEcho",
+    "version": "2.1.2",
+    "presets": 72,
+    "macOS": "11+",
+    "windows": "x64",
+    "formats": "AU, VST3, standalone",
+    "macInstaller": "signed and notarized",
+    "windowsInstaller": "unsigned",
+    "access": {
+      "trialDays": 14,
+      "starts": "first load including a possible DAW scan",
+      "ends": "bypass"
+    },
+    "priceUSD": 39,
+    "msrpUSD": 39,
+    "launch": null,
+    "verified": "2026-12-27",
+    "source": "https://figproaudio.com/figecho.html",
+    "support": "https://figproaudio.com/support.html",
+    "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figecho"
   }
 }

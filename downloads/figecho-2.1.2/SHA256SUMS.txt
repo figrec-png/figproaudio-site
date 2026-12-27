@@ -1,0 +1,2 @@
+c8cd3c4974be4ce2eb1d23c855bf7f1b22aec63179e52641f60cdf067cdf4c00  FigEcho-2.1.2-Mac.pkg
+2de92072de93d7552a63e2decea5a1f051b7252d10fed145d7d5c24c6d52b0d3  FigEcho-2.1.2-Windows-Setup.exe

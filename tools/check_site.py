@@ -201,6 +201,10 @@ def check_metadata(url, doc):
 # Reference files checked against the plugin renders. Recheck the audio before
 # replacing a digest, even if the new file has the same format and filename.
 DEMO_FILES = {
+    '/audio/figecho-2.1.2/amp.mp3': 'e5714a8b811c118e27a24f38b65fed4786598dda274772386545a5e67c968d9f',
+    '/audio/figecho-2.1.2/memphis.mp3': 'd32baecdc825319cddeb9fa7598665a1e2311c5ff036afe75f573462de26c81a',
+    '/audio/figecho-2.1.2/velvet.mp3': 'c6b4f525d7467e3d110ccebdf8ae0decd4fafc8e4761780be7b7f07768ea7346',
+    '/audio/figecho-2.1.2/ping-pong.mp3': '9da8722a52477b6ad1e5a46060fdde01c5b43b40edff5a5650ba337471cf40da',
     '/downloads/lessons/Short-Stops.figamp': '835d5cd01ae5aecdc24260cf01924fd3113eb6a0cc7edcfc06bebc581c426d14',
     '/downloads/lessons/Short-Stops-DI.wav': '9ad736d187974f5501fcc87f75398987d6667ccf5c55176b7ba9c75595be7027',
     '/downloads/lessons/Tape-Into-Glue-80BPM.wav': '255ab7a3a41ad17e67a0f23129fcd8c9a3c77571ac21377b2c4bdf56e6de010e',
@@ -287,6 +291,16 @@ def check_demos(docs, short, chat):
           [p for p in DEMO_FILES if p.startswith('/audio/figonseteq/')]
           and [b.get_text(strip=True) for b in solos] == ['Original', 'Attack', 'Body', 'Full EQ'],
           'FigOnset EQ', 'tuned guitar solos or labels')
+    echo = docs[SITE + 'figecho.html']
+    takes = [path for path in DEMO_FILES if path.startswith('/audio/figecho-')]
+    check([b['data-src'] for b in echo.select('#listen .listen[data-riff="echo-stops"]')] == takes
+          and [a['href'] for a in echo.select('#listen noscript a')] == takes,
+          'FigEcho', 'preset comparisons or fallback')
+    for page in (docs[SITE], echo, docs[guides + 'getting-started-with-figecho/']):
+        check(page.select_one('script[src*="audio-demos.js"]')
+              and all(btn['data-src'] in takes for btn in page.select('.listen[data-riff="echo-stops"]'))
+              and page.select_one('.audition .listen[data-riff="echo-stops"]'),
+              'FigEcho', 'missing guitar comparison or player')
     meridian = docs[SITE + 'figmeridian.html']
     keyboards = [path for path in DEMO_FILES if path.startswith('/audio/figmeridian/keyboards/')]
     buttons = meridian.select('#keyboards .listen[data-riff="meridian-keyboards"]')
@@ -380,7 +394,8 @@ def check_release(slug, record, docs, summary, chat, store):
     price_faq = faq.find('h3', string='How much do Fig plugins cost?').find_next_sibling().text
     description = next(line for line in summary.splitlines() if line.startswith('- [' + name + ']'))
     card = chat.split('    ' + slug + ': {', 1)[1].split('\n    }', 1)[0]
-    expected = f'MSRP ${msrp} ${price}' if price else '$0'
+    discounted = price and price != msrp
+    expected = f'MSRP ${msrp} ${price}' if discounted else f'${price}'
     check(visible(doc.select_one('.buy .price')) == expected, name, 'visible price')
     check(data['name'] == name and data['softwareVersion'] == version, name, 'software version')
     check(data['url'] == record['source'] and data['downloadUrl'] == record['distribution'],
@@ -429,7 +444,8 @@ def check_release(slug, record, docs, summary, chat, store):
               name, 'buyer price')
         check(f'msrp: {msrp},' in card, name, 'assistant list price')
         if not launch:
-            check(f'{name} is ${price} (MSRP ${msrp})' in price_faq, name, 'FAQ price')
+            faq_amount = f'${price} (MSRP ${msrp})' if discounted else f'${price}.'
+            check(f'{name} is {faq_amount}' in price_faq, name, 'FAQ price')
     else:
         check(access['activation'] in hero and 'free account' in hero.lower() and
               access['activation'] in card and 'free' in description.lower(), name, 'free activation')
