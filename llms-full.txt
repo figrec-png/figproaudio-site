@@ -10,7 +10,7 @@
 - [Free SSL UC1 user map](https://figproaudio.com/figstrip.html#uc1) for FigSTRIP 1.3.0 in SSL 360° Link. The beta covers 42 controls in Channel mode with stereo linking. The Mac VST3 assignments were tested. Link import, Windows and UC1 hardware operation remain unverified.
 - [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modeled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Each unit has optional BODY, DIP and PRESENCE bands and high-pass and low-pass filters. The analog panel includes a response display, INPUT, compensated DRIVE, MIX, WIDTH, pair variance, optional hum and noise, and up to 8x oversampling with separate offline settings. MATCH measures three seconds of active audio and holds the trim. Hold MID or SIDE to monitor in stereo. There are 150 searchable presets in 13 categories, including 30 Quick Fixes, plus A/B, copy and paste. Audio Unit, VST3, CLAP and standalone on macOS 12 or later (Apple silicon or Intel). VST3, CLAP and standalone on Windows 10 or 11 x64. Version 1.3.0. Introductory price $49 (MSRP $99). Buy at https://aldana-consulting-llc.moonbase.sh/buy/figtecheq?utm_source=figproaudio&utm_medium=reference&utm_campaign=figtecheq_site&utm_content=llms_catalog. Download the trial at https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
 - [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 374 factory presets, including 187 industrial sounds and the 100-preset Horizon expansion (50 dark industrial, 50 melodic), plus a 16-step sequencer and an arpeggiator. [Switch between four views](https://figproaudio.com/figmeridian.html#views) to explore Heritage, Pulse Grid, Terra and Classic. [Hear two Horizon presets](https://figproaudio.com/figmeridian.html#horizon) or [compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 2.1.0 adds five Tine Piano and five Vintage Poly presets. [Compare Stage 73, Amber Brass and Dusk Strings](https://figproaudio.com/figmeridian.html#keyboards) on the same performance. The library also includes [four Rust in the Machine sounds](https://figproaudio.com/figmeridian.html#rust-in-the-machine) in Terra. Search for Rust Machine Bass, Rust Machine Brass, Rust Machine Stack or Rust Machine Kiln. [Download FigMeridian](https://aldana-consulting-llc.moonbase.sh/download/figmeridian). It runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. After the trial, FigMeridian goes silent until activation. Existing FigMeridian licenses work with 2.1.0. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge. Launch price $49 until January 11, 2027 at 4:20 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
-- [FigOnset EQ](https://figproaudio.com/figonseteq.html) separates Attack and Body for independent EQ and dynamics. In version 1.4.3, the Onset Engine has Solo Attack and Solo Body controls. Gold A shapes the initial hit and blue B shapes the sound that rings out. Look for FigOnset EQ under Fig Audio. It includes [Rust in the Machine EQ presets](https://figproaudio.com/figonseteq.html#rust-in-the-machine) for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Choose EQ only for 0 dB output trim or Match song levels for the original trims. [Download FigOnset EQ](https://figproaudio.com/download/figonseteq/) for 125 factory presets in 13 categories plus Init, Natural and Linear phase modes, Auto Gain and Band Solo. Includes a 14-day trial and a perpetual license with purchase. Launch price $49 until January 11, 2027 at 3:40 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figonseteq/).
+- [FigOnset EQ](https://figproaudio.com/figonseteq.html) separates Attack and Body for independent EQ and dynamics. In version 1.4.4, the Onset Engine has Solo Attack and Solo Body controls. Gold A shapes the initial hit and blue B shapes the sound that rings out. Look for FigOnset EQ under Fig Audio. If you used an earlier build, save a user preset before updating and reinsert the plugin in older projects. It includes [Rust in the Machine EQ presets](https://figproaudio.com/figonseteq.html#rust-in-the-machine) for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Choose EQ only for 0 dB output trim or Match song levels for the original trims. [Download FigOnset EQ](https://figproaudio.com/download/figonseteq/) for 125 factory presets in 13 categories plus Init, Natural and Linear phase modes, Auto Gain and Band Solo. Includes a 14-day trial and a perpetual license with purchase. Launch price $49 until January 11, 2027 at 3:40 PM Pacific, then $99 MSRP. Previous paid Fig Pro Audio customers can sign in with their purchase email for $39 until that deadline. Free downloads alone do not qualify. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figonseteq/).
 - [FigVERB](https://figproaudio.com/figverb.html) is a free guitar reverb for macOS 11 or later (Audio Unit and VST3, Apple silicon or Intel) and Windows (64-bit VST3). Version 1.2.0 has 48 presets including 20 new sounds in Hall, Plate, Room, Chamber and Ambience. Shape controls Stereo In, Width, Early, High Cut and ducking Release. The Tail graph adjusts Decay and Tone. Use Pre-Delay, Size, wet Low Cut, Mod, Duck, Mix, Output and Bypass. Mix Lock keeps your blend while browsing. Zero added latency, mono or stereo input, 44.1 to 192 kHz. Activate with a free account. [Hear all 48 presets](https://figproaudio.com/figverb.html#presets) or [download the plugin](https://aldana-consulting-llc.moonbase.sh/download/figverb).
 
 ## Listen before downloading
@@ -504,7 +504,7 @@ Hear all 48 presets
 
 New · Attack and Body EQ
 
-### FigOnset EQ 1.4.3
+### FigOnset EQ 1.4.4
 
 Use the Onset Engine to bring out the pick without brightening the chord. Tame the ring of a snare and keep the crack. Try 125 factory presets plus Init, including five EQ settings from Rust in the Machine.
 
@@ -1526,7 +1526,7 @@ Try every feature for 14 days without signing in. After purchase, activate with 
 
 ## Shape the Attack. Keep the Body.
 
-FigOnset EQ 1.4.3 gives the pick and the ringing chord their own EQ curves. Use the Onset Engine to hear each part on its own, or start with one of 125 factory presets.
+FigOnset EQ 1.4.4 gives the pick and the ringing chord their own EQ curves. Use the Onset Engine to hear each part on its own, or start with one of 125 factory presets.
 
 Download 14-day free trial
 
@@ -1542,7 +1542,7 @@ First session guide · Compare five EQ settings · Rust in the Machine presets �
 
 In your DAW, look for FigOnset EQ under Fig Audio. Installation help
 
-FigOnset EQ 1.4.3 · 5 track presets
+FigOnset EQ 1.4.4 · 5 track presets
 
 ### Rust in the Machine
 
@@ -1562,7 +1562,7 @@ See the Rust Piston curves
 
 Lower your monitors before using Match song levels. It recalls the session trims, including +9.75 dB for Pulse Kick and +4.86 dB for Wire Rhythm.
 
-Download FigOnset EQ 1.4.3
+Download FigOnset EQ 1.4.4
 
 More from the song · FigAMP · FigMeridian
 
@@ -1590,7 +1590,7 @@ Fig Pro Audio · Tuned clean guitar · Checked 26 December 2026
 
 Load Electric Clean: Sparkle. Bypass bands 1, 3, 5 and 7 for the flat pass. Switch on just band 5 for Attack, just band 3 for Body, then 3 and 5 together. Both bells use Q 1.0. Restore band 1 (90 Hz high-pass) and band 7 (9 kHz shelf, +1 dB Attack, +2 dB Body) for the full preset.
 
-All five clips use seconds 18–30 of the same tuned guitar take through FigOnset EQ 1.4.3 at 48 kHz. We aligned the recordings, matched their playback levels and checked the exported files. Average K-weighted levels agree within 0.01 dB.
+All five clips use seconds 18–30 of the same tuned guitar take through FigOnset EQ 1.4.3 at 48 kHz. Version 1.4.4 uses the same audio processing. We aligned the recordings, matched their playback levels and checked the exported files. Average K-weighted levels agree within 0.01 dB.
 
 Try FigOnset EQ for 14 daysSet up the Onset EngineCompare EQs
 
@@ -1683,6 +1683,8 @@ Download the free 14-day trial
 No sign-in. The 14-day trial starts on first load, which can include a DAW scan.
 
 macOS 12+ · AU, VST3 Windows x64 · VST3 · Unsigned installer
+
+Used an earlier build? Save your settings as a user preset before installing. Your DAW will treat 1.4.4 as a new plugin. Insert FigOnset EQ again and load your preset.
 
 Installer checksums and release notes
 
@@ -1896,7 +1898,7 @@ Yes. In FigMeridian, open Browse / Save in Heritage view and select Horizon. Try
 
 #### How do I load the Rust in the Machine presets?
 
-All 12 presets come with the plugins. In FigAMP 3.5.2, choose Rust in the Machine in the preset drawer for three guitar tones. In FigMeridian 2.1.0, search for the song in Terra to find four synth sounds. In FigOnset EQ 1.4.3, open Factory → Rust in the Machine for five track settings. Lower your monitors before choosing Match song levels in FigAMP or FigOnset EQ.
+All 12 presets come with the plugins. In FigAMP 3.5.2, choose Rust in the Machine in the preset drawer for three guitar tones. In FigMeridian 2.1.0, search for the song in Terra to find four synth sounds. In FigOnset EQ 1.4.4, open Factory → Rust in the Machine for five track settings. Lower your monitors before choosing Match song levels in FigAMP or FigOnset EQ.
 
 #### How do I import the Steel 50 Short Stops preset into FigAMP?
 
@@ -2212,7 +2214,7 @@ Ready to listen? Import a Steel 50 preset · Find Tape Into Glue · Play the Hor
 
 Get the installers with the Rust in the Machine presets.
 
-FigAMP 3.5.2 · FigMeridian 2.1.0 · FigOnset EQ 1.4.3
+FigAMP 3.5.2 · FigMeridian 2.1.0 · FigOnset EQ 1.4.4
 
 #### What if I see a security warning?
 
@@ -2248,15 +2250,17 @@ Get the free beta map and printable guide. Use the FigSTRIP VST3 in SSL 360° Li
 
 #### How do I find FigOnset EQ in my DAW?
 
-Close your DAW and install FigOnset EQ 1.4.3. On Mac, select Audio Unit, VST3 or both. On Windows, install the VST3. Reopen your DAW, look under Fig Audio and choose FigOnset EQ. If it’s missing, rescan your plugins.
+Close your DAW and install FigOnset EQ 1.4.4. On Mac, keep both formats selected to update the Audio Unit and VST3. On Windows, install the VST3. Reopen your DAW, look under Fig Audio and choose FigOnset EQ. If it’s missing, rescan your plugins.
+
+If you used an earlier build, save your settings as a user preset before updating. Version 1.4.4 registers as a new plugin, so add it again in older projects and load your preset. Your trial time, activation and user presets stay in place.
 
 #### Mac (FigOnset EQ)
 
-Quit your DAW and open FigOnsetEQ-1.4.3-Mac.pkg. The signed and notarized package installs AU and VST3 on Apple silicon or Intel Macs running macOS 12 or later. Choose Customize to select formats.
+Quit your DAW and open FigOnsetEQ-1.4.4-Mac.pkg. The signed and notarized package installs AU and VST3 on Apple silicon or Intel Macs running macOS 12 or later. Choose Customize to select formats.
 
 #### Windows (FigOnset EQ)
 
-FigOnsetEQ-1.4.3-Windows-Setup.exe is unsigned. Windows may display a SmartScreen warning. The installer includes VST3 for x64 hosts. If you’re unsure about a warning, contact support before continuing.
+FigOnsetEQ-1.4.4-Windows-Setup.exe is unsigned. Windows may display a SmartScreen warning. The installer includes VST3 for x64 hosts. If you’re unsure about a warning, contact support before continuing.
 
 #### How does FigOnset EQ launch pricing work?
 
@@ -3624,7 +3628,7 @@ Related guides: How to get started with FigSTRIP · How to get started with FigG
 
 ## Get started with FigOnset EQ
 
-Fig Pro Audio · Version 1.4.3
+Fig Pro Audio · Version 1.4.4
 
 Loop a few bars of clean guitar. Listen for the first click of the pick and then the sound of the strings ringing. FigOnset EQ lets you change those two sounds independently.
 

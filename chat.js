@@ -49,12 +49,12 @@
       formats: "Mac: macOS 12 or later, Apple Silicon or Intel, Audio Unit, VST3, CLAP and standalone. Windows: 10 or 11, 64-bit, VST3, CLAP and standalone."
     },
     figonseteq: {
-      name: "FigOnset EQ", role: "Attack and Body EQ", page: "figonseteq.html", img: "img/figonseteq-rust-piston-1.4.3.png",
+      name: "FigOnset EQ", role: "Attack and Body EQ", page: "figonseteq.html", img: "img/figonseteq-rust-piston-1.4.4.png",
       offer: "split", get price() { return window.FigStore.active(this.offer) ? 49 : 99; },
       msrp: 99, mac: true, win: true,
-      line: "In FigOnset EQ 1.4.3, the Onset Engine gives Attack and Body separate EQ curves. You get eight bands, spectral dynamics and 125 factory presets plus Init. Five track settings come from Rust in the Machine.",
-      install: { mac: "open the signed and notarized installer FigOnsetEQ-1.4.3-Mac.pkg. Choose AU or VST3 under Customize.",
-        win: "use the FigOnsetEQ-1.4.3-Windows-Setup.exe x64 VST3 installer. It is unsigned and Windows may show a SmartScreen warning." },
+      line: "In FigOnset EQ 1.4.4, the Onset Engine gives Attack and Body separate EQ curves. You get eight bands, spectral dynamics and 125 factory presets plus Init. Five track settings come from Rust in the Machine.",
+      install: { mac: "open the signed and notarized installer FigOnsetEQ-1.4.4-Mac.pkg. Choose AU or VST3 under Customize.",
+        win: "use the FigOnsetEQ-1.4.4-Windows-Setup.exe x64 VST3 installer. It is unsigned and Windows may show a SmartScreen warning." },
       activate: "click TRIAL or choose Activate license in FigOnset EQ settings",
       formats: "AU and VST3 for macOS 12 or later on Apple silicon or Intel. VST3 on Windows x64."
     },
@@ -198,7 +198,7 @@
     { id: "rust-in-the-machine", label: "Find the Rust in the Machine presets",
       keys: ["rust in the machine", "rust machine", "song presets", "rust presets", "full bore", "wire rhythm", "pulse kick", "rust piston"],
       answer: function () {
-        return 'All 12 Rust in the Machine presets are built in.<br><a href="' + url("/#rust-in-the-machine") + '">FigAMP 3.5.2</a> · Choose the song in the drawer for Rust Machine Rhythm, Bends and Original.<br><a href="' + url("/figmeridian.html#rust-in-the-machine") + '">FigMeridian 2.1.0</a> · Search for the song in Terra for Rust Machine Bass, Brass, Stack and Kiln.<br><a href="' + url("/figonseteq.html#rust-in-the-machine") + '">FigOnset EQ 1.4.3</a> · Open Factory → Rust in the Machine for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Lower your monitors before using Match song levels.';
+        return 'All 12 Rust in the Machine presets are built in.<br><a href="' + url("/#rust-in-the-machine") + '">FigAMP 3.5.2</a> · Choose the song in the drawer for Rust Machine Rhythm, Bends and Original.<br><a href="' + url("/figmeridian.html#rust-in-the-machine") + '">FigMeridian 2.1.0</a> · Search for the song in Terra for Rust Machine Bass, Brass, Stack and Kiln.<br><a href="' + url("/figonseteq.html#rust-in-the-machine") + '">FigOnset EQ 1.4.4</a> · Open Factory → Rust in the Machine for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Lower your monitors before using Match song levels.';
       } },
     { id: "short-stops", label: "Get the Steel 50 Short Stops preset",
       keys: ["short stops", "short-stops", "steel 50 preset", "steel 50 settings", "download the steel 50", "import the steel 50", "dry guitar file"],

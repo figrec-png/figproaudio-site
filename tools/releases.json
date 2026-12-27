@@ -111,7 +111,7 @@
   },
   "figonseteq": {
     "name": "FigOnset EQ",
-    "version": "1.4.3",
+    "version": "1.4.4",
     "presets": 125,
     "macOS": "12+",
     "windows": "x64",
