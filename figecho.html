@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FigEcho Tape Delay Plugin for Mac &amp; Windows | Fig Pro Audio</title>
-<meta name="description" content="Hear one clean guitar riff through three tape echo presets. Try all 72 FigEcho 2.1.2 presets free for 14 days or buy a perpetual license for $39.">
+<meta name="description" content="Hear three tape echoes synced to the Night Tide guitar riff at 64 BPM. Try all 72 FigEcho 2.1.2 presets free for 14 days or buy a perpetual license for $39.">
 <link rel="canonical" href="https://figproaudio.com/figecho.html">
 <link rel="icon" type="image/png" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://figproaudio.com/figecho.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="FigEcho Tape Delay Plugin for Mac &amp; Windows | Fig Pro Audio">
-<meta property="og:description" content="Hear one clean guitar riff through three tape echo presets. Try all 72 FigEcho 2.1.2 presets free for 14 days or buy a perpetual license for $39.">
+<meta property="og:description" content="Hear three tape echoes synced to the Night Tide guitar riff at 64 BPM. Try all 72 FigEcho 2.1.2 presets free for 14 days or buy a perpetual license for $39.">
 <meta property="og:image" content="https://figproaudio.com/img/figecho-2.1.2.png">
 <script type="application/ld+json">
 {
@@ -24,7 +24,7 @@
  "@id": "https://figproaudio.com/figecho.html#software",
  "name": "FigEcho",
  "url": "https://figproaudio.com/figecho.html",
- "description": "Hear one clean guitar riff through three tape echo presets. Try all 72 FigEcho 2.1.2 presets free for 14 days or buy a perpetual license for $39.",
+ "description": "Hear three tape echoes synced to the Night Tide guitar riff at 64 BPM. Try all 72 FigEcho 2.1.2 presets free for 14 days or buy a perpetual license for $39.",
  "applicationCategory": "MultimediaApplication",
  "applicationSubCategory": "Audio effect (AU, VST3, standalone)",
  "operatingSystem": "macOS 11 or later, Windows x64",
@@ -58,7 +58,17 @@
 #listen .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 #listen .card { display: flex; flex-direction: column; }
 #listen .card p { flex: 1; }
-#listen .listen { gap: 8px; }
+#listen .grid .listen { gap: 8px; }
+#listen .install-note { text-wrap: balance; }
+#clean-riff { display: flex; align-items: center; justify-content: space-between; gap: 18px;
+  border-top: 1px solid var(--line); margin-top: 30px; padding-top: 24px; scroll-margin-top: 90px; }
+#clean-riff h3 { margin: 0 0 5px; }
+#clean-riff p { color: var(--muted); font-size: 16px; margin: 0; }
+#clean-riff .audition { margin: 0; }
+@media (max-width: 1039px) {
+  #clean-riff { flex-direction: column; text-align: center; }
+  #clean-riff .audition { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: min(100%, 420px); }
+}
 #controls .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 #presets { padding-top: 0; }
 #presets .shot { margin: 28px auto 0; max-width: none; }
@@ -134,9 +144,9 @@
     <img class="plugin-logo" src="img/logos/figecho-256.png" width="132" height="132" alt="FigEcho">
     <h1>Tape echo,<br><span>from slap to stereo.</span></h1>
     <p class="lead"><strong>FigEcho 2.1.2</strong> puts a short slap behind a guitar, sends repeats across the stereo field or ducks them under a vocal. Start with one of 72 factory presets.</p>
-    <div class="audition" role="group" aria-label="Compare the clean Singer riff with and without FigEcho">
-      <button type="button" class="listen" data-riff="echo-clean" data-src="/audio/figecho-2.1.2/clean-amp.mp3" aria-label="Play the clean riff through Singer without FigEcho"><span class="ico" aria-hidden="true"></span>Clean riff</button>
-      <button type="button" class="listen" data-riff="echo-clean" data-src="/audio/figecho-2.1.2/clean-ping-pong.mp3" aria-label="Play the clean riff with FigEcho on Wide Stereo Ping-Pong"><span class="ico" aria-hidden="true"></span>With FigEcho</button>
+    <div class="audition" role="group" aria-label="Compare Night Tide with and without FigEcho">
+      <button type="button" class="listen" data-riff="echo-night-tide" data-src="/audio/figecho-2.1.2/night-tide-amp.mp3" aria-label="Play Night Tide through Black Panel without FigEcho"><span class="ico" aria-hidden="true"></span>Night Tide</button>
+      <button type="button" class="listen" data-riff="echo-night-tide" data-src="/audio/figecho-2.1.2/night-tide-ping-pong.mp3" aria-label="Play Night Tide with FigEcho on Wide Stereo Ping-Pong"><span class="ico" aria-hidden="true"></span>With FigEcho</button>
     </div>
     <div class="ctas">
       <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figecho">Download 14-day free trial</a>
@@ -150,36 +160,49 @@
 </section>
 <section class="rig" id="listen" aria-labelledby="listen-title">
   <div class="wrap">
-    <div class="tag">Clean riff · 45 seconds</div>
-    <h2 id="listen-title">One clean riff, three echoes</h2>
-    <p class="sub">Start with the Singer amp alone. Switch to a preset while the riff plays to hear the same phrase with echo. Listen for the repeats as the guitar gets quieter around 13 seconds.</p>
+    <div class="tag">64 BPM · Eighth-note triplets · 22 seconds</div>
+    <h2 id="listen-title">Night Tide, three ways</h2>
+    <p class="sub">The tremolo pulses three times per beat. Start with the amp alone, then switch presets as the riff plays to hear where each echo lands.</p>
     <div class="grid">
       <div class="card">
-        <div class="tag">FigAMP · Singer</div>
+        <div class="tag">FigAMP · Black Panel</div>
         <h3>Amp only</h3>
-        <p>Listen to the pick attack and the ringing strings before adding echo.</p>
-        <button type="button" class="listen" data-riff="echo-clean" data-src="/audio/figecho-2.1.2/clean-amp.mp3" aria-label="Play Amp only"><span class="ico" aria-hidden="true"></span><span class="lbl">Play</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:45</span></button>
+        <p>Follow the rise and fall of the tremolo as each chord rings out.</p>
+        <button type="button" class="listen" data-riff="echo-night-tide" data-src="/audio/figecho-2.1.2/night-tide-amp.mp3" aria-label="Play Night Tide without FigEcho"><span class="ico" aria-hidden="true"></span><span class="lbl">Play</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:22</span></button>
       </div>
       <div class="card">
-        <div class="tag">132 ms · 34% Mix</div>
+        <div class="tag">156.25 ms · 34% Mix</div>
         <h3>Memphis Tape Slap</h3>
-        <p>Listen for a second attack just behind each picked note, especially at the start.</p>
-        <button type="button" class="listen" data-riff="echo-clean" data-src="/audio/figecho-2.1.2/clean-memphis.mp3" aria-label="Play Memphis Tape Slap"><span class="ico" aria-hidden="true"></span><span class="lbl">Play</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:45</span></button>
+        <p>A short slap lands halfway between the tremolo pulses.</p>
+        <button type="button" class="listen" data-riff="echo-night-tide" data-src="/audio/figecho-2.1.2/night-tide-memphis.mp3" aria-label="Play Night Tide with Memphis Tape Slap"><span class="ico" aria-hidden="true"></span><span class="lbl">Play</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:22</span></button>
       </div>
       <div class="card">
-        <div class="tag">485 ms · 38% Mix</div>
+        <div class="tag">312.5 ms · 38% Mix</div>
         <h3>Dark Velvet Repeats</h3>
-        <p>Each echo loses a little top end. Listen to the last chord fade after the strings stop.</p>
-        <button type="button" class="listen" data-riff="echo-clean" data-src="/audio/figecho-2.1.2/clean-velvet.mp3" aria-label="Play Dark Velvet Repeats"><span class="ico" aria-hidden="true"></span><span class="lbl">Play</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:45</span></button>
+        <p>The first repeat lands on the next pulse. Each echo gets a little darker.</p>
+        <button type="button" class="listen" data-riff="echo-night-tide" data-src="/audio/figecho-2.1.2/night-tide-velvet.mp3" aria-label="Play Night Tide with Dark Velvet Repeats"><span class="ico" aria-hidden="true"></span><span class="lbl">Play</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:22</span></button>
       </div>
       <div class="card">
-        <div class="tag">¼ note · 42% Mix</div>
+        <div class="tag">625 ms · 42% Mix</div>
         <h3>Wide Stereo Ping-Pong</h3>
-        <p>Listen on headphones. The repeats cross from one side to the other in time with the beat.</p>
-        <button type="button" class="listen" data-riff="echo-clean" data-src="/audio/figecho-2.1.2/clean-ping-pong.mp3" aria-label="Play Wide Stereo Ping-Pong"><span class="ico" aria-hidden="true"></span><span class="lbl">Play</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:45</span></button>
+        <p>The echoes trade sides every other pulse. Try headphones to hear them move.</p>
+        <button type="button" class="listen" data-riff="echo-night-tide" data-src="/audio/figecho-2.1.2/night-tide-ping-pong.mp3" aria-label="Play Night Tide with Wide Stereo Ping-Pong"><span class="ico" aria-hidden="true"></span><span class="lbl">Play</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:22</span></button>
       </div>
     </div>
-    <p class="install-note">We ran the same pitch-corrected <a href="/?riff=clean&amp;fx=01000#chain">Classic Singer take</a> through FigEcho 2.1.2 at 48 kHz and matched the playback levels. Wide Stereo Ping-Pong runs at 94 BPM.</p>
+    <p class="install-note">All four clips use the same pitch-corrected <a href="/#black-panel">Black Panel take</a> at matched levels.<br>Turn on Sync at 64 BPM. Use 1/8T × 1/2 for Memphis, 1/8T × 1 for Dark Velvet and 1/4T × 1 for Ping-Pong.</p>
+    <noscript><p><a href="/audio/figecho-2.1.2/night-tide-amp.mp3">Amp only</a> · <a href="/audio/figecho-2.1.2/night-tide-memphis.mp3">Memphis Tape Slap</a> · <a href="/audio/figecho-2.1.2/night-tide-velvet.mp3">Dark Velvet Repeats</a> · <a href="/audio/figecho-2.1.2/night-tide-ping-pong.mp3">Wide Stereo Ping-Pong</a></p></noscript>
+    <div id="clean-riff">
+      <div>
+        <h3 id="clean-title">Clean riff · Classic Singer</h3>
+        <p>45 seconds · 132 ms slap, 485 ms repeats and quarter notes at 94 BPM</p>
+      </div>
+      <div class="audition" role="group" aria-labelledby="clean-title">
+        <button type="button" class="listen" data-riff="echo-clean" data-src="/audio/figecho-2.1.2/clean-amp.mp3" aria-label="Amp only on the clean Singer riff"><span class="ico" aria-hidden="true"></span>Amp only</button>
+        <button type="button" class="listen" data-riff="echo-clean" data-src="/audio/figecho-2.1.2/clean-memphis.mp3" aria-label="Play the clean Singer riff with Memphis Tape Slap"><span class="ico" aria-hidden="true"></span>Memphis</button>
+        <button type="button" class="listen" data-riff="echo-clean" data-src="/audio/figecho-2.1.2/clean-velvet.mp3" aria-label="Play the clean Singer riff with Dark Velvet Repeats"><span class="ico" aria-hidden="true"></span>Dark Velvet</button>
+        <button type="button" class="listen" data-riff="echo-clean" data-src="/audio/figecho-2.1.2/clean-ping-pong.mp3" aria-label="Play the clean Singer riff with Wide Stereo Ping-Pong"><span class="ico" aria-hidden="true"></span>Ping-Pong</button>
+      </div>
+    </div>
     <noscript><p><a href="/audio/figecho-2.1.2/clean-amp.mp3">Amp only</a> · <a href="/audio/figecho-2.1.2/clean-memphis.mp3">Memphis Tape Slap</a> · <a href="/audio/figecho-2.1.2/clean-velvet.mp3">Dark Velvet Repeats</a> · <a href="/audio/figecho-2.1.2/clean-ping-pong.mp3">Wide Stereo Ping-Pong</a></p></noscript>
   </div>
 </section>

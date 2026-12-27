@@ -201,6 +201,10 @@ def check_metadata(url, doc):
 # Reference files checked against the plugin renders. Recheck the audio before
 # replacing a digest, even if the new file has the same format and filename.
 DEMO_FILES = {
+    '/audio/figecho-2.1.2/night-tide-amp.mp3': '7b6967b3ebb031ebcc6fdd36447f5422a6f1f4c1bc46a406b0ea7d85a0fdfbe6',
+    '/audio/figecho-2.1.2/night-tide-memphis.mp3': '0786e2c08202b135087724cbc520db65beeaaf72d561f8deacf1d5a91fd889b9',
+    '/audio/figecho-2.1.2/night-tide-velvet.mp3': 'efa161367ea12f257cf3b58ec807e75075d3721ceef8ea753b08fb323f5069c7',
+    '/audio/figecho-2.1.2/night-tide-ping-pong.mp3': 'ba0b777254fcf26d8840947a170c954fd39ee1d42f694888a1f3e079f4ccfb5f',
     '/audio/figecho-2.1.2/clean-amp.mp3': '06c2df0098547582fc04daef0954afb775a1757609ab552801c0105e85af306b',
     '/audio/figecho-2.1.2/clean-memphis.mp3': '7eb6205784e0f70fde7708fc9c91f963c002b13ba3b694cea888fec780e7592d',
     '/audio/figecho-2.1.2/clean-velvet.mp3': '2e311fe21d8f8f2ffff2991ccd4d75134daab4dfb9904400c7493d3c9ca437ee',
@@ -304,15 +308,23 @@ def check_demos(docs, short, chat):
     sounds = ['amp', 'memphis', 'velvet', 'ping-pong']
     clean = [root + 'clean-' + name + '.mp3' for name in sounds]
     stops = [root + name + '.mp3' for name in sounds]
-    check(all(path in DEMO_FILES for path in clean + stops)
-          and [b['data-src'] for b in echo.select('#listen .listen[data-riff="echo-clean"]')] == clean
-          and [a['href'] for a in echo.select('#listen noscript a')] == clean
-          and [t.text for t in echo.select('#listen .t')] == ['0:45'] * len(clean),
-          'FigEcho', 'clean Singer comparison, durations or fallback')
-    for page in (docs[SITE], echo):
-        buttons = page.select('.audition .listen[data-riff="echo-clean"]')
-        check([b['data-src'] for b in buttons] == [clean[0], clean[-1]],
-              'FigEcho', 'clean riff preview')
+    night = [root + 'night-tide-' + name + '.mp3' for name in sounds]
+    check(all(path in DEMO_FILES for path in night + clean + stops),
+          'FigEcho', 'missing reference file')
+    for selector, riff, clips in (('#listen .grid', 'echo-night-tide', night),
+                                  ('#clean-riff', 'echo-clean', clean)):
+        players = echo.select(f'{selector} .listen[data-riff="{riff}"]')
+        check([b['data-src'] for b in players] == clips, 'FigEcho', riff + ' comparison')
+    check([a['href'] for a in echo.select('#listen noscript a')] == night + clean,
+          'FigEcho', 'audio fallback links')
+    check([t.text for t in echo.select('#listen .grid .t')] == ['0:22'] * len(night)
+          and [t.text.split(' · ')[0] for t in echo.select('#listen .card .tag')[1:]]
+          == ['156.25 ms', '312.5 ms', '625 ms'],
+          'FigEcho', 'Night Tide durations or triplet timings')
+    for page, riff, clips in ((docs[SITE], 'echo-clean', clean), (echo, 'echo-night-tide', night)):
+        buttons = page.select(f'.audition .listen[data-riff="{riff}"]')
+        check([b['data-src'] for b in buttons] == [clips[0], clips[-1]],
+              'FigEcho', riff + ' preview')
     guide_clips = echo_guide.select('.audition .listen[data-riff="echo-stops"]')
     check([urlsplit(b['data-src']).path for b in guide_clips] == stops,
           'FigEcho', 'Short Stops guide comparison')
