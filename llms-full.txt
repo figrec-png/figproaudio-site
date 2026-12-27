@@ -197,7 +197,7 @@ Hear the five-plugin chain
 
 ### Play the whole Fig chain
 
-One guitar riff, played by Fig Audio, running through five Fig plugins in signal-chain order. Switch any plugin in or out while it plays and the riff keeps its place, so you hear exactly what each one adds.
+One guitar riff, played by Fig Pro Audio, running through five Fig plugins in signal-chain order. Switch any plugin in or out while it plays and the riff keeps its place, so you hear exactly what each one adds.
 
 Turn on JavaScript to play the Fig chain.
 
@@ -2055,7 +2055,7 @@ Open your effects list and look for FigOnset EQ under Fig Audio. If it doesn’t
 
 #### What is Fig Pro Audio?
 
-Fig Pro Audio, also called Fig Audio, is a small audio plugin maker in Mission Viejo, California, and a brand of Aldana Consulting LLC. It makes eight plugins for Mac and Windows, including FigAMP (guitar amp simulator), FigGutEQ (EQ made only for guitar), FigSTRIP (channel strip), FigTECH EQ (stereo tube program EQ), FigOnset EQ (Attack and Body EQ), FigMeridian (a two-layer synthesizer), FigEcho (stereo tape echo) and FigVERB (free reverb made for guitar on Mac and Windows).
+Fig Pro Audio is a small audio plugin maker in Mission Viejo, California, and a brand of Aldana Consulting LLC. It makes eight plugins for Mac and Windows, including FigAMP (guitar amp simulator), FigGutEQ (EQ made only for guitar), FigSTRIP (channel strip), FigTECH EQ (stereo tube program EQ), FigOnset EQ (Attack and Body EQ), FigMeridian (a two-layer synthesizer), FigEcho (stereo tape echo) and FigVERB (free reverb made for guitar on Mac and Windows).
 
 #### Where do I buy Fig Pro Audio plugins?
 
@@ -2119,7 +2119,7 @@ Existing FigMeridian licenses work with 2.1.0. Updates within the major version 
 
 #### Do you give refunds?
 
-No. The free 14-day trial is the evaluation period, so purchases are final. If something you bought won't install, activate or run on a system we list as supported, email support@figproaudio.com and we'll work with you to get it running.
+No, unless the law or the seller's terms require it. Every paid plugin has a free 14-day trial, so please try it first. If something you bought won't install, activate or run on a supported system, email support@figproaudio.com and we'll help. Your legal rights still apply. Read the full refund terms.
 
 ### Which plugin for which job
 
@@ -2473,7 +2473,7 @@ If the plugin still says your trial ended, check the email on your receipt and c
 
 #### I’ve tried it and want a license
 
-Choose your plugin and confirm the product and total on Moonbase before paying. Purchases are final. Check prices and any launch offer.
+Choose your plugin and confirm the product and total on Moonbase before paying. We don't give refunds unless the law or the seller's terms require it. Read the refund terms or check prices and any launch offer.
 
 Buy FigAMP · Buy FigSTRIP · Buy FigTECH EQ · Buy FigOnset EQ · Buy FigMeridian · Buy FigEcho
 
@@ -2481,11 +2481,11 @@ Buy FigAMP · Buy FigSTRIP · Buy FigTECH EQ · Buy FigOnset EQ · Buy FigMeridi
 
 #### Do you offer refunds?
 
-No. Every paid plugin has a fully featured free 14-day trial, and that trial is the evaluation period, so purchases are final. Please install the trial and run it on the computer and in the DAW you plan to use before you buy. If something you bought will not install, activate or run on a system we list as supported, email support@figproaudio.com and we will work with you to get it running. See our terms for the full policy.
+No, unless the law or the seller's terms require it. Every paid plugin has a free 14-day trial, so please try it first. If something you bought won't install, activate or run on a supported system, email support@figproaudio.com and we'll help. Your legal rights still apply. Read the full refund terms.
 
 #### Who takes my payment?
 
-Moonbase, our reseller and merchant of record. Your receipt, your license and any billing questions come from Moonbase on our behalf. Prices are one-time purchases, not subscriptions.
+The Moonbase company named at checkout. It's the seller, so it handles your receipt, tax and billing questions. We license the plugin to you and support it. Prices are one-time purchases, not subscriptions.
 
 ### Common questions
 
@@ -2623,11 +2623,11 @@ Aldana Consulting LLC, trading as Fig Pro Audio · support@figproaudio.com
 
 ## Terms
 
-Last updated 20 December 2026.
+Last updated 27 December 2026.
 
 ### Who sells Fig Pro Audio plugins
 
-Fig Pro Audio is a brand of Aldana Consulting LLC, Mission Viejo, California. Orders are processed by our reseller and merchant of record, Moonbase, under its checkout terms. Your receipt, your license and any billing questions come from Moonbase on our behalf.
+Fig Pro Audio is a brand of Aldana Consulting LLC, Mission Viejo, California. The Moonbase company named at checkout is the seller. It takes your payment and handles receipts, tax, billing and refunds under its buyer terms. Aldana Consulting LLC licenses the plugin to you under the terms on this page and supports it. If you buy from another marketplace, such as KVR, the seller and terms on your order apply.
 
 ### Your license
 
@@ -2635,9 +2635,13 @@ Buying a Fig Pro Audio plugin gives you a perpetual, non-exclusive license to in
 
 ### Trial and refunds
 
-Every paid Fig Pro Audio plugin has a fully featured free 14-day trial. FigGutEQ and FigVERB are free with a free account and have no time limit. The trial is the evaluation period, so all sales are final and we do not offer refunds. Please install the trial and run it on the computer and in the DAW you intend to use before you buy.
+Every paid Fig Pro Audio plugin has a fully featured free 14-day trial. Please try it on your computer and in your DAW before you buy. We don't give refunds unless the law or the seller's terms require it. FigGutEQ and FigVERB are free with a free account and have no time limit.
 
-If a plugin you bought will not install, activate or run on a system we list as supported, email support@figproaudio.com and we will work with you to get it running.
+If you live in the EU, the EEA or the UK, you normally have 14 days to cancel an online purchase. Moonbase delivers straight away, so it asks you at checkout to agree that this right ends once delivery starts. See Moonbase's buyer terms.
+
+If a plugin you bought won't install, activate or run on a system we list as supported, email support@figproaudio.com and we'll work with you to get it running. For billing, or a refund the law requires, email Moonbase at support@moonbase.sh with your order number.
+
+Nothing in these terms takes away your consumer rights where you live, including your rights if software is faulty or not as described.
 
 ### Updates and support
 
@@ -2657,7 +2661,7 @@ Fig Pro Audio software is provided as is, without warranty of any kind, to the e
 
 ### Governing law
 
-These terms are governed by the laws of the State of California, United States.
+These terms are governed by the laws of the State of California, United States. If you're a consumer, you also keep the protections of the law where you live.
 
 ### Changes
 

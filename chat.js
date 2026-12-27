@@ -197,7 +197,7 @@
       answer: function () { return "Your license is for your own computers, Mac and Windows alike. Activate each one by signing in from inside the plugin. Moving to a new computer and run out of activations? Email " + mail + " and we'll sort it out."; } },
     { id: "refund", label: "Refunds",
       keys: ["refund", "money back", "return", "cancel"],
-      answer: function () { return "Purchases are final, because every paid plugin has a fully featured 14-day trial as the evaluation period. Please run the trial on the computer and DAW you plan to use before you buy. If something you bought won't install, activate or run on a supported system, email " + mail + " and we'll work with you to get it running. Details are in our <a href=\"" + url("terms.html") + "\">terms</a>."; } },
+      answer: function () { return "We don't give refunds unless the law or the seller's terms require it. Every paid plugin has a free 14-day trial, so please try it first. If something you bought won't install, activate or run on a supported system, email " + mail + " and we'll help. Your legal rights still apply. <a href=\"" + url("terms.html#refunds") + "\">Read the full refund terms</a>."; } },
     { id: "onset-engine", label: "What do Attack and Body do?",
       keys: ["onset engine", "attack and body", "solo attack", "solo body", "split engine", "transient and tonal"],
       answer: function () { return 'In FigOnset EQ, the gold Attack curve shapes the first hit and the blue Body curve shapes the sound that rings out. In the Onset Engine, try Solo Attack and Solo Body one at a time. <a href="' + url("/figonseteq.html#listen") + '">Hear the difference on guitar</a>.'; } },

@@ -176,8 +176,9 @@ def check_metadata(url, doc):
     check(doc.find(property='og:url')['content'] == url, url, 'share URL')
     schema = list(nodes(doc))
     org = [d for d in schema if d['@type'] == 'Organization']
-    check(len(org) == 1 and org[0]['@id'] == SITE + '#org' and set(org[0]['sameAs']) == PROFILES,
-          url, 'organization identity')
+    # Search data carries the full brand name, the same one the pages use.
+    check(len(org) == 1 and org[0]['@id'] == SITE + '#org' and set(org[0]['sameAs']) == PROFILES
+          and 'Fig Audio' not in org[0].get('alternateName', []), url, 'organization identity')
     if url.startswith(SITE + 'guides/') and url != SITE + 'guides/':
         article = next((n for n in schema if n['@type'] == 'TechArticle'), {})
         check(article.get('url') == url and article.get('author') and
