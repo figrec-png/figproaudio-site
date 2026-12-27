@@ -174,6 +174,10 @@ def check_metadata(url, doc):
         values = doc.find_all(property='og:' + field)
         check(len(values) == 1 and values[0].get('content'), url, 'share preview ' + field)
     check(doc.find(property='og:url')['content'] == url, url, 'share URL')
+    # The privacy page says nothing loads from another site until someone presses play.
+    for tag in doc.select('[src], link[rel~=stylesheet], link[rel~=preconnect], link[rel~=preload]'):
+        source = tag.get('src') or tag.get('href', '')
+        check(urljoin(url, source).startswith((SITE, 'data:')), url, 'loads from another site ' + source)
     schema = list(nodes(doc))
     org = [d for d in schema if d['@type'] == 'Organization']
     # Search data carries the full brand name, the same one the pages use.
@@ -554,6 +558,8 @@ def main():
     chat = (ROOT / 'chat.js').read_text()
     store = (ROOT / 'store.js').read_text()
     full = ROOT / 'llms-full.txt'
+    for path in re.findall(r'url\("/([^"?]+)', (ROOT / 'style.css').read_text()):
+        check((ROOT / path).is_file(), 'style.css', 'missing ' + path)
     check_public_copy('llms.txt', short)
     check_public_copy('chat.js', chat)
     check_public_copy('store.js', store)

@@ -2601,23 +2601,57 @@ On the CAB page, choose Load IR A… or Load IR B… and select a WAV or AIFF fi
 
 ## Privacy
 
-Last updated 7 October 2026.
+Last updated 27 December 2026.
 
-### What we collect
+Fig Pro Audio is a brand of Aldana Consulting LLC in Mission Viejo, California. For privacy questions or requests, email support@figproaudio.com.
 
-This website doesn't use cookies, analytics or tracking. Purchases, trials and license activation are handled by our reseller, Moonbase, which processes your name, email address and payment details to complete your order and manage your license. See Moonbase's privacy policy on the checkout pages for details.
+### This website
 
-### The software
+We don't set cookies or run analytics or ads on figproaudio.com. GitHub hosts the site and logs visitors' IP addresses for security.
 
-FigAMP contacts the license server only to activate or check your license. It doesn't collect or send your audio, your sessions or usage data.
+The help chat runs in your browser, and we don't receive what you type. Your browser keeps recent messages and choices until you close the tab, and remembers if you dismiss the chat prompt.
+
+Videos connect to YouTube only when you press play. YouTube can then collect information under Google's privacy policy.
+
+When you click through to our store, the link carries the name of the page and button you used. Moonbase can keep that with your visit or order.
+
+### Buying
+
+The Moonbase company named at checkout is the seller. It handles your payment, order and tax records under its privacy policy for buyers. The store pages it runs for us use cookies and browser storage for sign-in, your cart and secure payment. If you buy from another marketplace, its policy applies.
+
+### Accounts, trials and activation
+
+Moonbase runs Fig Pro Audio accounts for us. The records include your name, email address and other contact details you give, your licenses, trials, downloads and activated computers, and what you do in the store. They also include the emails our store sends you, and whether you opened them or clicked a link.
+
+When a plugin activates or checks a license, it can send your computer's name, an ID based on the computer, its operating system and the plugin version. Moonbase also records your IP address and approximate location.
+
+We use this to deliver downloads, run licenses, prevent misuse, see how the store is used and help you. Our plugins don't send us your audio or your sessions.
 
 ### Email
 
-If you email us, we use your message only to answer you.
+If you email us, we use your message to answer you and fix the problem. We keep it in case you need help again, and you can ask us to delete it.
 
-### Contact
+### How long records are kept
 
-Aldana Consulting LLC, trading as Fig Pro Audio · support@figproaudio.com
+We keep your account and license records for as long as you have an account or a license with us. Moonbase keeps purchase and tax records for 10 years after the year you bought. Its privacy policy lists the rest.
+
+### Who else handles your information
+
+Moonbase and its service providers, GitHub, our email provider, and YouTube if you play a video. They may handle it in the United States and Europe.
+
+### Your choices
+
+Email us to see, correct, delete or get a copy of your information, to object to how we use it, or to withdraw consent. We may need to keep some records to run your license or follow the law.
+
+If you live in the EU, the EEA or the UK, we use your account, license and support details because we need them to provide what you asked for. We use the rest because we have a legitimate interest in protecting our licenses and understanding how the store is used. You can also complain to your local data protection authority.
+
+### Do Not Track
+
+We don't follow you across other websites, so this site works the same way if your browser sends a Do Not Track signal. No other company follows you from our pages either, unless you play a YouTube video.
+
+### Changes
+
+If this policy changes, we'll post the new version here with a new date.
 
 ## Page: https://figproaudio.com/terms.html
 
