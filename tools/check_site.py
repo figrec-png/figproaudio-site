@@ -319,6 +319,20 @@ def check_release(slug, record, docs, summary, chat, store):
     doc = docs[record['source']]
     guide = docs[SITE + 'guides/getting-started-with-' + record.get('pageSlug', slug) + '/']
     data = next(n for n in nodes(doc) if n['@type'] == 'SoftwareApplication')
+    if slug == 'figamp':
+        why = docs[SITE + 'why.html']
+        check(f'{name} {version} · Guitar & Bass' in visible(why.select_one('.hero'))
+              and f'{count} factory presets' in visible(why.main), 'Why FigAMP', 'release or preset count')
+        check(visible(why.select_one('.buy .price')) == f'MSRP ${msrp} ${price}'
+              and why.select_one(f'.buy a[href="{record["distribution"]}"]'), 'Why FigAMP', 'price or download')
+        images = [why.find(property='og:image')['content']]
+        for img in why.select('main img'):
+            images.append(img['src'])
+            if img.parent.name == 'a':
+                images.append(img.parent['href'])
+            images.extend(item.split()[0] for item in img.get('srcset', '').split(',') if item.strip())
+        for image in set(images):
+            check(version in image and path_for(image).is_file(), 'Why FigAMP', 'missing or outdated ' + image)
     if record.get('previousName'):
         # The old store key remains the licensed product. The new slug is for public pages.
         page_slug = record['pageSlug']

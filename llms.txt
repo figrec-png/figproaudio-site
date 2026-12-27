@@ -38,7 +38,7 @@
 ## Pages
 
 - [FAQ](https://figproaudio.com/faq.html): short answers to what buyers ask: formats, Apple Silicon and Windows support, DAWs, Pro Tools, prices, trials, licenses, and which Fig plugin fits which job.
-- [Why FigAMP](https://figproaudio.com/why.html): how FigAMP compares with all-in-one suites, signature packs and free capture players.
+- [Why FigAMP](https://figproaudio.com/why.html) shows how to mix rhythm and lead, choose Matched Rig or Head Only, use two amps and play .nam captures. Compare FigAMP with amp suites, signature packs, capture players and loopers.
 - [Guides](https://figproaudio.com/guides/): a getting-started guide for each plugin (FigAMP, FigGutEQ, FigSTRIP, FigTECH EQ, FigOnset EQ, FigMeridian, FigVERB), plus how-to guides for recording a clean DI guitar signal, dialling an amp sim for the mix, and blending bass DI with amp tone.
 - [Should tape go before or after compression?](https://figproaudio.com/guides/tape-before-or-after-compression/) Hear two signal orders on a drum bus and try the settings.
 - [Support](https://figproaudio.com/support.html): installing, activating and common questions for every plugin. Email support@figproaudio.com.

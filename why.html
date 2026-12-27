@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Why FigAMP | Fig Pro Audio</title>
-<meta name="description" content="Compare FigAMP with amp suites, signature packs and capture players. Get eight amps, six pedals, 20 cabinets, 7-band EQ and Bass Mode for $49.">
+<title>Why FigAMP 3.5.2 | Guitar &amp; Bass | Fig Pro Audio</title>
+<meta name="description" content="Explore FigAMP 3.5.2 for guitar and bass. Loop a rhythm, switch amps for the lead and mix both parts. Compare eight amps, 103 presets and A1 and A2 .nam support.">
 <link rel="canonical" href="https://figproaudio.com/why.html">
 <link rel="icon" type="image/png" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,9 +14,9 @@
 <link rel="stylesheet" href="chat.css?v=9599133eb2">
 <meta property="og:url" content="https://figproaudio.com/why.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Why FigAMP">
-<meta property="og:description" content="Play guitar or bass through eight modeled amps or your own .nam captures. Shape the sound with pedals, console preamps, dual cabinets, 7-band EQ and effects. Try FigAMP free for 14 days on Mac or Windows.">
-<meta property="og:image" content="https://figproaudio.com/img/figamp-3.5.0.jpg">
+<meta property="og:title" content="Why FigAMP 3.5.2 · Guitar &amp; Bass">
+<meta property="og:description" content="Keep your rhythm tone while you change amps for the lead. See the Practice mixer, new Gain and Master response, eight amps and 103 factory presets. Try it free for 14 days.">
+<meta property="og:image" content="https://figproaudio.com/img/figamp-3.5.2.jpg">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -49,13 +49,31 @@
  ]
 }
 </script>
+<style>
+main section[id] { scroll-margin-top: 88px; }
+#practice { padding-top: 40px; scroll-margin-top: 56px; }
+#practice .split > div, #rig .card { min-width: 0; }
+#rig .card > a { display: block; margin: -22px -22px 18px; }
+#rig .card .head { width: 100%; margin: 0; }
+#rig .card > a:focus-visible { outline-offset: -3px; }
+#compare .compare tbody th { width: 22%; }
+#compare .compare td.us { width: 44%; }
+@media (max-width: 740px) {
+  #compare .compare { min-width: 0; }
+  #compare thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  #compare tbody, #compare tr { display: block; }
+  #compare .compare tbody th, #compare .compare td { display: block; width: auto; border: 0; }
+  #compare .compare tbody th { padding-bottom: 0; color: var(--gold-hi); }
+  #compare td.us::before { content: "FigAMP · "; color: var(--gold-hi); }
+}
+</style>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><img src="img/logo.png" alt=""><span><b>Fig</b> Pro Audio</span></a>
     <nav>
-      <a href="why.html">Why FigAMP</a>
+      <a href="why.html" aria-current="page">Why FigAMP</a>
       <a href="/#amps">Amps</a>
       <a href="/#features">Features</a>
       <div class="menu">
@@ -77,99 +95,212 @@
   </div>
 </header>
 <main>
-<section class="hero" style="padding-bottom:24px">
+<section class="hero quick" style="padding-bottom:24px">
   <div class="wrap">
+    <div class="tag">FigAMP 3.5.2 · Guitar &amp; Bass</div>
     <h1>Why <span>FigAMP</span>?</h1>
-    <p class="lead">Pick an amp and press Classic Tone to hear it with a matched cabinet. Bring your own .nam capture, blend in a second amp or switch to bass. The whole rig costs $49 and runs in your DAW or on its own.</p>
-    <div class="shot"><a href="img/figamp-3.5.0@2x.jpg" aria-label="Enlarge the Black Panel controls"><img src="img/figamp-3.5.0.jpg" srcset="img/figamp-3.5.0.jpg 1440w, img/figamp-3.5.0@2x.jpg 2880w" sizes="(max-width: 1088px) 94vw, 1040px" width="1440" height="900" alt="FigAMP with Black Panel Classic Clean, FET on and the Vibroverb controls set to Reverb 4.3, Speed 4.2 Hz and Intensity 6.5"></a></div>
+    <p class="lead">Loop a clean rhythm through Chime 30, then switch to Hot 20 and turn up your lead without changing the rhythm tone. Play in your DAW or open the standalone app.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figamp">Try free for 14 days</a>
+      <a class="btn btn-ghost" href="/#amps">Hear all eight amps</a>
+    </div>
+    <p class="small"><a href="#practice">Practice &amp; recording</a> · <a href="#amp-controls">Amp controls</a> · <a href="#rig">Tour the rig</a> · <a href="#sounds">Presets &amp; captures</a> · <a href="#compare">Compare</a> · <a href="#buy">$49 one-time purchase</a></p>
+    <div class="shot" style="margin-top:32px">
+      <a href="img/figamp-3.5.2@2x.jpg" aria-label="Enlarge the Black Panel controls"><img src="img/figamp-3.5.2.jpg" srcset="img/figamp-3.5.2.jpg 1440w, img/figamp-3.5.2@2x.jpg 2880w" sizes="(max-width: 1088px) 94vw, 1040px" width="1440" height="900" fetchpriority="high" alt="FigAMP 3.5.2 with Matched Rig selected on Black Panel and its Gain, Master and Vibroverb controls"></a>
+    </div>
   </div>
 </section>
 
-<section style="padding-top:24px">
+<section id="practice" aria-labelledby="practice-title">
   <div class="wrap">
+    <div class="split">
+      <div>
+        <div class="tag">Practice &amp; recording</div>
+        <h2 id="practice-title">One loop, two guitar sounds</h2>
+        <ul class="ticks">
+          <li><strong>Record the rhythm.</strong> Open Practice, check the input meter and select <strong>Keep amp</strong>. Press Record and play up to 30 seconds. Press <strong>Stop &amp; loop</strong> to repeat it immediately, or Stop and then Play loop when you’re ready.</li>
+          <li><strong>Choose your lead amp.</strong> Pick a different amp beside <strong>Live guitar</strong>. Play along as many times as you like. Only Overdub adds a layer to the recording.</li>
+          <li><strong>Set the balance.</strong> Lead mix starts with Rhythm at −3 dB and Live guitar at +3 dB. Move either slider without changing the amp drive. Mute either part or use Even mix to put both at 0 dB.</li>
+        </ul>
+      </div>
+      <div>
+        <a href="img/practice-3.5.2@2x.jpg" aria-label="Enlarge the Practice mixer"><img src="img/practice-3.5.2.jpg" srcset="img/practice-3.5.2.jpg 1440w, img/practice-3.5.2@2x.jpg 2880w" sizes="(max-width: 800px) 94vw, 522px" width="1440" height="900" loading="lazy" alt="Practice mixer playing a Chime 30 rhythm at −5.5 dB with Hot 20 selected for the live guitar at +3 dB"></a>
+        <p class="sub" style="margin:16px 0 0">In this example, Chime 30 sits at −5.5 dB and the Hot 20 lead at +3 dB. <a href="/guides/getting-started-with-figamp/#practice">Try this setup</a></p>
+      </div>
+    </div>
+    <div style="margin-top:24px">
+      <details>
+        <summary>Choose the right input</summary>
+        <p>In the standalone app, open <strong>Audio settings</strong> and enable your guitar input. In a DAW, arm the track and turn on input monitoring. In Practice, choose the input that carries your guitar. On a stereo pair, select Left or Right. The input meter shows the signal going in. The Live guitar meter shows your level after the amp and volume slider.</p>
+      </details>
+      <details>
+        <summary>Keep playing while you adjust the amp</summary>
+        <p><strong>Minimize</strong> keeps the loop running and leaves a strip of controls along the bottom. Choose <strong>Open Practice</strong> to bring the mixer back. <strong>Restart</strong> jumps to the first beat. In the standalone app, press Space to stop and again to play.</p>
+        <p><strong>Exit Practice</strong> stops playback and keeps the take in memory. Save the WAV before closing FigAMP, removing the plugin or changing sample rate.</p>
+      </details>
+      <details>
+        <summary>Overdub, re-amp or save your take</summary>
+        <p>Press <strong>Overdub</strong> to add a part, then <strong>Finish layer</strong>. In Keep amp, each pass keeps the sound you played through. <strong>Undo layer</strong> removes the last pass.</p>
+        <p>Want to hear the same performance through several amps? Select <strong>Re-amp DI</strong> before recording. The dry loop and your live guitar now run through the same amp and effects.</p>
+        <p>Press <strong>Stop</strong>, then <strong>Save WAV</strong> for a dry, 32-bit float mono recording with the layers you kept. Record FigAMP’s output in your DAW for the finished amp sound or a longer take.</p>
+      </details>
+      <details>
+        <summary>Practice to a click or loop a section of a backing track</summary>
+        <p>Tap in a tempo or sync the metronome to your DAW. Load a WAV, MP3, AIFF or FLAC file, mark the start and end with <strong>Set A</strong> and <strong>Set B</strong>, then turn on <strong>Loop A–B</strong>. The click and backing track stay out of your guitar recording and offline DAW exports.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="amp-controls" aria-labelledby="amp-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="tag">Amp response in 3.5.2</div>
+    <h2 id="amp-title">Find the point where clean turns to crunch</h2>
+    <p class="sub">Press <strong>CAL</strong> and strum hard for three seconds to set the input level. Play a chord softly, dig in, then roll back your guitar volume. Each amp models how its preamp, tone controls and power stage respond.</p>
     <div class="grid why-grid">
-      <div class="card"><div class="tag">01 · Fast</div><h3>Great tone in one click</h3><p>Every amp has a <strong>Classic Tone</strong> button that loads its sweet spot with a matched cabinet. Or choose from 103 factory presets to set the pedals, EQ and effects too.</p></div>
-      <div class="card"><div class="tag">02 · Range</div><h3>Eight amps, every style</h3><p>Go from sparkling American cleans to British crunch, singing leads and tight modern metal. Each amp has its own faceplate and glowing tubes. You can even run two amps in stereo.</p></div>
-      <div class="card"><div class="tag">03 · Pedals</div><h3>A pedalboard up front</h3><p>Shape your attack with Studio Comp, Inductor Wah, Wall Fuzz, Overdrive and Phase 4-Stage. On the Console Pre pedal, choose Brit 73, NY 312, Brit 4K or London A.</p></div>
-      <div class="card"><div class="tag">04 · Studio chain</div><h3>Everything after the amp</h3><p>Blend two cabinets or impulse responses, then shape the sound with a 7-band EQ. Add FigChorus, Flanger, tempo-synced delay or reverb. The Stereo Shift doubler widens rhythm parts.</p></div>
-      <div class="card"><div class="tag">05 · Feel</div><h3>Modeled from the circuit</h3><p>FigAMP models each amp's gain stages, tone stack and power amp. Dig in to push the tubes harder, then roll back your guitar volume to clean up the sound.</p></div>
-      <div class="card"><div class="tag">06 · Bass</div><h3>Bass guitar too</h3><p>The BASS switch lets notes down to a low B through every amp and cabinet. Use DI Blend to keep your clean low end under the amp. Try the two bass cabinets and a bass preset for each amp.</p></div>
-      <div class="card"><div class="tag">07 · Easy</div><h3>Five pages, in signal order</h3><p>PRE, AMP, CAB, EQ and POST FX follow the sound from left to right. Hover over any control to see what it does, and size the window anywhere from 60% to 150% to fit your screen.</p></div>
-      <div class="card"><div class="tag">08 · Recording</div><h3>Built for the session</h3><p>Switch cabinets with a crossfade, let delay and room tails ring out, and recall your own IR files with the session. Lock the output level while you compare presets.</p></div>
-      <div class="card"><div class="tag">09 · Fair</div><h3>$49, yours to keep</h3><p>A one-time purchase. No subscription, no USB dongle, no bundle to buy into. Try every feature free for 14 days first.</p></div>
+      <div class="card">
+        <h3>Start at a matched level</h3>
+        <p><strong>Matched Rig</strong> loads a calibrated amp and cabinet pairing. In Bass Mode it picks a bass preset. Use <strong>Classic Tone</strong> to recall the amp’s signature guitar sound.</p>
+      </div>
+      <div class="card">
+        <h3>Change just the head</h3>
+        <p>Choose <strong>Head Only</strong> to keep your knob settings, cabinet, effects and trim as you switch amps. For a single change, hold Option on Mac or Alt on Windows while you select a head.</p>
+      </div>
+      <div class="card">
+        <h3>Dial in Gain and Master</h3>
+        <p>Both knobs respond over a wider range. <strong>Gain</strong> pushes the preamp. <strong>Master</strong> drives the power stage. Watch the VU meter and adjust Output to compare tones at the same level.</p>
+      </div>
     </div>
+    <p class="sub" style="margin:20px 0 0">Older sessions and saved user presets keep their original response. Choose a factory preset or Matched Rig to hear the new settings.</p>
   </div>
 </section>
 
-<section style="padding-top:0">
+<section id="rig" aria-labelledby="rig-title" style="padding-top:0">
   <div class="wrap">
-    <h2>The whole rig in one window</h2>
-    <p class="sub">Follow the signal from the pedals through the amp and cabinet, then finish with EQ and effects. The EQ and POST FX screenshots show earlier versions.</p>
-    <div class="grid">
-      <div class="card"><a href="img/pedals-3.5.0.jpg" aria-label="Enlarge the FigAMP PRE page"><img class="head" src="img/pedals-3.5.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP PRE page with Opto 2A compression, Inductor Wah, Wall Fuzz, Overdrive, Light Phase and the Brit 73 console preamp"></a><h3>PRE</h3><p>Set the noise gate and six pedals before the amp.</p></div>
-      <div class="card"><a href="img/cab-3.5.0.jpg" aria-label="Enlarge the FigAMP CAB page"><img class="head" src="img/cab-3.5.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP Dual Cabinet and IR Blender with two slots, blend, phase alignment and cut filters"></a><h3>CAB</h3><p>Blend two of the 20 cabinets or load your own impulse responses.</p></div>
-      <div class="card"><a href="img/eq-3.0.4.jpg" aria-label="Enlarge the FigAMP EQ page"><img class="head" src="img/eq-3.0.4.jpg" width="1440" height="900" loading="lazy" alt="FigAMP 3.0.4 graphic EQ with seven draggable points over a live spectrum"></a><h3>EQ</h3><p>Adjust seven bands after the cabinet while you watch the live spectrum.</p></div>
-      <div class="card"><a href="img/postfx-3.1.0.jpg" aria-label="Enlarge the FigAMP POST FX page"><img class="head" src="img/postfx-3.1.0.jpg" width="1440" height="900" loading="lazy" alt="FigAMP 3.1.0 effects page with FigChorus, Flanger, Stereo Shift, Delay and Room"></a><h3>POST FX</h3><p>Add modulation, widen a part or set the delay and reverb.</p></div>
+    <div class="tag">Inside FigAMP</div>
+    <h2 id="rig-title">From the first pedal to the last repeat</h2>
+    <p class="sub">Try Singer for clean headroom, Brit 45 for crunch, Cali V for a focused lead or Steel 50 for tight high gain. Select a screenshot to see the controls up close.</p>
+    <div class="grid why-grid">
+      <div class="card amp">
+        <a href="img/pedals-3.5.2.jpg" aria-label="Enlarge the PRE pedalboard"><img class="head" src="img/pedals-3.5.2.jpg" width="1440" height="900" loading="lazy" alt="Rust Machine Bends with Gold Drive, Phase 4-Stage and the Brit 73 console preamp active"></a>
+        <h3>PRE · Six pedals</h3>
+        <p>Set the noise gate, then try Studio Comp with optional Opto 2A compression, Inductor Wah, Wall Fuzz, Overdrive, Phase 4-Stage and Console Pre. Use the Brit 73 preamp to add a little grit before the amp.</p>
+      </div>
+      <div class="card amp">
+        <a href="img/dualamp-3.5.2.jpg" aria-label="Enlarge Dual Amp"><img class="head" src="img/dualamp-3.5.2.jpg" width="1440" height="900" loading="lazy" alt="Liquid 100 on the left and Black Panel on the right with linked cabinets and Spread at 80%"></a>
+        <h3>AMP · Two amps in stereo</h3>
+        <p>Use <strong>Dual Amp</strong> to play one part through two amps at once. Pair Liquid 100 with Black Panel, or load a .nam capture on the left. Link the cabinets or choose a different one for each side. Set Spread and Balance by ear.</p>
+      </div>
+      <div class="card amp">
+        <a href="img/cab-3.5.2.jpg" aria-label="Enlarge the dual cabinet and IR blender"><img class="head" src="img/cab-3.5.2.jpg" width="1440" height="900" loading="lazy" alt="Chime 30 blending a 2×12 Alnico cabinet with a 1×12 American cabinet at 38%"></a>
+        <h3>CAB · Blend two cabinets</h3>
+        <p>Pick from 20 cabinets or load your own WAV or AIFF impulse responses. Move each mic, blend A and B, then use phase flip and up to 2 ms of alignment to bring back any missing low end. Trim the lows and highs after the blend.</p>
+      </div>
+      <div class="card amp">
+        <a href="img/eq-3.5.2.jpg" aria-label="Enlarge the 7-band EQ"><img class="head" src="img/eq-3.5.2.jpg" width="1440" height="900" loading="lazy" alt="Rust Machine Rhythm with the 7-band EQ curve, amp tone controls and live output spectrum"></a>
+        <h3>EQ · See what you hear</h3>
+        <p>Drag the seven points over the live spectrum to shape the sound after the cabinet. The dashed line shows how the amp’s tone controls shape the sound. Try cutting 400 Hz to make room for the bass.</p>
+      </div>
+      <div class="card amp">
+        <a href="img/postfx-3.5.2.jpg" aria-label="Enlarge the stereo effects rack"><img class="head" src="img/postfx-3.5.2.jpg" width="1440" height="900" loading="lazy" alt="POST FX rack with FigChorus, Stereo Shift, synced ping-pong delay and Studio Plate enabled"></a>
+        <h3>POST FX · Space and width</h3>
+        <p>Try FigChorus or Flanger. Widen a part with the Stereo Shift doubler and sync the ping-pong delay to your song. Choose Legacy Hall, Studio Room, Vintage Spring or Studio Plate reverb.</p>
+      </div>
+      <div class="card amp">
+        <a href="img/bass-3.5.2.jpg" aria-label="Enlarge Bass Mode"><img class="head" src="img/bass-3.5.2.jpg" width="1440" height="900" loading="lazy" alt="Black Panel with Bass Mode on, Bass Clean Thump selected and DI Blend at 50%"></a>
+        <h3>Bass Mode · Keep the low B</h3>
+        <p>The BASS switch opens up the lows on all eight amps. Each has its own bass presets. Choose a punchy 4×10 or a deep 1×15 and add the clean signal with <strong>DI Blend</strong>. The clean and amplified paths stay aligned. <a href="/guides/record-bass-di-and-amp-at-home/">Record bass with a DI</a></p>
+      </div>
     </div>
   </div>
 </section>
 
-<section style="padding-top:0">
+<section id="sounds" aria-labelledby="sounds-title" style="padding-top:0">
   <div class="wrap">
-    <h2>How FigAMP compares</h2>
-    <p class="sub">The typical alternatives, side by side. Prices are typical list prices for each kind of product in 2026; sales vary.</p>
-    <div class="table-wrap">
-    <table class="compare">
-      <thead>
-        <tr><th scope="col"></th><th scope="col" class="us">FigAMP</th><th scope="col">Big all-in-one suites</th><th scope="col">Artist signature packs</th><th scope="col">Free capture players</th></tr>
-      </thead>
-      <tbody>
-        <tr><th scope="row">Typical price</th><td class="us"><strong>$49</strong> <span class="muted">(MSRP $99)</span></td><td>$99 to $399</td><td>$99 to $159</td><td>Free</td></tr>
-        <tr><th scope="row">Time to a great tone</th><td class="us">One click</td><td>Build a chain from hundreds of blocks</td><td>Quick, within one style</td><td>Hunt through community captures</td></tr>
-        <tr><th scope="row">Clean to high gain in one plugin</th><td class="us"><span class="yes" aria-label="Yes">✓</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td>Usually one style</td><td>One capture at a time</td></tr>
-        <tr><th scope="row">Knobs behave like the real amp</th><td class="us"><span class="yes" aria-label="Yes">✓</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td>Fixed snapshot</td></tr>
-        <tr><th scope="row">Pedals and a graphic EQ included</th><td class="us"><span class="yes" aria-label="Yes">✓</span> Six pedals, 7-band EQ</td><td><span class="yes" aria-label="Yes">✓</span></td><td>Usually</td><td>Varies by player</td></tr>
-        <tr><th scope="row">Studio console preamps built in</th><td class="us"><span class="yes" aria-label="Yes">✓</span> Four</td><td>Rarely</td><td><span class="no" aria-label="No">—</span></td><td><span class="no" aria-label="No">—</span></td></tr>
-        <tr><th scope="row">Stereo doubler built in</th><td class="us"><span class="yes" aria-label="Yes">✓</span></td><td>Sometimes</td><td>Sometimes</td><td><span class="no" aria-label="No">—</span></td></tr>
-        <tr><th scope="row">Cabinets, delay and room included</th><td class="us"><span class="yes" aria-label="Yes">✓</span> Twenty cabinets</td><td><span class="yes" aria-label="Yes">✓</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td>Separate plugins needed</td></tr>
-        <tr><th scope="row">Bass mode with a clean DI blend</th><td class="us"><span class="yes" aria-label="Yes">✓</span></td><td>Sometimes</td><td>Rarely</td><td>Rarely</td></tr>
-        <tr><th scope="row">Standalone app included</th><td class="us"><span class="yes" aria-label="Yes">✓</span></td><td>Usually</td><td>Usually</td><td>Varies</td></tr>
-        <tr><th scope="row">No subscription or dongle</th><td class="us"><span class="yes" aria-label="Yes">✓</span></td><td>Varies</td><td>Varies</td><td><span class="yes" aria-label="Yes">✓</span></td></tr>
-      </tbody>
-    </table>
-    </div>
+    <h2 id="sounds-title">103 factory presets and room for your own</h2>
+    <p class="sub">Search by name or style, filter for bass, star your favorites and save your edits under Mine. Export a .figamp preset with your custom cabinet IR and import it on another computer.</p>
+    <details open>
+      <summary>Try the three Rust in the Machine sounds</summary>
+      <p>Open the preset menu and choose <strong>Rust in the Machine</strong>. Start with <strong>Rust Machine Rhythm</strong> for Liquid 100 through a Brit 73 and a British 60W 4×12. Switch to <strong>Rust Machine Bends</strong> for a Black Panel lead with a slow phaser. <strong>Rust Machine Original</strong> uses the earlier Liquid 100 sound and the single-mic cabinet capture from the recording.</p>
+      <p>Browsing keeps your input and output levels. To recall the song’s trims, lower your monitors first and enable <strong>Match song levels</strong> before each selection. <a href="/#rust-in-the-machine">See the three presets</a></p>
+    </details>
+    <details>
+      <summary>Choose a wah, boost or console sound</summary>
+      <p>Sweep the wah with an expression pedal, let your picking control it in Envelope mode or use the LFO for a steady pulse. Choose Green 808, Gold Drive or Studio Boost and use Tight to cut lows before the overdrive. Turn on Light Phase for a gentler sweep.</p>
+      <p>On Console Pre, compare Brit 73, NY 312, Brit 4K and London A. Adjust Drive for saturation and Level to match the volume between them.</p>
+    </details>
+    <details>
+      <summary>Explore Black Panel Vibroverb and Circuit Pro</summary>
+      <p>Turn up the Black Panel spring reverb. Add tremolo, set Speed and Intensity, then switch on the FET input to push the first tube harder. Run two Black Panels in Dual Amp for separate springs with a shared tremolo pulse. <a href="/#new35">Hear the same riff four ways</a></p>
+      <p>Switch on <strong>Circuit Pro</strong> for stage-by-stage tube modeling on Chime 30, Black Panel and Hot 20. Brit 45 always uses its full circuit model.</p>
+    </details>
+    <details>
+      <summary>Load A1 and A2 Neural Amp Modeler captures</summary>
+      <p>Open <strong>.NAM</strong> to play compatible v0.5.x through v0.7.0 files. Switch between A2 Full and A2 Lite on supported captures without reloading. Use NORM when a file includes loudness data.</p>
+      <p>Leave CAB on for an amp-only capture. Turn it off for a full rig that already includes a speaker. FigAMP plays captures you train elsewhere. <a href="/play-my-real-amps/">Try six free captures</a> · <a href="/guides/getting-started-with-figamp/#nam-routing">Check your CAB setting</a></p>
+    </details>
+    <details>
+      <summary>Tune, transpose and play hands-free with MIDI</summary>
+      <p>Use the chromatic tuner’s Mute switch to tune silently. Use <strong>0 ST</strong> to transpose chords by up to 12 semitones in either direction without retuning. Use MIDI Learn to assign a pedal to the wah or footswitches to the looper. Program Change selects factory presets.</p>
+      <p>VST3 and the standalone app accept MIDI directly. For the Audio Unit in Logic or GarageBand, assign a Smart Control to Wah Position.</p>
+    </details>
+    <details>
+      <summary>Compare sounds without losing your settings</summary>
+      <p>Use <strong>A/B</strong> to compare two sounds and Undo or Redo to revisit an edit. Lock Gate, Cab/IR, FX or Output to keep those settings as you change presets. Switch to mono to check a stereo part, or flip polarity when combining tracks.</p>
+      <p>Resize the editor from 60% to 150%. Hover for help, hold Shift for fine adjustments, click a readout to type a value or double-click a knob to reset it.</p>
+    </details>
   </div>
 </section>
 
-<section style="padding-top:0">
-  <div class="wrap split">
-    <div>
-      <h2>Who FigAMP is for</h2>
-      <ul class="ticks">
-        <li><strong>Home-studio players</strong> who want to record a great guitar part tonight, not learn a new piece of software.</li>
-        <li><strong>Songwriters and producers</strong> who need convincing guitar in many styles from one plugin.</li>
-        <li><strong>Players who love vintage and boutique amp tone</strong>, from glassy cleans to smooth, singing overdrive.</li>
-        <li><strong>Bass players</strong> who want amp growl on top and a solid, clean DI underneath.</li>
-        <li><strong>Anyone tired of subscriptions</strong> and add-on packs.</li>
-      </ul>
-    </div>
-    <div class="card">
-      <h3>Honest fine print</h3>
-      <p style="margin-top:8px">FigAMP includes six pedals and five post effects. It plays open-standard A1 and A2 .nam captures alongside its eight modeled amps. It doesn't train new profiles, and there's no AAX version for Pro Tools yet. Try the full rig free for 14 days.</p>
-    </div>
-  </div>
-</section>
-
-<section class="buy">
+<section id="compare" aria-labelledby="compare-title" style="padding-top:0">
   <div class="wrap">
-    <h2>Hear it for yourself</h2>
+    <h2 id="compare-title">How FigAMP compares</h2>
+    <p class="sub">Use the same guitar take and match the output volume. Then try the things you’d do in a real session.</p>
+    <div class="table-wrap" role="region" aria-labelledby="compare-title" tabindex="0">
+      <table class="compare">
+        <thead>
+          <tr><th scope="col">If you’re considering</th><th scope="col">What to check</th><th scope="col" class="us">In FigAMP 3.5.2</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">An all-in-one amp suite</th>
+            <td>Can you switch between complete rigs and keep a cabinet you like?</td>
+            <td class="us">Start with Matched Rig, then lock Cab/IR while browsing the 103 factory presets.</td>
+          </tr>
+          <tr>
+            <th scope="row">An artist signature pack</th>
+            <td>Can the same setup cover a clean verse, a driven chorus and the bass part?</td>
+            <td class="us">Switch among eight modeled amps, pair two in stereo or turn on Bass Mode. All 20 cabinets are included.</td>
+          </tr>
+          <tr>
+            <th scope="row">A free capture player</th>
+            <td>Can you add pedals, a cabinet and effects to your captures?</td>
+            <td class="us">Use six pedals, dual cabinets, a 7-band EQ and five post effects with both A1 and A2 .nam captures.</td>
+          </tr>
+          <tr>
+            <th scope="row">A separate looper</th>
+            <td>Can you change the lead sound while your rhythm keeps playing?</td>
+            <td class="us">Use Keep amp and adjust rhythm and lead levels independently in the plugin or standalone app.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="buy" id="buy">
+  <div class="wrap">
+    <h2>Try FigAMP 3.5.2</h2>
     <div class="sale">On sale</div>
     <div class="price"><s class="was">MSRP $99</s> $49</div>
-    <p style="color:var(--muted);margin:0">Fully featured 14-day trial.</p>
+    <p style="color:var(--muted);margin:0">One-time purchase. No subscription or USB dongle.</p>
     <div class="ctas">
       <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&amp;utm_medium=product&amp;utm_campaign=figamp_site&amp;utm_content=why_purchase">Buy now</a>
-      <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/download/figamp">Download the free trial</a>
+      <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/download/figamp">Download the free 14-day trial</a>
     </div>
+    <p class="install-note">No sign-in needed. The trial starts when you open the editor or your host prepares FigAMP to play audio.</p>
+    <p class="install-note">macOS 11+ · Apple silicon and Intel · AU, VST3, standalone<br>Windows 10/11 x64 · VST3, standalone · <a href="/support.html#installer-warning">Unsigned installer</a><br>FigAMP does not include an AAX version for Pro Tools.</p>
+    <p class="small"><a href="/guides/getting-started-with-figamp/">First session guide</a> · <a href="https://github.com/figrec-png/FigAMP-Releases/releases/tag/v3.5.2">Release notes and checksums</a></p>
   </div>
 </section>
 </main>
