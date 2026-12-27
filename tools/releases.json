@@ -14,7 +14,7 @@
       "ends": "bypass"
     },
     "priceUSD": 49,
-    "launch": null,
+    "customerOffer": null,
     "verified": "2026-12-26",
     "source": "https://figproaudio.com/",
     "support": "https://figproaudio.com/support.html",
@@ -35,7 +35,7 @@
       "timeLimit": null
     },
     "priceUSD": 0,
-    "launch": null,
+    "customerOffer": null,
     "verified": "2026-12-20",
     "source": "https://figproaudio.com/figguteq.html",
     "support": "https://figproaudio.com/support.html",
@@ -56,7 +56,7 @@
       "timeLimit": null
     },
     "priceUSD": 0,
-    "launch": null,
+    "customerOffer": null,
     "verified": "2026-12-20",
     "source": "https://figproaudio.com/figverb.html",
     "support": "https://figproaudio.com/support.html",
@@ -77,7 +77,7 @@
       "ends": "bypass"
     },
     "priceUSD": 39,
-    "launch": null,
+    "customerOffer": null,
     "verified": "2026-12-20",
     "source": "https://figproaudio.com/figstrip.html",
     "support": "https://figproaudio.com/support.html",
@@ -98,7 +98,7 @@
       "ends": "two seconds of silence every 45 seconds"
     },
     "priceUSD": 49,
-    "launch": null,
+    "customerOffer": null,
     "verified": "2026-12-20",
     "source": "https://figproaudio.com/figtecheq.html",
     "support": "https://figproaudio.com/support.html",
@@ -119,12 +119,10 @@
       "ends": "bypass"
     },
     "priceUSD": 49,
-    "launch": {
+    "customerOffer": {
       "key": "split",
-      "from": "2026-12-12T15:40:00-08:00",
       "until": "2027-01-11T15:40:00-08:00",
-      "thenUSD": 99,
-      "previousBuyerUSD": 39,
+      "priceUSD": 39,
       "eligibility": "Previous paid purchase. Sign in with the purchase email. Free downloads alone do not qualify."
     },
     "verified": "2026-12-27",
@@ -147,12 +145,10 @@
       "ends": "silence"
     },
     "priceUSD": 49,
-    "launch": {
+    "customerOffer": {
       "key": "meridian",
-      "from": "2026-12-12T16:20:00-08:00",
       "until": "2027-01-11T16:20:00-08:00",
-      "thenUSD": 99,
-      "previousBuyerUSD": 39,
+      "priceUSD": 39,
       "eligibility": "Previous paid purchase. Sign in with the purchase email. Free downloads alone do not qualify."
     },
     "includedUpdates": "1.0 and all 1.x updates at no extra charge",
@@ -176,7 +172,7 @@
       "ends": "bypass"
     },
     "priceUSD": 39,
-    "launch": null,
+    "customerOffer": null,
     "verified": "2026-12-27",
     "source": "https://figproaudio.com/figecho.html",
     "support": "https://figproaudio.com/support.html",

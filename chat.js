@@ -50,8 +50,7 @@
     },
     figonseteq: {
       name: "FigOnset EQ", role: "Attack and Body EQ", page: "figonseteq.html", img: "img/figonseteq-rust-piston-1.4.4.png",
-      offer: "split", get price() { return window.FigStore.active(this.offer) ? 49 : 99; },
-      then: 99, mac: true, win: true,
+      price: 49, offer: "split", mac: true, win: true,
       line: "In FigOnset EQ 1.4.4, the Onset Engine gives Attack and Body separate EQ curves. You get eight bands, spectral dynamics and 125 factory presets plus Init. Five track settings come from Rust in the Machine.",
       install: { mac: "open the signed and notarized installer FigOnsetEQ-1.4.4-Mac.pkg. Choose AU or VST3 under Customize.",
         win: "use the FigOnsetEQ-1.4.4-Windows-Setup.exe x64 VST3 installer. It is unsigned and Windows may show a SmartScreen warning." },
@@ -60,8 +59,7 @@
     },
     figmeridian: {
       name: "FigMeridian", role: "Two-layer synthesizer", page: "figmeridian.html", img: "img/figmeridian-tine-heritage-2.1.0.png",
-      offer: "meridian", get price() { return window.FigStore.active(this.offer) ? 49 : 99; },
-      then: 99, mac: true, win: true,
+      price: 49, offer: "meridian", mac: true, win: true,
       line: "FigMeridian 2.1.0 opens in Heritage. Search for Tine Piano or Vintage Poly in Terra to find the ten new sounds. Play the 16 pads in Pulse Grid, preview 374 sounds in Terra or open Classic to edit both layers. In Terra, choose Return to restore your edits or Keep to use the new sound. Switching views also keeps it.",
       install: { mac: "open the signed and notarized FigMeridian-2.1.0-Mac.pkg installer. Choose AU, VST3 or standalone under Customize.",
         win: "use the FigMeridian-2.1.0-Windows-Setup.exe x64 VST3 and standalone installer. It is unsigned and Windows may show a SmartScreen warning." },
@@ -178,7 +176,9 @@
       answer: function () { return "Existing FigMeridian licenses work with 2.1.0. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge."; } },
     { id: "price", label: "Prices",
       keys: ["price", "cost", "how much", "buy", "purchase", "sale", "discount", "pay", "checkout", "cheap", "\\$"],
-      answer: function () { return "Every paid plugin is a one-time purchase, not a subscription:\n" + ORDER.map(function (id) { var p = P[id]; return "• " + p.name + ": " + priceText(p); }).join("\n") + "\nMoonbase takes the payment as our reseller, and every paid plugin has a 14-day trial first."; } },
+      answer: function () { return "Every paid plugin is a one-time purchase, not a subscription:\n" + ORDER.map(function (id) { var p = P[id]; return "• " + p.name + ": " + priceText(p); }).join("\n") +
+        (ORDER.some(function (id) { return hasOffer(P[id]); }) ? "\nFor the customer price, sign in at checkout with your purchase email. Free downloads alone don’t qualify." : "") +
+        "\nMoonbase takes the payment as our reseller, and every paid plugin has a 14-day trial first."; } },
     { id: "free", label: "Is anything free?",
       keys: ["free", "no cost", "freebie", "gratis"],
       answer: function () { return "Yes, two of them, with no trial and no time limit: FigGutEQ, the guitar-only EQ, and FigVERB, a studio reverb made for guitar. Click ACTIVATE FREE inside either one and sign in with a free account."; },
@@ -345,11 +345,10 @@
   var state = { plat: store.get("fb-plat", true) || "", product: null, pendingFaq: null, pendingIntent: null };
 
   // ---------- UI ----------
+  function hasOffer(p) { return !!p.offer && window.FigStore.active(p.offer); }
   function priceText(p) {
     if (!p.price) return "Free";
-    if (!p.offer || p.price === p.then) return "$" + p.price;
-    return "$" + p.price + " until " + window.FigStore.deadline(p.offer) +
-      ", then $" + p.then + ". Prior paid customers can sign in with their purchase email for $39 until then.";
+    return "$" + p.price + (hasOffer(p) ? ", or $39 for past paid customers until " + window.FigStore.deadline(p.offer) : "");
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
@@ -405,7 +404,7 @@
   function save() {
     // keep the conversation as you move between pages (this browser tab only)
     while (log.children.length > 40) log.removeChild(log.firstChild);
-    store.set("fb-log-3", log.innerHTML, true);
+    store.set("fb-log-4", log.innerHTML, true);
   }
   function scroll() { log.scrollTop = log.scrollHeight; }
 
@@ -680,20 +679,12 @@
   }
 
   // ---------- Restore the conversation from the last page ----------
-  var saved = store.get("fb-log-3", true);
-  // Conversation cards can survive a page change or an offer deadline.
-  function refreshPrices() {
-    log.querySelectorAll("[data-prices]").forEach(function (answer) {
-      answer.textContent = byId("price").answer();
-    });
-    log.querySelectorAll('.fb-card[data-product="figonseteq"], .fb-card[data-product="figmeridian"]').forEach(function (card) {
-      var p = P[card.dataset.product];
-      card.querySelector(".fb-price").textContent = "$" + p.price;
-      card.querySelector(".fb-btn-buy").textContent = "Buy $" + p.price;
-    });
+  var saved = store.get("fb-log-4", true);
+  if (saved) {
+    log.innerHTML = saved;
+    // A saved price answer can outlive the customer offer.
+    log.querySelectorAll("[data-prices]").forEach(function (answer) { answer.textContent = byId("price").answer(); });
   }
-  document.addEventListener("fig:prices", refreshPrices);
-  if (saved) { log.innerHTML = saved; refreshPrices(); }
   if (state.plat === "") { var g = guessPlatform(); if (g) state.plat = g; }
   if (store.get("fb-open", true)) { store.set("fb-open", "", true); open(true, { quiet: true, noFocus: true }); scroll(); }
 

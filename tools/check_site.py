@@ -45,8 +45,8 @@ def check_public_copy(where, text):
     # Check the source too, so a byline in JSON-LD or alt text cannot slip through.
     # Credits name the brand, never a person.
     check(not re.search(r'\bAl\b', unescape(text)), where, 'credit Fig Pro Audio, not a person')
-    # Show the price people pay. No list prices, struck-out amounts or open-ended sale labels.
-    check(not re.search(r'\bMSRP\b|ListPrice|<(?:s|del|strike)[ >]|\bon sale\b|\bintroductory price\b', text, re.I),
+    # Show the price people pay. No list prices, struck-out amounts, sale labels or price rises that aren't planned.
+    check(not re.search(r'\bMSRP\b|ListPrice|<(?:s|del|strike)[ >]|\bon sale\b|\bintroductory price\b|\blaunch pric|\bthen \$\d', text, re.I),
           where, 'show only the current price')
 
 
@@ -418,7 +418,7 @@ def check_release(slug, record, docs, summary, chat, store):
     version = record['version']
     count = record['presets']
     price = record['priceUSD']
-    launch = record['launch']
+    customer = record['customerOffer']
     doc = docs[record['source']]
     guide = docs[SITE + 'guides/getting-started-with-' + record.get('pageSlug', slug) + '/']
     data = next(n for n in nodes(doc) if n['@type'] == 'SoftwareApplication')
@@ -522,28 +522,22 @@ def check_release(slug, record, docs, summary, chat, store):
         check(f'{access["trialDays"]}-day' in hero and
               ('prepares' if 'editor' in access['starts'] else 'first load') in hero, name, 'trial start')
         check(f'${price}' in hero and f'${price}' in description, name, 'buyer price')
-        if not launch:
-            check(f'{name} is ${price}.' in price_faq, name, 'FAQ price')
+        priced = next((s for s in price_faq.split('. ') if f'${price}' in s), '')
+        check(name in priced, name, 'FAQ price')
     else:
         check(access['activation'] in hero and 'free account' in hero.lower() and
               access['activation'] in card and 'free' in description.lower(), name, 'free activation')
-    if launch:
-        key, start, end, then = launch['key'], launch['from'], launch['until'], launch['thenUSD']
-        expired = datetime.now(timezone.utc) >= datetime.fromisoformat(end)
-        check(not expired, name, 'offer has expired, refresh static prices before publishing')
-        check(offer.get('validFrom') == start and offer.get('validThrough') == end and
-              f'{key}: {{ start: "{start}", end: "{end}" }}' in store, name, 'offer window')
-        check(f'each cost ${price} during launch, then ${then}' in price_faq and
-              f'data.offers.price = promo ? "{price}" : "{then}"' in store, name, 'launch pricing')
-        check(f'active(this.offer) ? {price} : {then}' in card and f'then: {then},' in card and
-              f'then ${then}' in description, name, 'assistant or summary launch price')
+    check(f'price: {price},' in card and 'validThrough' not in offer, name, 'assistant or offer price')
+    if customer:
+        key, end, amount = customer['key'], customer['until'], customer['priceUSD']
+        check(datetime.now(timezone.utc) < datetime.fromisoformat(end), name, 'customer offer has ended, remove it before publishing')
+        check(f'{key}: "{end}"' in store and f'offer: "{key}"' in card and
+              f'or ${amount} for past paid customers' in chat, name, 'customer offer in the store script or assistant')
         clock = datetime.fromisoformat(end).strftime('%I:%M %p').lstrip('0') + ' Pacific'
-        for copy in (description, price_faq, hero):
-            check(clock in copy and f'${launch["previousBuyerUSD"]}' in copy and
-                  'purchase email' in copy and 'Free downloads alone' in copy, name, 'offer terms')
-        check(len(doc.select(f'time[datetime="{end}"]')) == 2, name, 'offer timestamps')
-    else:
-        check(f'price: {price},' in card and 'validThrough' not in offer, name, 'assistant or offer price')
+        for copy in (description, price_faq, hero, visible(doc.select_one('.buy')), docs[record['support']].main.text):
+            check(clock in copy and f'${amount}' in copy and
+                  'purchase email' in copy and 'Free downloads alone' in copy, name, 'customer offer terms')
+        check(len(doc.select(f'[data-{key}-offer] time[datetime="{end}"]')) == 2, name, 'customer offer timestamps')
     if 'includedUpdates' in record:
         for copy in [faq.text, chat, description, docs[SITE + 'terms.html'].main.text]:
             check(record['includedUpdates'] in copy, name, 'update coverage')

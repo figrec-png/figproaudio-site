@@ -1,9 +1,11 @@
 // Public offers only. Moonbase checks purchase history at checkout.
 (function () {
   "use strict";
-  var launches = {
-    split: { start: "2026-12-12T15:40:00-08:00", end: "2027-01-11T15:40:00-08:00" },
-    meridian: { start: "2026-12-12T16:20:00-08:00", end: "2027-01-11T16:20:00-08:00" }
+  // Past paid customers can buy these for $39 until each time below.
+  // The regular price stays the same when the offer ends.
+  var offers = {
+    split: "2027-01-11T15:40:00-08:00",
+    meridian: "2027-01-11T16:20:00-08:00"
   };
 
   // The page name comes from the authored canonical URL. Ignore visitor
@@ -21,58 +23,24 @@
     return url.href;
   }
 
-  function active(key) {
-    var now = Date.now(), offer = launches[key];
-    return now >= Date.parse(offer.start) && now < Date.parse(offer.end);
-  }
+  function active(key) { return Date.now() < Date.parse(offers[key]); }
   function deadline(key) {
-    return new Date(launches[key].end).toLocaleString("en-US", {
+    return new Date(offers[key]).toLocaleString("en-US", {
       timeZone: "America/Los_Angeles", month: "long", day: "numeric", year: "numeric",
       hour: "numeric", minute: "2-digit", timeZoneName: "short"
     });
   }
   window.FigStore = { checkout: checkout, active: active, deadline: deadline };
 
-  function showOffer(key, promo) {
-    document.querySelectorAll("[data-" + key + "-price]").forEach(function (el) {
-      el.textContent = promo ? " · $49" : " · $99";
-    });
-    document.querySelectorAll("[data-" + key + "-total]").forEach(function (el) {
-      el.textContent = promo ? "$49" : "$99";
-    });
-    document.querySelectorAll("[data-" + key + "-sale], [data-" + key + "-offer]").forEach(function (el) {
-      el.hidden = !promo;
-    });
-    var schema = document.getElementById(key + "-software");
-    if (schema) {
-      var data = JSON.parse(schema.textContent);
-      data.offers.price = promo ? "49" : "99";
-      if (promo) {
-        data.offers.validFrom = launches[key].start;
-        data.offers.validThrough = launches[key].end;
-      } else {
-        delete data.offers.validFrom;
-        delete data.offers.validThrough;
-      }
-      schema.textContent = JSON.stringify(data);
-    }
-  }
-
-  var timer, displayed = {};
+  var timer;
   function refresh() {
     clearTimeout(timer);
-    var now = Date.now(), next = Infinity, changed = false;
-    Object.keys(launches).forEach(function (key) {
-      var promo = active(key);
-      if (displayed[key] !== promo) {
-        showOffer(key, promo);
-        displayed[key] = promo;
-        changed = true;
-      }
-      var start = Date.parse(launches[key].start), end = Date.parse(launches[key].end);
-      if (now < end) next = Math.min(next, now < start ? start : end);
+    var now = Date.now(), next = Infinity;
+    Object.keys(offers).forEach(function (key) {
+      var end = Date.parse(offers[key]);
+      document.querySelectorAll("[data-" + key + "-offer]").forEach(function (el) { el.hidden = now >= end; });
+      if (now < end) next = Math.min(next, end);
     });
-    if (changed) document.dispatchEvent(new Event("fig:prices"));
     if (isFinite(next)) timer = setTimeout(refresh, Math.min(2147483000, next - now));
   }
   refresh();
