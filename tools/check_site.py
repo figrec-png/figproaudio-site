@@ -439,6 +439,15 @@ def check_names_and_license(url, doc):
         check('Yours to keep' not in visible(box), url, 'buy box promises ownership')
 
 
+def check_vst(where, text):
+    """Steinberg asks for the (R) sign the first time and the credit on every page that names VST."""
+    credit = 'VST is a registered trademark of Steinberg Media Technologies GmbH.'
+    rest = text.replace(credit, '')
+    if 'VST' in rest:
+        check(credit in text, where, 'VST credit')
+        check(rest[rest.index('VST'):].startswith('VST\N{REGISTERED SIGN}'), where, 'first VST needs the registered sign')
+
+
 def check_release(slug, record, docs, summary, chat, store):
     name = record['name']
     version = record['version']
@@ -521,8 +530,9 @@ def check_release(slug, record, docs, summary, chat, store):
         for preview in page.select('meta[property^="og:"],meta[name=description]'):
             for v in re.findall(r'\b\d+\.\d+\.\d+\b', preview['content']):
                 check(v == version, name, 'preview mentions ' + v)
-    check(f'macOS {record["macOS"]} · {record["formats"]}' in hero and
-          f'Windows {record["windows"]} · {record["formats"].removeprefix("AU, ")}' in hero,
+    plain = hero.replace('\N{REGISTERED SIGN}', '')
+    check(f'macOS {record["macOS"]} · {record["formats"]}' in plain and
+          f'Windows {record["windows"]} · {record["formats"].removeprefix("AU, ")}' in plain,
           name, 'platforms or formats in hero')
     check(f'macOS {record["macOS"].rstrip("+")}' in str(data['operatingSystem']) and
           'Windows' in str(data['operatingSystem']), name, 'structured operating systems')
@@ -590,6 +600,7 @@ def main():
     for path in re.findall(r'url\("/([^"?]+)', (ROOT / 'style.css').read_text()):
         check((ROOT / path).is_file(), 'style.css', 'missing ' + path)
     check_public_copy('llms.txt', short)
+    check_vst('llms.txt', short)
     check_public_copy('chat.js', chat)
     check_public_copy('store.js', store)
     chain = (ROOT / 'chain.js').read_text()
@@ -601,6 +612,9 @@ def main():
         check_metadata(url, doc)
         check_sale_prices(url, doc)
         check_names_and_license(url, doc)
+        check_vst(url, visible(doc.body))
+        if doc.select_one('header.top'):
+            check(doc.body.find('a').get('href') == '#main' and doc.main.get('id') == 'main', url, 'skip link')
         parts.append(f'## Page: {url}\n\n{reader_text(url, doc)}')
     refresh(full, full.read_text(), '\n\n'.join(parts) + '\n', write)
     # Each listening question should lead to the same destination in chat and in the FAQ.

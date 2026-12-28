@@ -73,6 +73,13 @@ code { font-size: 16px; }
 button, input, textarea { font-family: inherit; }
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
 
+/* The first Tab stop on every page. It shows only while it has the focus. */
+.skip { position: absolute; left: 16px; top: 12px; z-index: 60; padding: 9px 17px; border-radius: 10px; transform: translateY(-80px);
+  background: var(--gold); color: #1a1408; font-weight: 600; text-decoration: none; }
+.skip:focus { transform: none; }
+main { scroll-margin-top: 78px; }
+main:focus { outline: none; }
+
 header.top {
   position: sticky; top: 0; z-index: 10;
   background: rgba(13, 10, 8, 0.82);

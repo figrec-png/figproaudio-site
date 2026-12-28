@@ -14,9 +14,9 @@
   display: flex; align-items: flex-start; gap: 4px;
   background: var(--panel-2); border: 1px solid var(--plum-light); border-radius: 14px 14px 4px 14px;
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
-  opacity: 0; transform: translateY(8px); pointer-events: none; transition: opacity .25s ease, transform .25s ease;
+  opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .25s ease, transform .25s ease, visibility 0s linear .25s;
 }
-.fb-nudge.show { opacity: 1; transform: none; pointer-events: auto; }
+.fb-nudge.show { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
 .fb-nudge-go { flex: 1; text-align: left; background: none; border: 0; color: var(--text); font: inherit; font-size: 16px; line-height: 1.45; padding: 12px 0 12px 14px; cursor: pointer; }
 .fb-nudge-x { background: none; border: 0; color: var(--muted); font-size: 24px; line-height: 1; padding: 8px 10px; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) { .fb-nudge { transition: none; } }
