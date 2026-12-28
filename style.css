@@ -202,6 +202,10 @@ section p.sub { color: var(--muted); margin: 0 0 36px; max-width: 720px; }
 .card h3 { margin: 0 0 6px; }
 .card p { margin: 0; color: var(--muted); font-size: 16px; }
 .card.amp { overflow: hidden; }
+.image-zoom, .amp-zoom { display: block; min-width: 0; cursor: zoom-in; }
+.image-zoom:focus-visible, .amp-zoom:focus-visible { outline: 3px solid var(--gold-hi); outline-offset: -4px; }
+.card.amp .amp-zoom { margin: -22px -22px 18px; }
+.card.amp .amp-zoom .head { width: 100%; margin: 0; }
 .card .head { margin: -22px -22px 18px; width: calc(100% + 44px); max-width: none; border-bottom: 1px solid var(--line); }
 /* a short brass line of context above a heading */
 .tag { display: inline-block; font-size: 16px; font-weight: 600; color: var(--gold); margin-bottom: 8px; }

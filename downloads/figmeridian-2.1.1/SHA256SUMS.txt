@@ -1,0 +1,2 @@
+9c078fc1962117903d5b7139144bca0f1589578f7f8cf01ee28f4102e19cd580  FigMeridian-2.1.1-Mac.pkg
+9286e2b5dcf5fdb5039b3979fd0d5d6b9b55ed9e61a8cfe1c8827215f9199459  FigMeridian-2.1.1-Windows-Setup.exe

@@ -1,0 +1,2 @@
+c1722acd276c8b87a4df627acda2aba00265353ccd559055b793e8b78d545b3e  FigAMP-3.5.3-Mac.pkg
+69c17f863fd7c6bc24ce94702096301765673d7af2344cdd32d9629dfceaed00  FigAMP-3.5.3-Windows-Setup.exe

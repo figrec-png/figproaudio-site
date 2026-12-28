@@ -1,0 +1,2 @@
+2889d21e6e5c041b71ef89fd81fff4da518b079bac06d710d3ad9dea07865802  FigVERB-1.2.1-Mac.pkg
+513d8f2944e2967c4bff93ffef6a147cb21f8d7cbb90d931bd0842e75653ed47  FigVERB-1.2.1-Windows-Setup.exe

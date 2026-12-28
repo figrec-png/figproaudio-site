@@ -1,7 +1,7 @@
 {
   "figamp": {
     "name": "FigAMP",
-    "version": "3.5.2",
+    "version": "3.5.3",
     "presets": 103,
     "macOS": "11+",
     "windows": "10/11 x64",
@@ -11,7 +11,8 @@
     "access": {
       "trialDays": 14,
       "starts": "editor opens or host prepares audio",
-      "ends": "bypass"
+      "ends": "bypass",
+      "computers": 2
     },
     "priceUSD": 49,
     "customerOffer": null,
@@ -20,14 +21,15 @@
       "until": "2027-01-25T23:59:00-08:00",
       "priceUSD": 12.99
     },
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "source": "https://figproaudio.com/",
     "support": "https://figproaudio.com/support.html",
-    "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figamp"
+    "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figamp",
+    "checksums": "/downloads/figamp-3.5.3/SHA256SUMS.txt"
   },
   "figguteq": {
     "name": "FigGutEQ",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "presets": 18,
     "macOS": "11+",
     "windows": "10/11 x64",
@@ -37,19 +39,21 @@
     "access": {
       "activation": "ACTIVATE FREE",
       "accountRequired": true,
-      "timeLimit": null
+      "timeLimit": null,
+      "computers": 2
     },
     "priceUSD": 0,
     "customerOffer": null,
     "sale": null,
-    "verified": "2026-12-20",
+    "verified": "2026-12-27",
     "source": "https://figproaudio.com/figguteq.html",
     "support": "https://figproaudio.com/support.html",
-    "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figguteq"
+    "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figguteq",
+    "checksums": "/downloads/figguteq-1.3.1/SHA256SUMS.txt"
   },
   "figverb": {
     "name": "FigVERB",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "presets": 48,
     "macOS": "11+",
     "windows": "x64",
@@ -59,19 +63,22 @@
     "access": {
       "activation": "ACTIVATE FREE",
       "accountRequired": true,
-      "timeLimit": null
+      "timeLimit": null,
+      "computers": 1
     },
     "priceUSD": 0,
     "customerOffer": null,
     "sale": null,
-    "verified": "2026-12-20",
+    "verified": "2026-12-27",
     "source": "https://figproaudio.com/figverb.html",
     "support": "https://figproaudio.com/support.html",
-    "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figverb"
+    "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figverb",
+    "demoVersion": "1.2.0",
+    "checksums": "/downloads/figverb-1.2.1/SHA256SUMS.txt"
   },
   "figstrip": {
     "name": "FigSTRIP",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "presets": 100,
     "macOS": "11+",
     "windows": "10/11 x64",
@@ -81,7 +88,8 @@
     "access": {
       "trialDays": 14,
       "starts": "first load including a possible DAW scan",
-      "ends": "bypass"
+      "ends": "bypass",
+      "computers": 2
     },
     "priceUSD": 39,
     "customerOffer": null,
@@ -90,14 +98,15 @@
       "until": "2027-01-25T23:59:00-08:00",
       "priceUSD": 9.99
     },
-    "verified": "2026-12-20",
+    "verified": "2026-12-27",
     "source": "https://figproaudio.com/figstrip.html",
     "support": "https://figproaudio.com/support.html",
-    "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figstrip"
+    "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figstrip",
+    "checksums": "/downloads/figstrip-1.3.1/SHA256SUMS.txt"
   },
   "figtecheq": {
     "name": "FigTECH EQ",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "presets": 150,
     "macOS": "12+",
     "windows": "10/11 x64",
@@ -107,7 +116,8 @@
     "access": {
       "trialDays": 14,
       "starts": "first load including a possible DAW scan",
-      "ends": "two seconds of silence every 45 seconds"
+      "ends": "two seconds of silence every 45 seconds",
+      "computers": 2
     },
     "priceUSD": 49,
     "customerOffer": null,
@@ -116,14 +126,15 @@
       "until": "2027-01-25T23:59:00-08:00",
       "priceUSD": 12.99
     },
-    "verified": "2026-12-20",
+    "verified": "2026-12-27",
     "source": "https://figproaudio.com/figtecheq.html",
     "support": "https://figproaudio.com/support.html",
-    "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figtecheq"
+    "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figtecheq",
+    "checksums": "/downloads/figtecheq-1.3.1/SHA256SUMS.txt"
   },
   "figonseteq": {
     "name": "FigOnset EQ",
-    "version": "1.4.4",
+    "version": "1.4.5",
     "presets": 125,
     "macOS": "12+",
     "windows": "x64",
@@ -133,7 +144,8 @@
     "access": {
       "trialDays": 14,
       "starts": "first load including a possible DAW scan",
-      "ends": "bypass"
+      "ends": "bypass",
+      "computers": 2
     },
     "priceUSD": 49,
     "customerOffer": {
@@ -150,11 +162,12 @@
     "verified": "2026-12-27",
     "source": "https://figproaudio.com/figonseteq.html",
     "support": "https://figproaudio.com/support.html",
-    "distribution": "https://figproaudio.com/download/figonseteq/"
+    "distribution": "https://figproaudio.com/download/figonseteq/",
+    "checksums": "/downloads/figonseteq-1.4.5/SHA256SUMS.txt"
   },
   "figmeridian": {
     "name": "FigMeridian",
-    "version": "2.1.0",
+    "version": "2.1.1",
     "presets": 374,
     "macOS": "11+",
     "windows": "x64",
@@ -164,7 +177,8 @@
     "access": {
       "trialDays": 14,
       "starts": "first load including a possible DAW scan",
-      "ends": "silence"
+      "ends": "silence",
+      "computers": 2
     },
     "priceUSD": 49,
     "customerOffer": {
@@ -179,14 +193,15 @@
       "priceUSD": 12.99
     },
     "includedUpdates": "1.0 and all 1.x updates at no extra charge",
-    "verified": "2026-12-26",
+    "verified": "2026-12-27",
     "source": "https://figproaudio.com/figmeridian.html",
     "support": "https://figproaudio.com/support.html",
-    "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figmeridian"
+    "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figmeridian",
+    "checksums": "/downloads/figmeridian-2.1.1/SHA256SUMS.txt"
   },
   "figecho": {
     "name": "FigEcho",
-    "version": "2.1.2",
+    "version": "2.1.3",
     "presets": 72,
     "macOS": "11+",
     "windows": "x64",
@@ -196,7 +211,8 @@
     "access": {
       "trialDays": 14,
       "starts": "first load including a possible DAW scan",
-      "ends": "bypass"
+      "ends": "bypass",
+      "computers": 2
     },
     "priceUSD": 39,
     "customerOffer": null,
@@ -208,6 +224,8 @@
     "verified": "2026-12-27",
     "source": "https://figproaudio.com/figecho.html",
     "support": "https://figproaudio.com/support.html",
-    "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figecho"
+    "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figecho",
+    "demoVersion": "2.1.2",
+    "checksums": "/downloads/figecho-2.1.3/SHA256SUMS.txt"
   }
 }

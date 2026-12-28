@@ -1,0 +1,2 @@
+c0f05a05d05b328d8bd245227ab3080476b34771f3757a5b2ecffba0f0621eaf  FigGutEQ-1.3.1-Mac.pkg
+a20b634f1a35f0be8a1423ac43c5e6f6bd4a4c541e26afe9cadf57c4220eebb1  FigGutEQ-1.3.1-Windows-Setup.exe

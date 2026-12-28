@@ -42,6 +42,9 @@ def check_public_copy(where, text):
           where, 'obsolete EQ brand in public copy or metadata')
     check(not re.search(r'\blicences?\b', text, re.I), where,
           'use US spelling for license in public copy and metadata')
+    # Legacy storage paths still have the former name. DAW listings use the new one.
+    check(not re.search(r'under (?:<strong>)?Fig Audio\b|Fig Audio →', text), where,
+          'old maker in plugin instructions')
     # Check the source too, so a byline in JSON-LD or alt text cannot slip through.
     # Credits name the brand, never a person.
     check(not re.search(r'\bAl\b', unescape(text)), where, 'credit Fig Pro Audio, not a person')
@@ -148,6 +151,10 @@ def check_links(docs):
     for url, doc in docs.items():
         ids = [e['id'] for e in doc.select('[id]')]
         check(len(set(ids)) == len(ids), url, 'duplicate id')
+        for tag in doc.select('img[srcset],source[srcset]'):
+            for candidate in tag['srcset'].split(','):
+                image = candidate.strip().split()[0]
+                check(path_for(urljoin(url, image)).is_file(), url, 'missing responsive image ' + image)
         for tag in doc.select('a[href],link[href],[src],[data-src],meta[property="og:image"]'):
             raw = next(tag[k] for k in ('data-src', 'src', 'href', 'content') if tag.has_attr(k))
             target = urljoin(url, raw)
@@ -258,7 +265,7 @@ def check_verb_demos(reverb):
     def clip_names(buttons):
         return [Path(urlsplit(b['data-src']).path).stem for b in buttons]
 
-    verb_dir = 'audio/figverb-' + RELEASES['figverb']['version'] + '/'
+    verb_dir = 'audio/figverb-' + RELEASES['figverb']['demoVersion'] + '/'
     tide_dir = verb_dir + 'night-tide/'
     board = reverb.select_one('.rig-board[data-clean-dir="/audio/figamp/chain/"]')
     check(board and board.get('data-night-tide-dir') == '/' + tide_dir + 'chain/',
@@ -359,7 +366,7 @@ def check_demos(docs, short, chat):
           'FigOnset EQ', 'tuned guitar solos or labels')
     echo = docs[SITE + 'figecho.html']
     echo_guide = docs[guides + 'getting-started-with-figecho/']
-    root = '/audio/figecho-' + RELEASES['figecho']['version'] + '/'
+    root = '/audio/figecho-' + RELEASES['figecho']['demoVersion'] + '/'
     sounds = ['amp', 'memphis', 'velvet', 'ping-pong']
     clean = [root + 'clean-' + name + '.mp3' for name in sounds]
     stops = [root + name + '.mp3' for name in sounds]
@@ -432,6 +439,20 @@ def check_names_and_license(url, doc):
     footer = visible(doc.footer) if doc.footer else ''
     check("Those companies don't sponsor or endorse Fig Pro Audio." in footer
           or 'are trademarks of their respective owners' in footer, url, "other companies' names in the footer")
+    for link in doc.select('a[href*="/buy/"]'):
+        slug = urlsplit(link['href']).path.rstrip('/').split('/')[-1]
+        if not RELEASES.get(slug, {}).get('priceUSD') or link.find_parent(class_='ctas'):
+            continue
+        if link.find_parent('nav'):
+            check('license' in visible(link) and '2 computers' in link.get('aria-label', ''),
+                  url, 'missing license in navigation purchase link')
+        else:
+            box = link.parent
+            if url == SITE + 'support.html':
+                box = box.find_previous_sibling('p')
+            check(box and '2' in visible(box) and 'computers' in visible(box)
+                  and box.select_one('a[href="/terms.html#license"]'), url,
+                  'missing license terms near ' + visible(link))
     for button in doc.select('.ctas a[href*="/buy/"]'):
         box = button.find_parent(class_='buy') or button.find_parent(class_='ctas').parent
         check(re.search(r'gives you a license to use it on 2 computers', visible(box))
@@ -588,6 +609,35 @@ def check_release(slug, record, docs, summary, chat, store):
             check(record['includedUpdates'] in copy, name, 'update coverage')
 
 
+def check_distribution(docs, chat):
+    """Match product, installer, checksum and activation help to the shipping release."""
+    support = docs[SITE + 'support.html']
+    for slug, product in RELEASES.items():
+        name = product['name']
+        version = product['version']
+        path = product['checksums']
+        check(support.select_one(f'#checksums a[href="{path}"]')
+              and support.select_one(f'#checksums a[href="{product["distribution"]}"]'),
+              name, 'missing installer or checksum in support')
+        check(path == f'/downloads/{slug}-{version}/SHA256SUMS.txt', name, 'checksum version')
+        file = path_for(path)
+        lines = file.read_text().splitlines() if file.is_file() else []
+        # The packaged file prefix for FigTECH EQ includes a hyphen.
+        prefix = 'FigTECH-EQ' if slug == 'figtecheq' else name.replace(' ', '')
+        pair = {f'{prefix}-{version}-{suffix}' for suffix in ('Mac.pkg', 'Windows-Setup.exe')}
+        check(len(lines) == 2 and all(re.fullmatch(r'[0-9a-f]{64}  [\w.-]+', line) for line in lines)
+              and {line[66:] for line in lines} == pair and lines[0][:64] != lines[1][:64],
+              name, 'expected Mac and Windows SHA-256 checksums')
+        check(product['access']['computers'] == (1 if slug == 'figverb' else 2), name, 'activation limit')
+    for label, content in [('FAQ', visible(docs[SITE + 'faq.html'].main)),
+                           ('Support', visible(support.main)), ('chat', chat)]:
+        check('Each paid license covers 2' in content and 'FigGutEQ license covers 2' in content
+              and 'FigVERB license covers one' in content, label, 'paid and free activation limits')
+        check('1.4.3 or earlier' in content and '1.4.4' in content, label, 'FigOnset EQ migration boundary')
+    heads = docs[SITE].select('.card.amp a.amp-zoom')
+    check(len(heads) == 8 and len({a['href'] for a in heads}) == 8, 'FigAMP', 'eight enlarged amp heads')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--write', action='store_true', help='refresh FAQ schema, cache keys and llms-full.txt')
@@ -629,6 +679,7 @@ def main():
     placements = check_links(docs)
     check_demos(docs, short, chat)
     check_trial_help(docs, chat)
+    check_distribution(docs, chat)
     for slug, record in RELEASES.items():
         check_release(slug, record, docs, short, chat, store)
     print(f'{len(docs)} pages, {len(RELEASES)} releases, {placements} tagged checkout links.')

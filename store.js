@@ -40,7 +40,49 @@
       hour: "numeric", minute: "2-digit", timeZoneName: "short"
     });
   }
-  window.FigStore = { checkout: checkout, active: active, deadline: deadline, onSale: onSale, price: price };
+  function updatePrices(root) {
+    root.querySelectorAll("[data-price]").forEach(function (el) {
+      if (!el.dataset.price) el.dataset.price = el.textContent;
+      var amount = price(el.dataset.price);
+      if (el.textContent !== amount) el.textContent = amount;
+    });
+  }
+  window.FigStore = { checkout: checkout, active: active, deadline: deadline, onSale: onSale, price: price, updatePrices: updatePrices };
+
+  // Keep the search result offer and FAQ in step with the displayed prices.
+  // Always start from the authored amounts so a tab can outlast the sale.
+  var schemas = [];
+  document.querySelectorAll('script[type="application/ld+json"]').forEach(function (script) {
+    var data;
+    try { data = JSON.parse(script.textContent); } catch (e) { return; }
+    (data["@graph"] || [data]).forEach(function (item) {
+      if (item["@type"] === "SoftwareApplication" && item.offers && item.offers.priceCurrency === "USD") {
+        var offer = item.offers, regular = "$" + offer.price;
+        schemas.push(function () {
+          var amount = price(regular).slice(1);
+          if (offer.price === amount) return;
+          offer.price = amount;
+          script.textContent = JSON.stringify(data);
+        });
+      }
+      if (item["@type"] === "FAQPage") {
+        document.querySelectorAll("main h3").forEach(function (heading) {
+          var paragraph = heading.nextElementSibling;
+          if (!paragraph || !paragraph.querySelector("[data-price]")) return;
+          var question = item.mainEntity.find(function (q) { return q.name === heading.textContent.trim(); });
+          if (!question) return;
+          schemas.push(function () {
+            var copy = paragraph.cloneNode(true);
+            copy.querySelectorAll("[hidden]").forEach(function (el) { el.remove(); });
+            var text = copy.textContent.trim().replace(/\s+/g, " ");
+            if (question.acceptedAnswer.text === text) return;
+            question.acceptedAnswer.text = text;
+            script.textContent = JSON.stringify(data);
+          });
+        });
+      }
+    });
+  });
 
   var timer;
   function refresh() {
@@ -51,10 +93,9 @@
       document.querySelectorAll("[data-" + key + "-offer]").forEach(function (el) { el.hidden = !active(key); });
     });
     document.querySelectorAll("[data-sale]").forEach(function (el) { el.hidden = !onSale(); });
-    document.querySelectorAll("[data-price]").forEach(function (el) {
-      if (!el.dataset.price) el.dataset.price = el.textContent;
-      el.textContent = price(el.dataset.price);
-    });
+    updatePrices(document);
+    schemas.forEach(function (update) { update(); });
+    document.dispatchEvent(new Event("figstore:refresh"));
     times.forEach(function (time) { if (now < Date.parse(time)) next = Math.min(next, Date.parse(time)); });
     if (isFinite(next)) timer = setTimeout(refresh, Math.min(2147483000, next - now));
   }
