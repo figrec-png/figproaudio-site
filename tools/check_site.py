@@ -413,6 +413,16 @@ def check_trial_help(docs, chat):
           'assistant', 'activation shortcuts')
 
 
+def check_sale_prices(url, doc):
+    """A price without data-price would stay at the regular amount during the sale."""
+    regular = {f'${record["priceUSD"]}' for record in RELEASES.values() if record['sale']}
+    page = BeautifulSoup(str(doc.body), 'html.parser')
+    for el in page.select('[data-price], [data-sale], [data-split-offer], [data-meridian-offer], script, style'):
+        el.decompose()
+    left = regular & set(re.findall(r'\$\d+', visible(page)))
+    check(not left, url, 'price without data-price ' + ' '.join(sorted(left)))
+
+
 def check_release(slug, record, docs, summary, chat, store):
     name = record['name']
     version = record['version']
@@ -538,6 +548,15 @@ def check_release(slug, record, docs, summary, chat, store):
             check(clock in copy and f'${amount}' in copy and
                   'purchase email' in copy and 'Free downloads alone' in copy, name, 'customer offer terms')
         check(len(doc.select(f'[data-{key}-offer] time[datetime="{end}"]')) == 2, name, 'customer offer timestamps')
+    sale = record['sale']
+    if sale:
+        check(datetime.now(timezone.utc) < datetime.fromisoformat(sale['until']), name, 'sale has ended, remove it before publishing')
+        check(f'from: "{sale["from"]}"' in store and f'until: "{sale["until"]}"' in store
+              and f'"${price}": "${sale["priceUSD"]}"' in store, name, 'sale dates or price in the store script')
+        for page in [doc] + ([docs[SITE + 'why.html']] if slug == 'figamp' else []):
+            wording = page.select('.buy [data-sale][hidden]')
+            check(len(wording) == 2 and wording[1].select_one(f'time[datetime="{sale["until"]}"]')
+                  and f'The regular price is ${price}.' in visible(wording[1]), name, 'sale wording by the price')
     if 'includedUpdates' in record:
         for copy in [faq.text, chat, description, docs[SITE + 'terms.html'].main.text]:
             check(record['includedUpdates'] in copy, name, 'update coverage')
@@ -562,6 +581,7 @@ def main():
     for url, doc in docs.items():
         check_public_copy(url, str(doc))
         check_metadata(url, doc)
+        check_sale_prices(url, doc)
         parts.append(f'## Page: {url}\n\n{reader_text(url, doc)}')
     refresh(full, full.read_text(), '\n\n'.join(parts) + '\n', write)
     # Each listening question should lead to the same destination in chat and in the FAQ.

@@ -7,6 +7,13 @@
     split: "2027-01-11T15:40:00-08:00",
     meridian: "2027-01-11T16:20:00-08:00"
   };
+  // The January sale. Moonbase discounts checkout between the same two times.
+  // Pages carry the regular price in [data-price] and the sale wording in [data-sale].
+  var sale = {
+    from: "2027-01-11T00:00:00-08:00",
+    until: "2027-01-25T23:59:00-08:00",
+    prices: { "$49": "$12.99", "$39": "$9.99" }
+  };
 
   // The page name comes from the authored canonical URL. Ignore visitor
   // parameters, referrers, the contents of the chat and listening choices.
@@ -23,24 +30,32 @@
     return url.href;
   }
 
-  function active(key) { return Date.now() < Date.parse(offers[key]); }
+  function onSale() { return Date.now() >= Date.parse(sale.from) && Date.now() < Date.parse(sale.until); }
+  function price(regular) { return onSale() && sale.prices[regular] || regular; }
+  // Everyone pays less than $39 during the sale, so the customer offer steps aside.
+  function active(key) { return !onSale() && Date.now() < Date.parse(offers[key]); }
   function deadline(key) {
-    return new Date(offers[key]).toLocaleString("en-US", {
+    return new Date(key === "sale" ? sale.until : offers[key]).toLocaleString("en-US", {
       timeZone: "America/Los_Angeles", month: "long", day: "numeric", year: "numeric",
       hour: "numeric", minute: "2-digit", timeZoneName: "short"
     });
   }
-  window.FigStore = { checkout: checkout, active: active, deadline: deadline };
+  window.FigStore = { checkout: checkout, active: active, deadline: deadline, onSale: onSale, price: price };
 
   var timer;
   function refresh() {
     clearTimeout(timer);
-    var now = Date.now(), next = Infinity;
+    var now = Date.now(), next = Infinity, times = [sale.from, sale.until];
     Object.keys(offers).forEach(function (key) {
-      var end = Date.parse(offers[key]);
-      document.querySelectorAll("[data-" + key + "-offer]").forEach(function (el) { el.hidden = now >= end; });
-      if (now < end) next = Math.min(next, end);
+      times.push(offers[key]);
+      document.querySelectorAll("[data-" + key + "-offer]").forEach(function (el) { el.hidden = !active(key); });
     });
+    document.querySelectorAll("[data-sale]").forEach(function (el) { el.hidden = !onSale(); });
+    document.querySelectorAll("[data-price]").forEach(function (el) {
+      if (!el.dataset.price) el.dataset.price = el.textContent;
+      el.textContent = price(el.dataset.price);
+    });
+    times.forEach(function (time) { if (now < Date.parse(time)) next = Math.min(next, Date.parse(time)); });
     if (isFinite(next)) timer = setTimeout(refresh, Math.min(2147483000, next - now));
   }
   refresh();

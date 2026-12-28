@@ -15,6 +15,11 @@
     },
     "priceUSD": 49,
     "customerOffer": null,
+    "sale": {
+      "from": "2027-01-11T00:00:00-08:00",
+      "until": "2027-01-25T23:59:00-08:00",
+      "priceUSD": 12.99
+    },
     "verified": "2026-12-26",
     "source": "https://figproaudio.com/",
     "support": "https://figproaudio.com/support.html",
@@ -36,6 +41,7 @@
     },
     "priceUSD": 0,
     "customerOffer": null,
+    "sale": null,
     "verified": "2026-12-20",
     "source": "https://figproaudio.com/figguteq.html",
     "support": "https://figproaudio.com/support.html",
@@ -57,6 +63,7 @@
     },
     "priceUSD": 0,
     "customerOffer": null,
+    "sale": null,
     "verified": "2026-12-20",
     "source": "https://figproaudio.com/figverb.html",
     "support": "https://figproaudio.com/support.html",
@@ -78,6 +85,11 @@
     },
     "priceUSD": 39,
     "customerOffer": null,
+    "sale": {
+      "from": "2027-01-11T00:00:00-08:00",
+      "until": "2027-01-25T23:59:00-08:00",
+      "priceUSD": 9.99
+    },
     "verified": "2026-12-20",
     "source": "https://figproaudio.com/figstrip.html",
     "support": "https://figproaudio.com/support.html",
@@ -99,6 +111,11 @@
     },
     "priceUSD": 49,
     "customerOffer": null,
+    "sale": {
+      "from": "2027-01-11T00:00:00-08:00",
+      "until": "2027-01-25T23:59:00-08:00",
+      "priceUSD": 12.99
+    },
     "verified": "2026-12-20",
     "source": "https://figproaudio.com/figtecheq.html",
     "support": "https://figproaudio.com/support.html",
@@ -124,6 +141,11 @@
       "until": "2027-01-11T15:40:00-08:00",
       "priceUSD": 39,
       "eligibility": "Previous paid purchase. Sign in with the purchase email. Free downloads alone do not qualify."
+    },
+    "sale": {
+      "from": "2027-01-11T00:00:00-08:00",
+      "until": "2027-01-25T23:59:00-08:00",
+      "priceUSD": 12.99
     },
     "verified": "2026-12-27",
     "source": "https://figproaudio.com/figonseteq.html",
@@ -151,6 +173,11 @@
       "priceUSD": 39,
       "eligibility": "Previous paid purchase. Sign in with the purchase email. Free downloads alone do not qualify."
     },
+    "sale": {
+      "from": "2027-01-11T00:00:00-08:00",
+      "until": "2027-01-25T23:59:00-08:00",
+      "priceUSD": 12.99
+    },
     "includedUpdates": "1.0 and all 1.x updates at no extra charge",
     "verified": "2026-12-26",
     "source": "https://figproaudio.com/figmeridian.html",
@@ -173,6 +200,11 @@
     },
     "priceUSD": 39,
     "customerOffer": null,
+    "sale": {
+      "from": "2027-01-11T00:00:00-08:00",
+      "until": "2027-01-25T23:59:00-08:00",
+      "priceUSD": 9.99
+    },
     "verified": "2026-12-27",
     "source": "https://figproaudio.com/figecho.html",
     "support": "https://figproaudio.com/support.html",

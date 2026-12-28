@@ -219,6 +219,7 @@ ul.ticks li::before { content: ""; position: absolute; left: 5px; top: 19px; wid
 .sale { display: inline-block; margin-top: 6px; padding: 5px 13px; border-radius: 999px; background: var(--plum); color: #fff;
   font-size: 14px; font-weight: 700;
   box-shadow: 0 0 22px color-mix(in srgb, var(--plum) 55%, transparent); }
+.sale[hidden] { display: none; }
 .buy .ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 26px; }
 .buy-also { margin: 40px auto 0; padding-top: 28px; border-top: 1px solid rgba(244, 236, 223, 0.14); max-width: 720px; }
 .buy-also-text { color: var(--muted); }

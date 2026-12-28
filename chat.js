@@ -177,6 +177,7 @@
     { id: "price", label: "Prices",
       keys: ["price", "cost", "how much", "buy", "purchase", "sale", "discount", "pay", "checkout", "cheap", "\\$"],
       answer: function () { return "Every paid plugin is a one-time purchase, not a subscription:\n" + ORDER.map(function (id) { var p = P[id]; return "• " + p.name + ": " + priceText(p); }).join("\n") +
+        (window.FigStore.onSale() ? "\nThe January sale ends " + window.FigStore.deadline("sale") + "." : "") +
         (ORDER.some(function (id) { return hasOffer(P[id]); }) ? "\nFor the customer price, sign in at checkout with your purchase email. Free downloads alone don’t qualify." : "") +
         "\nMoonbase takes the payment as our reseller, and every paid plugin has a 14-day trial first."; } },
     { id: "free", label: "Is anything free?",
@@ -348,7 +349,9 @@
   function hasOffer(p) { return !!p.offer && window.FigStore.active(p.offer); }
   function priceText(p) {
     if (!p.price) return "Free";
-    return "$" + p.price + (hasOffer(p) ? ", or $39 for past paid customers until " + window.FigStore.deadline(p.offer) : "");
+    var regular = "$" + p.price, now = window.FigStore.price(regular);
+    if (now !== regular) return now + ", regular price " + regular;
+    return regular + (hasOffer(p) ? ", or $39 for past paid customers until " + window.FigStore.deadline(p.offer) : "");
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
@@ -432,9 +435,10 @@
 
   function card(id, why, step, intent) {
     var p = P[id];
-    var price = '<span class="fb-price">' + (p.price ? "$" + p.price : "Free") + "</span>";
+    var amount = p.price ? '<span data-price="$' + p.price + '">' + window.FigStore.price("$" + p.price) + "</span>" : "Free";
+    var price = '<span class="fb-price">' + amount + "</span>";
     var btns = p.price
-      ? '<a class="fb-btn fb-btn-try" href="' + p.trial + '">Try free 14 days</a><a class="fb-btn fb-btn-buy" href="' + esc(window.FigStore.checkout(id, intent ? "finder" : "help", intent || "card")) + '">Buy $' + p.price + "</a>"
+      ? '<a class="fb-btn fb-btn-try" href="' + p.trial + '">Try free 14 days</a><a class="fb-btn fb-btn-buy" href="' + esc(window.FigStore.checkout(id, intent ? "finder" : "help", intent || "card")) + '">Buy ' + amount + "</a>"
       : '<a class="fb-btn fb-btn-buy" href="' + p.trial + '">Download free</a>';
     return '<div class="fb-card" data-product="' + id + '">' + (step ? '<div class="fb-step">' + step + "</div>" : "") +
       '<a class="fb-thumb' + (p.tall ? " tall" : "") + '" href="' + url(p.page) + '"><img src="' + url(p.img) + '" alt="" loading="lazy"></a>' +
@@ -682,7 +686,7 @@
   var saved = store.get("fb-log-4", true);
   if (saved) {
     log.innerHTML = saved;
-    // A saved price answer can outlive the customer offer.
+    // A saved price answer can outlive the customer offer or the sale.
     log.querySelectorAll("[data-prices]").forEach(function (answer) { answer.textContent = byId("price").answer(); });
   }
   if (state.plat === "") { var g = guessPlatform(); if (g) state.plat = g; }

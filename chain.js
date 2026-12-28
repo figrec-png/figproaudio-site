@@ -386,7 +386,9 @@
       var name = el("a", null, u.name);
       name.href = u.page;
       item.appendChild(name);
-      item.appendChild(el("span", "rig-get-price", u.price));
+      var cost = el("span", "rig-get-price", window.FigStore.price(u.price));
+      cost.dataset.price = u.price;
+      item.appendChild(cost);
       if (!u.free) {
         var buy = el("a", "rig-get-buy", "Buy");
         buy.href = window.FigStore.checkout(u.slug, "chain", "rig");

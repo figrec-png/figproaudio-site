@@ -9,7 +9,7 @@
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 96x96">
 <link rel="icon" type="image/png" sizes="256x256" href="/img/logo.png">
 <link rel="apple-touch-icon" sizes="256x256" href="/img/logo.png">
-<link rel="stylesheet" href="style.css?v=f1ec7b2bf6">
+<link rel="stylesheet" href="style.css?v=b494df3efc">
 <link rel="stylesheet" href="chat.css?v=9599133eb2">
 <link rel="stylesheet" href="first-listen.css?v=11e64f1389">
 <meta property="og:url" content="https://figproaudio.com/">
@@ -253,7 +253,7 @@
       <div class="home-actions">
         <div class="ctas">
           <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/download/figamp">Download 14-day free trial</a>
-          <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&amp;utm_medium=demo&amp;utm_campaign=figamp_rig&amp;utm_content=steel50_home">Buy FigAMP · $49</a>
+          <a class="btn btn-ghost" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&amp;utm_medium=demo&amp;utm_campaign=figamp_rig&amp;utm_content=steel50_home">Buy FigAMP · <span data-price>$49</span></a>
         </div>
         <p class="install-note">No sign-in. The 14-day trial starts when you open the editor or your host prepares FigAMP to play audio.</p>
         <p class="install-note">macOS 11+ · AU, VST3, standalone<br>Windows 10/11 x64 · VST3, standalone · <a href="/support.html#installer-warning">Unsigned installer</a></p>
@@ -629,7 +629,7 @@
       <img class="plugin-logo-sm" src="img/logos/figecho-256.png" width="72" height="72" loading="lazy" alt="The FigEcho logo">
       <div class="tag">New · Stereo tape echo</div>
       <h2>FigEcho 2.1.2</h2>
-      <p class="sub" style="margin-bottom:20px">Hear the clean Singer riff with and without Wide Stereo Ping-Pong. Explore 72 factory presets for guitar, vocals, keys and drums. Try it free for 14 days or buy it for $39.</p>
+      <p class="sub" style="margin-bottom:20px">Hear the clean Singer riff with and without Wide Stereo Ping-Pong. Explore 72 factory presets for guitar, vocals, keys and drums. Try it free for 14 days or buy it for <span data-price>$39</span>.</p>
       <div class="audition" style="justify-content:flex-start" role="group" aria-label="Compare the clean Singer riff with and without FigEcho">
         <button type="button" class="listen" data-riff="echo-clean" data-src="/audio/figecho-2.1.2/clean-amp.mp3" aria-label="Play the clean riff through Singer without FigEcho"><span class="ico" aria-hidden="true"></span>Clean riff</button>
         <button type="button" class="listen" data-riff="echo-clean" data-src="/audio/figecho-2.1.2/clean-ping-pong.mp3" aria-label="Play the clean riff with FigEcho on Wide Stereo Ping-Pong"><span class="ico" aria-hidden="true"></span>With FigEcho</button>
@@ -665,7 +665,7 @@
       <div class="tag">New · Attack and Body EQ</div>
       <h2>FigOnset EQ 1.4.4</h2>
       <p class="sub" style="margin-bottom:20px">Use the Onset Engine to bring out the pick without brightening the chord. Tame the ring of a snare and keep the crack. Try 125 factory presets plus Init, including <a href="figonseteq.html#rust-in-the-machine">five EQ settings from Rust in the Machine</a>.</p>
-      <a class="btn btn-ghost" href="figonseteq.html">Hear FigOnset EQ · $49</a>
+      <a class="btn btn-ghost" href="figonseteq.html">Hear FigOnset EQ · <span data-price>$49</span></a>
     </div>
     <a href="figonseteq.html"><img src="img/figonseteq-1.4.4.png" width="1925" height="1190" loading="lazy" alt="The FigOnset EQ editor showing separate Attack and Body EQ curves"></a>
   </div>
@@ -680,7 +680,7 @@
       <p class="sub" style="margin-bottom:20px">Try the warm electric piano in <strong>Stage 73</strong>, then <a href="figmeridian.html#keyboards">switch to Amber Brass or Dusk Strings</a> on the same part. Explore all 374 presets in Terra, including <a href="figmeridian.html#rust-in-the-machine">four sounds from Rust in the Machine</a>.</p>
       <button type="button" class="listen listen-tour" style="margin:0 0 10px;max-width:370px" data-src="audio/figmeridian/keyboards/stage-73.mp3" aria-label="Play Stage 73 · Electric piano"><span class="ico" aria-hidden="true"></span><span class="lbl">Stage 73 · Piano</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:13</span></button>
       <button type="button" class="listen listen-tour" style="margin:0 0 18px;max-width:370px" data-src="audio/figmeridian/industrial/night-shift.mp3" aria-label="Play Night Shift · Full mix"><span class="ico" aria-hidden="true"></span><span class="lbl">Night Shift · Full mix</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">0:34</span></button>
-      <a class="btn btn-ghost" href="figmeridian.html#views">See the four views · $49</a>
+      <a class="btn btn-ghost" href="figmeridian.html#views">See the four views · <span data-price>$49</span></a>
       <p><a href="figmeridian.html#listen">Hear eight industrial arpeggios</a></p>
     </div>
     <a href="figmeridian.html"><img src="img/figmeridian-tine-heritage-2.1.0.png" width="1360" height="864" loading="lazy" alt="Stage 73 in FigMeridian Heritage with the Hammer and Pickup controls"></a>
@@ -704,7 +704,9 @@
 <section class="buy" id="buy">
   <div class="wrap">
     <h2>Get FigAMP</h2>
-    <div class="price">$49</div>
+    <div class="sale" data-sale hidden>January sale</div>
+    <div class="price" data-price>$49</div>
+    <p style="color:var(--muted);margin:0" data-sale hidden>Ends <time datetime="2027-01-25T23:59:00-08:00">January 25 at 11:59 PM Pacific</time>. The regular price is $49.</p>
     <p style="color:var(--muted);margin:0">One-time purchase. Yours to keep.</p>
     <div class="ctas">
       <a class="btn btn-primary" href="https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&amp;utm_medium=product&amp;utm_campaign=figamp_site&amp;utm_content=home_purchase">Buy now</a>
@@ -741,11 +743,11 @@
   </div>
   <div class="wrap" style="margin-top:12px">All product names are Fig Pro Audio originals. FigAMP models classic amplifier styles and isn't affiliated with or endorsed by any amplifier or console maker.</div>
 </footer>
-<script src="store.js?v=2bc90e8cd0" defer></script>
-<script src="chat.js?v=16aca4d329" defer></script>
+<script src="store.js?v=345d5e936f" defer></script>
+<script src="chat.js?v=3479920146" defer></script>
 <script src="nav.js?v=72797b22a6" defer></script>
 <script src="audio-demos.js?v=b8741e1ee7" defer></script>
-<script src="chain.js?v=3f2c92a192" defer></script>
+<script src="chain.js?v=af77130305" defer></script>
 <script src="/lesson-video.js?v=2e6092de5b" defer></script>
 </body>
 </html>
