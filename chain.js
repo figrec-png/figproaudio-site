@@ -400,6 +400,13 @@
       list.appendChild(item);
     });
     this.get.appendChild(list);
+    if (inChain.some(function (u) { return !u.free; })) {
+      var note = el("p", "rig-get-note", "Buying a plugin gives you a license to use it on 2 computers at a time. ");
+      var terms = el("a", null, "License terms");
+      terms.href = "/terms.html#license";
+      note.appendChild(terms);
+      this.get.appendChild(note);
+    }
   };
 
   Board.prototype.position = function () {

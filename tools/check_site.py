@@ -48,6 +48,10 @@ def check_public_copy(where, text):
     # Show the price people pay. No list prices, struck-out amounts, sale labels or price rises that aren't planned.
     check(not re.search(r'\bMSRP\b|ListPrice|<(?:s|del|strike)[ >]|\bon sale\b|\bintroductory price\b|\blaunch pric|\bthen \$\d', text, re.I),
           where, 'show only the current price')
+    # Other companies own the gear names on the site, and the NAM project hasn't approved FigAMP.
+    check('Fig Pro Audio originals' not in text, where, 'claims every product name as our own')
+    check(not re.search(r'\bofficial\b.{0,60}(?:\.nam\b|\bNAM\b|Neural Amp|\bA[12]\b)', text, re.I), where,
+          'calls NAM captures official')
 
 
 def path_for(url):
@@ -423,6 +427,18 @@ def check_sale_prices(url, doc):
     check(not left, url, 'price without data-price ' + ' '.join(sorted(left)))
 
 
+def check_names_and_license(url, doc):
+    """Every footer covers other companies' names, and every buy box says that buying means a license."""
+    footer = visible(doc.footer) if doc.footer else ''
+    check("Those companies don't sponsor or endorse Fig Pro Audio." in footer
+          or 'are trademarks of their respective owners' in footer, url, "other companies' names in the footer")
+    for button in doc.select('.ctas a[href*="/buy/"]'):
+        box = button.find_parent(class_='buy') or button.find_parent(class_='ctas').parent
+        check(re.search(r'gives you a license to use it on 2 computers', visible(box))
+              and box.select_one('a[href="/terms.html#license"]'), url, 'license line beside ' + visible(button))
+        check('Yours to keep' not in visible(box), url, 'buy box promises ownership')
+
+
 def check_release(slug, record, docs, summary, chat, store):
     name = record['name']
     version = record['version']
@@ -576,12 +592,15 @@ def main():
     check_public_copy('llms.txt', short)
     check_public_copy('chat.js', chat)
     check_public_copy('store.js', store)
-    check_public_copy('chain.js', (ROOT / 'chain.js').read_text())
+    chain = (ROOT / 'chain.js').read_text()
+    check_public_copy('chain.js', chain)
+    check('terms.html#license' in chat and 'terms.html#license' in chain, 'chat.js and chain.js', 'license line')
     parts = [short.strip()]
     for url, doc in docs.items():
         check_public_copy(url, str(doc))
         check_metadata(url, doc)
         check_sale_prices(url, doc)
+        check_names_and_license(url, doc)
         parts.append(f'## Page: {url}\n\n{reader_text(url, doc)}')
     refresh(full, full.read_text(), '\n\n'.join(parts) + '\n', write)
     # Each listening question should lead to the same destination in chat and in the FAQ.

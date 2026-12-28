@@ -473,6 +473,7 @@ table.compare { width: 100%; border-collapse: collapse; min-width: 720px; font-s
 .rig-get-try { border: 1px solid var(--line); color: var(--text); }
 .rig-get-buy:hover { background: var(--gold-hi); color: #1a1408; }
 .rig-get-try:hover { background: var(--panel-2); color: var(--text); }
+.rig-get-note { flex-basis: 100%; margin: 0; font-size: 14px; color: var(--muted); }
 .rig-note { position: relative; margin: 16px 0 0; font-size: 14px; color: var(--muted); line-height: 1.5; }
 
 @media (max-width: 900px) {

@@ -15,7 +15,7 @@
     figamp: {
       name: "FigAMP", role: "Guitar amp", page: "./", img: "img/figamp-3.5.2.jpg",
       price: 49, mac: true, win: true,
-      line: "FigAMP 3.5.2 lets you loop your rhythm, change amps for the lead and set each level separately. Black Panel includes spring reverb, adjustable tremolo and an FET boost. It has eight amps, official A1 & A2 .nam capture playback (with A2 Full/Lite switching on a boutique tube .NAM head), Dual-Amp stereo, 20 dual-blend cabinets, 103 presets, Overdrive, Wah, four reverbs, Practice Studio, Transpose and MIDI Learn.",
+      line: "FigAMP 3.5.2 lets you loop your rhythm, change amps for the lead and set each level separately. Black Panel includes spring reverb, adjustable tremolo and an FET boost. It has eight amps, A1 & A2 .nam capture playback (with A2 Full/Lite switching on a boutique tube .NAM head), Dual-Amp stereo, 20 dual-blend cabinets, 103 presets, Overdrive, Wah, four reverbs, Practice Studio, Transpose and MIDI Learn.",
       install: { mac: "run the installer, FigAMP-3.5.2-Mac.pkg. It's signed and notarized, asks for your Mac password and puts the Audio Unit, VST3 and standalone app in the right places.",
         win: "run FigAMP-3.5.2-Windows-Setup.exe. The Windows installer is unsigned, so SmartScreen may show a warning. It installs the VST3 into C:\\Program Files\\Common Files\\VST3 and the standalone app into Program Files, with a Start menu entry and an uninstaller. No extra Microsoft runtime is needed." },
       activate: "click Buy / Activate at the bottom of FigAMP",
@@ -195,7 +195,7 @@
       answer: function (p) { return p.name + ". " + p.formats + "\nThere's no Linux, iPad or AAX version of any Fig Pro Audio plugin yet."; } },
     { id: "computers", label: "How many computers?",
       keys: ["how many computers", "two computers", "second computer", "laptop", "another computer", "new computer", "move", "transfer", "deactivate", "mac and windows", "both"],
-      answer: function () { return "Your license is for your own computers, Mac and Windows alike. Activate each one by signing in from inside the plugin. Moving to a new computer and run out of activations? Email " + mail + " and we'll sort it out."; } },
+      answer: function () { return "Each paid license covers 2 of your own computers at a time, Mac or Windows. Activate each one by signing in from inside the plugin. Moving to a new computer and run out of activations? Email " + mail + " and we'll sort it out."; } },
     { id: "refund", label: "Refunds",
       keys: ["refund", "money back", "return", "cancel"],
       answer: function () { return "We don't give refunds unless the law or the seller's terms require it. Every paid plugin has a free 14-day trial, so please try it first. If something you bought won't install, activate or run on a supported system, email " + mail + " and we'll help. Your legal rights still apply. <a href=\"" + url("terms.html#refunds") + "\">Read the full refund terms</a>."; } },
@@ -407,7 +407,7 @@
   function save() {
     // keep the conversation as you move between pages (this browser tab only)
     while (log.children.length > 40) log.removeChild(log.firstChild);
-    store.set("fb-log-4", log.innerHTML, true);
+    store.set("fb-log-5", log.innerHTML, true);
   }
   function scroll() { log.scrollTop = log.scrollHeight; }
 
@@ -453,6 +453,9 @@
     }).join(intent ? '<div class="fb-arrow" aria-hidden="true">↓</div>' : "");
     var d = document.createElement("div");
     d.className = "fb-cards" + (intent ? " fb-chain" : "");
+    if (ids.some(function (id) { return P[id].price; })) {
+      html += '<p class="fb-license">Buying a plugin gives you a license to use it on 2 computers at a time. <a href="' + url("terms.html#license") + '">License terms</a></p>';
+    }
     d.innerHTML = html;
     log.appendChild(d); scroll(); save();
   }
@@ -683,7 +686,7 @@
   }
 
   // ---------- Restore the conversation from the last page ----------
-  var saved = store.get("fb-log-4", true);
+  var saved = store.get("fb-log-5", true);
   if (saved) {
     log.innerHTML = saved;
     // A saved price answer can outlive the customer offer or the sale.

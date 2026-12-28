@@ -72,6 +72,8 @@
 .fb-btn-buy { background: var(--gold); color: #1a1408; }
 .fb-btn-buy:hover { background: #f0c96c; }
 
+.fb-license { margin: 0; font-size: 14px; line-height: 1.45; color: var(--muted); }
+
 .fb-form { display: flex; gap: 8px; padding: 12px 12px 6px; border-top: 1px solid var(--line); }
 .fb-form input { flex: 1; min-width: 0; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 10px 14px; color: var(--text); font: inherit; font-size: 16px; }
 .fb-form input:focus { outline: 2px solid var(--plum-light); outline-offset: 0; }
