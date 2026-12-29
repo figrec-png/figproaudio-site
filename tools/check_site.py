@@ -48,8 +48,13 @@ def check_public_copy(where, text):
     # Check the source too, so a byline in JSON-LD or alt text cannot slip through.
     # Credits name the brand, never a person.
     check(not re.search(r'\bAl\b', unescape(text)), where, 'credit Fig Pro Audio, not a person')
-    # Show the price people pay. No list prices, struck-out amounts, sale labels or price rises that aren't planned.
-    check(not re.search(r'\bMSRP\b|ListPrice|<(?:s|del|strike)[ >]|\bon sale\b|\bintroductory price\b|\blaunch pric|\bthen \$\d', text, re.I),
+    # FigAMP has a manufacturer-suggested price. Only the amount charged belongs in the offer.
+    if re.search(r'\bMSRP\b', text, re.I):
+        allow = {'chat.js', 'llms.txt', SITE, SITE + 'why.html', SITE + 'faq.html',
+                 SITE + 'figguteq.html', SITE + 'figverb.html'}
+        check(where in allow and (where == 'chat.js' or not re.search(r'\bMSRP\b(?! \$99\b)', text)),
+              where, 'unexpected MSRP reference')
+    check(not re.search(r'ListPrice|<(?:s|del|strike)[ >]|\bon sale\b|\bintroductory price\b|\blaunch pric|\bthen \$\d', text, re.I),
           where, 'show only the current price')
     # Other companies own the gear names on the site, and the NAM project hasn't approved FigAMP.
     check('Fig Pro Audio originals' not in text, where, 'claims every product name as our own')
@@ -425,7 +430,20 @@ def check_trial_help(docs, chat):
 
 
 def check_sale_prices(url, doc):
-    """A price without data-price would stay at the regular amount during the sale."""
+    """Every price needs a product, including prices grouped in the FAQ."""
+    for el in doc.select('[data-price]'):
+        keys = el.get('data-price-for', '').split()
+        if not keys or any(k not in RELEASES for k in keys):
+            check(False, url, 'price missing a product ID')
+            continue
+        for key in keys:
+            item = RELEASES[key]
+            check(visible(el) == f'${item["priceUSD"]}', url, 'checkout amount for ' + key)
+            check(item['sale'] == RELEASES[keys[0]]['sale'], url, 'different promotions sharing a price')
+            if el.find_parent(class_='hero') and el.find_parent('a', href=True):
+                dest = urlsplit(el.find_parent('a')['href']).path
+                if '/buy/' in dest:
+                    check(dest.rstrip('/').endswith('/' + key), url, 'price on wrong checkout link')
     regular = {f'${record["priceUSD"]}' for record in RELEASES.values() if record['sale']}
     page = BeautifulSoup(str(doc.body), 'html.parser')
     for el in page.select('[data-price], [data-sale], [data-split-offer], [data-meridian-offer], script, style'):
@@ -579,8 +597,8 @@ def check_release(slug, record, docs, summary, chat, store):
         check(f'{access["trialDays"]}-day' in hero and
               ('prepares' if 'editor' in access['starts'] else 'first load') in hero, name, 'trial start')
         check(f'${price}' in hero and f'${price}' in description, name, 'buyer price')
-        priced = next((s for s in price_faq.split('. ') if f'${price}' in s), '')
-        check(name in priced, name, 'FAQ price')
+        check(any(name in sentence and f'${price}' in sentence for sentence in price_faq.split('. ')),
+              name, 'FAQ price')
     else:
         check(access['activation'] in hero and 'free account' in hero.lower() and
               access['activation'] in card and 'free' in description.lower(), name, 'free activation')
@@ -596,10 +614,21 @@ def check_release(slug, record, docs, summary, chat, store):
                   'purchase email' in copy and 'Free downloads alone' in copy, name, 'customer offer terms')
         check(len(doc.select(f'[data-{key}-offer] time[datetime="{end}"]')) == 2, name, 'customer offer timestamps')
     sale = record['sale']
+    if slug == 'figamp':
+        check(price == 49 and record['msrpUSD'] == 99 and sale is None, name, 'FigAMP offer')
+        check('msrp: 99' in card and 'MSRP $99' in price_faq and 'MSRP $99' in description,
+              name, 'missing sale price or MSRP')
+        for page in (doc, docs[SITE + 'why.html']):
+            buy = page.select_one('.buy')
+            check('MSRP $99' in visible(buy) and 'Sale price' in visible(buy)
+                  and not buy.select('[data-sale]') and not page.select('[data-price-for="figamp"][hidden]'),
+                  name, 'FigAMP stays at the sale price until manually changed')
+            check(buy.select_one('.price[data-price-for="figamp"]'),
+                  name, 'FigAMP checkout price needs its own product ID')
     if sale:
         check(datetime.now(timezone.utc) < datetime.fromisoformat(sale['until']), name, 'sale has ended, remove it before publishing')
         check(f'from: "{sale["from"]}"' in store and f'until: "{sale["until"]}"' in store
-              and f'"${price}": "${sale["priceUSD"]}"' in store, name, 'sale dates or price in the store script')
+              and f'{slug}: "${sale["priceUSD"]}"' in store, name, 'sale dates or price in the store script')
         for page in [doc] + ([docs[SITE + 'why.html']] if slug == 'figamp' else []):
             wording = page.select('.buy [data-sale][hidden]')
             check(len(wording) == 2 and wording[1].select_one(f'time[datetime="{sale["until"]}"]')
@@ -653,6 +682,9 @@ def main():
     check_vst('llms.txt', short)
     check_public_copy('chat.js', chat)
     check_public_copy('store.js', store)
+    sale_prices = dict(re.findall(r'\b(fig[a-z]+): "\$(\d+\.\d{2})"', store))
+    expected = {slug: str(item['sale']['priceUSD']) for slug, item in RELEASES.items() if item['sale']}
+    check(sale_prices == expected, 'store.js', 'scheduled prices must match the selected products')
     chain = (ROOT / 'chain.js').read_text()
     check_public_copy('chain.js', chain)
     check('terms.html#license' in chat and 'terms.html#license' in chain, 'chat.js and chain.js', 'license line')

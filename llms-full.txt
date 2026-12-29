@@ -4,7 +4,7 @@
 
 ## Products
 
-- [FigAMP](https://figproaudio.com/) is a guitar and bass amp simulator for Mac and Windows. Version 3.5.3 lets you [record a rhythm and play lead through a different amp](https://figproaudio.com/guides/getting-started-with-figamp/#practice). Stop ends the take on press. Play loop repeats it. Stop & loop does both in one press. Matched Rig loads calibrated amp levels. Existing sessions retain their gain response. The 103 factory presets include [three Rust in the Machine tones](https://figproaudio.com/#rust-in-the-machine) including Rust Machine Rhythm, Rust Machine Bends and Rust Machine Original. FigAMP also includes [Black Panel Vibroverb](https://figproaudio.com/#new35) with an independent spring tank, adjustable tremolo speed and intensity, and a switchable FET input. It includes A1 & A2 .nam Neural Amp Modeler v0.5.x–v0.7.0 capture playback (A2 Full & A2 Lite slimmable tiers via the A2 fast path, WaveNet, LSTM, ConvNet, Linear and Sequential) on a boutique alligator-tolex tube .NAM head with faceplate capture readout, True Stereo Dual-Amp mode with phase-coherent Clean DI blend, opt-in Circuit Pro stage-by-stage tube topologies (on Chime 30, Black Panel and Hot 20, plus full circuit modeling on Brit 45), Practice Studio (guitar loops up to 30 seconds, independent live and rhythm levels, Re-amp DI and dry WAV export, DAW-synced metronome and WAV/AIFF/MP3/FLAC backing-track player), Global Polyphonic Transpose (±12 semitones, zero extra latency at 0 st), MIDI Learn & Program Change, 3-mode Overdrive/Boost, Inductor Wah/Auto-Wah, Dual Cabinet & IR Blender with phase alignment and Low/High Cut filters, four reverbs (Legacy Hall, Studio Room, Vintage Spring, Studio Plate), Input Auto-Calibrate, global section locks, 103 factory presets, favorites, A/B comparison, undo and redo, a chromatic tuner with mute, and .figamp preset sharing with optional embedded cabinet IRs. The eight amps are Singer, Brit 45, Chime 30, Black Panel, Hot 20, Liquid 100, Cali V and Steel 50. Each has a Classic Tone button. Choose from 18 guitar cabinets, two bass cabinets or custom WAV/AIFF impulse responses. Bass Mode and DI Blend let you mix in the original bass. Other features include Black Panel tremolo, five mic positions on the matched Liquid 100 cabinet, four console preamps, Studio Comp with Opto 2A, Wall Fuzz, Phase 4-Stage, graphic EQ, FigChorus, Flanger, Stereo Shift and tempo-synced delay. AU on Mac, VST3 and standalone on both platforms. $49. [Buy FigAMP](https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&utm_medium=reference&utm_campaign=figamp_site&utm_content=llms_catalog) or [download the 14-day trial](https://aldana-consulting-llc.moonbase.sh/download/figamp).
+- [FigAMP](https://figproaudio.com/) is a guitar and bass amp simulator for Mac and Windows. Version 3.5.4 restores exact on/off switch values when you reopen a session. You can [record a rhythm and play lead through a different amp](https://figproaudio.com/guides/getting-started-with-figamp/#practice). Stop ends the take on press. Play loop repeats it. Stop & loop does both in one press. Matched Rig loads calibrated amp levels. Existing sessions retain their gain response. The 103 factory presets include [three Rust in the Machine tones](https://figproaudio.com/#rust-in-the-machine) including Rust Machine Rhythm, Rust Machine Bends and Rust Machine Original. FigAMP also includes [Black Panel Vibroverb](https://figproaudio.com/#new35) with an independent spring tank, adjustable tremolo speed and intensity, and a switchable FET input. It includes A1 & A2 .nam Neural Amp Modeler v0.5.x–v0.7.0 capture playback (A2 Full & A2 Lite slimmable tiers via the A2 fast path, WaveNet, LSTM, ConvNet, Linear and Sequential) on a boutique alligator-tolex tube .NAM head with faceplate capture readout, True Stereo Dual-Amp mode with phase-coherent Clean DI blend, opt-in Circuit Pro stage-by-stage tube topologies (on Chime 30, Black Panel and Hot 20, plus full circuit modeling on Brit 45), Practice Studio (guitar loops up to 30 seconds, independent live and rhythm levels, Re-amp DI and dry WAV export, DAW-synced metronome and WAV/AIFF/MP3/FLAC backing-track player), Global Polyphonic Transpose (±12 semitones, zero extra latency at 0 st), MIDI Learn & Program Change, 3-mode Overdrive/Boost, Inductor Wah/Auto-Wah, Dual Cabinet & IR Blender with phase alignment and Low/High Cut filters, four reverbs (Legacy Hall, Studio Room, Vintage Spring, Studio Plate), Input Auto-Calibrate, global section locks, 103 factory presets, favorites, A/B comparison, undo and redo, a chromatic tuner with mute, and .figamp preset sharing with optional embedded cabinet IRs. The eight amps are Singer, Brit 45, Chime 30, Black Panel, Hot 20, Liquid 100, Cali V and Steel 50. Each has a Classic Tone button. Choose from 18 guitar cabinets, two bass cabinets or custom WAV/AIFF impulse responses. Bass Mode and DI Blend let you mix in the original bass. Other features include Black Panel tremolo, five mic positions on the matched Liquid 100 cabinet, four console preamps, Studio Comp with Opto 2A, Wall Fuzz, Phase 4-Stage, graphic EQ, FigChorus, Flanger, Stereo Shift and tempo-synced delay. AU on Mac, VST3 and standalone on both platforms. Sale price $49 (MSRP $99). [Buy FigAMP](https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&utm_medium=reference&utm_campaign=figamp_site&utm_content=llms_catalog) or [download the 14-day trial](https://aldana-consulting-llc.moonbase.sh/download/figamp).
 - [FigGutEQ](https://figproaudio.com/figguteq.html): the guitar-only EQ, built to sit next to FigAMP. Eight bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut) with frequency and note readouts; Pick Attack (boost or cut only on the pick transient); Tuning Lock (marks open strings and moves the low end with the tuning, Standard E down to 8-string F#); resizable Precision editor with individual IN and OUT traces, spectrum Hold and note and level readouts; zero latency with optional 2x/4x oversampling; STEREO/MONO switch with L/R meters; 18 presets, each in a PRE AMP and a POST AMP version. Version 1.3.1. Price: free, activated once with a free account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figguteq.
 - [FigSTRIP](https://figproaudio.com/figstrip.html) 1.3.1 is a channel strip for tracks and buses. Drag the Preamp, Filters, Dynamics, Color EQ, G EQ and Tape into any order. Use parallel compression, an external sidechain, 25 ms release, a gate or expander, Width, linear-phase Bass Mono, Auto Gain, Mix and a linked final sample limiter. Choose 2× or 4× oversampling or Zero Latency for tracking. There are 100 searchable factory presets, including 48 additions. AU on Mac, VST3 and standalone on Mac and Windows. [Try every feature free for 14 days](https://aldana-consulting-llc.moonbase.sh/download/figstrip) without signing in. The trial starts on first load, including a DAW scan. [Buy FigSTRIP](https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&utm_medium=reference&utm_campaign=figstrip_site&utm_content=llms_catalog) for $39. [Take the blind test](https://figproaudio.com/figstrip.html#listen-chords) on three guitar performances and a drum loop. Each round shuffles two level-matched FigSTRIP versions and one bypass.
 - [Free SSL UC1 user map](https://figproaudio.com/figstrip.html#uc1) for version 1.3.0 of FigSTRIP in SSL 360° Link. The beta covers 42 controls in Channel mode with stereo linking. The Mac VST3 assignments were tested. Link import, Windows and UC1 hardware operation remain unverified.
@@ -51,7 +51,7 @@ Look under Fig Pro Audio in your DAW. [Verify installer checksums](https://figpr
 
 [Trial ended or already paid?](https://figproaudio.com/support.html#trial-ended) Activate with the email used at checkout. Settings are kept. [Free activation help](https://figproaudio.com/support.html#free-activation) is for FigGutEQ and FigVERB, with no time limit.
 
-FigAMP, FigSTRIP, FigTECH EQ, FigOnset EQ, FigMeridian and FigEcho each give you 14 days with every feature. FigAMP 3.5.3 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. No sign-in or purchase is needed. When the trial ends, FigAMP, FigSTRIP, FigOnset EQ and FigEcho pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your sessions and settings are kept. FigGutEQ and FigVERB require a free account and have no time limit. Choose ACTIVATE FREE in the plugin, then sign in or create an account. [Fix a missing free license](https://figproaudio.com/support.html#free-activation). After purchase, activate with your Fig Pro Audio account in the plugin. [Trial help](https://figproaudio.com/support.html#trials).
+FigAMP, FigSTRIP, FigTECH EQ, FigOnset EQ, FigMeridian and FigEcho each give you 14 days with every feature. FigAMP 3.5.4 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. No sign-in or purchase is needed. When the trial ends, FigAMP, FigSTRIP, FigOnset EQ and FigEcho pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your sessions and settings are kept. FigGutEQ and FigVERB require a free account and have no time limit. Choose ACTIVATE FREE in the plugin, then sign in or create an account. [Fix a missing free license](https://figproaudio.com/support.html#free-activation). After purchase, activate with your Fig Pro Audio account in the plugin. [Trial help](https://figproaudio.com/support.html#trials).
 
 ## Also on
 
@@ -67,7 +67,7 @@ VST is a registered trademark of Steinberg Media Technologies GmbH.
 
 ## Page: https://figproaudio.com/
 
-FigAMP 3.5.3 · Guitar & Bass
+FigAMP 3.5.4 · Guitar & Bass
 
 ## Classic amp tone, without the hassle.
 
@@ -81,7 +81,7 @@ Buy FigAMP · $49
 
 No sign-in. The 14-day trial starts when you open the editor or your host prepares FigAMP to play audio.
 
-Buying FigAMP gives you a license to use it on 2 computers at a time. License terms
+Sale price $49 · MSRP $99. Buying FigAMP gives you a license to use it on 2 computers at a time. License terms
 
 macOS 11+ · AU, VST®3, standalone Windows 10/11 x64 · VST3, standalone · Unsigned installer
 
@@ -123,7 +123,7 @@ See the three guitar presets
 
 Browsing keeps your input and output levels. To recall the session gain, lower your monitors, unlock the sections and check Match song levels before each selection. Bends adds 7.1 dB of input gain.
 
-Download FigAMP 3.5.3
+Download FigAMP 3.5.4
 
 More from the song · FigMeridian · FigOnset EQ
 
@@ -395,7 +395,7 @@ Load your own A1 or A2 capture on the left. The pictured capture is an example. 
 
 - Select Black Panel on both sides and unlink the cabinets. Try a 1×12 on the left and a 4×10 on the right. Each amp has its own spring tank and both follow the same tremolo pulse.
 
-- The FET input feeds both amps. Older Black Panel sessions open with FET off, Reverb at zero and the original tremolo intensity of 6.5. Your existing FigAMP license works with 3.5.3.
+- The FET input feeds both amps. Older Black Panel sessions open with FET off, Reverb at zero and the original tremolo intensity of 6.5. Your existing FigAMP license works with 3.5.4.
 
 #### Play A1 & A2 .nam captures
 
@@ -561,9 +561,11 @@ How to remove amp sim fizz →
 
 ### Get FigAMP
 
+Sale price
+
 $49
 
-One-time purchase. No subscription.
+MSRP $99 · One-time purchase. No subscription.
 
 Buying FigAMP gives you a license to use it on 2 computers at a time. License terms
 
@@ -574,6 +576,8 @@ Download the free 14-day trial
 No sign-in. The 14-day trial starts when you open the editor or your host prepares FigAMP to play audio.
 
 macOS 11+ · AU, VST3, standalone Windows 10/11 x64 · VST3, standalone · Unsigned installer
+
+Updating FigAMP? Version 3.5.4 fixes how your DAW recalls automated on/off switches. Your amp sounds and presets stay the same.
 
 First session guide · Installer checksums and release notes
 
@@ -833,7 +837,7 @@ macOS 11+ · AU, VST3, standalone Windows 10/11 x64 · VST3, standalone · Unsig
 
 Add FigAMP, the guitar amp simulator FigGutEQ was built to sit next to: eight classic amp voices, cabinets, pedals and more.
 
-$49
+Sale $49 · MSRP $99
 
 Buy FigAMP
 
@@ -1143,7 +1147,7 @@ macOS 11+ · AU, VST3 Windows x64 · VST3 · Unsigned installer
 
 Add FigAMP, the guitar amp simulator: eight classic amp voices, cabinets, delay and more.
 
-$49
+Sale $49 · MSRP $99
 
 Buy FigAMP
 
@@ -2075,11 +2079,11 @@ Yes. In FigMeridian, open Browse / Save in Heritage view and select Horizon. Try
 
 #### How do I load the Rust in the Machine presets?
 
-All 12 presets come with the plugins. In FigAMP 3.5.3, choose Rust in the Machine in the preset drawer for three guitar tones. In FigMeridian 2.1.2, search for the song in Terra to find four synth sounds. In FigOnset EQ 1.4.5, open Factory → Rust in the Machine for five track settings. Lower your monitors before choosing Match song levels in FigAMP or FigOnset EQ.
+All 12 presets come with the plugins. In FigAMP 3.5.4, choose Rust in the Machine in the preset drawer for three guitar tones. In FigMeridian 2.1.2, search for the song in Terra to find four synth sounds. In FigOnset EQ 1.4.5, open Factory → Rust in the Machine for five track settings. Lower your monitors before choosing Match song levels in FigAMP or FigOnset EQ.
 
 #### How do I import the Steel 50 Short Stops preset into FigAMP?
 
-Download Short Stops and the dry guitar. In FigAMP 3.5.3, click the preset name, choose Import and open Short-Stops.figamp. The preset uses a built-in cabinet. Add free FigVERB after FigAMP and load Crunch Room for the take with reverb.
+Download Short Stops and the dry guitar. In FigAMP 3.5.4, click the preset name, choose Import and open Short-Stops.figamp. The preset uses a built-in cabinet. Add free FigVERB after FigAMP and load Crunch Room for the take with reverb.
 
 #### Where can I find Tape Into Glue in FigSTRIP?
 
@@ -2133,11 +2137,11 @@ Yes. In FigGutEQ or FigVERB, choose ACTIVATE FREE and sign in with a free accoun
 
 #### Can a DAW scan start my trial?
 
-Yes, a scan can load a paid plugin. FigAMP 3.5.3 starts when its editor opens or the host prepares it for audio. Check what starts each trial.
+Yes, a scan can load a paid plugin. FigAMP 3.5.4 starts when its editor opens or the host prepares it for audio. Check what starts each trial.
 
 #### How much do Fig plugins cost?
 
-FigAMP, FigTECH EQ, FigOnset EQ and FigMeridian are $49 each. FigSTRIP and FigEcho are $39 each. FigGutEQ and FigVERB are free. Each paid plugin is a one-time purchase in US dollars. If you’ve already bought one, sign in at checkout with your purchase email and pay $39 for FigOnset EQ or FigMeridian. That offer ends January 11, 2027, at 3:40 PM Pacific for FigOnset EQ and 4:20 PM Pacific for FigMeridian. Free downloads alone don’t qualify.
+FigAMP’s sale price is $49 (MSRP $99). FigTECH EQ, FigOnset EQ and FigMeridian are $49 each. FigSTRIP and FigEcho are $39 each. FigGutEQ and FigVERB are free. Each paid plugin is a one-time purchase in US dollars. If you’ve already bought one, sign in at checkout with your purchase email and pay $39 for FigOnset EQ or FigMeridian. That offer ends January 11, 2027, at 3:40 PM Pacific for FigOnset EQ and 4:20 PM Pacific for FigMeridian. Free downloads alone don’t qualify.
 
 #### Is there a subscription, iLok or dongle?
 
@@ -2145,7 +2149,7 @@ No. You buy once and activate by signing in with your Fig Pro Audio account insi
 
 #### Is there a free trial?
 
-Yes. FigAMP, FigSTRIP, FigTECH EQ, FigOnset EQ, FigMeridian and FigEcho each give you 14 days with every feature. FigAMP 3.5.3 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. No sign-in or purchase is needed. When the trial ends, FigAMP, FigSTRIP, FigOnset EQ and FigEcho pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your sessions and settings are kept. FigGutEQ and FigVERB are free with a free account and have no time limit.
+Yes. FigAMP, FigSTRIP, FigTECH EQ, FigOnset EQ, FigMeridian and FigEcho each give you 14 days with every feature. FigAMP 3.5.4 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. No sign-in or purchase is needed. When the trial ends, FigAMP, FigSTRIP, FigOnset EQ and FigEcho pass audio through unprocessed and FigTECH EQ drops out for two seconds every 45 seconds. FigMeridian goes silent until activation. Your sessions and settings are kept. FigGutEQ and FigVERB are free with a free account and have no time limit.
 
 #### What if my trial ended but I already paid?
 
@@ -2175,7 +2179,7 @@ FigVERB 1.2.1 is a free guitar reverb for Mac (Audio Unit and VST3) and Windows 
 
 #### What is a simple, affordable guitar amp simulator plugin for Mac and Windows?
 
-FigAMP is a guitar and bass amp plugin with eight touch-sensitive classic amp voices, native A1 and A2 .nam capture playback (with A2 Full/Lite switching), True Stereo Dual-Amp mode, four studio console preamps, Studio Comp (with Opto 2A), Inductor Wah, Wall Fuzz, 3-mode Overdrive/Boost, Phase 4-Stage, FigChorus, Flanger, delay, four reverbs (Legacy Hall, Studio Room, Vintage Spring, Studio Plate), Stereo Shift doubler, Dual Cabinet & IR Blender, Polyphonic Transpose, MIDI Learn and Practice Studio with guitar loops up to 30 seconds, separate rhythm and live guitar controls, a metronome and a backing-track player. It's AU, VST3 and standalone, $49, with a free 14-day trial.
+FigAMP is a guitar and bass amp plugin with eight touch-sensitive classic amp voices, native A1 and A2 .nam capture playback (with A2 Full/Lite switching), True Stereo Dual-Amp mode, four studio console preamps, Studio Comp (with Opto 2A), Inductor Wah, Wall Fuzz, 3-mode Overdrive/Boost, Phase 4-Stage, FigChorus, Flanger, delay, four reverbs (Legacy Hall, Studio Room, Vintage Spring, Studio Plate), Stereo Shift doubler, Dual Cabinet & IR Blender, Polyphonic Transpose, MIDI Learn and Practice Studio with guitar loops up to 30 seconds, separate rhythm and live guitar controls, a metronome and a backing-track player. Try it free for 14 days in AU, VST3 or standalone format. The sale price is $49 (MSRP $99).
 
 #### Can I use FigAMP for bass guitar?
 
@@ -2195,7 +2199,7 @@ FigSTRIP 1.3.1 puts Preamp, Filters, Dynamics, Color EQ, G EQ and Tape in any or
 
 ## Page: https://figproaudio.com/why.html
 
-FigAMP 3.5.3 · Guitar & Bass
+FigAMP 3.5.4 · Guitar & Bass
 
 ## Why FigAMP?
 
@@ -2205,7 +2209,7 @@ Try free for 14 days
 
 Hear all eight amps
 
-Practice & recording · Amp controls · Tour the rig · Presets & captures · Compare · $49 one-time purchase
+Practice & recording · Amp controls · Tour the rig · Presets & captures · Compare · Sale price $49 · MSRP $99
 
 Practice & recording
 
@@ -2241,7 +2245,7 @@ Press Stop, then Save WAV for a dry, 32-bit float mono recording with the layers
 
 Tap in a tempo or sync the metronome to your DAW. Load a WAV, MP3, AIFF or FLAC file, mark the start and end with Set A and Set B, then turn on Loop A–B. The click and backing track stay out of your guitar recording and offline DAW exports.
 
-Amp response in 3.5.3
+Amp response in 3.5.4
 
 ### Find the point where clean turns to crunch
 
@@ -2259,7 +2263,7 @@ Choose Head Only to keep your knob settings, cabinet, effects and trim as you sw
 
 Both knobs respond over a wider range. Gain pushes the preamp. Master drives the power stage. Watch the VU meter and adjust Output to compare tones at the same level.
 
-Older sessions and saved user presets keep their original response. Choose a factory preset or Matched Rig to hear the new settings.
+Your sessions and presets keep their original amp response. When you reopen a project, FigAMP 3.5.4 reports the saved on or off position of each automated switch to your DAW.
 
 Inside FigAMP
 
@@ -2335,7 +2339,7 @@ Resize the editor from 60% to 150%. Hover for help, hold Shift for fine adjustme
 
 Use the same guitar take and match the output volume. Then try the things you’d do in a real session.
 
-If you’re considering | What to check | In FigAMP 3.5.3
+If you’re considering | What to check | In FigAMP 3.5.4
 
 An all-in-one amp suite | Can you switch between complete rigs and keep a cabinet you like? | Start with Matched Rig, then lock Cab/IR while browsing the 103 factory presets.
 
@@ -2345,11 +2349,13 @@ A free capture player | Can you add pedals, a cabinet and effects to your captur
 
 A separate looper | Can you change the lead sound while your rhythm keeps playing? | Use Keep amp and adjust rhythm and lead levels independently in the plugin or standalone app.
 
-### Try FigAMP 3.5.3
+### Try FigAMP 3.5.4
+
+Sale price
 
 $49
 
-One-time purchase. No subscription or USB dongle.
+MSRP $99 · One-time purchase. No subscription or USB dongle.
 
 Buying FigAMP gives you a license to use it on 2 computers at a time. License terms
 
@@ -2381,7 +2387,7 @@ FigAMP, FigSTRIP, FigTECH EQ, FigOnset EQ, FigMeridian and FigEcho each give you
 
 #### Why did my trial start early or show as expired?
 
-FigAMP 3.5.3 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Downloading the installer alone doesn’t start the clock. If the remaining time looks wrong, check that your computer can save files in your user account. Email support@figproaudio.com with the plugin name and version, your operating system, your DAW and the message you see.
+FigAMP 3.5.4 starts the trial when you first open its editor or your host prepares it to play audio. Other trials can start when a DAW scans the plugin. Downloading the installer alone doesn’t start the clock. If the remaining time looks wrong, check that your computer can save files in your user account. Email support@figproaudio.com with the plugin name and version, your operating system, your DAW and the message you see.
 
 Using FigGutEQ or FigVERB? Click ACTIVATE FREE in the plugin and sign in or create a free account. There’s no time limit.
 
@@ -2391,7 +2397,7 @@ Ready to listen? Import a Steel 50 preset · Find Tape Into Glue · Play the Hor
 
 Get the installers with the Rust in the Machine presets.
 
-FigAMP 3.5.3 · FigMeridian 2.1.2 · FigOnset EQ 1.4.5
+FigAMP 3.5.4 · FigMeridian 2.1.2 · FigOnset EQ 1.4.5
 
 #### Where are my plugins after the update?
 
@@ -2409,7 +2415,7 @@ All eight current Windows installers are unsigned, so Windows may show a warning
 
 Download your installer, then open the matching checksum list below. Each list has one line for Mac and one for Windows.
 
-- FigAMP 3.5.3 · Checksums
+- FigAMP 3.5.4 · Checksums
 
 - FigGutEQ 1.3.1 · Checksums
 
@@ -2433,11 +2439,11 @@ Compare all 64 characters beside the matching filename. Uppercase and lowercase 
 
 #### Mac (FigAMP)
 
-Run the downloaded installer, FigAMP-3.5.3-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. It asks for your Mac password and installs the Audio Unit, VST®3 and standalone app into the standard folders. Then restart your DAW.
+Run the downloaded installer, FigAMP-3.5.4-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. It asks for your Mac password and installs the Audio Unit, VST®3 and standalone app into the standard folders. Then restart your DAW.
 
 #### Windows (FigAMP)
 
-Run the downloaded installer, FigAMP-3.5.3-Windows-Setup.exe. It installs FigAMP.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigAMP, with a Start menu entry and an uninstaller. No separate Microsoft runtime download is needed. Restart your DAW and rescan plugins if it asks.
+Run the downloaded installer, FigAMP-3.5.4-Windows-Setup.exe. It installs FigAMP.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigAMP, with a Start menu entry and an uninstaller. No separate Microsoft runtime download is needed. Restart your DAW and rescan plugins if it asks.
 
 #### Mac (FigGutEQ)
 
@@ -3193,7 +3199,7 @@ Related guides: How to record a clean DI guitar signal · How to dial an amp sim
 
 ## How to get started with FigAMP
 
-By Fig Pro Audio · Version 3.5.3
+By Fig Pro Audio · Version 3.5.4
 
 Record a rhythm and play lead · Hear and download a Steel 50 preset · Already have a .nam file? Choose the right cabinet setting.
 
@@ -3203,7 +3209,9 @@ FigAMP is built so you can pick an amp, press one button and play. This guide wa
 
 Download the free 14-day trial. Run the installer, then restart your DAW and let it rescan plugins if it asks. On a Mac, LUNA and Logic use the Audio Unit version and most other DAWs use VST®3; on Windows it's VST3. The Support page has the details for each system.
 
-Load FigAMP on a track and look for TRIAL with the days remaining. You can use every feature without signing in. FigAMP 3.5.3 starts the trial when you first open its editor or your host prepares it to play audio. Trouble starting the trial?
+Already using FigAMP? Quit your DAW and install 3.5.4 over your current version. Your existing license still works. When you reopen a session, FigAMP reports the saved on or off position of each switch, even if automation sent a value in between.
+
+Load FigAMP on a track and look for TRIAL with the days remaining. You can use every feature without signing in. FigAMP 3.5.4 starts the trial when you first open its editor or your host prepares it to play audio. Trouble starting the trial?
 
 Put FigAMP on a mono audio track with your guitar's DI signal coming in. If you just want to play without a DAW, open the standalone app, choose your audio interface and the input your guitar is plugged into in its audio settings, and on a Mac allow microphone access in System Settings › Privacy & Security › Microphone.
 
@@ -3273,7 +3281,7 @@ FigAMP has eight amps, each with its own faceplate and knobs so you always know 
 
 With Matched Rig on, choosing an amp loads its Classic Tone with a matching cabinet and calibrated level. Use Head Only or hold Option on Mac or Alt on Windows to keep your controls, cabinet and effects. Save edits you want to keep before loading a new rig.
 
-Use Gain for preamp drive and Master for the power amp. Hold Shift for fine adjustments. Older saved sessions and user presets keep the previous response. To hear the changes in 3.5.3, choose a factory preset or use Matched Rig.
+Use Gain for preamp drive and Master for the power amp. Hold Shift for fine adjustments. Your saved sessions and presets keep their original amp response. To start from a calibrated level, select a factory preset or choose Matched Rig.
 
 Want to try an open-standard A1 or A2 neural capture or run two amps in stereo? Click .NAM on the amp bar or DUAL AMP above the amp head. On Chime 30, Black Panel and Hot 20 you can also try opt-in CIRCUIT PRO.
 
@@ -3313,7 +3321,7 @@ Try FigAMP for 14 daysSee the .NAM amp head
 
 #### Capture controls
 
-FigAMP 3.5.3 supports Neural Amp Modeler v0.5.x through v0.7.0 files, including A2 Full and A2 Lite slimmable captures.
+FigAMP 3.5.4 supports Neural Amp Modeler v0.5.x through v0.7.0 files, including A2 Full and A2 Lite slimmable captures.
 
 - Switch A2 tiers live: for slimmable A2 captures, click A2 FULL or A2 LITE (or pick from the tier menu) right on the amp head without reloading. Your tier choice saves with your session, user presets, A/B compare and Undo/Redo.
 

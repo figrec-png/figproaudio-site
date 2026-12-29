@@ -8,11 +8,11 @@
     meridian: "2027-01-11T16:20:00-08:00"
   };
   // The January sale. Moonbase discounts checkout between the same two times.
-  // Pages carry the regular price in [data-price] and the sale wording in [data-sale].
+  // Discounts apply to the selected products only. An unlisted product keeps its checkout price.
   var sale = {
     from: "2027-01-11T00:00:00-08:00",
     until: "2027-01-25T23:59:00-08:00",
-    prices: { "$49": "$12.99", "$39": "$9.99" }
+    prices: { figtecheq: "$12.99", figonseteq: "$12.99", figmeridian: "$12.99", figstrip: "$9.99", figecho: "$9.99" }
   };
 
   // The page name comes from the authored canonical URL. Ignore visitor
@@ -31,8 +31,10 @@
   }
 
   function onSale() { return Date.now() >= Date.parse(sale.from) && Date.now() < Date.parse(sale.until); }
-  function price(regular) { return onSale() && sale.prices[regular] || regular; }
-  // Everyone pays less than $39 during the sale, so the customer offer steps aside.
+  function price(regular, product) {
+    return onSale() && Object.prototype.hasOwnProperty.call(sale.prices, product) ? sale.prices[product] : regular;
+  }
+  // The two January offers on these products beat the customer price.
   function active(key) { return !onSale() && Date.now() < Date.parse(offers[key]); }
   function deadline(key) {
     return new Date(key === "sale" ? sale.until : offers[key]).toLocaleString("en-US", {
@@ -43,7 +45,10 @@
   function updatePrices(root) {
     root.querySelectorAll("[data-price]").forEach(function (el) {
       if (!el.dataset.price) el.dataset.price = el.textContent;
-      var amount = price(el.dataset.price);
+      // Older saved assistant cards carry the product ID on the card.
+      var card = el.closest("[data-product]");
+      var products = el.dataset.priceFor || (card && card.dataset.product) || "";
+      var amount = price(el.dataset.price, products.split(" ")[0]);
       if (el.textContent !== amount) el.textContent = amount;
     });
   }
@@ -59,7 +64,8 @@
       if (item["@type"] === "SoftwareApplication" && item.offers && item.offers.priceCurrency === "USD") {
         var offer = item.offers, regular = "$" + offer.price;
         schemas.push(function () {
-          var amount = price(regular).slice(1);
+          var product = item.name.toLowerCase().replace(/[^a-z0-9]/g, "");
+          var amount = price(regular, product).slice(1);
           if (offer.price === amount) return;
           offer.price = amount;
           script.textContent = JSON.stringify(data);
