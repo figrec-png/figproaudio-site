@@ -58,11 +58,11 @@
       formats: "AU and VST3 for macOS 12 or later on Apple silicon or Intel. VST3 on Windows x64."
     },
     figmeridian: {
-      name: "FigMeridian", role: "Two-layer synthesizer", page: "figmeridian.html", img: "img/figmeridian-tine-heritage-2.1.1.png",
+      name: "FigMeridian", role: "Two-layer synthesizer", page: "figmeridian.html", img: "img/figmeridian-tine-heritage-2.1.2.png",
       price: 49, offer: "meridian", mac: true, win: true,
-      line: "FigMeridian 2.1.1 opens in Heritage. Search for Tine Piano or Vintage Poly in Terra to find the ten keyboard sounds. Play the 16 pads in Pulse Grid, preview 374 sounds in Terra or open Classic to edit both layers. In Terra, choose Return to restore your edits or Keep to use the new sound. Switching views also keeps it.",
-      install: { mac: "open the signed and notarized FigMeridian-2.1.1-Mac.pkg installer. Choose AU, VST3 or standalone under Customize.",
-        win: "use the FigMeridian-2.1.1-Windows-Setup.exe x64 VST3 and standalone installer. It is unsigned and Windows may show a SmartScreen warning." },
+      line: "FigMeridian 2.1.2 opens in Heritage. Closing the editor cancels a pending Labs conversion and keeps your sound. Search for Tine Piano or Vintage Poly in Terra to find the ten keyboard sounds. Play the 16 pads in Pulse Grid, preview 374 sounds in Terra or open Classic to edit both layers. In Terra, choose Return to restore your edits or Keep to use the new sound. Switching views also keeps it.",
+      install: { mac: "open the signed and notarized FigMeridian-2.1.2-Mac.pkg installer. Choose AU, VST3 or standalone under Customize.",
+        win: "use the FigMeridian-2.1.2-Windows-Setup.exe x64 VST3 and standalone installer. It is unsigned and Windows may show a SmartScreen warning." },
       activate: "click TRIAL or ACTIVATE at the top of FigMeridian",
       formats: "AU, VST3 and standalone for macOS 11 or later on Apple silicon or Intel. VST3 and standalone on Windows x64."
     },
@@ -173,7 +173,7 @@
       cards: function (p) { return pageProduct || state.product ? [] : ["figamp", "figstrip", "figtecheq", "figonseteq", "figmeridian", "figecho"]; } },
     { id: "meridian-updates", label: "FigMeridian updates",
       keys: ["figmeridian update", "meridian upgrades", "meridian updates", "meridian 1 x", "meridian 2 0", "meridian 2 x", "meridian purchase include", "include version 1 0", "meridian 0 4 purchase"],
-      answer: function () { return "Existing FigMeridian licenses work with 2.1.1. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge."; } },
+      answer: function () { return "Existing FigMeridian licenses work with 2.1.2. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge."; } },
     { id: "price", label: "Prices",
       keys: ["price", "cost", "how much", "buy", "purchase", "sale", "discount", "pay", "checkout", "cheap", "\\$"],
       answer: function () { return "Every paid plugin is a one-time purchase, not a subscription:\n" + ORDER.map(function (id) { var p = P[id]; return "• " + p.name + ": " + priceText(p); }).join("\n") +
@@ -208,7 +208,7 @@
     { id: "rust-in-the-machine", label: "Find the Rust in the Machine presets",
       keys: ["rust in the machine", "rust machine", "song presets", "rust presets", "full bore", "wire rhythm", "pulse kick", "rust piston"],
       answer: function () {
-        return 'All 12 Rust in the Machine presets are built in.<br><a href="' + url("/#rust-in-the-machine") + '">FigAMP 3.5.3</a> · Choose the song in the drawer for Rust Machine Rhythm, Bends and Original.<br><a href="' + url("/figmeridian.html#rust-in-the-machine") + '">FigMeridian 2.1.1</a> · Search for the song in Terra for Rust Machine Bass, Brass, Stack and Kiln.<br><a href="' + url("/figonseteq.html#rust-in-the-machine") + '">FigOnset EQ 1.4.5</a> · Open Factory → Rust in the Machine for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Lower your monitors before using Match song levels.';
+        return 'All 12 Rust in the Machine presets are built in.<br><a href="' + url("/#rust-in-the-machine") + '">FigAMP 3.5.3</a> · Choose the song in the drawer for Rust Machine Rhythm, Bends and Original.<br><a href="' + url("/figmeridian.html#rust-in-the-machine") + '">FigMeridian 2.1.2</a> · Search for the song in Terra for Rust Machine Bass, Brass, Stack and Kiln.<br><a href="' + url("/figonseteq.html#rust-in-the-machine") + '">FigOnset EQ 1.4.5</a> · Open Factory → Rust in the Machine for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Lower your monitors before using Match song levels.';
       } },
     { id: "short-stops", label: "Get the Steel 50 Short Stops preset",
       keys: ["short stops", "short-stops", "steel 50 preset", "steel 50 settings", "download the steel 50", "import the steel 50", "dry guitar file"],

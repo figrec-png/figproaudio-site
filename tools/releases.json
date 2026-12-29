@@ -167,7 +167,7 @@
   },
   "figmeridian": {
     "name": "FigMeridian",
-    "version": "2.1.1",
+    "version": "2.1.2",
     "presets": 374,
     "macOS": "11+",
     "windows": "x64",
@@ -193,11 +193,11 @@
       "priceUSD": 12.99
     },
     "includedUpdates": "1.0 and all 1.x updates at no extra charge",
-    "verified": "2026-12-27",
+    "verified": "2026-12-28",
     "source": "https://figproaudio.com/figmeridian.html",
     "support": "https://figproaudio.com/support.html",
     "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figmeridian",
-    "checksums": "/downloads/figmeridian-2.1.1/SHA256SUMS.txt"
+    "checksums": "/downloads/figmeridian-2.1.2/SHA256SUMS.txt"
   },
   "figecho": {
     "name": "FigEcho",

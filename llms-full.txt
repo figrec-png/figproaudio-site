@@ -9,7 +9,7 @@
 - [FigSTRIP](https://figproaudio.com/figstrip.html) 1.3.1 is a channel strip for tracks and buses. Drag the Preamp, Filters, Dynamics, Color EQ, G EQ and Tape into any order. Use parallel compression, an external sidechain, 25 ms release, a gate or expander, Width, linear-phase Bass Mono, Auto Gain, Mix and a linked final sample limiter. Choose 2× or 4× oversampling or Zero Latency for tracking. There are 100 searchable factory presets, including 48 additions. AU on Mac, VST3 and standalone on Mac and Windows. [Try every feature free for 14 days](https://aldana-consulting-llc.moonbase.sh/download/figstrip) without signing in. The trial starts on first load, including a DAW scan. [Buy FigSTRIP](https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&utm_medium=reference&utm_campaign=figstrip_site&utm_content=llms_catalog) for $39. [Take the blind test](https://figproaudio.com/figstrip.html#listen-chords) on three guitar performances and a drum loop. Each round shuffles two level-matched FigSTRIP versions and one bypass.
 - [Free SSL UC1 user map](https://figproaudio.com/figstrip.html#uc1) for version 1.3.0 of FigSTRIP in SSL 360° Link. The beta covers 42 controls in Channel mode with stereo linking. The Mac VST3 assignments were tested. Link import, Windows and UC1 hardware operation remain unverified.
 - [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modeled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Each unit has optional BODY, DIP and PRESENCE bands and high-pass and low-pass filters. The analog panel includes a response display, INPUT, compensated DRIVE, MIX, WIDTH, pair variance, optional hum and noise, and up to 8x oversampling with separate offline settings. MATCH measures three seconds of active audio and holds the trim. Hold MID or SIDE to monitor in stereo. There are 150 searchable presets in 13 categories, including 30 Quick Fixes, plus A/B, copy and paste. Audio Unit, VST3, CLAP and standalone on macOS 12 or later (Apple silicon or Intel). VST3, CLAP and standalone on Windows 10 or 11 x64. Version 1.3.1. Price $49. Buy at https://aldana-consulting-llc.moonbase.sh/buy/figtecheq?utm_source=figproaudio&utm_medium=reference&utm_campaign=figtecheq_site&utm_content=llms_catalog. Download the trial at https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
-- [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 374 factory presets, including 187 industrial sounds and the 100-preset Horizon expansion (50 dark industrial, 50 melodic), plus a 16-step sequencer and an arpeggiator. [Switch between four views](https://figproaudio.com/figmeridian.html#views) to explore Heritage, Pulse Grid, Terra and Classic. [Hear two Horizon presets](https://figproaudio.com/figmeridian.html#horizon) or [compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 2.1.1 includes five Tine Piano and five Vintage Poly presets. [Compare Stage 73, Amber Brass and Dusk Strings](https://figproaudio.com/figmeridian.html#keyboards) on the same performance. The library also includes [four Rust in the Machine sounds](https://figproaudio.com/figmeridian.html#rust-in-the-machine) in Terra. Search for Rust Machine Bass, Rust Machine Brass, Rust Machine Stack or Rust Machine Kiln. [Download FigMeridian](https://aldana-consulting-llc.moonbase.sh/download/figmeridian). It runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. After the trial, FigMeridian goes silent until activation. Existing FigMeridian licenses work with 2.1.1. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge. $49 one-time. Previous paid Fig Pro Audio customers can sign in at checkout with their purchase email and pay $39 until January 11, 2027 at 4:20 PM Pacific. Free downloads alone do not qualify. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
+- [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 374 factory presets, including 187 industrial sounds and the 100-preset Horizon expansion (50 dark industrial, 50 melodic), plus a 16-step sequencer and an arpeggiator. [Switch between four views](https://figproaudio.com/figmeridian.html#views) to explore Heritage, Pulse Grid, Terra and Classic. [Hear two Horizon presets](https://figproaudio.com/figmeridian.html#horizon) or [compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 2.1.2 includes five Tine Piano and five Vintage Poly presets. [Compare Stage 73, Amber Brass and Dusk Strings](https://figproaudio.com/figmeridian.html#keyboards) on the same performance. The library also includes [four Rust in the Machine sounds](https://figproaudio.com/figmeridian.html#rust-in-the-machine) in Terra. Search for Rust Machine Bass, Rust Machine Brass, Rust Machine Stack or Rust Machine Kiln. [Download FigMeridian](https://aldana-consulting-llc.moonbase.sh/download/figmeridian). It runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. After the trial, FigMeridian goes silent until activation. Existing FigMeridian licenses work with 2.1.2. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge. $49 one-time. Previous paid Fig Pro Audio customers can sign in at checkout with their purchase email and pay $39 until January 11, 2027 at 4:20 PM Pacific. Free downloads alone do not qualify. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
 - [FigOnset EQ](https://figproaudio.com/figonseteq.html) separates Attack and Body for independent EQ and dynamics. In version 1.4.5, the Onset Engine has Solo Attack and Solo Body controls. Gold A shapes the initial hit and blue B shapes the sound that rings out. Look for FigOnset EQ under Fig Pro Audio. Updating from 1.4.3 or earlier? Save your settings as a user preset before installing. Then add FigOnset EQ again in those projects and load the preset. If you already use 1.4.4, you can update in place. It includes [Rust in the Machine EQ presets](https://figproaudio.com/figonseteq.html#rust-in-the-machine) for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Choose EQ only for 0 dB output trim or Match song levels for the original trims. [Download FigOnset EQ](https://figproaudio.com/download/figonseteq/) for 125 factory presets in 13 categories plus Init, Natural and Linear phase modes, Auto Gain and Band Solo. Includes a 14-day trial and a perpetual license with purchase. $49 one-time. Previous paid Fig Pro Audio customers can sign in at checkout with their purchase email and pay $39 until January 11, 2027 at 3:40 PM Pacific. Free downloads alone do not qualify. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figonseteq/).
 - [FigEcho](https://figproaudio.com/figecho.html) 2.1.3 is a stereo tape echo with 72 factory presets, tap tempo, DAW sync, ping-pong delay, flutter, ducking and loop hold. [Compare three echoes synced to Night Tide at 64 BPM](https://figproaudio.com/figecho.html#listen) or [set up an insert or send](https://figproaudio.com/guides/getting-started-with-figecho/). $39 USD one-time with a 14-day trial from first load. [Download FigEcho](https://aldana-consulting-llc.moonbase.sh/download/figecho) for macOS 11 or later on Apple silicon or Intel (AU, VST3, standalone) or Windows x64 (VST3, standalone). The Mac installer is signed and notarized. The Windows installer is unsigned.
 - [FigVERB](https://figproaudio.com/figverb.html) is a free guitar reverb for macOS 11 or later (Audio Unit and VST3, Apple silicon or Intel) and Windows (64-bit VST3). Version 1.2.1 has 48 presets across Hall, Plate, Room, Chamber and Ambience. Shape controls Stereo In, Width, Early, High Cut and ducking Release. The Tail graph adjusts Decay and Tone. Use Pre-Delay, Size, wet Low Cut, Mod, Duck, Mix, Output and Bypass. Mix Lock keeps your blend while browsing. Zero added latency, mono or stereo input, 44.1 to 192 kHz. Activate with a free account. [Hear Night Tide through all 48 presets](https://figproaudio.com/figverb.html#presets) or [download the plugin](https://aldana-consulting-llc.moonbase.sh/download/figverb).
@@ -539,7 +539,7 @@ Use the Onset Engine to bring out the pick without brightening the chord. Tame t
 
 Hear FigOnset EQ · $49
 
-Version 2.1.1 · Two-layer synthesizer
+Version 2.1.2 · Two-layer synthesizer
 
 ### FigMeridian
 
@@ -1873,7 +1873,7 @@ Try every feature for 14 days from first load, which can happen during a DAW sca
 
 ## One phrase. Three sounds.
 
-FigMeridian 2.1.1 includes 374 presets, with five Tine Piano and five Vintage Poly sounds.
+FigMeridian 2.1.2 includes 374 presets, with five Tine Piano and five Vintage Poly sounds.
 
 Switch sounds as the phrase plays to keep your place.
 
@@ -1913,7 +1913,7 @@ Buying FigMeridian gives you a license to use it on 2 computers at a time. Licen
 
 macOS 11+ · AU, VST®3, standalone Windows x64 · VST3, standalone · Unsigned installer
 
-Rust in the Machine presets · First session guide · 2.1.1 requirements
+Rust in the Machine presets · First session guide · 2.1.2 requirements
 
 Song collection · 4 synth presets
 
@@ -1933,7 +1933,7 @@ See the four sounds in Terra
 
 Choose Return to restore your edits. If your DAW lists only 260 programs, use the browser inside FigMeridian to find all 374 sounds.
 
-Download FigMeridian 2.1.1
+Download FigMeridian 2.1.2
 
 More from the song · FigAMP · FigOnset EQ
 
@@ -1993,7 +1993,7 @@ Play your first chords
 
 $49
 
-One-time purchase. Your existing FigMeridian license works with 2.1.1. Update terms
+One-time purchase. Your existing FigMeridian license works with 2.1.2. Update terms
 
 Buying FigMeridian gives you a license to use it on 2 computers at a time. License terms
 
@@ -2006,6 +2006,8 @@ Download the free 14-day trial
 No sign-in. The 14-day trial starts on first load, which can include a DAW scan.
 
 macOS 11+ · AU, VST3, standalone Windows x64 · VST3, standalone · Unsigned installer
+
+New in 2.1.2 · If you close the editor while Labs is asking to convert a sound, the prompt closes and your sound stays as it was. Your 374 presets and saved projects still work.
 
 Installer checksums and release notes
 
@@ -2073,7 +2075,7 @@ Yes. In FigMeridian, open Browse / Save in Heritage view and select Horizon. Try
 
 #### How do I load the Rust in the Machine presets?
 
-All 12 presets come with the plugins. In FigAMP 3.5.3, choose Rust in the Machine in the preset drawer for three guitar tones. In FigMeridian 2.1.1, search for the song in Terra to find four synth sounds. In FigOnset EQ 1.4.5, open Factory → Rust in the Machine for five track settings. Lower your monitors before choosing Match song levels in FigAMP or FigOnset EQ.
+All 12 presets come with the plugins. In FigAMP 3.5.3, choose Rust in the Machine in the preset drawer for three guitar tones. In FigMeridian 2.1.2, search for the song in Terra to find four synth sounds. In FigOnset EQ 1.4.5, open Factory → Rust in the Machine for five track settings. Lower your monitors before choosing Match song levels in FigAMP or FigOnset EQ.
 
 #### How do I import the Steel 50 Short Stops preset into FigAMP?
 
@@ -2155,7 +2157,7 @@ Each paid license covers 2 of your own computers at a time, Mac or Windows. The 
 
 #### Which updates are included with FigMeridian?
 
-Existing FigMeridian licenses work with 2.1.1. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge.
+Existing FigMeridian licenses work with 2.1.2. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge.
 
 #### Do you give refunds?
 
@@ -2389,7 +2391,7 @@ Ready to listen? Import a Steel 50 preset · Find Tape Into Glue · Play the Hor
 
 Get the installers with the Rust in the Machine presets.
 
-FigAMP 3.5.3 · FigMeridian 2.1.1 · FigOnset EQ 1.4.5
+FigAMP 3.5.3 · FigMeridian 2.1.2 · FigOnset EQ 1.4.5
 
 #### Where are my plugins after the update?
 
@@ -2419,7 +2421,7 @@ Download your installer, then open the matching checksum list below. Each list h
 
 - FigOnset EQ 1.4.5 · Checksums
 
-- FigMeridian 2.1.1 · Checksums
+- FigMeridian 2.1.2 · Checksums
 
 - FigEcho 2.1.3 · Checksums
 
@@ -2479,11 +2481,11 @@ If you’ve already bought a paid Fig Pro Audio plugin, sign in at checkout with
 
 #### Mac (FigMeridian)
 
-Quit your DAW and open FigMeridian-2.1.1-Mac.pkg. The signed and notarized package installs AU, VST3 and the standalone instrument on Apple silicon or Intel Macs running macOS 11 or later. Choose Customize to select formats.
+Quit your DAW and open FigMeridian-2.1.2-Mac.pkg. The signed and notarized package installs AU, VST3 and the standalone instrument on Apple silicon or Intel Macs running macOS 11 or later. Choose Customize to select formats.
 
 #### Windows (FigMeridian)
 
-FigMeridian-2.1.1-Windows-Setup.exe is unsigned. Windows may display a SmartScreen warning. The installer includes VST3 and the standalone synth for Windows x64. If you’re unsure about a warning, contact support before continuing.
+FigMeridian-2.1.2-Windows-Setup.exe is unsigned. Windows may display a SmartScreen warning. The installer includes VST3 and the standalone synth for Windows x64. If you’re unsure about a warning, contact support before continuing.
 
 #### How do I get FigMeridian for $39?
 
@@ -2763,7 +2765,7 @@ Nothing in these terms takes away your consumer rights where you live, including
 
 ### Updates and support
 
-Updates within the major version you bought are included at no cost. The original FigMeridian offer includes version 1.0 and all 1.x updates at no extra charge. Existing FigMeridian licenses also work with version 2.1.1. Download updates with the same account. Support is by email at support@figproaudio.com.
+Updates within the major version you bought are included at no cost. The original FigMeridian offer includes version 1.0 and all 1.x updates at no extra charge. Existing FigMeridian licenses also work with version 2.1.2. Download updates with the same account. Support is by email at support@figproaudio.com.
 
 ### Your account and privacy
 
@@ -3949,7 +3951,7 @@ FigOnset EQ · FigMeridian · Guitar EQ frequency chart · All guides
 
 ## Get started with FigMeridian
 
-Fig Pro Audio · Version 2.1.1
+Fig Pro Audio · Version 2.1.2
 
 Start with a four-note chord. FigMeridian can turn it into an arpeggio, a pad or a beat. You can hear eight heavy industrial arpeggios before you install.
 
@@ -3965,7 +3967,7 @@ Choose Browse / Save, then Horizon and Arp Copper Coil. Close the browser and ho
 
 To compare a change, start in Compare 1 and choose Copy 1 to 2. Select 2, turn Cutoff back up and switch between 1 and 2 while playing. Use Undo or Redo to step through edits.
 
-### Play the new keyboard sounds
+### Play the keyboard sounds
 
 In Terra, open Library and search for Tine Piano. Choose Stage 73 for a warm electric piano. Play a note softly, then strike it harder to hear the extra bite. Choose Keep and open Heritage. Raise Hammer for a brighter attack or Pickup for more growl.
 
