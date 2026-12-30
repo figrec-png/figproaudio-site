@@ -75,7 +75,7 @@
   },
   "figstrip": {
     "name": "FigSTRIP",
-    "version": "1.3.1",
+    "version": "1.3.2",
     "presets": 100,
     "macOS": "11+",
     "windows": "10/11 x64",
@@ -95,11 +95,11 @@
       "until": "2027-01-25T23:59:00-08:00",
       "priceUSD": 9.99
     },
-    "verified": "2026-12-27",
+    "verified": "2026-12-30",
     "source": "https://figproaudio.com/figstrip.html",
     "support": "https://figproaudio.com/support.html",
     "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figstrip",
-    "checksums": "/downloads/figstrip-1.3.1/SHA256SUMS.txt"
+    "checksums": "/downloads/figstrip-1.3.2/SHA256SUMS.txt"
   },
   "figtecheq": {
     "name": "FigTECH EQ",

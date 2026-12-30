@@ -13,7 +13,7 @@
 <meta property="og:title" content="How to Use FigSTRIP on Tracks and Buses | Fig Pro Audio">
 <meta property="og:description" content="Set up FigSTRIP on a track or bus. Find a preset, set compressor release, center the bass and control output peaks. Hear the settings on guitar and drums.">
 <meta property="og:url" content="https://figproaudio.com/guides/getting-started-with-figstrip/">
-<meta property="og:image" content="https://figproaudio.com/img/figstrip-channel-1.3.1.png">
+<meta property="og:image" content="https://figproaudio.com/img/figstrip-channel-1.3.2.png">
 <style>
 /* Guide-page extras, prefixed .fpa- so nothing else on the site shifts. */
 .fpa-guide .fpa-byline { margin: 0 0 28px; }
@@ -36,9 +36,9 @@
    "description": "Set up FigSTRIP on a track or bus. Find a preset, set compressor release, center the bass and control output peaks. Hear the settings on guitar and drums.",
    "url": "https://figproaudio.com/guides/getting-started-with-figstrip/",
    "mainEntityOfPage": "https://figproaudio.com/guides/getting-started-with-figstrip/",
-   "image": "https://figproaudio.com/img/figstrip-channel-1.3.1.png",
+   "image": "https://figproaudio.com/img/figstrip-channel-1.3.2.png",
    "datePublished": "2026-10-27",
-   "dateModified": "2026-12-24",
+   "dateModified": "2026-12-30",
    "author": {
     "@id": "https://figproaudio.com/#org"
    },
@@ -127,10 +127,10 @@
 <main id="main" tabindex="-1" class="wrap page">
 <article class="fpa-guide">
 <h1>How to use FigSTRIP on tracks and buses</h1>
-<p class="fpa-byline">By Fig Pro Audio · Version 1.3.1</p>
+<p class="fpa-byline">By Fig Pro Audio · Version 1.3.2</p>
 <p>Start with a track you know well. Use one of the 100 presets to get close, then listen in the mix as you adjust the filters, compression, EQ and tape. Try the <a href="/figstrip.html#listen-chords">blind guitar listening test</a> to find a starting sound, or <a href="/figstrip.html#presets">compare six named guitar presets</a>.</p>
 <h2>Install it and pick Channel or Bus</h2>
-<p>Download the <a href="https://aldana-consulting-llc.moonbase.sh/download/figstrip">free 14-day trial</a>. Run the installer and restart your DAW.</p>
+<p>Download the <a href="https://aldana-consulting-llc.moonbase.sh/download/figstrip">free 14-day trial</a>. Close your DAW, run the installer and reopen your DAW. Look for <strong>FigSTRIP</strong> under <strong>Fig Pro Audio</strong>. <a href="#updating">Updating an existing session?</a></p>
 <p>Load FigSTRIP on a track and look for <strong>TRIAL</strong> with the days remaining. You can use every feature without signing in. The 14 days start when FigSTRIP first loads, which can happen during a DAW scan. <a href="/support.html#trials">Trouble starting the trial?</a></p>
 <p>Choose a mode for the job.</p>
 <ul>
@@ -143,7 +143,7 @@
 <p>Open <strong>PRESETS</strong> and choose <strong>ALL MODES</strong> to see all 100 sounds. Search for an instrument or a problem such as “snare bleed”. Click to audition. Double-click or press Return to keep the sound and close the browser.</p>
 <p>Following the drum lesson? <a href="/guides/tape-before-or-after-compression/#settings">Find Tape Into Glue and download the drum loop</a>. The lesson changes the tape and bus compressor settings after loading the preset.</p>
 <p>A preset can change the whole strip, including the section order. Save your current settings in A/B first or use Undo to go back. To check your mix in mono without changing your settings, hold <strong>MONO</strong>.</p>
-<h3 id="new-presets" style="scroll-margin-top:88px">48 new presets by instrument and task</h3>
+<h3 id="new-presets" style="scroll-margin-top:88px">The NEW 48 presets by instrument and task</h3>
 <p>Choose <strong>NEW 48</strong> to see the additions across both modes. The first 52 factory sounds keep their places. Adjust the threshold on your own material.</p>
 <details>
 <summary style="cursor:pointer;padding:8px 0"><strong>Vocal · Channel mode</strong> (7)</summary>
@@ -318,7 +318,7 @@
 <p>For recording, choose <strong>Zero Latency</strong> in the gear menu. This disables oversampling, uses minimum-phase bass filtering and catches sample peaks without lookahead.</p>
 <h2 id="uc1" style="scroll-margin-top:88px">Set up FigSTRIP with an SSL UC1</h2>
 <p><a href="/downloads/FigSTRIP-UC1-1.3.0-beta1.zip" download>Download the free UC1 map (ZIP)</a> · <a href="/downloads/FigSTRIP-UC1-Guide.pdf">View all 42 assignments (PDF)</a></p>
-<p>We tested this beta with version 1.3.1 of the FigSTRIP VST®3 in the channel version of SSL 360° Link. It covers Channel mode with stereo linking. The separate Link Bus Compressor, independent right-channel controls and gain-reduction meter assignments are outside this map.</p>
+<p>Use the FigSTRIP VST®3 with the channel version of SSL 360° Link. This beta map covers Channel mode with stereo linking. The separate Link Bus Compressor, independent right-channel controls and gain-reduction meter assignments are outside this map.</p>
 <ol>
 <li>Install the FigSTRIP VST3, SSL 360° and SSL 360° Link. In a new DAW session, insert Link, scan for VST3 plug-ins, then load FigSTRIP inside Link. Scanning can start the trial. Save the session and quit your DAW.</li>
 <li>Unzip the download. Find the existing Link maps folder on your computer. Back up any existing <code>FigSTRIP.user</code> somewhere else. Copy just the new <code>FigSTRIP.user</code> into that folder.</li>
@@ -328,9 +328,11 @@
 <p style="overflow-wrap:anywhere"><strong>Windows</strong> · Paste <code>%APPDATA%\SSLPlugins\SSL360Link</code> into File Explorer.</p>
 <p>Quick Access 1 and 2 switch the high-pass and low-pass filters on. Use 3 for the compressor, 4 for the gate, 5 for automatic release and 6 for an external key. Output Trim controls dry/wet mix. Use the fader for volume.</p>
 <p>If the map does not load, check <a href="https://support.solidstatelogic.com/hc/en-gb/articles/25769600597533-Where-Are-My-360-Link-Factory-User-Presets-Stored">SSL’s folder instructions</a> and use the PDF to assign controls manually in <a href="https://support.solidstatelogic.com/hc/en-gb/articles/17183407536285-SSL-360-Link-User-Guide">Configure Link</a>. To undo the installation, quit the DAW, remove the map and restore your backup.</p>
-<p>Fig Pro Audio checked each assignment against the Mac FigSTRIP VST3. Link import, Windows operation and hardware response still need verification. This independent map is free. It isn't affiliated with or endorsed by Solid State Logic. FigSTRIP and SSL software are separate.</p>
+<p>All 42 assignments match the control names, IDs and positions in the Mac VST3 for FigSTRIP 1.3.2 on Apple silicon and Intel. Link import, Windows operation and hardware response still need verification. This independent map is free. It isn't affiliated with or endorsed by Solid State Logic. FigSTRIP and SSL software are separate.</p>
 <h2 id="updating" style="scroll-margin-top:88px">Updating from an earlier version</h2>
-<p>Run the new installer and restart your DAW. Updating keeps the original trial start date. If you open an older session, listen to any automated Channel release and recheck the Bus release setting. The Channel range now starts at 25 ms, and two faster choices have shifted the older Bus positions.</p>
+<p>Save your project and quit your DAW and the standalone app. <a href="https://aldana-consulting-llc.moonbase.sh/download/figstrip">Download FigSTRIP 1.3.2</a>, run the installer for your computer and reopen your project. Your license, saved presets and original trial start date carry over.</p>
+<p>Version 1.3.2 keeps the same sound, automation and 100 factory presets as 1.3.1. Closing the preset browser now cancels a pending deletion. If the list changes before you confirm, only the preset you selected can be deleted. <a href="/figstrip.html#whats-new">See the release notes and installer checksums.</a></p>
+<p><strong>Opening a session saved before 1.3?</strong> Listen to any automated Channel release and recheck the Bus release setting. In 1.3, the Channel range changed to start at 25 ms and two faster choices shifted the older Bus positions.</p>
 <h2>Activate your license</h2>
 <p>After the free 14-day trial, unlicensed instances pass audio through unprocessed. To keep using the strip, <a href="https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&amp;utm_medium=guide&amp;utm_campaign=figstrip_site&amp;utm_content=getting_started_with_figstrip_lesson">buy FigSTRIP</a>, open the gear menu and activate your license. Sign in with the account you used to buy FigSTRIP. You can keep the same installation. The <a href="/terms.html#license">perpetual license</a> covers 2 of your own computers.</p>
 <p class="fpa-related"><strong>Related guides:</strong> <a href="/guides/amp-sim-tone-for-the-mix/">How to dial an amp sim for the mix, not for solo</a> · <a href="/guides/record-bass-di-and-amp-at-home/">How to record bass DI plus amp tone at home</a> · <a href="/guides/getting-started-with-figverb/">How to get started with FigVERB</a></p>
@@ -344,7 +346,7 @@
 <div class="wrap" style="margin-top:12px">Other companies' names identify equipment, sounds or compatible products. Those companies don't sponsor or endorse Fig Pro Audio. VST is a registered trademark of Steinberg Media Technologies GmbH.</div>
 </footer>
 <script src="/store.js?v=cb3d387fc4" defer></script>
-<script src="/chat.js?v=9faca4ba0d" defer></script>
+<script src="/chat.js?v=58b76fcced" defer></script>
 <script src="/nav.js?v=72797b22a6" defer></script>
 </body>
 </html>

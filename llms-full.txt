@@ -6,8 +6,8 @@
 
 - [FigAMP](https://figproaudio.com/) is a guitar and bass amp simulator for Mac and Windows. Version 3.5.4 restores exact on/off switch values when you reopen a session. You can [record a rhythm and play lead through a different amp](https://figproaudio.com/guides/getting-started-with-figamp/#practice). Stop ends the take on press. Play loop repeats it. Stop & loop does both in one press. Matched Rig loads calibrated amp levels. Existing sessions retain their gain response. The 103 factory presets include [three Rust in the Machine tones](https://figproaudio.com/#rust-in-the-machine) including Rust Machine Rhythm, Rust Machine Bends and Rust Machine Original. FigAMP also includes [Black Panel Vibroverb](https://figproaudio.com/#new35) with an independent spring tank, adjustable tremolo speed and intensity, and a switchable FET input. It includes A1 & A2 .nam Neural Amp Modeler v0.5.x–v0.7.0 capture playback (A2 Full & A2 Lite slimmable tiers via the A2 fast path, WaveNet, LSTM, ConvNet, Linear and Sequential) on a boutique alligator-tolex tube .NAM head with faceplate capture readout, True Stereo Dual-Amp mode with phase-coherent Clean DI blend, opt-in Circuit Pro stage-by-stage tube topologies (on Chime 30, Black Panel and Hot 20, plus full circuit modeling on Brit 45), Practice Studio (guitar loops up to 30 seconds, independent live and rhythm levels, Re-amp DI and dry WAV export, DAW-synced metronome and WAV/AIFF/MP3/FLAC backing-track player), Global Polyphonic Transpose (±12 semitones, zero extra latency at 0 st), MIDI Learn & Program Change, 3-mode Overdrive/Boost, Inductor Wah/Auto-Wah, Dual Cabinet & IR Blender with phase alignment and Low/High Cut filters, four reverbs (Legacy Hall, Studio Room, Vintage Spring, Studio Plate), Input Auto-Calibrate, global section locks, 103 factory presets, favorites, A/B comparison, undo and redo, a chromatic tuner with mute, and .figamp preset sharing with optional embedded cabinet IRs. The eight amps are Singer, Brit 45, Chime 30, Black Panel, Hot 20, Liquid 100, Cali V and Steel 50. Each has a Classic Tone button. Choose from 18 guitar cabinets, two bass cabinets or custom WAV/AIFF impulse responses. Bass Mode and DI Blend let you mix in the original bass. Other features include Black Panel tremolo, five mic positions on the matched Liquid 100 cabinet, four console preamps, Studio Comp with Opto 2A, Wall Fuzz, Phase 4-Stage, graphic EQ, FigChorus, Flanger, Stereo Shift and tempo-synced delay. AU on Mac, VST3 and standalone on both platforms. Sale price $49 (MSRP $99). [Buy FigAMP](https://aldana-consulting-llc.moonbase.sh/buy/figamp?utm_source=figproaudio&utm_medium=reference&utm_campaign=figamp_site&utm_content=llms_catalog) or [download the 14-day trial](https://aldana-consulting-llc.moonbase.sh/download/figamp).
 - [FigGutEQ](https://figproaudio.com/figguteq.html): the guitar-only EQ, built to sit next to FigAMP. Eight bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut) with frequency and note readouts; Pick Attack (boost or cut only on the pick transient); Tuning Lock (marks open strings and moves the low end with the tuning, Standard E down to 8-string F#); resizable Precision editor with individual IN and OUT traces, spectrum Hold and note and level readouts; zero latency with optional 2x/4x oversampling; STEREO/MONO switch with L/R meters; 18 presets, each in a PRE AMP and a POST AMP version. Version 1.3.1. Price: free, activated once with a free account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figguteq.
-- [FigSTRIP](https://figproaudio.com/figstrip.html) 1.3.1 is a channel strip for tracks and buses. Drag the Preamp, Filters, Dynamics, Color EQ, G EQ and Tape into any order. Use parallel compression, an external sidechain, 25 ms release, a gate or expander, Width, linear-phase Bass Mono, Auto Gain, Mix and a linked final sample limiter. Choose 2× or 4× oversampling or Zero Latency for tracking. There are 100 searchable factory presets, including 48 additions. AU on Mac, VST3 and standalone on Mac and Windows. [Try every feature free for 14 days](https://aldana-consulting-llc.moonbase.sh/download/figstrip) without signing in. The trial starts on first load, including a DAW scan. [Buy FigSTRIP](https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&utm_medium=reference&utm_campaign=figstrip_site&utm_content=llms_catalog) for $39. [Take the blind test](https://figproaudio.com/figstrip.html#listen-chords) on three guitar performances and a drum loop. Each round shuffles two level-matched FigSTRIP versions and one bypass.
-- [Free SSL UC1 user map](https://figproaudio.com/figstrip.html#uc1) for version 1.3.0 of FigSTRIP in SSL 360° Link. The beta covers 42 controls in Channel mode with stereo linking. The Mac VST3 assignments were tested. Link import, Windows and UC1 hardware operation remain unverified.
+- [FigSTRIP](https://figproaudio.com/figstrip.html) 1.3.2 is a channel strip for tracks and buses. Drag the Preamp, Filters, Dynamics, Color EQ, G EQ and Tape into any order. Use parallel compression, an external sidechain, 25 ms release, a gate or expander, Width, linear-phase Bass Mono, Auto Gain, Mix and a linked final sample limiter. Choose 2× or 4× oversampling or Zero Latency for tracking. There are 100 searchable factory presets. Version 1.3.2 updates JUCE to 9.0.7 and cancels a pending deletion when the preset browser closes. The sound, automation, user presets and license carry over. [Installer checksums](https://figproaudio.com/downloads/figstrip-1.3.2/SHA256SUMS.txt). AU on Mac, VST3 and standalone on Mac and Windows. [Try every feature free for 14 days](https://aldana-consulting-llc.moonbase.sh/download/figstrip) without signing in. The trial starts on first load, including a DAW scan. [Buy FigSTRIP](https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&utm_medium=reference&utm_campaign=figstrip_site&utm_content=llms_catalog) for $39. [Take the blind test](https://figproaudio.com/figstrip.html#listen-chords) on three guitar performances and a drum loop. Each round shuffles two level-matched FigSTRIP versions and one bypass.
+- [Free SSL UC1 user map](https://figproaudio.com/figstrip.html#uc1) originally made for version 1.3.0 of FigSTRIP in SSL 360° Link. The beta covers 42 controls in Channel mode with stereo linking. All 42 assignments match the Mac VST3 in version 1.3.2 on Apple silicon and Intel. Link import, Windows and UC1 hardware operation remain unverified.
 - [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modeled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Each unit has optional BODY, DIP and PRESENCE bands and high-pass and low-pass filters. The analog panel includes a response display, INPUT, compensated DRIVE, MIX, WIDTH, pair variance, optional hum and noise, and up to 8x oversampling with separate offline settings. MATCH measures three seconds of active audio and holds the trim. Hold MID or SIDE to monitor in stereo. There are 150 searchable presets in 13 categories, including 30 Quick Fixes, plus A/B, copy and paste. Audio Unit, VST3, CLAP and standalone on macOS 12 or later (Apple silicon or Intel). VST3, CLAP and standalone on Windows 10 or 11 x64. Version 1.3.2. Price $49. Buy at https://aldana-consulting-llc.moonbase.sh/buy/figtecheq?utm_source=figproaudio&utm_medium=reference&utm_campaign=figtecheq_site&utm_content=llms_catalog. Download the trial at https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
 - [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 374 factory presets, including 187 industrial sounds and the 100-preset Horizon expansion (50 dark industrial, 50 melodic), plus a 16-step sequencer and an arpeggiator. [Switch between four views](https://figproaudio.com/figmeridian.html#views) to explore Heritage, Pulse Grid, Terra and Classic. [Hear two Horizon presets](https://figproaudio.com/figmeridian.html#horizon) or [compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 2.1.2 includes five Tine Piano and five Vintage Poly presets. [Compare Stage 73, Amber Brass and Dusk Strings](https://figproaudio.com/figmeridian.html#keyboards) on the same performance. The library also includes [four Rust in the Machine sounds](https://figproaudio.com/figmeridian.html#rust-in-the-machine) in Terra. Search for Rust Machine Bass, Rust Machine Brass, Rust Machine Stack or Rust Machine Kiln. [Download FigMeridian](https://aldana-consulting-llc.moonbase.sh/download/figmeridian). It runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. After the trial, FigMeridian goes silent until activation. Existing FigMeridian licenses work with 2.1.2. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge. $49 one-time. Previous paid Fig Pro Audio customers can sign in at checkout with their purchase email and pay $39 until January 11, 2027 at 4:20 PM Pacific. Free downloads alone do not qualify. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
 - [FigOnset EQ](https://figproaudio.com/figonseteq.html) separates Attack and Body for independent EQ and dynamics. The Onset Engine has Solo Attack and Solo Body controls. Version 1.4.6 reduces processing spikes in [Live mode at 192 kHz](https://figproaudio.com/support.html#onset-live) with 32- and 64-sample buffers. Gold A shapes the initial hit and blue B shapes the sound that rings out. Look for FigOnset EQ under Fig Pro Audio. Updating from 1.4.3 or earlier? Save your settings as a user preset before installing. Then add FigOnset EQ again in those projects and load the preset. If you use 1.4.4 or later, you can update in place. It includes [Rust in the Machine EQ presets](https://figproaudio.com/figonseteq.html#rust-in-the-machine) for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Choose EQ only for 0 dB output trim or Match song levels for the original trims. [Download FigOnset EQ](https://figproaudio.com/download/figonseteq/) for 125 factory presets in 13 categories plus Init, Natural and Linear phase modes, Auto Gain and Band Solo. Includes a 14-day trial and a perpetual license with purchase. $49 one-time. Previous paid Fig Pro Audio customers can sign in at checkout with their purchase email and pay $39 until January 11, 2027 at 3:40 PM Pacific. Free downloads alone do not qualify. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figonseteq/).
@@ -33,7 +33,7 @@
 ## Reproduce the listening demos
 
 - [Steel 50 Short Stops](https://figproaudio.com/guides/getting-started-with-figamp/#short-stops) includes the original FigAMP preset from version 3.4.0 and dry guitar. Use Import in the preset browser. The room take adds version 1.2.0 of FigVERB on Crunch Room after the amp. The preset is for this comparison, separate from the video.
-- [Tape Into Glue](https://figproaudio.com/guides/tape-before-or-after-compression/#settings) includes a dry 80 BPM drum loop. Choose PRESETS → ALL MODES in FigSTRIP 1.3.1, search the name and apply the listed tape and compressor edits.
+- [Tape Into Glue](https://figproaudio.com/guides/tape-before-or-after-compression/#settings) includes a dry 80 BPM drum loop. Choose PRESETS → ALL MODES in FigSTRIP 1.3.2, search the name and apply the listed tape and compressor edits.
 - [Horizon chords](https://figproaudio.com/guides/getting-started-with-figmeridian/#horizon-chords) includes four bars of companion MIDI at 120 BPM. In FigMeridian, open Browse → Horizon and try Arp Copper Coil and Arp Starlight on Cm7, A♭maj7, B♭add9 and Gm.
 
 ## Pages
@@ -505,7 +505,7 @@ Updated · Channel strip
 
 ### FigSTRIP
 
-FigSTRIP 1.3.1 gives you 100 presets for tracks and buses. Dial in faster compression, center the low end with linear-phase Bass Mono and catch peaks with the final limiter. Try every feature free for 14 days.
+FigSTRIP 1.3.2 gives you 100 presets for tracks and buses. Shape a vocal with the Channel compressor, bring a drum bus together or catch peaks with the final limiter. Try every feature free for 14 days.
 
 FigSTRIP
 
@@ -1171,7 +1171,7 @@ Free. Use your Fig Pro Audio account to activate this plugin on one computer at 
 
 ## Page: https://figproaudio.com/figstrip.html
 
-Tracks & buses · v1.3.1
+Tracks & buses · v1.3.2
 
 ## FigSTRIP channel strip
 
@@ -1199,7 +1199,7 @@ Play the named guitar recordings
 
 Drums · Bypass · Tape first · Compressor first
 
-Watch the 5-minute tutorial · First session guide · Free UC1 map · Version 1.3.1 notes · Hear six guitar presets
+Watch the 5-minute tutorial · First session guide · Free UC1 map · Version 1.3.2 notes · Hear six guitar presets
 
 Play tutorial · 5:00
 
@@ -1415,7 +1415,7 @@ Free download · Beta 1
 
 ### Control FigSTRIP with SSL UC1
 
-Reach for the filters, four-band G EQ, compressor, gate and tape from your controller. This free map connects 42 controls in SSL 360° Link to FigSTRIP 1.3.0.
+Reach for the filters, four-band G EQ, compressor, gate and tape from your controller. This free map was made for FigSTRIP 1.3.0 in SSL 360° Link.
 
 Load the FigSTRIP VST3 inside SSL 360° Link. Choose Channel and Linked. The ZIP includes the user map and a two-page guide. FigSTRIP is available separately with a free 14-day trial.
 
@@ -1423,7 +1423,7 @@ Load the FigSTRIP VST3 inside SSL 360° Link. Choose Channel and Linked. The ZIP
 
 Control reference (PDF)
 
-All 42 assignments were checked against the Mac VST3. Import into Link, Windows and physical UC1 operation remain unverified. This independent beta map isn't affiliated with or endorsed by Solid State Logic.
+All 42 assignments match the Mac VST3 in version 1.3.2. Import into Link, Windows and physical UC1 operation remain unverified. This independent beta map isn't affiliated with or endorsed by Solid State Logic.
 
 #### Quick Access
 
@@ -1441,15 +1441,21 @@ All 42 assignments were checked against the Mac VST3. Import into Link, Windows 
 
 Set up your map on Mac or Windows →
 
-100 factory presets
+Release notes
 
-### Channel and Bus controls in FigSTRIP 1.3.1
+### What’s new in FigSTRIP 1.3.2
 
-Look under Fig Pro Audio in your DAW. Version 1.3.1 keeps your settings and presets. It also fixes a crash when opening the editor in some Mac hosts. Installer checksums
+Closing the preset browser now cancels a pending deletion. If the list changes while you’re deciding, Delete still applies only to the preset you chose.
+
+FigSTRIP now runs on JUCE 9.0.7. The sound, automation and all 100 factory presets stay the same. Your saved presets and license carry over.
+
+How to update · Installer checksums · GitHub release notes and downloads
+
+#### Tips for tracks and buses
 
 - Find a starting point. Search by instrument or task, or choose NEW 48 for 36 Channel and 12 Bus presets. The original 52 keep their slots.
 
-- Let the compressor recover sooner. Both modes now go down to 25 ms. Try Sibilance Tamer on a vocal or Ghost Note Lift on a snare.
+- Let the compressor recover sooner. Both modes offer release times as short as 25 ms. Try Sibilance Tamer on a vocal or Ghost Note Lift on a snare.
 
 - Keep the low end centered. Linear-phase Bass Mono narrows the lows while keeping the stereo difference aligned with the mono sum. Hold MONO to check the result.
 
@@ -1457,7 +1463,7 @@ Look under Fig Pro Audio in your DAW. Version 1.3.1 keeps your settings and pres
 
 - Track without delay. Zero Latency uses a minimum-phase bass filter and instantaneous limiting. The gear menu shows the current delay.
 
-Explore the 48 additions by instrument · Updating from 1.1?
+Browse the NEW 48 presets by instrument
 
 How to mix double-tracked guitars →
 
@@ -2203,7 +2209,7 @@ FigGutEQ is an 8-band EQ made only for guitar, with bands named for where a guit
 
 #### What is an affordable channel strip plugin?
 
-FigSTRIP 1.3.1 puts Preamp, Filters, Dynamics, Color EQ, G EQ and Tape in any order. Use Channel mode for a single track or Bus mode for a group. It includes 100 factory presets, linear-phase Bass Mono, a final limiter and Zero Latency mode for tracking. Try every feature free for 14 days without signing in. It costs $39 and includes AU on Mac, plus VST3 and standalone on Mac and Windows.
+FigSTRIP 1.3.2 puts Preamp, Filters, Dynamics, Color EQ, G EQ and Tape in any order. Use Channel mode for a single track or Bus mode for a group. It includes 100 factory presets, linear-phase Bass Mono, a final limiter and Zero Latency mode for tracking. Try every feature free for 14 days without signing in. It costs $39 and includes AU on Mac, plus VST3 and standalone on Mac and Windows.
 
 ## Page: https://figproaudio.com/why.html
 
@@ -2429,7 +2435,7 @@ Download your installer, then open the matching checksum list below. Each list h
 
 - FigVERB 1.2.1 · Checksums
 
-- FigSTRIP 1.3.1 · Checksums
+- FigSTRIP 1.3.2 · Checksums
 
 - FigTECH EQ 1.3.2 · Checksums
 
@@ -2463,11 +2469,11 @@ Download FigGutEQ-1.3.1-Windows-Setup.exe. This Windows installer is unsigned, s
 
 #### Mac (FigSTRIP)
 
-Run the downloaded installer, FigSTRIP-1.3.1-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. It asks for your Mac password and installs the Audio Unit, VST3 and standalone app into the standard folders. Then restart your DAW.
+Save your project and quit your DAW and the standalone app. Open FigSTRIP-1.3.2-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. It installs the Audio Unit, VST3 and standalone app together. Reopen your DAW and look for FigSTRIP under Fig Pro Audio.
 
 #### Windows (FigSTRIP)
 
-Run the downloaded installer, FigSTRIP-1.3.1-Windows-Setup.exe. This installer is unsigned, so Windows may show a warning. It installs FigSTRIP.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigSTRIP, with an uninstaller. Restart your DAW and rescan plugins if it asks.
+Save your project and close your DAW and the standalone app. Run FigSTRIP-1.3.2-Windows-Setup.exe. This installer is unsigned, so Windows may show a warning. It installs FigSTRIP.vst3 into C:\Program Files\Common Files\VST3 and the standalone app into Program Files › Fig Audio › FigSTRIP, with an uninstaller. Restart your DAW and rescan plugins if it asks.
 
 #### Where do I get the free FigSTRIP map for SSL UC1?
 
@@ -2877,7 +2883,7 @@ FigSTRIP · Channel strip
 
 ### Get Started with FigSTRIP
 
-Explore 48 new presets by task, dial in compressor release, control stereo bass and set an output ceiling. Includes trial and activation help.
+Find a starting point among 100 presets, set compressor release and keep the low end centered. Includes setup and update steps for FigSTRIP 1.3.2.
 
 Drum bus · Listening test
 
@@ -3491,13 +3497,13 @@ Related guides: How to dial an amp sim for the mix, not for solo · How to get s
 
 ## How to use FigSTRIP on tracks and buses
 
-By Fig Pro Audio · Version 1.3.1
+By Fig Pro Audio · Version 1.3.2
 
 Start with a track you know well. Use one of the 100 presets to get close, then listen in the mix as you adjust the filters, compression, EQ and tape. Try the blind guitar listening test to find a starting sound, or compare six named guitar presets.
 
 ### Install it and pick Channel or Bus
 
-Download the free 14-day trial. Run the installer and restart your DAW.
+Download the free 14-day trial. Close your DAW, run the installer and reopen your DAW. Look for FigSTRIP under Fig Pro Audio. Updating an existing session?
 
 Load FigSTRIP on a track and look for TRIAL with the days remaining. You can use every feature without signing in. The 14 days start when FigSTRIP first loads, which can happen during a DAW scan. Trouble starting the trial?
 
@@ -3519,7 +3525,7 @@ Following the drum lesson? Find Tape Into Glue and download the drum loop. The l
 
 A preset can change the whole strip, including the section order. Save your current settings in A/B first or use Undo to go back. To check your mix in mono without changing your settings, hold MONO.
 
-#### 48 new presets by instrument and task
+#### The NEW 48 presets by instrument and task
 
 Choose NEW 48 to see the additions across both modes. The first 52 factory sounds keep their places. Adjust the threshold on your own material.
 
@@ -3753,7 +3759,7 @@ For recording, choose Zero Latency in the gear menu. This disables oversampling,
 
 [Download the free UC1 map (ZIP)](https://figproaudio.com/downloads/FigSTRIP-UC1-1.3.0-beta1.zip) · View all 42 assignments (PDF)
 
-We tested this beta with version 1.3.1 of the FigSTRIP VST®3 in the channel version of SSL 360° Link. It covers Channel mode with stereo linking. The separate Link Bus Compressor, independent right-channel controls and gain-reduction meter assignments are outside this map.
+Use the FigSTRIP VST®3 with the channel version of SSL 360° Link. This beta map covers Channel mode with stereo linking. The separate Link Bus Compressor, independent right-channel controls and gain-reduction meter assignments are outside this map.
 
 - Install the FigSTRIP VST3, SSL 360° and SSL 360° Link. In a new DAW session, insert Link, scan for VST3 plug-ins, then load FigSTRIP inside Link. Scanning can start the trial. Save the session and quit your DAW.
 
@@ -3769,11 +3775,15 @@ Quick Access 1 and 2 switch the high-pass and low-pass filters on. Use 3 for the
 
 If the map does not load, check SSL’s folder instructions and use the PDF to assign controls manually in Configure Link. To undo the installation, quit the DAW, remove the map and restore your backup.
 
-Fig Pro Audio checked each assignment against the Mac FigSTRIP VST3. Link import, Windows operation and hardware response still need verification. This independent map is free. It isn't affiliated with or endorsed by Solid State Logic. FigSTRIP and SSL software are separate.
+All 42 assignments match the control names, IDs and positions in the Mac VST3 for FigSTRIP 1.3.2 on Apple silicon and Intel. Link import, Windows operation and hardware response still need verification. This independent map is free. It isn't affiliated with or endorsed by Solid State Logic. FigSTRIP and SSL software are separate.
 
 ### Updating from an earlier version
 
-Run the new installer and restart your DAW. Updating keeps the original trial start date. If you open an older session, listen to any automated Channel release and recheck the Bus release setting. The Channel range now starts at 25 ms, and two faster choices have shifted the older Bus positions.
+Save your project and quit your DAW and the standalone app. Download FigSTRIP 1.3.2, run the installer for your computer and reopen your project. Your license, saved presets and original trial start date carry over.
+
+Version 1.3.2 keeps the same sound, automation and 100 factory presets as 1.3.1. Closing the preset browser now cancels a pending deletion. If the list changes before you confirm, only the preset you selected can be deleted. See the release notes and installer checksums.
+
+Opening a session saved before 1.3? Listen to any automated Channel release and recheck the Bus release setting. In 1.3, the Channel range changed to start at 25 ms and two faster choices shifted the older Bus positions.
 
 ### Activate your license
 
@@ -3787,7 +3797,7 @@ Fig Pro Audio / Guides / Drum bus
 
 ## Should tape go before or after compression?
 
-By Fig Pro Audio · FigSTRIP 1.3.0 · Checked 20 December 2026
+By Fig Pro Audio · Audio recorded with FigSTRIP 1.3.0 · Checked 20 December 2026
 
 Try tape first if you want to round off the loudest hits before the compressor reacts. Try compression first if you want the kick and snare to drive the compressor directly, then use tape to color the result.
 
@@ -3819,7 +3829,7 @@ Get the free Listening Kit
 
 Tape Into Glue
 
-- Load Tape Into Glue. In FigSTRIP 1.3.1, open PRESETS → ALL MODES and search for “Tape Into Glue”. Press Return to load the Bus preset. The two edits below make the difference easier to hear. Use 2× oversampling and leave the final LIMIT off.
+- Load Tape Into Glue. In FigSTRIP 1.3.2, open PRESETS → ALL MODES and search for “Tape Into Glue”. Press Return to load the Bus preset. The two edits below make the difference easier to hear. Use 2× oversampling and leave the final LIMIT off.
 
 - Drive the tape. Set Tape Input to +9 dB and Saturation to 80%. Keep the preset’s Tape Clip on. Start with your monitors low and adjust for the level of your own drums.
 

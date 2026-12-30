@@ -31,11 +31,11 @@
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
     },
     figstrip: {
-      name: "FigSTRIP", role: "Channel strip", page: "figstrip.html", img: "img/figstrip-channel-1.3.1.png", tall: true,
+      name: "FigSTRIP", role: "Channel strip", page: "figstrip.html", img: "img/figstrip-channel-1.3.2.png", tall: true,
       price: 39, mac: true, win: true,
-      line: "FigSTRIP 1.3.1 combines six sections in any order with a Bus compressor, 100 presets, linear-phase Bass Mono and a final limiter. Try every feature free for 14 days.",
-      install: { mac: "run the FigSTRIP Mac installer (.pkg). It's signed and notarized, asks for your Mac password and installs the Audio Unit, VST3 and standalone app.",
-        win: "run the unsigned FigSTRIP Windows setup. It installs FigSTRIP.vst3 into C:\\Program Files\\Common Files\\VST3 and the standalone app, with an uninstaller." },
+      line: "FigSTRIP 1.3.2 combines six sections in any order with a Bus compressor, 100 presets, linear-phase Bass Mono and a final limiter. Try every feature free for 14 days.",
+      install: { mac: "quit your DAW and the standalone app, then run FigSTRIP-1.3.2-Mac.pkg. This signed and notarized installer updates the Audio Unit, VST3 and standalone app together.",
+        win: "close your DAW and the standalone app, then run FigSTRIP-1.3.2-Windows-Setup.exe. The installer is unsigned, so Windows may display a warning. It installs FigSTRIP.vst3 into C:\\Program Files\\Common Files\\VST3 and the standalone app, with an uninstaller." },
       activate: "open the FigSTRIP gear menu to activate your license",
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
     },
