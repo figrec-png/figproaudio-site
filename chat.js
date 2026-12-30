@@ -22,12 +22,12 @@
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
     },
     figguteq: {
-      name: "FigGutEQ", role: "Free guitar EQ", page: "figguteq.html", img: "img/figguteq-1.3.1.png",
+      name: "FigGutEQ", role: "Free guitar EQ", page: "figguteq.html", img: "img/figguteq-1.3.2.png",
       price: 0, mac: true, win: true,
       line: "Eight guitar bands, 18 presets, Pick Attack and Tuning Lock. The resizable Precision analyzer shows the input and output, with HOLD to freeze the spectrum. Free, no time limit.",
       install: { mac: "run the FigGutEQ Mac installer (.pkg). It's signed and notarized, asks for your Mac password and installs the Audio Unit, VST3 and standalone app.",
         win: "run the unsigned FigGutEQ Windows installer. It installs FigGutEQ.vst3 into C:\\Program Files\\Common Files\\VST3 and the standalone app, with an uninstaller." },
-      activate: "click ACTIVATE FREE in FigGutEQ, then sign in with your Fig Pro Audio account or make one for free",
+      activate: "choose ACTIVATE FREE in FigGutEQ and sign in. If you see “Purchase,” claim the $0 license with the same email, then choose ACTIVATE FREE again",
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
     },
     figstrip: {
@@ -158,7 +158,7 @@
     { id: "activate", label: "Activate my license", perProduct: true,
       keys: ["activate", "activation", "license", "serial", "key", "unlock", "register", "sign in", "login", "log in", "account"],
       answer: function (p) {
-        if (!p.price) return "To get started, " + p.activate + ". There’s no purchase or time limit. " + (p.id === "figverb" ? "Your FigVERB license covers one computer." : "Your FigGutEQ license covers 2 computers.");
+        if (!p.price) return "To get started, " + p.activate + ". There’s no charge or time limit. " + (p.id === "figverb" ? "Your FigVERB license covers one computer." : "Your FigGutEQ license covers 2 computers.");
         return trialInfo(p) + " After purchase, " + p.activate + ". Sign in with the account you used to buy. You can also activate offline with a machine file from your account page.";
       } },
     { id: "scan-trial", label: "Can a DAW scan start a trial?",
