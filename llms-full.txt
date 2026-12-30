@@ -8,7 +8,7 @@
 - [FigGutEQ](https://figproaudio.com/figguteq.html): the guitar-only EQ, built to sit next to FigAMP. Eight bands named for where a guitar lives (Low Cut, Bottom, Mud, Mids, Bite, Presence, Air, High Cut) with frequency and note readouts; Pick Attack (boost or cut only on the pick transient); Tuning Lock (marks open strings and moves the low end with the tuning, Standard E down to 8-string F#); resizable Precision editor with individual IN and OUT traces, spectrum Hold and note and level readouts; zero latency with optional 2x/4x oversampling; STEREO/MONO switch with L/R meters; 18 presets, each in a PRE AMP and a POST AMP version. Version 1.3.1. Price: free, activated once with a free account (no trial, no time limit). Download: https://aldana-consulting-llc.moonbase.sh/download/figguteq.
 - [FigSTRIP](https://figproaudio.com/figstrip.html) 1.3.1 is a channel strip for tracks and buses. Drag the Preamp, Filters, Dynamics, Color EQ, G EQ and Tape into any order. Use parallel compression, an external sidechain, 25 ms release, a gate or expander, Width, linear-phase Bass Mono, Auto Gain, Mix and a linked final sample limiter. Choose 2× or 4× oversampling or Zero Latency for tracking. There are 100 searchable factory presets, including 48 additions. AU on Mac, VST3 and standalone on Mac and Windows. [Try every feature free for 14 days](https://aldana-consulting-llc.moonbase.sh/download/figstrip) without signing in. The trial starts on first load, including a DAW scan. [Buy FigSTRIP](https://aldana-consulting-llc.moonbase.sh/buy/figstrip?utm_source=figproaudio&utm_medium=reference&utm_campaign=figstrip_site&utm_content=llms_catalog) for $39. [Take the blind test](https://figproaudio.com/figstrip.html#listen-chords) on three guitar performances and a drum loop. Each round shuffles two level-matched FigSTRIP versions and one bypass.
 - [Free SSL UC1 user map](https://figproaudio.com/figstrip.html#uc1) for version 1.3.0 of FigSTRIP in SSL 360° Link. The beta covers 42 controls in Channel mode with stereo linking. The Mac VST3 assignments were tested. Link import, Windows and UC1 hardware operation remain unverified.
-- [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modeled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Each unit has optional BODY, DIP and PRESENCE bands and high-pass and low-pass filters. The analog panel includes a response display, INPUT, compensated DRIVE, MIX, WIDTH, pair variance, optional hum and noise, and up to 8x oversampling with separate offline settings. MATCH measures three seconds of active audio and holds the trim. Hold MID or SIDE to monitor in stereo. There are 150 searchable presets in 13 categories, including 30 Quick Fixes, plus A/B, copy and paste. Audio Unit, VST3, CLAP and standalone on macOS 12 or later (Apple silicon or Intel). VST3, CLAP and standalone on Windows 10 or 11 x64. Version 1.3.1. Price $49. Buy at https://aldana-consulting-llc.moonbase.sh/buy/figtecheq?utm_source=figproaudio&utm_medium=reference&utm_campaign=figtecheq_site&utm_content=llms_catalog. Download the trial at https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
+- [FigTECH EQ](https://figproaudio.com/figtecheq.html): stereo tube program equalizer inspired by classic 1960s passive tube program EQs. A passive network modeled part by part, a tube makeup stage and input and output transformers. Low band: CPS 20/30/60/100 Hz with LOW BOOST (up to +14 dB) and LOW ATTEN (up to -19 dB), usable together for the low-end boost-and-cut trick. High band: KCS 3/4/5/8/10/12/16 kHz bell boost up to +17 dB with BANDWIDTH, plus a separate HIGH ATTEN shelf at 5/10/20 kHz. OUTPUT, EQ IN/OUT, POWER true bypass and VU meters. Two units racked as a pair: Link, Dual (L/R) or Mid-Side, with copy between units. Each unit has optional BODY, DIP and PRESENCE bands and high-pass and low-pass filters. The analog panel includes a response display, INPUT, compensated DRIVE, MIX, WIDTH, pair variance, optional hum and noise, and up to 8x oversampling with separate offline settings. MATCH measures three seconds of active audio and holds the trim. Hold MID or SIDE to monitor in stereo. There are 150 searchable presets in 13 categories, including 30 Quick Fixes, plus A/B, copy and paste. Audio Unit, VST3, CLAP and standalone on macOS 12 or later (Apple silicon or Intel). VST3, CLAP and standalone on Windows 10 or 11 x64. Version 1.3.2. Price $49. Buy at https://aldana-consulting-llc.moonbase.sh/buy/figtecheq?utm_source=figproaudio&utm_medium=reference&utm_campaign=figtecheq_site&utm_content=llms_catalog. Download the trial at https://aldana-consulting-llc.moonbase.sh/download/figtecheq.
 - [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 374 factory presets, including 187 industrial sounds and the 100-preset Horizon expansion (50 dark industrial, 50 melodic), plus a 16-step sequencer and an arpeggiator. [Switch between four views](https://figproaudio.com/figmeridian.html#views) to explore Heritage, Pulse Grid, Terra and Classic. [Hear two Horizon presets](https://figproaudio.com/figmeridian.html#horizon) or [compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 2.1.2 includes five Tine Piano and five Vintage Poly presets. [Compare Stage 73, Amber Brass and Dusk Strings](https://figproaudio.com/figmeridian.html#keyboards) on the same performance. The library also includes [four Rust in the Machine sounds](https://figproaudio.com/figmeridian.html#rust-in-the-machine) in Terra. Search for Rust Machine Bass, Rust Machine Brass, Rust Machine Stack or Rust Machine Kiln. [Download FigMeridian](https://aldana-consulting-llc.moonbase.sh/download/figmeridian). It runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. After the trial, FigMeridian goes silent until activation. Existing FigMeridian licenses work with 2.1.2. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge. $49 one-time. Previous paid Fig Pro Audio customers can sign in at checkout with their purchase email and pay $39 until January 11, 2027 at 4:20 PM Pacific. Free downloads alone do not qualify. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
 - [FigOnset EQ](https://figproaudio.com/figonseteq.html) separates Attack and Body for independent EQ and dynamics. The Onset Engine has Solo Attack and Solo Body controls. Version 1.4.6 reduces processing spikes in [Live mode at 192 kHz](https://figproaudio.com/support.html#onset-live) with 32- and 64-sample buffers. Gold A shapes the initial hit and blue B shapes the sound that rings out. Look for FigOnset EQ under Fig Pro Audio. Updating from 1.4.3 or earlier? Save your settings as a user preset before installing. Then add FigOnset EQ again in those projects and load the preset. If you use 1.4.4 or later, you can update in place. It includes [Rust in the Machine EQ presets](https://figproaudio.com/figonseteq.html#rust-in-the-machine) for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Choose EQ only for 0 dB output trim or Match song levels for the original trims. [Download FigOnset EQ](https://figproaudio.com/download/figonseteq/) for 125 factory presets in 13 categories plus Init, Natural and Linear phase modes, Auto Gain and Band Solo. Includes a 14-day trial and a perpetual license with purchase. $49 one-time. Previous paid Fig Pro Audio customers can sign in at checkout with their purchase email and pay $39 until January 11, 2027 at 3:40 PM Pacific. Free downloads alone do not qualify. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figonseteq/).
 - [FigEcho](https://figproaudio.com/figecho.html) 2.1.4 is a stereo tape echo with 72 factory presets, tap tempo, DAW sync, ping-pong delay, flutter, ducking and loop hold. The [2.1.4 update](https://figproaudio.com/support.html#figecho-update) keeps existing presets, automation and license settings. [Compare three echoes synced to Night Tide at 64 BPM](https://figproaudio.com/figecho.html#listen) or [set up an insert or send](https://figproaudio.com/guides/getting-started-with-figecho/). $39 USD one-time with a 14-day trial from first load. [Download FigEcho](https://aldana-consulting-llc.moonbase.sh/download/figecho) for macOS 11 or later on Apple silicon or Intel (AU, VST3, standalone) or Windows x64 (VST3, standalone). The Mac installer is signed and notarized. The Windows installer is unsigned.
@@ -553,7 +553,7 @@ Tube program EQ
 
 ### FigTECH EQ
 
-FigTECH EQ pairs two vintage-style tube equalizers. Boost and cut the lows together, shape the mids or add air to the sides of your mix. Start with one of 150 presets, then use MATCH to compare at a similar volume.
+FigTECH EQ 1.3.2 pairs two vintage-style tube equalizers. Boost and cut the lows together, shape the mids or add air to the sides of your mix. Start with one of 150 presets, then use MATCH to compare at a similar volume.
 
 FigTECH EQ
 
@@ -1505,7 +1505,7 @@ Buying FigTECH EQ gives you a license to use it on 2 computers at a time. Licens
 
 macOS 12+ · AU, VST®3, CLAP, standalone Windows 10/11 x64 · VST3, CLAP, standalone · Unsigned installer
 
-First session guide · Hear Side Rumble on drums · Version 1.3.1 notes · See the new controls
+First session guide · Hear Side Rumble on drums · Version 1.3.2 notes · See the analog panel
 
 Hear the five-plugin chain
 
@@ -1653,17 +1653,23 @@ Choose up to 8x oversampling, with separate settings for playback and offline ex
 
 - Works in your DAW as an Audio Unit, VST3 or CLAP plugin, or on its own as a standalone app.
 
-### Presets and controls in FigTECH EQ 1.3.1
+### What’s new in FigTECH EQ 1.3.2
 
-Look under Fig Pro Audio in your DAW. Version 1.3.1 keeps your settings and presets. Installer checksums
+FigTECH EQ now runs on JUCE 9.0.7. Closing the preset browser also dismisses the “Delete preset” prompt. EQ processing, automation and all 150 factory presets stay the same. Your saved settings and license carry over.
 
-- 150 factory presets. The 15 originals are still here. We added 105 starting points for instruments and mixes, plus 30 Quick Fixes for common recording problems.
+Save your session and quit your DAW before updating. Install the formats you use, then look under Fig Pro Audio in your DAW.
 
-- Three mid bands and two filters per unit. Shape each side of a guitar pair independently or filter the stereo sides of a mix. Older sessions open with the new bands and filters off.
+Installer checksums · GitHub release notes and downloads
+
+#### Presets and controls
+
+- 150 factory presets. Browse 120 starting points for instruments and mixes, plus 30 Quick Fixes for common recording problems.
+
+- Three mid bands and two filters per unit. Shape each side of a guitar pair independently or filter the stereo sides of a mix. Sessions saved before these controls were introduced open with them off.
 
 - Level matching and solo monitoring. Compare the processed and bypassed sound at a similar volume. Hold MID or SIDE to check what you’re changing, then release to hear the full mix.
 
-- Smoother transitions. Changes to routing, oversampling and pair variance now fade more smoothly. The graph also follows MIX and the active processing rate.
+- Smoother transitions. FigTECH EQ fades between routing, oversampling and pair variance settings. The graph also follows MIX and the active processing rate.
 
 ### Get FigTECH EQ
 
@@ -2189,7 +2195,7 @@ Yes. Turn on Bass Mode, pick the 4x10 or 1x15 bass cabinet and turn up Blend to 
 
 #### Is there a Fig plugin for the classic tube EQ low-end boost-and-cut trick?
 
-Yes. FigTECH EQ lets you boost and attenuate at 20, 30, 60 or 100 Hz at the same time. Try Kick Weight, then adjust LOW BOOST and LOW ATTEN to taste. Version 1.3.1 includes three mid bands, two cut filters and level matching. The 150 presets include 30 Quick Fixes. Choose Link, Dual or Mid-Side in AU, VST3, CLAP or standalone. It costs $49.
+Yes. FigTECH EQ lets you boost and attenuate at 20, 30, 60 or 100 Hz at the same time. Try Kick Weight, then adjust LOW BOOST and LOW ATTEN to taste. Version 1.3.2 includes three mid bands, two cut filters and level matching. The 150 presets include 30 Quick Fixes. Choose Link, Dual or Mid-Side in AU, VST3, CLAP or standalone. It costs $49.
 
 #### What is an EQ made specifically for guitar?
 
@@ -2425,7 +2431,7 @@ Download your installer, then open the matching checksum list below. Each list h
 
 - FigSTRIP 1.3.1 · Checksums
 
-- FigTECH EQ 1.3.1 · Checksums
+- FigTECH EQ 1.3.2 · Checksums
 
 - FigOnset EQ 1.4.6 · Checksums
 
@@ -2505,11 +2511,11 @@ If you’ve already bought a paid Fig Pro Audio plugin, sign in at checkout with
 
 #### Mac (FigTECH EQ)
 
-Quit your DAW and open FigTECH-EQ-1.3.1-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. Choose the formats you need on the Customize screen, then reopen your DAW.
+Quit your DAW and open FigTECH-EQ-1.3.2-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. Choose the formats you need on the Customize screen, then reopen your DAW.
 
 #### Windows (FigTECH EQ)
 
-Download FigTECH-EQ-1.3.1-Windows-Setup.exe. This Windows installer is unsigned, so Windows may display a warning. Close your DAW before installing. Choose VST3, CLAP or the standalone app, then reopen your DAW and rescan your plugins if needed.
+Download FigTECH-EQ-1.3.2-Windows-Setup.exe. This Windows installer is unsigned, so Windows may display a warning. Close your DAW before installing. Choose VST3, CLAP or the standalone app, then reopen your DAW and rescan your plugins if needed.
 
 #### How do I update FigEcho without losing my settings?
 
@@ -2895,7 +2901,7 @@ FigTECH EQ · Tube program EQ
 
 ### Get Started with FigTECH EQ
 
-Learn the low-end boost and cut trick, find a Quick Fix preset, shape the mids, monitor the sides and match levels in FigTECH EQ 1.3.1.
+Learn the low-end boost and cut trick, find a Quick Fix preset, shape the mids, monitor the sides and match levels in FigTECH EQ 1.3.2.
 
 FigEcho · Stereo tape echo
 
@@ -3839,11 +3845,13 @@ Explore FigSTRIP for Mac and Windows · Free 14-day trial All features are inclu
 
 ## How to get started with FigTECH EQ
 
-By Fig Pro Audio · Version 1.3.1
+By Fig Pro Audio · Version 1.3.2
 
 FigTECH EQ puts two tube program equalizers in one window. Start with a preset, adjust the lows and highs on the faceplate, then open the analog panel to work on the mids and compare at a similar level.
 
 ### Install it and put it in the right place
+
+Already using FigTECH EQ? Save your project, close your DAW and install the same formats. Version 1.3.2 keeps your presets, automation and license. See what changed.
 
 Download the free 14-day trial. Run the installer and restart your DAW. On Mac it comes as an Audio Unit, VST®3, CLAP and standalone app; on Windows as VST3, CLAP and standalone.
 

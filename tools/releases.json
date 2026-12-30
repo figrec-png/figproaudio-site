@@ -103,7 +103,7 @@
   },
   "figtecheq": {
     "name": "FigTECH EQ",
-    "version": "1.3.1",
+    "version": "1.3.2",
     "presets": 150,
     "macOS": "12+",
     "windows": "10/11 x64",
@@ -123,11 +123,11 @@
       "until": "2027-01-25T23:59:00-08:00",
       "priceUSD": 12.99
     },
-    "verified": "2026-12-27",
+    "verified": "2026-12-29",
     "source": "https://figproaudio.com/figtecheq.html",
     "support": "https://figproaudio.com/support.html",
     "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figtecheq",
-    "checksums": "/downloads/figtecheq-1.3.1/SHA256SUMS.txt"
+    "checksums": "/downloads/figtecheq-1.3.2/SHA256SUMS.txt"
   },
   "figonseteq": {
     "name": "FigOnset EQ",

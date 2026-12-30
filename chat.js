@@ -40,11 +40,11 @@
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit, VST3 and standalone. Windows: 10 or 11, 64-bit, VST3 and standalone."
     },
     figtecheq: {
-      name: "FigTECH EQ", role: "Tube program EQ", page: "figtecheq.html", img: "img/figtecheq-1.3.1.png",
+      name: "FigTECH EQ", role: "Tube program EQ", page: "figtecheq.html", img: "img/figtecheq-1.3.2.png",
       price: 49, mac: true, win: true,
-      line: "Two tube program EQs with three mid bands, high-pass and low-pass filters, level matching and 150 presets. Choose Link, Dual or Mid-Side.",
-      install: { mac: "run FigTECH-EQ-1.3.1-Mac.pkg. It's signed and notarized. Its Customize page lists the Audio Unit, VST3 and CLAP plugins and the standalone app, all ticked, so untick any you don't want.",
-        win: "run FigTECH-EQ-1.3.1-Windows-Setup.exe. The Windows installer is unsigned, so Windows may display a warning. It installs the VST3 and CLAP plugins and the standalone app, each optional, with an uninstaller." },
+      line: "FigTECH EQ 1.3.2 pairs two tube program EQs with three mid bands, high-pass and low-pass filters, level matching and 150 presets. Choose Link, Dual or Mid-Side.",
+      install: { mac: "run FigTECH-EQ-1.3.2-Mac.pkg. It's signed and notarized. Its Customize page lists the Audio Unit, VST3 and CLAP plugins and the standalone app, all ticked, so untick any you don't want.",
+        win: "run FigTECH-EQ-1.3.2-Windows-Setup.exe. The Windows installer is unsigned, so Windows may display a warning. It installs the VST3 and CLAP plugins and the standalone app, each optional, with an uninstaller." },
       activate: "click TRIAL in the top bar of FigTECH EQ, or use the gear menu",
       formats: "Mac: macOS 12 or later, Apple Silicon or Intel, Audio Unit, VST3, CLAP and standalone. Windows: 10 or 11, 64-bit, VST3, CLAP and standalone."
     },
