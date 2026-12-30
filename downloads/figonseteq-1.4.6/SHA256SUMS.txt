@@ -1,0 +1,2 @@
+3b75b2dac33a4d3887e95880feb7e66ef29b0a1a4c93347d166ec40cc613d1a2  FigOnsetEQ-1.4.6-Mac.pkg
+031dbba479ee2687bfb1ff92bac0e3b10c929af58527e7ac95708577f6a05eaf  FigOnsetEQ-1.4.6-Windows-Setup.exe

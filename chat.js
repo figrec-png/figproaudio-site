@@ -49,11 +49,11 @@
       formats: "Mac: macOS 12 or later, Apple Silicon or Intel, Audio Unit, VST3, CLAP and standalone. Windows: 10 or 11, 64-bit, VST3, CLAP and standalone."
     },
     figonseteq: {
-      name: "FigOnset EQ", role: "Attack and Body EQ", page: "figonseteq.html", img: "img/figonseteq-rust-piston-1.4.5.png",
+      name: "FigOnset EQ", role: "Attack and Body EQ", page: "figonseteq.html", img: "img/figonseteq-rust-piston-1.4.6.png",
       price: 49, offer: "split", mac: true, win: true,
-      line: "In FigOnset EQ 1.4.5, the Onset Engine gives Attack and Body separate EQ curves. You get eight bands, spectral dynamics and 125 factory presets plus Init. Five track settings come from Rust in the Machine.",
-      install: { mac: "open the signed and notarized installer FigOnsetEQ-1.4.5-Mac.pkg. Choose AU or VST3 under Customize.",
-        win: "use the FigOnsetEQ-1.4.5-Windows-Setup.exe x64 VST3 installer. It is unsigned and Windows may show a SmartScreen warning." },
+      line: "In FigOnset EQ 1.4.6, the Onset Engine gives Attack and Body separate EQ curves. You get eight bands, spectral dynamics and 125 factory presets plus Init. Five track settings come from Rust in the Machine.",
+      install: { mac: "open the signed and notarized installer FigOnsetEQ-1.4.6-Mac.pkg. Choose AU or VST3 under Customize.",
+        win: "use the FigOnsetEQ-1.4.6-Windows-Setup.exe x64 VST3 installer. It is unsigned and Windows may show a SmartScreen warning." },
       activate: "click TRIAL or choose Activate license in FigOnset EQ settings",
       formats: "AU and VST3 for macOS 12 or later on Apple silicon or Intel. VST3 on Windows x64."
     },
@@ -67,11 +67,11 @@
       formats: "AU, VST3 and standalone for macOS 11 or later on Apple silicon or Intel. VST3 and standalone on Windows x64."
     },
     figecho: {
-      name: "FigEcho", role: "Stereo tape echo", page: "figecho.html", img: "img/figecho-2.1.3.png",
+      name: "FigEcho", role: "Stereo tape echo", page: "figecho.html", img: "img/figecho-2.1.4.png",
       price: 39, mac: true, win: true,
-      line: "FigEcho 2.1.3 includes 72 factory presets. Try Memphis Tape Slap for one short repeat or Wide Stereo Ping-Pong for echoes that move left and right. Use Duck to keep your playing clear.",
-      install: { mac: "open the signed and notarized FigEcho-2.1.3-Mac.pkg installer. Choose Customize for AU, VST3 or standalone.",
-        win: "use FigEcho-2.1.3-Windows-Setup.exe for VST3 and standalone. The installer is unsigned and SmartScreen may show a warning." },
+      line: "FigEcho 2.1.4 includes 72 factory presets. Try Memphis Tape Slap for one short repeat or Wide Stereo Ping-Pong for echoes that move left and right. Use Duck to keep your playing clear.",
+      install: { mac: "open the signed and notarized FigEcho-2.1.4-Mac.pkg installer. Choose Customize for AU, VST3 or standalone.",
+        win: "use FigEcho-2.1.4-Windows-Setup.exe for VST3 and standalone. The installer is unsigned and SmartScreen may show a warning." },
       activate: "click TRIAL or ACTIVATE at the top of FigEcho",
       formats: "AU, VST3 and standalone for macOS 11 or later on Apple silicon or Intel. VST3 and standalone on Windows x64."
     },
@@ -208,7 +208,7 @@
     { id: "rust-in-the-machine", label: "Find the Rust in the Machine presets",
       keys: ["rust in the machine", "rust machine", "song presets", "rust presets", "full bore", "wire rhythm", "pulse kick", "rust piston"],
       answer: function () {
-        return 'All 12 Rust in the Machine presets are built in.<br><a href="' + url("/#rust-in-the-machine") + '">FigAMP 3.5.4</a> · Choose the song in the drawer for Rust Machine Rhythm, Bends and Original.<br><a href="' + url("/figmeridian.html#rust-in-the-machine") + '">FigMeridian 2.1.2</a> · Search for the song in Terra for Rust Machine Bass, Brass, Stack and Kiln.<br><a href="' + url("/figonseteq.html#rust-in-the-machine") + '">FigOnset EQ 1.4.5</a> · Open Factory → Rust in the Machine for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Lower your monitors before using Match song levels.';
+        return 'All 12 Rust in the Machine presets are built in.<br><a href="' + url("/#rust-in-the-machine") + '">FigAMP 3.5.4</a> · Choose the song in the drawer for Rust Machine Rhythm, Bends and Original.<br><a href="' + url("/figmeridian.html#rust-in-the-machine") + '">FigMeridian 2.1.2</a> · Search for the song in Terra for Rust Machine Bass, Brass, Stack and Kiln.<br><a href="' + url("/figonseteq.html#rust-in-the-machine") + '">FigOnset EQ 1.4.6</a> · Open Factory → Rust in the Machine for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Lower your monitors before using Match song levels.';
       } },
     { id: "short-stops", label: "Get the Steel 50 Short Stops preset",
       keys: ["short stops", "short-stops", "steel 50 preset", "steel 50 settings", "download the steel 50", "import the steel 50", "dry guitar file"],
@@ -569,7 +569,7 @@
     if (/\b(checksums?|sha[ -]?256|verify (the |my )?(installer|download))\b/.test(t)) return reply(function () { add('<a href="' + url("/support.html#checksums") + '">Check your installer against our SHA-256 list</a>. If the values differ, stop and email ' + mail + '.', "bot"); });
     if (prod === "figonseteq" && /\b(rescan|missing|insert|updating|update|find in my daw|not showing)\b/.test(t)) {
       return reply(function () {
-        add('Look for FigOnset EQ under Fig Pro Audio. Updating from 1.4.3 or earlier? Save your settings as a user preset before installing. Then add FigOnset EQ again in those projects and load the preset. If you already use 1.4.4, you can update in place. Reopen your DAW and rescan plugins if needed. <a href="' + url("/support.html#onset-update") + '">Installation help</a>', "bot");
+        add('Look for FigOnset EQ under Fig Pro Audio. Updating from 1.4.3 or earlier? Save your settings as a user preset before installing. Then add FigOnset EQ again in those projects and load the preset. If you use 1.4.4 or later, you can update in place. Reopen your DAW and rescan plugins if needed. <a href="' + url("/support.html#onset-update") + '">Installation help</a>', "bot");
       });
     }
     if (/\bwindows\b|\bpc\b/.test(t)) setPlat("win");

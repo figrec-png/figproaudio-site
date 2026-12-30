@@ -88,4 +88,5 @@ li .preset-tools { margin: 6px 0 14px; }
   background: var(--panel); cursor: pointer; }
 .copy-preset:hover { border-color: var(--gold); }
 .copy-preset:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 2px; }
-#settings, #trial-ended, #free-activation, #installer-warning { scroll-margin-top: 100px; }
+#settings, #trial-ended, #free-activation, #installer-warning, #checksums,
+#onset-update, #onset-live, #figecho-update, #figecho-mac, #figecho-windows { scroll-margin-top: 100px; }

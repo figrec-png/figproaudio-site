@@ -131,7 +131,7 @@
   },
   "figonseteq": {
     "name": "FigOnset EQ",
-    "version": "1.4.5",
+    "version": "1.4.6",
     "presets": 125,
     "macOS": "12+",
     "windows": "x64",
@@ -156,11 +156,11 @@
       "until": "2027-01-25T23:59:00-08:00",
       "priceUSD": 12.99
     },
-    "verified": "2026-12-27",
+    "verified": "2026-12-29",
     "source": "https://figproaudio.com/figonseteq.html",
     "support": "https://figproaudio.com/support.html",
     "distribution": "https://figproaudio.com/download/figonseteq/",
-    "checksums": "/downloads/figonseteq-1.4.5/SHA256SUMS.txt"
+    "checksums": "/downloads/figonseteq-1.4.6/SHA256SUMS.txt"
   },
   "figmeridian": {
     "name": "FigMeridian",
@@ -198,7 +198,7 @@
   },
   "figecho": {
     "name": "FigEcho",
-    "version": "2.1.3",
+    "version": "2.1.4",
     "presets": 72,
     "macOS": "11+",
     "windows": "x64",
@@ -218,11 +218,11 @@
       "until": "2027-01-25T23:59:00-08:00",
       "priceUSD": 9.99
     },
-    "verified": "2026-12-27",
+    "verified": "2026-12-29",
     "source": "https://figproaudio.com/figecho.html",
     "support": "https://figproaudio.com/support.html",
     "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figecho",
     "demoVersion": "2.1.2",
-    "checksums": "/downloads/figecho-2.1.3/SHA256SUMS.txt"
+    "checksums": "/downloads/figecho-2.1.4/SHA256SUMS.txt"
   }
 }
