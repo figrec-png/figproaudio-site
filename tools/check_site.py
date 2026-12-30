@@ -38,6 +38,8 @@ def checkout_url(slug):
 
 
 def check_public_copy(where, text):
+    check(not re.search(r'\bJUCE\s+(?:(?:framework|to|version)\s+)*v?\d+\b', unescape(text), re.I),
+          where, 'omit JUCE versions from public release notes')
     check(not re.search(r'fig[\s_-]*split[\s_-]*eq', unescape(text), re.I),
           where, 'obsolete EQ brand in public copy or metadata')
     check(not re.search(r'\blicences?\b', text, re.I), where,
