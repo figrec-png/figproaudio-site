@@ -50,7 +50,7 @@
   },
   "figverb": {
     "name": "FigVERB",
-    "version": "1.2.1",
+    "version": "1.2.2",
     "presets": 48,
     "macOS": "11+",
     "windows": "x64",
@@ -66,12 +66,12 @@
     "priceUSD": 0,
     "customerOffer": null,
     "sale": null,
-    "verified": "2026-12-27",
+    "verified": "2026-12-30",
     "source": "https://figproaudio.com/figverb.html",
     "support": "https://figproaudio.com/support.html",
     "distribution": "https://aldana-consulting-llc.moonbase.sh/download/figverb",
     "demoVersion": "1.2.0",
-    "checksums": "/downloads/figverb-1.2.1/SHA256SUMS.txt"
+    "checksums": "/downloads/figverb-1.2.2/SHA256SUMS.txt"
   },
   "figstrip": {
     "name": "FigSTRIP",

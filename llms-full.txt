@@ -12,7 +12,7 @@
 - [FigMeridian](https://figproaudio.com/figmeridian.html) is a two-layer polyphonic synthesizer with 374 factory presets, including 187 industrial sounds and the 100-preset Horizon expansion (50 dark industrial, 50 melodic), plus a 16-step sequencer and an arpeggiator. [Switch between four views](https://figproaudio.com/figmeridian.html#views) to explore Heritage, Pulse Grid, Terra and Classic. [Hear two Horizon presets](https://figproaudio.com/figmeridian.html#horizon) or [compare eight industrial arpeggios](https://figproaudio.com/figmeridian.html#listen) at 120 BPM. Version 2.1.2 includes five Tine Piano and five Vintage Poly presets. [Compare Stage 73, Amber Brass and Dusk Strings](https://figproaudio.com/figmeridian.html#keyboards) on the same performance. The library also includes [four Rust in the Machine sounds](https://figproaudio.com/figmeridian.html#rust-in-the-machine) in Terra. Search for Rust Machine Bass, Rust Machine Brass, Rust Machine Stack or Rust Machine Kiln. [Download FigMeridian](https://aldana-consulting-llc.moonbase.sh/download/figmeridian). It runs standalone or as VST3 on Mac and Windows x64, plus AU on macOS 11 or later. Mac signed and notarized, Windows unsigned. Full 14-day trial from first load. After the trial, FigMeridian goes silent until activation. Existing FigMeridian licenses work with 2.1.2. Updates within the major version you bought are included at no cost. The original FigMeridian offer also includes version 1.0 and all 1.x updates at no extra charge. $49 one-time. Previous paid Fig Pro Audio customers can sign in at checkout with their purchase email and pay $39 until January 11, 2027 at 4:20 PM Pacific. Free downloads alone do not qualify. [Guide](https://figproaudio.com/guides/getting-started-with-figmeridian/).
 - [FigOnset EQ](https://figproaudio.com/figonseteq.html) separates Attack and Body for independent EQ and dynamics. The Onset Engine has Solo Attack and Solo Body controls. Version 1.4.6 reduces processing spikes in [Live mode at 192 kHz](https://figproaudio.com/support.html#onset-live) with 32- and 64-sample buffers. Gold A shapes the initial hit and blue B shapes the sound that rings out. Look for FigOnset EQ under Fig Pro Audio. Updating from 1.4.3 or earlier? Save your settings as a user preset before installing. Then add FigOnset EQ again in those projects and load the preset. If you use 1.4.4 or later, you can update in place. It includes [Rust in the Machine EQ presets](https://figproaudio.com/figonseteq.html#rust-in-the-machine) for Pulse Kick, Bass, Rust Piston, Wire Rhythm and Main Output. Choose EQ only for 0 dB output trim or Match song levels for the original trims. [Download FigOnset EQ](https://figproaudio.com/download/figonseteq/) for 125 factory presets in 13 categories plus Init, Natural and Linear phase modes, Auto Gain and Band Solo. Includes a 14-day trial and a perpetual license with purchase. $49 one-time. Previous paid Fig Pro Audio customers can sign in at checkout with their purchase email and pay $39 until January 11, 2027 at 3:40 PM Pacific. Free downloads alone do not qualify. Signed and notarized Mac AU and VST3 for macOS 12+, unsigned Windows x64 VST3 installer. [First session guide](https://figproaudio.com/guides/getting-started-with-figonseteq/).
 - [FigEcho](https://figproaudio.com/figecho.html) 2.1.4 is a stereo tape echo with 72 factory presets, tap tempo, DAW sync, ping-pong delay, flutter, ducking and loop hold. The [2.1.4 update](https://figproaudio.com/support.html#figecho-update) keeps existing presets, automation and license settings. [Compare three echoes synced to Night Tide at 64 BPM](https://figproaudio.com/figecho.html#listen) or [set up an insert or send](https://figproaudio.com/guides/getting-started-with-figecho/). $39 USD one-time with a 14-day trial from first load. [Download FigEcho](https://aldana-consulting-llc.moonbase.sh/download/figecho) for macOS 11 or later on Apple silicon or Intel (AU, VST3, standalone) or Windows x64 (VST3, standalone). The Mac installer is signed and notarized. The Windows installer is unsigned.
-- [FigVERB](https://figproaudio.com/figverb.html) is a free guitar reverb for macOS 11 or later (Audio Unit and VST3, Apple silicon or Intel) and Windows (64-bit VST3). Version 1.2.1 has 48 presets across Hall, Plate, Room, Chamber and Ambience. Shape controls Stereo In, Width, Early, High Cut and ducking Release. The Tail graph adjusts Decay and Tone. Use Pre-Delay, Size, wet Low Cut, Mod, Duck, Mix, Output and Bypass. Mix Lock keeps your blend while browsing. Zero added latency, mono or stereo input, 44.1 to 192 kHz. Activate with a free account. [Hear Night Tide through all 48 presets](https://figproaudio.com/figverb.html#presets) or [download the plugin](https://aldana-consulting-llc.moonbase.sh/download/figverb).
+- [FigVERB](https://figproaudio.com/figverb.html) is a free guitar reverb for macOS 11 or later (Audio Unit and VST3, Apple silicon or Intel) and Windows (64-bit VST3). Version 1.2.2 has 48 presets across Hall, Plate, Room, Chamber and Ambience. Bypass now reports the correct state during automation ramps and session recall. Closing the preset browser cancels a pending deletion. Shape controls Stereo In, Width, Early, High Cut and ducking Release. The Tail graph adjusts Decay and Tone. Use Pre-Delay, Size, wet Low Cut, Mod, Duck, Mix, Output and Bypass. Mix Lock keeps your blend while browsing. Zero added latency, mono or stereo input, 44.1 to 192 kHz. Activate with a free account. [Hear Night Tide through all 48 presets](https://figproaudio.com/figverb.html#presets) or [download the plugin](https://aldana-consulting-llc.moonbase.sh/download/figverb).
 
 ## Listen before downloading
 
@@ -221,7 +221,7 @@ Watch on YouTube · Try Steel 50 with Crunch Room New riff test · Download the 
 
 Guitar → FigAMP → FigVERB. Start with Steel 50 – Modern Rhythm in FigAMP. We customized the amp for this recording. Use the linked take as your reference.
 
-Crunch Room in FigVERB 1.2.1. Turn Mix Lock off and load the preset. Check Room mode, 608 ms Decay, 4 ms Pre-Delay, 200 Hz Low Cut, 10% Duck and 16% Mix.
+Crunch Room in FigVERB 1.2.2. Turn Mix Lock off and load the preset. Check Room mode, 608 ms Decay, 4 ms Pre-Delay, 200 Hz Low Cut, 10% Duck and 16% Mix.
 
 Play a short chord and mute it. Switch FigVERB off and on while the riff plays. Listen to the short reflection after the stop.
 
@@ -525,7 +525,7 @@ New · Free plugin
 
 ### Get FigVERB free
 
-FigVERB 1.2.1 has 48 guitar presets across five spaces. Try a slap behind each pick or a wide hall for stereo swells. Use Shape to set the width and soften bright reflections. Free on Mac (AU and VST3) and Windows (VST3). You'll need a free account to activate it.
+FigVERB 1.2.2 has 48 guitar presets across five spaces. Try a slap behind each pick or a wide hall for stereo swells. Use Shape to set the width and soften bright reflections. Free on Mac (AU and VST3) and Windows (VST3). You'll need a free account to activate it.
 
 Download FigVERB free
 
@@ -991,7 +991,7 @@ Free plugin
 
 Hear the Night Tide riff with and without Stereo Swells. Choose from 48 presets across five spaces, from a tight room to a wide hall. Free for Mac and Windows.
 
-Free account required. Choose ACTIVATE FREE in the plugin, then sign in or create your account. No time limit. Missing a free license?
+Find FigVERB under Fig Pro Audio in your DAW. Choose ACTIVATE FREE and sign in or create a free account. One computer at a time, no time limit. Missing a free license?
 
 Download FigVERB free
 
@@ -999,7 +999,7 @@ Hear the presets
 
 macOS 11+ · AU, VST®3 Windows x64 · VST3 · Unsigned installer
 
-First session guide · Compare pre-delay and Duck · Version 1.2.1 notes · Hear all 48 presets
+First session guide · Compare pre-delay and Duck · Version 1.2.2 notes · Hear all 48 presets
 
 Hear the five-plugin chain
 
@@ -1009,11 +1009,13 @@ Start with Night Tide through FigAMP’s Black Panel. Switch FigVERB on and off 
 
 Turn on JavaScript to play the Fig chain.
 
-FigVERB 1.2.1 · Shape
+FigVERB 1.2.2 · What’s new
 
-### Give each repeat its own space
+### Bypass automation and preset fixes
 
-Look under Fig Pro Audio in your DAW. Version 1.2.1 keeps your settings and presets. It also fixes a crash when opening the editor in some Mac hosts. Installer checksums
+Your DAW now shows the correct Bypass state during automation ramps and when you reopen a session. Closing the preset browser cancels a pending deletion. If the list changes while you confirm, only the preset you chose can be deleted. Your reverb sound and all 48 factory presets stay the same. Installer checksums
+
+#### Give each repeat its own space
 
 Hear what 20 ms of Pre-Delay and Duck do to a fast run
 
@@ -2195,7 +2197,7 @@ FigGutEQ is a free EQ made only for guitar, for Mac and Windows (Audio Unit, VST
 
 #### What is a good free reverb plugin for guitar on Mac?
 
-FigVERB 1.2.1 is a free guitar reverb for Mac (Audio Unit and VST3) and Windows (64-bit VST3). It has 48 presets across Hall, Plate, Room, Chamber and Ambience. Choose New 20 to try the latest sounds. The Shape tab controls Stereo In, Width, Early, High Cut and Release. Drag the Tail graph to set Decay and Tone. Mix Lock keeps your blend while you switch presets. FigVERB adds zero latency. Activate with a free account, with no trial or time limit.
+FigVERB 1.2.2 is a free guitar reverb for Mac (Audio Unit and VST3) and Windows (64-bit VST3). It has 48 presets across Hall, Plate, Room, Chamber and Ambience. Choose New 20 to try the latest sounds. The Shape tab controls Stereo In, Width, Early, High Cut and Release. Drag the Tail graph to set Decay and Tone. Mix Lock keeps your blend while you switch presets. FigVERB adds zero latency. Activate with a free account, with no trial or time limit.
 
 #### What is a simple, affordable guitar amp simulator plugin for Mac and Windows?
 
@@ -2439,7 +2441,7 @@ Download your installer, then open the matching checksum list below. Each list h
 
 - FigGutEQ 1.3.2 · Checksums
 
-- FigVERB 1.2.1 · Checksums
+- FigVERB 1.2.2 · Checksums
 
 - FigSTRIP 1.3.2 · Checksums
 
@@ -2547,11 +2549,11 @@ Download FigEcho 2.1.4 · Installer checksums · Installation help
 
 #### Mac (FigVERB)
 
-Run the downloaded installer, FigVERB-1.2.1-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. It asks for your Mac password and installs the Audio Unit and VST3 into the standard folders. Then restart your DAW.
+Run the downloaded installer, FigVERB-1.2.2-Mac.pkg. Aldana Consulting, LLC signs the installer and Apple notarizes it. It asks for your Mac password and installs the Audio Unit and VST3 into the standard folders. Then restart your DAW.
 
 #### Windows (FigVERB)
 
-Close your DAW and run FigVERB-1.2.1-Windows-Setup.exe. The installer is unsigned and Windows may show a SmartScreen warning. Restart your DAW, rescan VST3 plugins if needed and insert FigVERB on a track. Click ACTIVATE FREE.
+Close your DAW and run FigVERB-1.2.2-Windows-Setup.exe. The installer is unsigned and Windows may show a SmartScreen warning. Restart your DAW, rescan VST3 plugins if needed and insert FigVERB on a track. Click ACTIVATE FREE.
 
 ### Activating
 
@@ -4129,15 +4131,15 @@ Hear these presets on the clean Singer riff · Activation help · All guides
 
 ## How to get started with FigVERB
 
-By Fig Pro Audio · Version 1.2.1
+By Fig Pro Audio · Version 1.2.2
 
-FigVERB 1.2.1 is a free guitar reverb with five modes and 48 presets. Your free license covers one computer at a time. Start with a sound you like, lock the blend and use the Shape tab to fit it around your guitar. You can also jump to the 20 new sounds.
+FigVERB 1.2.2 is a free guitar reverb with five modes and 48 presets. Your free license covers one computer at a time. Start with a sound you like, lock the blend and use the Shape tab to fit it around your guitar. You can also jump to the 20 new sounds.
 
 ### Install it and activate it free
 
-Download FigVERB and close your DAW. On Mac, run FigVERB-1.2.1-Mac.pkg for Audio Unit and VST®3 (macOS 11 or later, Apple silicon or Intel). Apple has notarized the signed package. On Windows, run FigVERB-1.2.1-Windows-Setup.exe for 64-bit VST3. The Windows installer is unsigned and SmartScreen may show a warning. Restart your DAW afterwards.
+Download FigVERB and close your DAW. On Mac, run FigVERB-1.2.2-Mac.pkg for Audio Unit and VST®3 (macOS 11 or later, Apple silicon or Intel). Apple has notarized the signed package. On Windows, run FigVERB-1.2.2-Windows-Setup.exe for 64-bit VST3. The Windows installer is unsigned and SmartScreen may show a warning. Restart your DAW afterwards.
 
-Open FigVERB on a track and click ACTIVATE FREE. When your browser opens, sign in with your Fig Pro Audio account, or make one for free, and FigVERB is yours on that computer. There's no trial and no time limit. Until you activate, it passes your guitar through dry. MORE OPTIONS has offline activation.
+Find FigVERB under Fig Pro Audio in your DAW, open it on a track and click ACTIVATE FREE. When your browser opens, sign in with your Fig Pro Audio account, or make one for free, and FigVERB is yours on that computer. There's no trial and no time limit. Until you activate, it passes your guitar through dry. MORE OPTIONS has offline activation.
 
 ### Insert or send?
 

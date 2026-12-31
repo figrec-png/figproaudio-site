@@ -76,11 +76,11 @@
       formats: "AU, VST3 and standalone for macOS 11 or later on Apple silicon or Intel. VST3 and standalone on Windows x64."
     },
     figverb: {
-      name: "FigVERB", role: "Free guitar reverb", page: "figverb.html", img: "img/figverb-1.2.1.png",
+      name: "FigVERB", role: "Free guitar reverb", page: "figverb.html", img: "img/figverb-1.2.2.png",
       price: 0, mac: true, win: true,
-      line: "Free guitar reverb with 48 presets across Hall, Plate, Room, Chamber and Ambience. FigVERB 1.2.1 includes the New 20 preset collection and a Shape tab for Stereo In, Width, Early, High Cut and Release.",
-      install: { mac: "run the installer, FigVERB-1.2.1-Mac.pkg. It's signed and notarized, asks for your Mac password and installs the Audio Unit and VST3.",
-        win: "close your DAW, run FigVERB-1.2.1-Windows-Setup.exe and restart your DAW to scan the VST3. The installer is unsigned and Windows may show a SmartScreen warning." },
+      line: "Free guitar reverb with 48 presets across Hall, Plate, Room, Chamber and Ambience. FigVERB 1.2.2 includes the New 20 preset collection and a Shape tab for Stereo In, Width, Early, High Cut and Release.",
+      install: { mac: "run the installer, FigVERB-1.2.2-Mac.pkg. It's signed and notarized, asks for your Mac password and installs the Audio Unit and VST3.",
+        win: "close your DAW, run FigVERB-1.2.2-Windows-Setup.exe and restart your DAW to scan the VST3. The installer is unsigned and Windows may show a SmartScreen warning." },
       activate: "click ACTIVATE FREE in FigVERB, then sign in with your Fig Pro Audio account or make one for free",
       formats: "Mac: macOS 11 or later, Apple Silicon or Intel, Audio Unit and VST3. Windows: 64-bit VST3."
     }
