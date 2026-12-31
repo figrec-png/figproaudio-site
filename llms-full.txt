@@ -527,7 +527,7 @@ New · Free plugin
 
 FigVERB 1.2.2 has 48 guitar presets across five spaces. Try a slap behind each pick or a wide hall for stereo swells. Use Shape to set the width and soften bright reflections. Free on Mac (AU and VST3) and Windows (VST3). You'll need a free account to activate it.
 
-Download FigVERB free
+Download FigVERB 1.2.2 free
 
 Hear all 48 presets
 
@@ -993,7 +993,7 @@ Hear the Night Tide riff with and without Stereo Swells. Choose from 48 presets 
 
 Find FigVERB under Fig Pro Audio in your DAW. Choose ACTIVATE FREE and sign in or create a free account. One computer at a time, no time limit. Missing a free license?
 
-Download FigVERB free
+Download FigVERB 1.2.2 free
 
 Hear the presets
 
@@ -1151,7 +1151,7 @@ $0
 
 Free to keep. Activate once with a free account.
 
-Download FigVERB free
+Download FigVERB 1.2.2 free
 
 macOS 11+ · AU, VST3 Windows x64 · VST3 · Unsigned installer
 
@@ -4137,7 +4137,7 @@ FigVERB 1.2.2 is a free guitar reverb with five modes and 48 presets. Your free 
 
 ### Install it and activate it free
 
-Download FigVERB and close your DAW. On Mac, run FigVERB-1.2.2-Mac.pkg for Audio Unit and VST®3 (macOS 11 or later, Apple silicon or Intel). Apple has notarized the signed package. On Windows, run FigVERB-1.2.2-Windows-Setup.exe for 64-bit VST3. The Windows installer is unsigned and SmartScreen may show a warning. Restart your DAW afterwards.
+Download FigVERB 1.2.2 and close your DAW. On Mac, run FigVERB-1.2.2-Mac.pkg for Audio Unit and VST®3 (macOS 11 or later, Apple silicon or Intel). Apple has notarized the signed package. On Windows, run FigVERB-1.2.2-Windows-Setup.exe for 64-bit VST3. The Windows installer is unsigned and SmartScreen may show a warning. Restart your DAW afterwards.
 
 Find FigVERB under Fig Pro Audio in your DAW, open it on a track and click ACTIVATE FREE. When your browser opens, sign in with your Fig Pro Audio account, or make one for free, and FigVERB is yours on that computer. There's no trial and no time limit. Until you activate, it passes your guitar through dry. MORE OPTIONS has offline activation.
 
@@ -4363,7 +4363,7 @@ Choose from 48 presets in five spaces. Shape the stereo width and early reflecti
 
 macOS 11+ · AU, VST3 Windows x64 · VST3 · Unsigned installer
 
-Download FigVERB free
+Download FigVERB 1.2.2 free
 
 Hear all 48 presets · System requirements
 
@@ -4473,7 +4473,7 @@ Give the pick a head start. Try 20 ms of Pre-Delay in Chamber, then compare with
 
 Listen for the pick, then the space after the guitar stops at nine seconds. These are three edits of Clean Chamber on the same Singer take, with 1.74 s Decay, 25% Mix and a 120 Hz Low Cut. The first two have Duck off. The factory preset starts at 18 ms.
 
-Fig Pro Audio · FigVERB 1.2.0 · Checked 20 December 2026
+Fig Pro Audio · Demos made with FigVERB 1.2.0 · Checked 20 December 2026
 
 #### How we made the comparison
 
@@ -4481,7 +4481,7 @@ We ran seconds 4–13 of the Singer recording through the FigVERB engine at 48 k
 
 To use FigVERB, choose ACTIVATE FREE in the plugin and sign in with a free account. Missing a license?
 
-Download FigVERB freeHear the stock Clean Chamber rig
+Download FigVERB 1.2.2 free Hear the stock Clean Chamber rig
 
 ### Build a two-bar test
 

@@ -175,6 +175,9 @@ def check_links(docs):
                 continue
             slug = parsed.path.rstrip('/').split('/')[-1]
             check(slug in RELEASES, url, 'unknown store product ' + raw)
+            if parsed.path.startswith('/download/') and slug in RELEASES:
+                for version in re.findall(r'\b\d+\.\d+\.\d+\b', visible(tag)):
+                    check(version == RELEASES[slug]['version'], url, 'outdated download label for ' + slug)
             if parsed.path.startswith('/buy/') and RELEASES.get(slug, {}).get('priceUSD'):
                 params = parse_qs(parsed.query, keep_blank_values=True)
                 valid = set(params) == {'utm_' + k for k in ('source', 'medium', 'campaign', 'content')}
